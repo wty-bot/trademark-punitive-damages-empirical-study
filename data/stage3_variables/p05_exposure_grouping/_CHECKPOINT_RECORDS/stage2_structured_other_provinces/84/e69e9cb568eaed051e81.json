@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:56:38",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "84",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+    "record_index": 13,
+    "record_key": "e69e9cb568eaed051e81",
+    "origin_filename": "特步（中国）有限公司与李进侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)闽****民初14301号"
+  },
+  "extracted": {
+    "case_number": "(2018)闽****民初14301号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查获标有‘’商标标识的鞋面1020双，侵权违法经营额共计8160元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "特步（中国）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中查明被告擅自生产鞋面；admin_or_criminal=1：文书中明确提到行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有具体数量1020双和金额8160元；commercial_scale_signal=1：查扣鞋面1020双，超过500件；legal_source_defense=0：被告未答辩，未提出抗辩。",
+    "extraction_evidence": "被告角色：法院查明“被告未经商标注册人许可，擅自于2017年5月初开始生产标有‘’商标标识的鞋面1020双”；行政处罚：“晋江市市场监督管理局作出《行政处罚决定书》[晋市监（2017）17-49号]”；重复侵权：文中未提及；经营规模：“查获标有‘’商标标识的鞋面1020双，侵权违法经营额共计8160元”。"
+  }
+}

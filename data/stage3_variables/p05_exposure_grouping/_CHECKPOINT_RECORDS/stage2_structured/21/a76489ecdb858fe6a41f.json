@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:57:30",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "21",
+    "source_json_path": "data\\stage2_structured\\21.json",
+    "record_index": 24,
+    "record_key": "a76489ecdb858fe6a41f",
+    "origin_filename": "高柯柯、西某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初311号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初311号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州老窖公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是烟酒店，从事小规模终端销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中没有侵权行为的具体数量或金额数据；commercial_scale_signal=0：没有数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色相关：“门头显示为“五粮彪彪烟酒”的商店”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

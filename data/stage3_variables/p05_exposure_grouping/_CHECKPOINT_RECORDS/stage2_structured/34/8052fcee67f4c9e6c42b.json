@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:07:35",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "34",
+    "source_json_path": "data\\stage2_structured\\34.json",
+    "record_index": 2,
+    "record_key": "8052fcee67f4c9e6c42b",
+    "origin_filename": "兰州佛慈制药股份有限公司与西安佛慈制药有限公司不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初892号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初892号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "兰州佛慈制药股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:被告授权他人代工贴牌并自营销售，属于贴牌方；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1:2011年原告与被告沟通协商，被告继续侵权；scale=99:无具体经营数据",
+    "extraction_evidence": "被告角色:‘西安佛慈公司目前通过授权他人代工贴牌的方式，生产经营有杀菌消毒及外用药物产品十余种，并在“1688”网站上自营上述产品的销售业务。’；重复侵权:‘另查明，2011年，兰州佛慈公司曾与西安佛慈公司就企业名称问题进行过沟通协商，但最终未达成一致意见。’；其他:文中未提及"
+  }
+}

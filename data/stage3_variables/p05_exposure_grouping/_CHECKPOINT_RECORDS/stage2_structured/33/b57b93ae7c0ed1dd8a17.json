@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:07:07",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "33",
+    "source_json_path": "data\\stage2_structured\\33.json",
+    "record_index": 15,
+    "record_key": "b57b93ae7c0ed1dd8a17",
+    "origin_filename": "潍柴动力股份有限公司与西安金铂锐轴承有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**民初531号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**民初531号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "查获假冒原告商标标识的空压机2台，发动机垫片修理包3套，水泵总成1台，涉案金额2584.78元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "潍柴动力股份有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear: 被告为汽车配件经销商，文书中未明确其具体角色；admin_or_criminal=1: 文书中明确记载行政处罚决定书；admin_criminal_same_defendant=1: 行政处罚针对本案被告；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99: 不适用；quantified_data_present=1: 文书中有具体数量和金额数据；commercial_scale_signal=0: 查扣数量少，金额小，显示小额零售；scale_detail_raw: 摘录相关数据原文；legal_source_defense=1: 被告提出合法来源抗辩，法院未采信；plaintiff_name_raw: 原告名称原文。",
+    "extraction_evidence": "被告作为专门从事汽车配件的经销商；西咸新区市场监督管理局沣东新城分局于2019年6月10日对其作出了行政处罚；查获假冒原告商标标识的空压机2台，发动机垫片修理包3套，水泵总成1台，按照原告的市场销售价计算涉案金额达2584.78元。"
+  }
+}

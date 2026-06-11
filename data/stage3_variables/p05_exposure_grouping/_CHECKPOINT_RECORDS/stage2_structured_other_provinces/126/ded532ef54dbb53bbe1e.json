@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:39:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "126",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\126.json",
+    "record_index": 12,
+    "record_key": "ded532ef54dbb53bbe1e",
+    "origin_filename": "樱花卫厨（中国）股份有限公司、佛山市顺德区俊德厨卫有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初23468号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初23468号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "樱花卫厨（中国）股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 被告俊德厨卫公司生产侵权产品；admin_or_criminal=1: 被告俊德厨卫公司被行政处罚，被告俊德电器公司被刑事判决；admin_criminal_same_defendant=1: 行政处罚和刑事判决针对本案被告；repeat_or_post_notice=1: 被告俊德电器公司有同一原告的另案生效判决；repeat_notice_same_defendant=1: 另案判决针对本案被告；quantified_data_present=0: 文中无具体数量或金额数据；commercial_scale_signal=0: 无数据或数据不足显示规模化；legal_source_defense=0: 被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：\"被控侵权产品是被告俊德厨卫公司生产\"；行政处罚：\"被告俊德厨卫公司曾因生产不符合保障人体健康和人身、财产安全国家标准的产品，被佛山市顺德区市场监督管理局作出顺监容罚字[2018]170号行政处罚决定\"；重复侵权：\"被告俊德电器公司因侵害商标权及不正当竞争行为被原告起诉，案号为（2020）粤0604民初34685号\"；经营规模：文中未提及"
+  }
+}

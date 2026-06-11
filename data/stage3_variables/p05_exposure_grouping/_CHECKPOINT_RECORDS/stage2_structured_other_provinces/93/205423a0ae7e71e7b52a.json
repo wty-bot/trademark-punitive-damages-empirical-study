@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:54:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "93",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\93.json",
+    "record_index": 2,
+    "record_key": "205423a0ae7e71e7b52a",
+    "origin_filename": "云南某股份有限公司与洛阳市吉利区某百货店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)豫****知民初1009号"
+  },
+  "extracted": {
+    "case_number": "(2023)豫****知民初1009号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "云南某股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，从事零售；admin_or_criminal=0：未提及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：未提及重复侵权或通知后继续；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出抗辩",
+    "extraction_evidence": "被告某百货店注册于2021年2月1日，类型为个体工商户，经营范围包括日用百货销售；行政处罚、重复侵权、经营规模文中未提及"
+  }
+}

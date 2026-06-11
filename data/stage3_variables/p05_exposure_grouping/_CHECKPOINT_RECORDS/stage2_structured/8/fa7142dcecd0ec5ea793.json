@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:48:22",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "8",
+    "source_json_path": "data\\stage2_structured\\8.json",
+    "record_index": 22,
+    "record_key": "fa7142dcecd0ec5ea793",
+    "origin_filename": "西安西文聚缘商贸有限公司、浙江苏泊尔股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)陕****知民初39号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初39号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 99,
+    "plaintiff_name_raw": "浙江苏泊尔股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为市场内店铺销售电饭煲，无生产证据；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=99：被告提出合法来源抗辩但法院未明确回应。",
+    "extraction_evidence": "被告角色：一行人来到该市场内一家门头显示有“西文聚缘礼品”字样的店铺；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

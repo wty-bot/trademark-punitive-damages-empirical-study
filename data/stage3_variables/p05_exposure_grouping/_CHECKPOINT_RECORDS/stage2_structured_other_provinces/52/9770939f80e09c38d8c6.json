@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:03:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "52",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+    "record_index": 13,
+    "record_key": "9770939f80e09c38d8c6",
+    "origin_filename": "腾讯科技（深圳）有限公司与北京力天无限网络技术有限公司等商标权权属、侵权纠纷一审民事----.docx",
+    "case_number": "(2018)京****民初44475号"
+  },
+  "extracted": {
+    "case_number": "(2018)京****民初44475号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "累计下载量为5152682",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "腾讯科技（深圳）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告全旗公司和融宜公司共同开发运营侵权应用程序，是侵权商品的运营者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未记载针对本案被告的重复侵权或通知后继续侵权；quantified_data_present=1：文书中有关于下载量和销售额的具体数据；commercial_scale_signal=1：累计下载量达5152682，显示规模化经营。",
+    "extraction_evidence": "被告角色证据：‘融宜公司和全旗公司共同开发运营的5款×××’；行政处罚：‘文中未提及’；重复侵权：‘文中未提及’；经营规模：‘累计下载量为5152682’。"
+  }
+}

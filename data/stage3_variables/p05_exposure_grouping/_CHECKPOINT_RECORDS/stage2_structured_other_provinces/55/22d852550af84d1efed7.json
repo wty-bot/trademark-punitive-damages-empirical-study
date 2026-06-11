@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:09:29",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "55",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\55.json",
+    "record_index": 24,
+    "record_key": "22d852550af84d1efed7",
+    "origin_filename": "章某与某某有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)沪****民初26754号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初26754号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "优黄酒销售5,349件，销售金额145,671.32元；花雕王酒销售63,785件，销售金额1,708,864.36元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "章某",
+    "extraction_reason": "defendant_role=source_or_controller：某某公司1生产并销售侵权商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；commercial_scale_signal=1：销售数据如花雕王63,785件显示规模化经营。",
+    "extraction_evidence": "被告角色：章某在“拼多多”购物平台上，从某某公司1开设的名称为“古泉食品专营店”的网店中购买商品；经营规模：案涉被控侵权产品“花雕王”酒，实际共销售63,785件，销售金额共计1,708,864.36元。"
+  }
+}

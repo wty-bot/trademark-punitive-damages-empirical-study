@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:17:54",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "60",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\60.json",
+    "record_index": 0,
+    "record_key": "8473b9b03e058c709833",
+    "origin_filename": "3M公司与朱某、上某侵害商标权纠纷案.docx",
+    "case_number": "(2015)闵民三(知)初字第988号"
+  },
+  "extracted": {
+    "case_number": "(2015)闵民三(知)初字第988号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "当场查扣待销售的假冒“3M”商标的电气绝缘胶带1,320卷；经司法审计，累计销售金额达12万余元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "3M公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告朱某开设淘宝网店销售侵权商品，上某提供储存发货便利，角色混合；admin_or_criminal=1：文书中提到针对朱某的刑事判决；admin_criminal_same_defendant=1：刑事判决明确针对被告朱某；repeat_or_post_notice=1：存在针对本案被告的另案生效刑事判决；repeat_notice_same_defendant=1：确认针对本案被告；quantified_data_present=1：文中有查扣数量和销售金额数据；commercial_scale_signal=1：查扣1320卷，销售12万余元，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=3M公司",
+    "extraction_evidence": "被告角色相关：“朱某以本市星风路XXX号房甲XXX号商铺作为储存、发货窝点，开设淘宝网店出售假冒‘3M’注册商标的电气绝缘胶带”；行政处罚相关：“上海市徐汇区人民法院认定被告人朱某犯销售假冒注册商标的商品罪”；重复侵权相关：“上海市徐汇区人民法院认定被告人朱某犯销售假冒注册商标的商品罪”；经营规模相关：“当场查扣待销售的假冒“3M”商标的电气绝缘胶带1,320卷”和“经司法审计，朱某累计销售金额达12万余元”"
+  }
+}

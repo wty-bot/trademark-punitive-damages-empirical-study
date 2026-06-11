@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:58:09",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "85",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+    "record_index": 18,
+    "record_key": "1b25ae55053d7843804c",
+    "origin_filename": "江西某某厂与江西省某甲公司、景德镇某某金属制品公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**4)赣**民初77号"
+  },
+  "extracted": {
+    "case_number": "(2**4)赣**民初77号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "涉案侵权产品应认定为540桶，其中售出507桶，库存33桶。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "江西某某厂",
+    "extraction_reason": "defendant_role=source_or_controller：某甲公司分装并销售假冒产品；admin_or_criminal=1：有行政处罚决定书针对某甲公司和某某丙公司；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=1：有具体数量540桶和利润数据；commercial_scale_signal=1：侵权产品540桶超过500件；legal_source_defense=0：无合法来源抗辩提出；plaintiff_name_raw='江西某某厂'",
+    "extraction_evidence": "被告角色：'某甲公司未取得江西某某厂的授权，分别向某某丙公司订购铁罐桶，向某某食品公司采购桃酥后自行分装，并向商超销售'；行政处罚：'景德镇市市场监督管理局于2021年9月28日出具景市监（商）立审［2021］＊＊号行政处罚决定书'；重复侵权：文中未提及；经营规模：'涉案侵权产品应认定为540桶，其中售出507桶，库存33桶。'"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:55:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "93",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\93.json",
+    "record_index": 16,
+    "record_key": "227c2c94c8b9cc4364c2",
+    "origin_filename": "沃尔特帕蒂（北京）贸易有限公司;邱然亮;浙江某有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)豫****民初86号"
+  },
+  "extracted": {
+    "case_number": "(2025)豫****民初86号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "当庭拆封公证物，内有两把雨伞",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "沃尔特帕蒂（北京）贸易有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告邱某某是自然人零售者，在闲鱼平台销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：有另案生效判决针对本案被告；commercial_scale_signal=0：查扣数量仅两把雨伞，属于小额零售。",
+    "extraction_evidence": "闲鱼店铺“阿某”，真实姓名：邱某某；当庭拆封公证物，内有两把雨伞；被告邱某某曾因销售侵害原告WPC.商标的商品，被原告起诉，扶沟县人民法院于2024年5月23日依法判决被告邱某某承担相应的侵权责任。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:33:29",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "71",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\71.json",
+    "record_index": 12,
+    "record_key": "205438f7d34dba82d2c4",
+    "origin_filename": "某公司1、某母婴店侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2024)苏****民初13844号"
+  },
+  "extracted": {
+    "case_number": "(2024)苏****民初13844号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某公司1",
+    "extraction_reason": "defendant_role=terminal_seller：被告是母婴店个体工商户，从事零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告在授权终止后继续使用商标；scale=0：文书中无侵权经营数据。",
+    "extraction_evidence": "被告角色：某母婴店成立于2020年7月7日，系个体工商户；行政处罚：文中未提及；重复侵权：某公司1与裴某签订合同解除协议书，约定裴某承诺立即停止使用某公司1的商标；经营规模：从某公司1取证的店铺照片可见某母婴店经营规模较小。"
+  }
+}

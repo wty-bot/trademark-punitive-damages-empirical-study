@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:08:02",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "55",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\55.json",
+    "record_index": 5,
+    "record_key": "7c7fd6a28ecb26602364",
+    "origin_filename": "某某公司1与某某公司2等侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2023)沪****民初58479号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初58479号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海赤坂亭餐饮投资管理有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告经营餐厅并使用侵权标识，为品牌经营方；admin_or_criminal=0：文书未提及行政处罚或刑事关联；repeat_or_post_notice=0：律师函发送但未证明继续侵权；quantified_data_present=0：文书未提供具体经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role: '被告大哥公司、赤燊公司在经营的“赤坂君烧肉（浦江万达店）”中，在线上平台、线下店铺多处使用了“赤坂君”及近似标识。'; admin_or_criminal: '文中未提及'; repeat_or_post_notice: '原告曾向被告发送律师函。'; quantified_data_present: '文中未提及'; legal_source_defense: '文中未提及'"
+  }
+}

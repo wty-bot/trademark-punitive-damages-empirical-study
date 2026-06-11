@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:46:41",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "130",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\130.json",
+    "record_index": 2,
+    "record_key": "29d5dedaa9a5f7c41867",
+    "origin_filename": "卡拉威高尔夫公司、杨某1等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "（2020）粤****民初4738号"
+  },
+  "extracted": {
+    "case_number": "（2020）粤****民初4738号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "截至案发已销售数额为2213674元；被告谭某销售金额约190余万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "卡拉威高尔夫公司",
+    "extraction_reason": "defendant_role=source_or_controller: 文书描述被告在窝点生产组装假冒商品并销售；admin_or_criminal=1: 文书提到针对本案被告的刑事判决；admin_criminal_same_defendant=1: 刑事判决明确针对各被告；repeat_or_post_notice=1: 存在另案生效刑事判决；repeat_notice_same_defendant=1: 刑事判决针对本案被告；quantified_data_present=1: 文书提供销售金额等数据；commercial_scale_signal=1: 销售金额达百万级显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：由杨某1购买配件，他人生产组装；行政处罚：刑事判决认定各被告犯罪；重复侵权：有生效刑事判决；经营规模：销售数额2213674元及190余万元。"
+  }
+}

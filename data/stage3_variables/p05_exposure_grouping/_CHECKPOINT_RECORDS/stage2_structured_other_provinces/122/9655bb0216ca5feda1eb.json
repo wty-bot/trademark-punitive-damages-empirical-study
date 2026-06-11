@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:32:25",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "122",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\122.json",
+    "record_index": 12,
+    "record_key": "9655bb0216ca5feda1eb",
+    "origin_filename": "樱花卫厨（中国）股份有限公司、广州伊农电子商务有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初21093号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初21093号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "交易成功21829次，总销售额为10673287.93元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "樱花卫厨（中国）股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电商经营者，经营规模不明；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：存在另案生效判决针对本案被告；quantified_data_present=1：有具体交易次数和销售额数据；commercial_scale_signal=1：销售额超千万元显示规模化经营；legal_source_defense=0：被告未答辩，未提出抗辩。",
+    "extraction_evidence": "被告角色：被告系有限责任公司，经营范围互联网商品销售及零售；重复侵权：另查：本院作出（2020）粤0112民初551号判决书，认定被告侵权；经营规模：交易成功21829次，总销售额为10673287.93元。"
+  }
+}

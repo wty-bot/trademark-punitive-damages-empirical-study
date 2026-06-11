@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:35:59",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "72",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\72.json",
+    "record_index": 21,
+    "record_key": "c061fdcab06146c985d0",
+    "origin_filename": "西卡（中国）有限公司与刘某、谢某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)苏****民初4055号"
+  },
+  "extracted": {
+    "case_number": "(2020)苏****民初4055号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "刑事判决认定非法经营数额133万余元；雇佣销售人员16名；涉及侵权网店18家；销售区域涉及28个省市。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "西卡（中国）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院查明被告生产、加工贴有商标的粘合剂；admin_or_criminal=1：文中提及刑事判决认定假冒注册商标罪；repeat_or_post_notice=0：无相关记载；scale=1：有具体销售金额和雇佣人员数据。",
+    "extraction_evidence": "被告角色：刘某负责出资购买机器、设备、原料，谢某负责购买包装、标签，生产、加工贴有商标的粘合剂；行政处罚：刑事判决认定刘某、谢某犯假冒注册商标罪；经营规模：雇佣销售人员16名，涉及侵权网店18家，销售金额133万余元。"
+  }
+}

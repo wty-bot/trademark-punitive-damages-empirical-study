@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:44:05",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "3",
+    "source_json_path": "data\\stage2_structured\\3.json",
+    "record_index": 0,
+    "record_key": "b88e5e28d20f33ca10cc",
+    "origin_filename": "中山ＸＸ实业有限公司与西安ＸＸ有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)陕****知民初3号"
+  },
+  "extracted": {
+    "case_number": "(2024)陕****知民初3号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告自认其在线上销售50余箱（每箱18盒），每盒获利5.56元。市场监管局查获“缘叶XX”40圈XX3780盒、810盒、2201盒。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中山XX实业有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告委托第三方生产侵权商品；admin_or_criminal=1：市场监管局查获侵权产品；repeat_or_post_notice=0：无相关记载；scale=1：查获数量显示规模化经营",
+    "extraction_evidence": "被告委托第三方生产“缘叶XX”，使用原告的“XX及图”商标；长沙市开福区市场监督管理局查获“缘叶XX”40圈XX3780盒；无重复侵权相关记载；查获数量显示规模化经营。"
+  }
+}

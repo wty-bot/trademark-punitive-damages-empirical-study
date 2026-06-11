@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:20:45",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "116",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\116.json",
+    "record_index": 8,
+    "record_key": "efe8e4580745bba6bcb6",
+    "origin_filename": "广东某有限公司、广东某有限公司等侵害商标权纠纷一审----.docx",
+    "case_number": "(2024)粤****民初3086号"
+  },
+  "extracted": {
+    "case_number": "(2024)粤****民初3086号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东某丁有限公司、广东某甲有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中法院确认被告某乙公司生产、销售侵权产品，赵某作为实际控制人参与；admin_or_criminal=0：文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书未提及重复侵权或警告函后继续侵权；scale=0：文书无侵权行为的具体数量或金额数据，无规模化经营信号；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：本院可以确认被告某甲公司、赵某生产、销售，被告某丁公司销售案涉被诉侵权产品。；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及"
+  }
+}

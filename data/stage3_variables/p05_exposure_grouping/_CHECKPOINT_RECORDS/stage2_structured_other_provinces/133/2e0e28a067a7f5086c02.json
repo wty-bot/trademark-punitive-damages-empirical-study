@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:53:17",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "133",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\133.json",
+    "record_index": 15,
+    "record_key": "2e0e28a067a7f5086c02",
+    "origin_filename": "椰树集团有限公司、湛江湛新饮料有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2018)粤**民初967号"
+  },
+  "extracted": {
+    "case_number": "(2018)粤**民初967号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "桏树饮用纯净水共160件（每件24瓶）",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "椰树集团有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中查明被告有生产车间、生产工具和已生产好的纯净水，表明是生产者；admin_or_criminal=0：只有工商登记保存措施且自动解除，无行政处罚或刑事关联；repeat_or_post_notice=1：存在另案生效判决认定被告侵权，本案又实施侵权；quantified_data_present=1：文中有具体数量160件×24瓶；commercial_scale_signal=0：数量160件未达规模化经营阈值（500件以上）；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：现场检查发现被告在生产车间摆放有饮料制作工具、外包装制作工具以及三种已生产好的纯净水；行政处罚：赤坎工商分局对上述产品采取了先行登记保存措施，自动解除；重复侵权：另案判决判令被告停止侵权，本案又实施侵害原告椰树商标的行为；规模数据：桏树饮用纯净水共160件（每件24瓶）"
+  }
+}

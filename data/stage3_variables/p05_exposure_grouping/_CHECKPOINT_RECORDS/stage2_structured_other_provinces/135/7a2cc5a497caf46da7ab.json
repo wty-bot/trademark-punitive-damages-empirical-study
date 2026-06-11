@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:57:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "135",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\135.json",
+    "record_index": 23,
+    "record_key": "7a2cc5a497caf46da7ab",
+    "origin_filename": "阿贝克隆比·费奇欧洲有限与颜列宾、马兴权侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)粤****民初13571号"
+  },
+  "extracted": {
+    "case_number": "(2018)粤****民初13571号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查获假冒Abercrombie&Fitch注册商标的服装10754件、假冒Hollister注册商标的服装833件及部分销售记录单据。经审计，仅2017年3月30日至4月20日间销售假冒服装共计人民币183066元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "阿贝克隆比·费奇欧洲有限责任公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告承租档口销售假冒服装，为个体工商户销售者；admin_or_criminal=1：文中有刑事判决针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后侵权记载；scale=1：查扣服装超万件，销售金额18万余元。",
+    "extraction_evidence": "被告角色：\"被告颜列宾承租广州市越秀区站西路59号金象服装城一楼1D12A档、四楼4A3档销售假冒Abercrombie&Fitch、Hollister注册商标的服装\"；行政处罚/刑事：\"已发生法律效力的本院（2017）粤0104刑初1272号刑事判决书认定...以销售假冒注册商标的商品罪对被告人颜列宾判处有期徒刑一年九个月，并处罚金14万元\"；重复侵权：文中未提及；经营规模：\"查获假冒Abercrombie&Fitch注册商标的服装10754件、假冒Hollister注册商标的服装833件及部分销售记录单据。\""
+  }
+}

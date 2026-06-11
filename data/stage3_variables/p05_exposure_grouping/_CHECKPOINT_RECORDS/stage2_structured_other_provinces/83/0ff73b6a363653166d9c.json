@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:54:17",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "83",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+    "record_index": 5,
+    "record_key": "0ff73b6a363653166d9c",
+    "origin_filename": "宁波市福达刀片有限公司与宁德市蕉城区蕉北汇隆五金水暖商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)闽**民初219号"
+  },
+  "extracted": {
+    "case_number": "(2020)闽**民初219号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了标有‘啄木鸟’文字图案标识的3盒美工刀片，交易金额共计12元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "宁波市福达刀片有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为五金水暖商行，从事小规模终端销售，交易金额小；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：有具体购买数量和金额数据；commercial_scale_signal=0：数据显示小额零售，无规模化经营迹象；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "购买了标有‘啄木鸟’文字图案标识的3盒美工刀片，交易金额共计12元；文中未提及行政处罚或重复侵权"
+  }
+}

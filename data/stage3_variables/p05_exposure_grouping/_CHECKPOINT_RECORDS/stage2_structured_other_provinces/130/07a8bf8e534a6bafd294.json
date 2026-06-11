@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:47:00",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "130",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\130.json",
+    "record_index": 10,
+    "record_key": "07a8bf8e534a6bafd294",
+    "origin_filename": "斐乐体育有限公司、深圳市尚佳秀贸易有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)粤****民初15931号"
+  },
+  "extracted": {
+    "case_number": "(2020)粤****民初15931号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "标有‘EILA’标识运动套装600套，案值约33000元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "斐乐体育有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:被告为出口贸易公司，申报出口侵权货物；admin_or_criminal=1:文中有针对被告的行政处罚决定书；repeat_or_post_notice=0:无重复侵权或通知后继续记载；commercial_scale_signal=1:查扣600套运动套装，案值33000元",
+    "extraction_evidence": "被告向蛇口海关申报出口一批服装...标有‘EILA’标识运动套装600套；蛇口海关作出行政处罚决定书...没收侵权货物并处罚款；文中未提及重复侵权；标有‘EILA’标识运动套装600套，案值约33000元"
+  }
+}

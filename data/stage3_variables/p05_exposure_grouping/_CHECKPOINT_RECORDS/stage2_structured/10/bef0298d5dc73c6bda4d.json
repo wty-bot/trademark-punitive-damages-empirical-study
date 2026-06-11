@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:49:36",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "10",
+    "source_json_path": "data\\stage2_structured\\10.json",
+    "record_index": 21,
+    "record_key": "bef0298d5dc73c6bda4d",
+    "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸＸＸ烟酒副食门市侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)陕****知民初132号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初132号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "XX（中国）纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为烟酒副食门市，从事小规模零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；scale=0：无具体经营数据显示规模化；legal_source_defense=1：被告提出合法来源抗辩但未举证，法院未采信。",
+    "extraction_evidence": "defendant_role: 进入店内察看到该店内的《营业执照》显示有“XXX富县XXXX烟酒副食门市”等内容。; admin_or_criminal: 文中未提及。; repeat_or_post_notice: 文中未提及。; commercial_scale_signal: 张AA以消费者的身份在该店购买了二包“七度空间”商品，并使用手机“微信”方式支付了商品价款10元。; legal_source_defense: 被告辩称对被诉侵权产品有合法来源，但未提供充分证据予以证明。"
+  }
+}

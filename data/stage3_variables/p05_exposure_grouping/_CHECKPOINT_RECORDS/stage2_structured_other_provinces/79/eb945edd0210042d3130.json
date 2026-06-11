@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:47:55",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "79",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\79.json",
+    "record_index": 2,
+    "record_key": "eb945edd0210042d3130",
+    "origin_filename": "久立集团股份有限公司、浙江久立特材科技股份有限公司等与温州久鑫不锈钢有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)浙****民初8399号"
+  },
+  "extracted": {
+    "case_number": "(2019)浙****民初8399号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "上述不锈钢管的规格型号为Φ45＊3，数量为823公斤，单价30.2元／公斤，违法经营额为24854.6元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "久立集团股份有限公司、浙江久立特材科技股份有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告自述为销售中间商，营业执照包括制造、加工、销售，实际角色不清；admin_or_criminal=1：文书中明确有行政处罚决定书；repeat=1：被告在行政处罚后继续侵权；scale=0：违法经营额2.5万元，数据小，未显示规模化经营。",
+    "extraction_evidence": "被告角色：\"久鑫公司实际上并非不锈钢钢管的生产企业，而只是从事不锈钢钢管销售的中间商\"；行政处罚：\"温州市龙湾区市场监督管理局于2018年12月25日对久鑫公司作出行政处罚决定\"；重复侵权：\"但久鑫公司在受到行政处罚后仍然并未停止侵权行为\"；经营规模：\"上述不锈钢管的规格型号为Φ45＊3，数量为823公斤，单价30.2元／公斤，违法经营额为24854.6元。\""
+  }
+}

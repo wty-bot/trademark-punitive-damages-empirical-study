@@ -1,0 +1,727 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 0,
+      "record_key": "8d2651755e1cd81d168b",
+      "origin_filename": "中粮集团有限公司与杨某侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2020)陕**民初21号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初21号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 1,
+      "record_key": "f9b3f5ef9ef5a403e37e",
+      "origin_filename": "中粮集团有限公司与杨某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初22号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初22号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:32:49",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 2,
+      "record_key": "dca8c37151ebe7ff566f",
+      "origin_filename": "中粮集团有限公司与渭南高新区新信诚烟酒商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)陕**民初81号"
+    },
+    "extracted": {
+      "case_number": "(2019)陕**民初81号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定原告无充分证据证明损失或获利，无法确定计算基数",
+      "gatekeeping_reason": "恶意=99（法院未审查）；情节严重=99（法院未审查）；基数=0（原告无充分证据证明损失或获利，无法确定计算基数）；主要理由=no_calculation_base；举证门槛=1（法院因基数证据不足而不支持惩罚性赔偿）；法定赔偿替代=1（法院因基数无法确定转而酌情赔偿）",
+      "gatekeeping_evidence": "因原告无充分证据证明被告因侵权所获利益以及因侵权行为所受损失，本院综合考虑涉案商标的知名度、侵权行为的性质、情节、被控侵权商品的价值、当地经济发展及消费水平等因素，酌情确定含为制止侵权行为的合理开支在内的损失共计10000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 3,
+      "record_key": "bf94586f1fa4bbb90de7",
+      "origin_filename": "中粮集团有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初437号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初437号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 4,
+      "record_key": "890dc86da280f700d6ed",
+      "origin_filename": "兰州蓝星清洗有限公司与西安国际港务区华成装载机配件商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初969号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初969号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 5,
+      "record_key": "6fa286679fa31fe88a1b",
+      "origin_filename": "兰州蓝星清洗有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初1114号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初1114号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 6,
+      "record_key": "a09aa81d5cd589835b6f",
+      "origin_filename": "北京台联良子保健技术有限公司与西某明泰长乐足浴店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初580号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初580号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 7,
+      "record_key": "12ee6483b7f4a06baf5a",
+      "origin_filename": "原告中粮集团有限公司与被告铜川市王益区同平烟酒店侵害商标权纠纷一案一审民事----.docx",
+      "case_number": "(2**0)陕**民初45号"
+    },
+    "extracted": {
+      "case_number": "(2**0)陕**民初45号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 8,
+      "record_key": "d624c6dde5ebe1f9ff82",
+      "origin_filename": "四川仁众投资管理有限公司与西安市灞桥区巴渝小龙坎老火锅店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初765号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初765号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 9,
+      "record_key": "ffb10ce4c9a5974f80ef",
+      "origin_filename": "四川仁众投资管理有限公司与西安市雁塔区川西小龙坎火锅店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初756号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初756号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 10,
+      "record_key": "6ba1a3a44ace52a04c7e",
+      "origin_filename": "四川仁众投资管理有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初768号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初768号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 11,
+      "record_key": "35a674ea58d1f3f4a97d",
+      "origin_filename": "小米科技有限责任公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初545号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初545号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 12,
+      "record_key": "81c8487c4f00055fb368",
+      "origin_filename": "江苏雪豹日化有限公司与西安市新城区东媛百货商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初139号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初139号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 13,
+      "record_key": "58a48935729efee67404",
+      "origin_filename": "江苏雪豹日化有限公司与西安市新城区中堂百货商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初145号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初145号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 14,
+      "record_key": "15ff8a60bf9c2abcccb2",
+      "origin_filename": "江苏雪豹日化有限公司与西安市新城区中州百货商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初153号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初153号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:33:37",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 15,
+      "record_key": "3798d0805242c13e4867",
+      "origin_filename": "江苏雪豹日化有限公司与西安市新城区泰迪鹿百货商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初152号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初152号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 99,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99 文中未提及；情节严重=99 文中未提及；基数=99 文中未提及；主要理由=uncertain；举证门槛=99 文中未提及；法定赔偿替代=99 文中未提及",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:33:34",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 16,
+      "record_key": "b56f94c6bc09f76668b1",
+      "origin_filename": "江苏雪豹日化有限公司与西安辉腾清洁用品有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初143号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初143号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "none",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 99,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99（文中未提及）；情节严重=99（文中未提及）；基数=99（文中未提及）；主要理由=none；举证门槛=99（文中未提及）；法定赔偿替代=99（文中未提及）",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 17,
+      "record_key": "3fac089486ed5d950fa0",
+      "origin_filename": "江苏雪豹日化有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初146号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初146号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 18,
+      "record_key": "73f8d9908e007218b0da",
+      "origin_filename": "江苏雪豹日化有限公司与西某天永百货批发部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初141号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初141号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 19,
+      "record_key": "e99b2b841bf10f73dfed",
+      "origin_filename": "江苏雪豹日化有限公司与西某天锐日杂商店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初140号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初140号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 20,
+      "record_key": "5f0b0142fe18603a52cd",
+      "origin_filename": "江苏雪豹日化有限公司与西某德立酒店用品批发商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初148号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初148号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 21,
+      "record_key": "05a956a0a49c80c1ddae",
+      "origin_filename": "泸州老窖股份有限公司与刘某,汉某,许某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)陕**知民初33号"
+    },
+    "extracted": {
+      "case_number": "(2019)陕**知民初33号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 22,
+      "record_key": "2450a74e83d12110bedc",
+      "origin_filename": "益海嘉里食品营销公司与黑龙江省建三江农垦富油商贸公司,西安市新城区秦丰源农产品销售部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初31号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初31号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 23,
+      "record_key": "aa9ce4423e259bae2aaa",
+      "origin_filename": "益海嘉里食品营销有限公司与绥棱县彭宇米业有限公司,西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初29号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初29号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "38",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+      "record_index": 24,
+      "record_key": "2254adfee0238bb89fca",
+      "origin_filename": "福建恒安集团有限公司与西某物美价廉便利店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)陕****民初15332号"
+    },
+    "extracted": {
+      "case_number": "(2019)陕****民初15332号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  }
+]

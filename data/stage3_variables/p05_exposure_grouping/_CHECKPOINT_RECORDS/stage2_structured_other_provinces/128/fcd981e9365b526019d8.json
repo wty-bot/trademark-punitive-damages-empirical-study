@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:42:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "128",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\128.json",
+    "record_index": 0,
+    "record_key": "fcd981e9365b526019d8",
+    "origin_filename": "利惠公司、郭某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初20521号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初20521号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查获假冒帽子共计24247顶，假冒原告注册商标的帽子共有3750顶，查扣的帽子价值共计人民币290964元，已销售金额共计76692元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "利惠公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告租赁档口销售假冒帽子，为终端销售者；admin_or_criminal=1：有刑事判决针对被告；admin_criminal_same_defendant=1：刑事判决确认针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续证据；quantified_data_present=1：文中有具体数量和金额数据；commercial_scale_signal=1：查扣数量大，显示规模化经营；legal_source_defense=0：被告未答辩，未提出抗辩。",
+    "extraction_evidence": "被告角色：‘被告于2014年11月租赁越秀区站西路55号金美(外贸)服装城第一层1A071铺作为销售档口’；行政处罚：‘经越秀区人民法院一审审理判决郭某犯销售假冒注册商标的商品罪’；经营规模：‘查获假冒帽子共计24247顶，查扣的帽子价值共计人民币290964元，已销售金额共计76692元’；重复侵权：文中未提及。"
+  }
+}

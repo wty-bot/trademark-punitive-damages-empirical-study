@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:33:07",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "122",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\122.json",
+    "record_index": 20,
+    "record_key": "621e4201a3ca9ac2f5e0",
+    "origin_filename": "玥之秘株式会社、广州柳思贸易有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初3412号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初3412号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "已售1619瓶，30天内1000＋瓶成交，8365瓶可售",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "玥之秘株式会社",
+    "extraction_reason": "defendant_role=mixed_or_unclear: 被告为贸易公司，从事批发和互联网销售，文书中角色不明确；admin_or_criminal=0: 文书未提及行政处罚或刑事关联；admin_criminal_same_defendant=99: 不适用；repeat_or_post_notice=0: 文书未记载重复侵权或通知后继续侵权；repeat_notice_same_defendant=99: 不适用；quantified_data_present=1: 文书有具体销售数据；commercial_scale_signal=1: 已售1619瓶、月销1000+显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩；plaintiff_name_raw=玥之秘株式会社: 原文提取",
+    "extraction_evidence": "被告角色: '被告系自然人独资的有限责任公司，经营范围包括化妆品批发、互联网商品销售等。'; 行政处罚: '文中未提及'; 重复侵权: '文中未提及'; 经营规模: '已售1619瓶，30天内1000＋瓶成交，8365瓶可售'。"
+  }
+}

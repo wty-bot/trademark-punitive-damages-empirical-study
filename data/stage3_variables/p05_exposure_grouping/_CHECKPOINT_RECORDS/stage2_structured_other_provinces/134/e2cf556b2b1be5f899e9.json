@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:55:39",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "134",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+    "record_index": 24,
+    "record_key": "e2cf556b2b1be5f899e9",
+    "origin_filename": "香奈儿股份有限公司与广州融智公共设施投资有限公司、胡合斌侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)粤****民初7669号"
+  },
+  "extracted": {
+    "case_number": "(2018)粤****民初7669号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "销售单据复印件载明‘环宇升晖毛织服饰衣服1金额20元’",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "香奈儿股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：所有被告均被法院认定为侵权商品的销售者，无生产或制造行为；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：原告发函未妥投，无重复侵权证据；quantified_data_present=1：文书中明确记载销售数量1件、金额20元；commercial_scale_signal=0：数据为单件小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：本院认定被告胡合斌、叶军、林玉玲、朱耿乐为涉案商品的销售者；被告融智公司亦是涉案侵权商品的销售者。行政处罚：文中未提及。重复侵权：文中未提及。规模数据：销售单据复印件载明‘环宇升晖毛织服饰衣服1金额20元’。"
+  }
+}

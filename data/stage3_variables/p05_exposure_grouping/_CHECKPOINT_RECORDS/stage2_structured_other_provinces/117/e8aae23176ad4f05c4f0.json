@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:23:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "117",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+    "record_index": 8,
+    "record_key": "e8aae23176ad4f05c4f0",
+    "origin_filename": "广东＊＊乐燃气具有限公司、上海某某信息技术有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2024)粤****民初524号"
+  },
+  "extracted": {
+    "case_number": "(2024)粤****民初524号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "一款“**乐燃气热水器家用洗澡直排强排式天然气液化气6升8／10Ｌ即热式”已拼1081件；一款“**乐燃气即热式热水器家”已拼502件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东＊＊乐燃气具有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告李某繁为拼多多平台电商经营者，经营规模不明；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文中无重复侵权或通知后继续侵权记载；quantified_data_present=1:文中有销售数量数据；commercial_scale_signal=1:销售数据显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：某某公司在某乙公司经营的某某平台上经营“某某家电专营店”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：一款“**乐燃气热水器家用洗澡直排强排式天然气液化气6升8／10Ｌ即热式”已拼1081件，另一款“**乐燃气即热式热水器家”已拼502件；合法来源：文中未提及"
+  }
+}

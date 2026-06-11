@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:43:16",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "128",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\128.json",
+    "record_index": 6,
+    "record_key": "037ca64dc67a126eac88",
+    "origin_filename": "李某、广州仁汇汽车用品有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初14534号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初14534号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "公证书附件显示：该商品总销量51387件，售价为24.5元，月销量1918件，累计评价14550，库存23546件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "李某",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告是天猫店铺经营者，公司形式，经营范围包括批发和零售，实际角色为电商销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无相关记载；quantified_data_present=1：文书中提供了具体销量和库存数据；commercial_scale_signal=1：数据显示月销量1900多件，总销量数万件，库存数万件，足以显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告仁汇公司确认涉案店铺及涉案被诉侵权产品系由被告仁汇公司开办及销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：公证书附件显示：该商品总销量51387件，售价为24.5元，月销量1918件，累计评价14550，库存23546件"
+  }
+}

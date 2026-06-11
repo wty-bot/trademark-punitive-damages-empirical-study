@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:10:53",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "106",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+    "record_index": 19,
+    "record_key": "ecbc3789ab637da273a1",
+    "origin_filename": "福州市稻花香米业集团有限责任公司、密山市兴利米业有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)川**民初4620号"
+  },
+  "extracted": {
+    "case_number": "(2021)川**民初4620号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "福州市稻花香米业集团有限责任公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书明确被告自认生产侵权商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据判断规模化经营；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "被告角色：兴利公司在庭审中也自认生产了被控侵权的大米，湖锦霞公司自认使用了被控侵权标识；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

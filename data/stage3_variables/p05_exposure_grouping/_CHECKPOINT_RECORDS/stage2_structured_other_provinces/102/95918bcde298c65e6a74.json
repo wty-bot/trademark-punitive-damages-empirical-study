@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:06:32",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "102",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\102.json",
+    "record_index": 1,
+    "record_key": "95918bcde298c65e6a74",
+    "origin_filename": "上海飞科电器股份有限公司与岳阳楼区永富超市北港路店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)湘****知民初18号"
+  },
+  "extracted": {
+    "case_number": "(2019)湘****知民初18号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "从2017年10月至今，总计销售4个",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "上海飞科电器股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为超市，从事零售；admin_or_criminal=0：文书中未涉及行政处罚或刑事；repeat_or_post_notice=0：无重复侵权或通知记载；quantified_data_present=1：被告承认销售4个；commercial_scale_signal=0：销售数量小，非规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未采信。",
+    "extraction_evidence": "defendant_role: '永富超市...经营范围为烟；预包装食品...零售'；admin_or_criminal: '文中未提及'；repeat_or_post_notice: '文中未提及'；commercial_scale_signal: '从2017年10月至今，总计销售4个'；legal_source_defense: '被告辩称...我都是从正规渠道拿货'和'法院...对其主张本院不予支持'。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:34:00",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "71",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\71.json",
+    "record_index": 22,
+    "record_key": "947b630bd716ee3489e6",
+    "origin_filename": "甲公司、乙公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2024)苏****民初2810号"
+  },
+  "extracted": {
+    "case_number": "(2024)苏****民初2810号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "甲公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告乙公司经营眼镜店，从事零售业务，无生产证据；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：被告在特许经营合同终止后继续使用商标；commercial_scale_signal=99：文书中无具体经营规模数据",
+    "extraction_evidence": "被告角色：乙公司成立于2015年1月4日...经营范围为眼镜销售；行政处罚：文中未提及；重复侵权：2020年5月，杭州A品牌特许经营管理有限公司因邵某丙未缴纳第二年特许经营费向其发送解除特许经营合同的函，要求解除双方签订的特许经营合同。2020年5月17日该函件被签收；经营规模：文中未提及"
+  }
+}

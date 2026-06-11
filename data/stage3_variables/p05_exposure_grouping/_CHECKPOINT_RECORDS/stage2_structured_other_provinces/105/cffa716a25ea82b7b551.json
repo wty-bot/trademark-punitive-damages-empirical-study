@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:08:59",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "105",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\105.json",
+    "record_index": 14,
+    "record_key": "cffa716a25ea82b7b551",
+    "origin_filename": "某家居集团股份有限公司等与中山市某生活电器有限公司不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2024)川****民初15483号"
+  },
+  "extracted": {
+    "case_number": "(2024)川****民初15483号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "扣押物品共计238台，货值金额31,750元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某家居集团股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院认定成都某商贸有限公司实施生产、销售行为，被诉侵权产品标注其监制；admin_or_criminal=1：文中有成都市青白江区市场监督管理局作出的实施行政强制措施决定书；repeat_or_post_notice=1：成都某商贸有限公司在调解协议后继续销售侵权产品，构成重复侵权；quantified_data_present=1：文中有扣押238台产品和货值金额31,750元；commercial_scale_signal=0：数据未显示规模化经营；legal_source_defense=0：被告辩称拥有商标权但未提出合法来源抗辩；plaintiff_name_raw=某家居集团股份有限公司：直接提取。",
+    "extraction_evidence": "被告角色：\"本院认定成都某商贸有限公司实施了生产、销售被诉侵权产品的行为。\"；行政处罚：\"成都市青白江区市场监督管理局作出青市监强制[2024]060016号实施行政强制措施决定书\"；重复侵权：\"成都某商贸有限公司在（2020）川01民初3723号民事调解书作出后，仍在继续出售侵害...的商品，构成重复侵权\"；经营规模：\"扣押物品包括欧派居亚系列家用燃气灶具155台...共计238台\"和\"货值金额为31,750元\"。"
+  }
+}

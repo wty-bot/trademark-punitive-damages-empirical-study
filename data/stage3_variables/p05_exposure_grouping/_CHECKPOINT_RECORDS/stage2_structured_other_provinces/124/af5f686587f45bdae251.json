@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:35:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "124",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\124.json",
+    "record_index": 5,
+    "record_key": "af5f686587f45bdae251",
+    "origin_filename": "广东恒健制药有限公司、黄某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初14530号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初14530号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "该商品销售链接页面显示库存690件，交易成功20",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "广东恒健制药有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为淘宝网店经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文书中提及库存690件、交易成功20等具体数量；commercial_scale_signal=0：数据显示库存690件但交易成功20，不足以显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，法院未采信；plaintiff_name_raw=广东恒健制药有限公司：原文提取。",
+    "extraction_evidence": "被告未经许可，在淘宝网上以其身份证信息注册的一家名为“东莞石排新跃文具劳保”的店铺销售、许诺销售；文中未提及；文中未提及；该商品销售链接页面显示库存690件，交易成功20"
+  }
+}

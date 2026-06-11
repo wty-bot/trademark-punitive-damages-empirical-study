@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:53:43",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 0,
+      "record_key": "b77f3cbd59fd8c58ca14",
+      "origin_filename": "周六福珠宝股份有限公司与深圳市光明新区公明美钻周六福黄金钻石首饰店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初19497号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初19497号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "周六福珠宝股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事零售业务；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无具体侵权经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：被告注册为个体工商户，经营范围包括珠宝、首饰的零售。；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:53:41",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 1,
+      "record_key": "a7a5e4454a30df443cda",
+      "origin_filename": "广州市白云联佳精细化工厂与广州纤蔻化妆品有限公司、广州市合盛化妆品有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初13874号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初13874号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市白云联佳精细化工厂",
+      "extraction_reason": "defendant_role=source_or_controller：法院查明被告纤蔻公司委托合盛公司生产侵权产品，产品实物载明出品方和分装方为两被告；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的证据；quantified_data_present=0：无被告侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role：被告纤蔻公司委托被告合盛公司生产；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale_detail_raw：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 2,
+      "record_key": "3d244a2a0f111b3eb87c",
+      "origin_filename": "广州市红日燃具有限公司诉被告广东睿尚电器股份有限公司（以下简称睿尚公司）、被告江西省红日家电有限公司一审民事----.docx",
+      "case_number": ""
+    },
+    "extracted": {
+      "case_number": "文中未提及",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "被告睿尚公司2017年被诉产品收入25765391.03元；被告河北广诺2017年购进被诉产品2734837.63元；被告陕西爱博2017年购进被诉产品2170944.4元；被告郑州凯圣瑞2017年购进被诉产品770841.9元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市红日燃具有限公司",
+      "extraction_reason": "defendant_role=source_or_controller: 被告睿尚公司委托喜玛拉雅公司、千代公司定牌生产，是侵权商品的生产者和品牌经营方；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 被告在经销合同终止后继续使用商标销售被诉产品；quantified_data_present=1: 文中有被告销售被诉产品的具体收入数据；commercial_scale_signal=1: 数据显示被告销售额达数百万元，显示规模化经营；legal_source_defense=0: 文书中未提及合法来源抗辩。",
+      "extraction_evidence": "defendant_role: 被告喜玛拉雅公司、千代公司接受被告睿尚公司委托定牌生产上述相关产品；admin_or_criminal: 文中未提及；repeat_or_post_notice: 2017年4月，原告与被告江西红日、河北广诺、郑州凯圣瑞的经销协议停止履行；scale: 被告睿尚公司2017年被诉产品收入25765391.03元；legal_source_defense: 文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:53:46",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 3,
+      "record_key": "ce759cb2b6017a8350c5",
+      "origin_filename": "广州阿道夫个人护理用品有限公司与李某、姜某等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初14301号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初14301号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "缴获非法制造的带有上述注册商标标识的洗发水空瓶成品58802个，半成品33113个",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "广州阿道夫个人护理用品有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告非法制造商标标识；admin_or_criminal=1：有刑事判决书；admin_criminal_same_defendant=1：刑事判决针对本案被告；repeat_or_post_notice=0：无相关记载；quantified_data_present=1：有具体扣押数量；commercial_scale_signal=1：扣押数量巨大；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+      "extraction_evidence": "被告角色：李某、姜某、蒋某共同非法制造带有商标标识的洗发水空瓶；行政处罚：本院作出（2018）粤0111刑初1035号刑事判决书；经营规模：缴获非法制造的带有上述注册商标标识的洗发水空瓶成品58802个，半成品33113个；重复侵权：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:53:54",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 4,
+      "record_key": "dcf2207e733398412d71",
+      "origin_filename": "康成投资（中国）有限公司与东莞市塘厦志文百货店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初12544号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初12544号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "康成投资（中国）有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营百货店，从事零售，无生产或供货证据；admin_or_criminal=0：无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；quantified_data_present=0：无侵权行为具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出授权抗辩，但法院未采信。",
+      "extraction_evidence": "被告角色：'被告经营的东莞市塘厦志文百货店'、'个体工商户'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及侵权行为具体经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 5,
+      "record_key": "0ab732c1faa2f72d3778",
+      "origin_filename": "康成投资（中国）有限公司与东莞市横沥旭昇百货商场侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初12542号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初12542号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "康成投资（中国）有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营零售超市；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但未采信",
+      "extraction_evidence": "defendant_role: 被告东莞市横沥旭昇百货商场为个体工商户；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:19",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 6,
+      "record_key": "0fa305544040e4e25a15",
+      "origin_filename": "康成投资（中国）有限公司与深圳市罗湖区兴大润华生活超市侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初24817号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初24817号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "康成投资（中国）有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户生活超市；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=0：无侵权经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告为个体工商户，经营项目为蔬菜、水果、肉类、水产品、办公用品。行政处罚、重复侵权及规模化经营数据文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:14",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 7,
+      "record_key": "023c3148a0b22806739e",
+      "origin_filename": "志成（金椰子）贸易有限公司与广州市越秀区俊浩食品商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初32800号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初32800号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "梅粉1件190元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "志成（金椰子）贸易有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告为个体工商户，经营食品商行，从事小规模零售销售；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中未提及重复侵权或通知后继续侵权；quantified_data_present=1: 文书中有销售数量和金额数据；commercial_scale_signal=0: 数据显示为小额零售；legal_source_defense=1: 被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "被告为个体工商户，经营范围包括预包装食品批发、零售等；《送货单》载明梅粉1件190元；文中未提及行政处罚或重复侵权"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:32",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 8,
+      "record_key": "4ef1c37c2975982c3572",
+      "origin_filename": "欧派家居集团股份有限公司与佛山市顺德区冠狐商贸有限公司、张艳芳侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初15499号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初15499号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "被告冠狐公司淘宝店铺转账记录显示，转入张艳芳账户累计金额427万余元，转入张银滢账户累计金额541万余元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "欧派家居集团股份有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain: 被告为电商经营者但规模不明；admin_or_criminal=0: 无行政处罚或刑事关联；repeat_or_post_notice=1: 有另案生效判决；quantified_data_present=1: 有具体转账金额数据；commercial_scale_signal=1: 金额显示规模化经营",
+      "extraction_evidence": "重复侵权：本院于2017年3月3日作出（2016）粤0604民初6866号民事判决书，认定被告冠狐公司构成侵权；经营规模：被告冠狐公司淘宝店铺通过‘转账’方式，转入被告张艳芳的银行账户累计金额高达427万余元，转入被告张银滢银行账户累计金额高达541万余元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 9,
+      "record_key": "1d49e3229f3964362cab",
+      "origin_filename": "深圳罗马仕科技有限公司与广州市莱悦电子科技有限公司、付舒科侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初4440号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初4440号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "该网页页面还显示该产品已售11109台。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告为公司在电商平台销售侵权商品，未明确其为生产者或终端零售商；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告向被告发送律师函，被告拒收后继续侵权；quantified_data_present=1：公证书显示产品已售11109台；commercial_scale_signal=1：销量11109台显示规模化经营。",
+      "extraction_evidence": "被告角色：\"被告莱悦公司在阿里巴巴平台开设的网店\"；行政处罚：文中未提及；重复侵权：\"原告向被告莱悦公司发送律师函以及被告莱悦公司拒收的事实\"；经营规模：\"该网页页面还显示该产品已售11109台。\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:26",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 10,
+      "record_key": "37cb1d8977d698d36ddd",
+      "origin_filename": "深圳罗马仕科技有限公司与广州澳约电子科技有限公司、许某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初18188号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初18188号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：依据文书中描述被告澳约公司经营模式为生产厂家并生产销售侵权商品；admin_or_criminal=0：依据文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：依据文书中提到针对被告许某的另案生效判决；quantified_data_present=0：依据文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：依据缺乏具体数据，无法判断规模化经营。",
+      "extraction_evidence": "被告角色：经营模式为生产厂家；行政处罚：文中未提及；重复侵权：2017年11月28日，本院判决认定被告许某经营的加工厂销售侵犯原告注册商标的移动电源构成侵权；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:21",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 11,
+      "record_key": "13f5b99ee8cafccdb3be",
+      "origin_filename": "深圳罗马仕科技有限公司与广州锋协电子科技有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初4439号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初4439号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "公证日前90天的销量达到240台；购买电源容量为“20000全套带包装”、“10400全套带包装”的商品各五件，支付货款加运费共计250元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain: 被告为电商平台经营者，经营规模不明；admin_or_criminal=0: 文书未涉及行政处罚或刑事关联；repeat_or_post_notice=0: 文书无重复侵权或通知后继续侵权记载；quantified_data_present=1: 文书有销量等具体数据；commercial_scale_signal=0: 数据显示销量240台，未达规模化经营标准；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色: 被告通过其经营的网店销售带有“”和“”标识的移动电源；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: 公证日前90天的销量达到240台。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:45",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 12,
+      "record_key": "e76904addb9e6971f33f",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市凌佳数码有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初14563号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初14563号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告通过网店销售，未提及生产制造，经营规模不明；admin_or_criminal=0：文书未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告通过其经营的网店销售带有“”和“”标识的移动电源；文中未提及行政处罚；文中未提及重复侵权；文中未提及具体经营规模数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:45",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 13,
+      "record_key": "8c0e1389ffc9d586f05e",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市创芯邦电子有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初14565号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初14565号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告通过网店销售侵权商品，经营规模不明；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；scale=99：无侵权行为数据，无法判断规模化经营",
+      "extraction_evidence": "被告通过其经营的网店销售带有标识的移动电源；文中未提及针对本案被告的行政处罚或刑事关联；文中未提及重复侵权或通知后继续侵权；文中未提及规模化经营数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:00",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 14,
+      "record_key": "fb196a1b651ab22cf3a5",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市南山区豪柯仕数码电子产品加工厂侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初4438号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初4438号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "公证日前90天销量达到295台",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告是电商经营者但经营规模不明，通过网店销售；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续的记载；quantified_data_present=1:原告诉称有具体销量数据；commercial_scale_signal=0:销量数据不足以显示规模化经营；legal_source_defense=0:被告未提出抗辩。",
+      "extraction_evidence": "被告通过其经营的网店销售带有“”和“”标识的移动电源；文中未提及行政处罚；文中未提及重复侵权；公证日前90天销量达到295台"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:55",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 15,
+      "record_key": "814e39b4b359708ba530",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市宝安区石岩里虹华电子数码科技厂侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初14566号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初14566号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告通过网店销售侵权商品，未提及生产或制造；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：未提及重复侵权或通知后继续；commercial_scale_signal=99：无具体经营数据，无法判断规模化经营。",
+      "extraction_evidence": "被告通过其经营的网店销售带有标识的移动电源；行政处罚、重复侵权及经营规模数据文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 16,
+      "record_key": "64fda866cf3a98ae5a09",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市福田区一万年科技电子商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初39903号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初39903号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "30天内48条成交",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是阿里巴巴平台电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有具体成交数量数据；commercial_scale_signal=0：成交数量48条，显示小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被控侵权商品系由被告所经营的阿里巴巴店铺所销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：30天内48条成交"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 17,
+      "record_key": "5aacf7692bbea4037c26",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市福田区兴隆旺业电子商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初14559号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初14559号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，从事网络零售销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营",
+      "extraction_evidence": "defendant_role: 被告通过其经营的网店销售带有“”和“”标识的移动电源；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；quantified_data_present: 文中未提及；commercial_scale_signal: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 18,
+      "record_key": "a5b3269bc4886bf1b0b7",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市福田区新达维电子厂侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初14562号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初14562号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "选择购买商品100件，支付货款加运费共计1941元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电商经营者，经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有购买100件和金额1941元的数据；commercial_scale_signal=0：数据不足以显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：通过搜索进入“深圳市福田区新达维电子厂”网店首页；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：选择购买商品100件，支付货款加运费共计1941元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 19,
+      "record_key": "c6a16a1610595f52d907",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市逢源实创电子科技有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初39904号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初39904号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "成交记录显示‘30天内201套成交’",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告在阿里巴巴网上销售，经营规模不明；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；scale=0：销售数量201件，未达规模化经营标准。",
+      "extraction_evidence": "被告角色：被控侵权商品系由被告所经营的阿里巴巴店铺所销售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：成交记录显示‘30天内201套成交’。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 20,
+      "record_key": "a31f11adfe4b898e2286",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市龙华新区铨嘉达电子商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初14560号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初14560号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是网店经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续；quantified_data_present=0：文书中无被告经营的具体数量或金额数据；commercial_scale_signal=0：数据显示小额零售，无规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role：被告通过其经营的网店销售带有“”和“”标识的移动电源；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:05",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 21,
+      "record_key": "1d338317a0d0bcd978c6",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市龙岗区先鑫邦电子厂侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初17463号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初17463号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=source_or_controller: 文书中被告经营模式为生产厂家且法院认定其生产销售侵权商品；admin_or_criminal=0: 未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 未提及重复侵权或通知后继续侵权；quantified_data_present=0: 无侵权行为的具体数量或金额数据；commercial_scale_signal=99: 数据不足无法判断规模化经营；legal_source_defense=0: 被告未答辩未提出抗辩",
+      "extraction_evidence": "defendant_role: '经营模式一栏填写为生产厂家'；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:23",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 22,
+      "record_key": "fb4d1f9c62fe20bdd047",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市龙岗区金恒佳电子厂侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初14567号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初14567号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为网店经营方，文书中仅提及销售，未涉及生产或控制；admin_or_criminal=0：文书中无针对被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续的证据；scale=0：无具体经营数量或金额数据；legal_source_defense=0：被告未答辩，未提出抗辩。",
+      "extraction_evidence": "defendant_role：被告通过其经营的网店销售带有‘’和‘’标识的移动电源；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及；legal_source_defense：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 23,
+      "record_key": "f1e8dc1b59038f2b08af",
+      "origin_filename": "路易威登马利蒂与杨某、廖某1侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初11413号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初11413号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "共销售假冒“LouisVuitton”等6种注册商标的手袋、背包、钱包等物品共计人民币1619731.45元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "路易威登马利蒂",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告在互联网上开设网店销售侵权产品；admin_or_criminal=1：文书中提及刑事判决；repeat_or_post_notice=0：无重复侵权或通知后继续记载；scale=1：销售金额数据显示规模化经营",
+      "extraction_evidence": "被告角色：合伙在互联网上开设网店“雅品网”；行政处罚/刑事关联：广州市花都区人民法院（2017）粤0114刑初322号刑事判决书；重复侵权：文中未提及；经营规模：共销售假冒物品共计人民币1619731.45元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:39",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "134",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+      "record_index": 24,
+      "record_key": "e2cf556b2b1be5f899e9",
+      "origin_filename": "香奈儿股份有限公司与广州融智公共设施投资有限公司、胡合斌侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)粤****民初7669号"
+    },
+    "extracted": {
+      "case_number": "(2018)粤****民初7669号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "销售单据复印件载明‘环宇升晖毛织服饰衣服1金额20元’",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：所有被告均被法院认定为侵权商品的销售者，无生产或制造行为；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：原告发函未妥投，无重复侵权证据；quantified_data_present=1：文书中明确记载销售数量1件、金额20元；commercial_scale_signal=0：数据为单件小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：本院认定被告胡合斌、叶军、林玉玲、朱耿乐为涉案商品的销售者；被告融智公司亦是涉案侵权商品的销售者。行政处罚：文中未提及。重复侵权：文中未提及。规模数据：销售单据复印件载明‘环宇升晖毛织服饰衣服1金额20元’。"
+    }
+  }
+]

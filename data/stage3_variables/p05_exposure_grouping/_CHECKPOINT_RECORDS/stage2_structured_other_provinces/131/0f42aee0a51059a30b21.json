@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:49:11",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "131",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+    "record_index": 12,
+    "record_key": "0f42aee0a51059a30b21",
+    "origin_filename": "欧宝电气（深圳）有限公司、深圳市正时信科技发展有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)粤****民初33534、33539号"
+  },
+  "extracted": {
+    "case_number": "(2020)粤****民初33534、33539号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "汇笙公司与正时信公司签订的《产品购销合同》显示其向正时信公司订购了防雷器“V20-C/3+NPE-385V”型号128套、“V20-C/1+NPE-385V”型号41套，单价分别为960元、600元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "欧宝电气（深圳）有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告正时信公司为销售者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中明确记载正时信公司2015年曾被法院认定销售侵权产品，属重复侵权；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=0：数据未显示规模化经营（数量169套，金额约15万，未达规模化标准）；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+    "extraction_evidence": "被告角色：正时信公司销售侵权产品；行政处罚：文中未提及；重复侵权：正时信公司在2015年曾因侵害商标权被起诉；经营规模：合同显示订购数量128套和41套"
+  }
+}

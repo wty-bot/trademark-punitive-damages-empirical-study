@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:54:01",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "16",
+    "source_json_path": "data\\stage2_structured\\16.json",
+    "record_index": 22,
+    "record_key": "a247167ef258e29f85b8",
+    "origin_filename": "西某、泸州老窖股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初2314号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初2314号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "原告委托代理人进店购买了外包装标识为“国窖1573”的白酒一箱（六瓶），扫码支付4900元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营烟酒店，从事小规模终端销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的证据；quantified_data_present=1：有具体购买数量和金额；commercial_scale_signal=0：数据仅涉及单次购买6瓶，不足以显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信",
+    "extraction_evidence": "被告角色：涉案商品系通过小区业主处收购获得；经营规模：原告委托代理人进店购买了外包装标识为“国窖1573”的白酒一箱（六瓶），扫码支付4900元；行政处罚和重复侵权：文中未提及"
+  }
+}

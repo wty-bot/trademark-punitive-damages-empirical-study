@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:23:22",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "117",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+    "record_index": 16,
+    "record_key": "e6eb010d729861ddb157",
+    "origin_filename": "某某精密工具股份有限公司、中山市某某五金商行等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初7775号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初7775号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "月销量为3214件；现场查扣成品90包、60包，包装袋1200个、600个",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某精密工具股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：中山某某公司为生产者，且两被告由同一人控制生产销售；admin_or_criminal=0：文中未明确提到针对本案被告的行政处罚决定；repeat_or_post_notice=1：有另案生效判决认定侵权且被告在判决后继续侵权；quantified_data_present=1：文中有月销量3214件及查扣数量；commercial_scale_signal=1：月销量3214件显示规模化经营。",
+    "extraction_evidence": "被告角色：刘某波陈述，某某商行、中山某某公司均由其开设，该两家公司开设的网店共享同一库存。行政处罚：文中未提及明确行政处罚决定。重复侵权：2020年，某某公司曾起诉...并经...民事判决书认定了某某商行、中山某某公司的侵权行为。但在法院生效判决后，某某商行、中山某某公司仍继续恶意侵犯某某公司的商标权。经营规模：月销量为3214件；现场共有各型号钻头...成品90包...包装袋1200个..."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:51:34",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "13",
+    "source_json_path": "data\\stage2_structured\\13.json",
+    "record_index": 16,
+    "record_key": "528f8eea2f1ed59e2729",
+    "origin_filename": "西某、昆明远方生物制品有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初3519号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初3519号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "昆明远方生物制品有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为淘宝网店经营者，经营规模不明；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=99：数据不足无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role: 该网店经营者营业执照信息显示，公司名称为西某，经营范围包括化妆品、日化用品等的网上销售；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及"
+  }
+}

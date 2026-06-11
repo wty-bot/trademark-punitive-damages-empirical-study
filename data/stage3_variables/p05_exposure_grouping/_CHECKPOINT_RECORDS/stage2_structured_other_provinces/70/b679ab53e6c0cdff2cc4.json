@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:31:52",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "70",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+    "record_index": 0,
+    "record_key": "b679ab53e6c0cdff2cc4",
+    "origin_filename": "上海家化联合股份有限公司、大庆市让胡路区阳光华宝楼生鲜超市侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)黑**民初209号"
+  },
+  "extracted": {
+    "case_number": "(2021)黑**民初209号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "本案中被告从他人处进货仅仅十瓶",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海家化联合股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是生鲜超市，从事终端零售；admin_or_criminal=0：文书中无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后证据；quantified_data_present=1：有进货数量数据；commercial_scale_signal=0：数据显示小额零售。",
+    "extraction_evidence": "被告角色：'阳光华宝楼超市'销售侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；规模：'被告从他人处进货仅仅十瓶'。"
+  }
+}

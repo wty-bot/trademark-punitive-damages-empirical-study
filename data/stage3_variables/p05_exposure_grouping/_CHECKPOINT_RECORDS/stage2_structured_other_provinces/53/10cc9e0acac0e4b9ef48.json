@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:04:10",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "53",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+    "record_index": 10,
+    "record_key": "10cc9e0acac0e4b9ef48",
+    "origin_filename": "株式会社纳益其尔与天津市津南区春蕾美之源化妆品店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**0)津**民初963号"
+  },
+  "extracted": {
+    "case_number": "(2**0)津**民初963号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告主张其店铺内仅有6盒属于假冒商品，进货单价8.33元，销售单价25元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "株式会社纳益其尔",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事化妆品零售；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有具体数量6盒和金额数据；commercial_scale_signal=0：数量6盒显示小额零售；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+    "extraction_evidence": "被告角色：被告系个体工商户，经营范围为化妆品零售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告主张其店铺内仅有6盒属于假冒商品，进货单价8.33元，销售单价25元。"
+  }
+}

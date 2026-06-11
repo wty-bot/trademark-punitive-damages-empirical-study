@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:47:56",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "42",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\42.json",
+    "record_index": 11,
+    "record_key": "d243523f44b4854924a1",
+    "origin_filename": "宁波市福达刀片有限公司与西安超轩机电物资有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初538号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初538号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了刀片三盒，并用微信支付6元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "宁波市福达刀片有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告公司经营“劳保五金配货中心”，销售劳保物资及配送，角色不明确；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文书中记载公证购买刀片三盒，支付6元；commercial_scale_signal=0：购买数据为三盒刀片，6元，显示小额零售；legal_source_defense=0：文书中未明确提及被告提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告超轩公司辩称，其从未零售产品，且主要销售劳保物资及配送；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买了刀片三盒，并用微信支付6元。"
+  }
+}

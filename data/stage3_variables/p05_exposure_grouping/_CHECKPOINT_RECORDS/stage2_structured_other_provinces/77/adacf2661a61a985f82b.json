@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:44:48",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "77",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\77.json",
+    "record_index": 13,
+    "record_key": "adacf2661a61a985f82b",
+    "origin_filename": "深圳市君宇源科技有限公司、义乌市锦和宠物用品有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)浙****民初10028号"
+  },
+  "extracted": {
+    "case_number": "(2021)浙****民初10028号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "2017年5月至2020年9月，被告销售涉案6款被诉侵权产品的数量为65640个，对应销售额为5434509.2元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "深圳市君宇源科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 被告是原授权经销商，授权终止后继续使用商标；admin_or_criminal=1: 文书中有针对被告的行政处罚决定书；admin_criminal_same_defendant=1: 行政处罚明确针对本案被告；repeat_or_post_notice=1: 授权终止后被告继续侵权；repeat_notice_same_defendant=1: 确认重复侵权针对本案被告；quantified_data_present=1: 文书中有具体销售数量和金额数据；commercial_scale_signal=1: 数据显示被告经营规模较大；legal_source_defense=1: 被告提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "defendant_role: \"被告曾经是原告在电子商务平台上的授权经销商...2020年1月双方终止供销合作关系\"；admin_or_criminal: \"义乌市市场监督管理局于2020年11月6日作出行政处罚决定书\"；repeat_or_post_notice: \"被告曾经是原告...授权经销商...2020年1月双方终止供销合作关系...被告网络销量大\"；scale: \"2017年5月至2020年9月，被告销售涉案6款被诉侵权产品的数量为65640个，对应销售额为5434509.2元。\""
+  }
+}

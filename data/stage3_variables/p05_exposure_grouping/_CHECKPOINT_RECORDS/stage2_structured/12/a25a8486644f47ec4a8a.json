@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:51:23",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "12",
+    "source_json_path": "data\\stage2_structured\\12.json",
+    "record_index": 24,
+    "record_key": "a25a8486644f47ec4a8a",
+    "origin_filename": "金某、西某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)陕**知民初407号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕**知民初407号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了一箱即六瓶“国窖1573”白酒，支付费用5000元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是烟酒商店经营者，从事终端销售；admin_or_criminal=1：文书提及针对被告金某经营商店的行政处罚决定书；repeat_or_post_notice=1：文书提及针对被告金某的另案生效判决，且再次侵权；quantified_data_present=1：文书提及购买六瓶白酒支付5000元的具体数据；commercial_scale_signal=0：数据显示为小额零售，无规模化经营证据；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：金某系西安经济技术开发区胜龙烟酒商店经营者；行政处罚：西安市工商局经济技术开发区分局作出行政处罚决定书对商店销售侵权行为作出处罚；重复侵权：被告在已因被行政处罚且被人民法院裁判承担责任后，再次销售假冒“国窖1573白酒”；经营规模：购买了一箱即六瓶“国窖1573”白酒，支付费用5000元"
+  }
+}

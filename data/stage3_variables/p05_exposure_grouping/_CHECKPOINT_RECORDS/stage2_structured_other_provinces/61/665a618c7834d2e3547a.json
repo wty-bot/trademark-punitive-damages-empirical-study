@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:21:29",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "61",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\61.json",
+    "record_index": 20,
+    "record_key": "665a618c7834d2e3547a",
+    "origin_filename": "重庆某餐饮文化管理有限公司与重庆某农产品有限公司,某宁火锅店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)渝****民初32520号"
+  },
+  "extracted": {
+    "case_number": "(2022)渝****民初32520号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "销售给宁强某宇火锅店（某宁火锅店）的宁羌某宇专用香油共计6200罐，金额6200元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "重庆某餐饮文化管理有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 乙公司是委托加工方，法院查明其为生产商；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99: 不适用；repeat_or_post_notice=0: 未提及重复侵权或通知后继续侵权；repeat_notice_same_defendant=99: 不适用；quantified_data_present=1: 文书中有销货单具体数量和金额数据；commercial_scale_signal=0: 数据显示小规模经营；scale_detail_raw: 摘录销货单内容；legal_source_defense=0: 被告未提出合法来源抗辩；plaintiff_name_raw: 重庆某餐饮文化管理有限公司",
+    "extraction_evidence": "defendant_role: 本院认定涉案被控侵权商品系被告乙公司受被告某宁火锅店委托而加工生产的，双方系加工承揽关系；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；quantified_data_present/commercial_scale_signal: 乙公司举示的销货单显示销售给宁强某宇火锅店（某宁火锅店）的宁羌某宇专用香油共计6200罐，金额6200元。"
+  }
+}

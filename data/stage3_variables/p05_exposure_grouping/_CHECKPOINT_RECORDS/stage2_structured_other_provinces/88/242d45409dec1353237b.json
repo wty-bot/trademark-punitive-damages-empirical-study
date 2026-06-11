@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:44:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "88",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\88.json",
+    "record_index": 0,
+    "record_key": "242d45409dec1353237b",
+    "origin_filename": "上海包图网络科技有限公司与董某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)鲁****民初1602号"
+  },
+  "extracted": {
+    "case_number": "(2024)鲁****民初1602号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "月销量2369；交易记录共计16649件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海包图网络科技有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 被告是电商经营者，经营淘宝店铺和解析网站；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；commercial_scale_signal=1: 月销量2369件和交易记录16649件显示规模化经营。",
+    "extraction_evidence": "被告搭建解析网站并通过淘宝店铺销售服务；文中未提及行政处罚或刑事关联；文中未提及重复侵权；月销量2369，交易记录共计16649件。"
+  }
+}

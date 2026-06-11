@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:24:16",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 7,
+    "record_key": "43c2219a6f69526c819b",
+    "origin_filename": "彭某、湖南省归农餐饮管理有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初11711号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初11711号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "快捷买单半年售5000+",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "彭某、湖南省归农餐饮管理有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户餐饮店，从事终端服务；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：合作期满后被告继续使用商标；quantified_data_present=1：有美团平台销售数据；commercial_scale_signal=1：半年售5000+显示一定经营规模",
+    "extraction_evidence": "被告角色：\"被告白芸美食馆成立于2017年5月23日，系个体工商户，登记的经营者为易君健，经营范围为正餐服务\"；行政处罚：文中未提及；重复侵权：\"被告白芸美食馆在合作期满后，未经原告许可，仍然在其店铺墙上、桌子上...使用与上述注册商标相同的标识\"；经营规模：\"快捷买单半年售5000+\""
+  }
+}

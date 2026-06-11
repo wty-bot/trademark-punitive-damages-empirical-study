@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:12:15",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "39",
+    "source_json_path": "data\\stage2_structured\\39.json",
+    "record_index": 5,
+    "record_key": "2621be69dc26d5e77b01",
+    "origin_filename": "咪咕文化科技有限公司与薛某,西安市秦淮米谷餐饮服务有限公司,西某侵害商标权纠纷一审民事----(2).docx",
+    "case_number": ""
+  },
+  "extracted": {
+    "case_number": "文中未提及",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "薛总…做了十年餐饮，从一家店一直打拼到现在开了三十几家的直营店",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "咪咕文化科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：秦淮米谷公司宣传推广品牌并实际经营，属于品牌经营方；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；scale=1：微信聊天记录显示“开了三十几家的直营店”，显示规模化经营。",
+    "extraction_evidence": "被告角色：秦淮米谷公司宣传使用“咪咕MIGUMIGU麻辣香锅”品牌；经营规模：薛总…做了十年餐饮，从一家店一直打拼到现在开了三十几家的直营店；其他：文中未提及。"
+  }
+}

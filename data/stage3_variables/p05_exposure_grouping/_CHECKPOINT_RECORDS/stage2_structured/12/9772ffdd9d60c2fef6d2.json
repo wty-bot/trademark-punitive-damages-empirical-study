@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:51:02",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "12",
+    "source_json_path": "data\\stage2_structured\\12.json",
+    "record_index": 20,
+    "record_key": "9772ffdd9d60c2fef6d2",
+    "origin_filename": "西某、烟台张裕葡萄酿酒股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初3628号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初3628号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "烟台张裕葡萄酿酒股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中提及被告是侵权商品供货来源；admin_or_criminal=0：未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知证据；quantified_data_present=0：无具体侵权经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色证据：西安市XX城XX店提出其所售侵权商品系从被告处进货；行政处罚、重复侵权、经营规模：文中未提及"
+  }
+}

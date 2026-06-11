@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:59:29",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "50",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\50.json",
+    "record_index": 23,
+    "record_key": "f4b5633209b35b01449f",
+    "origin_filename": "美露度事达机房设备贸易（上海）有限公司与美露缇艾斯尅地板（北京）有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)京****民初15839号"
+  },
+  "extracted": {
+    "case_number": "(2021)京****民初15839号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "销售合同显示数量为191.52平方、总价61286.4元；被告称产品共计100至200平方米左右售出50000多元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "美露度事达机房设备贸易（上海）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院查明被告生产、销售侵权商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告提交了2017年警告函，被告侵权行为继续；scale=0：数据显示销售额约6万元，未达规模化标准。",
+    "extraction_evidence": "被告角色：'缇艾斯尅公司未经许可在其生产、销售的涉案注册商标同类商品以及官网等多处宣传中使用与涉案商标相同、近似标识'；行政处罚：文中未提及；重复侵权：'原告提交2017年因缇艾斯尅公司网站相关标识涉侵权发送的警告函和回函'；经营规模：'销售合同显示产品为美露硫酸钙防静电地板、数量为191.52平方、单价320元、总价61286.4元'"
+  }
+}

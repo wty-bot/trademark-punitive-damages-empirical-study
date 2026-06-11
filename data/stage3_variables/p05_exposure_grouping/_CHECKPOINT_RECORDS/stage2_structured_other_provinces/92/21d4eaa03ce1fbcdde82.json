@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:53:24",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "92",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+    "record_index": 4,
+    "record_key": "21d4eaa03ce1fbcdde82",
+    "origin_filename": "卡某·克雷恩商与厦门立帆商贸有限公司、厦门塞瑞达电子商务有限公司等侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2015)青知民初字第9号"
+  },
+  "extracted": {
+    "case_number": "(2015)青知民初字第9号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "立帆服饰专营店在2014年9月3日显示销售的侵权商品包括T恤、牛仔裤、卫衣等44种商品，总销售数量为15356件，总销售额在436万元以上；在2014年9月15日显示销售的侵权商品包括T恤、牛仔裤等57种商品，总销售数量为16434件，总销售额在467万以上。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "卡某·克雷恩商标托管",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是天猫网店经营者，经营规模明确但角色为销售者，非生产者或终端零售个体户；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=1：数据显示总销售额数百万元，显示规模化经营。",
+    "extraction_evidence": "被告角色：天猫网店经营者营业执照信息显示该网店的公司名称为“立帆服饰专营店”，其经营主体为厦门立帆商贸有限公司。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：立帆服饰专营店在2014年9月3日显示销售的侵权商品包括T恤、牛仔裤、卫衣等44种商品，总销售数量为15356件，总销售额在436万元以上；在2014年9月15日显示销售的侵权商品包括T恤、牛仔裤等57种商品，总销售数量为16434件，总销售额在467万以上。"
+  }
+}

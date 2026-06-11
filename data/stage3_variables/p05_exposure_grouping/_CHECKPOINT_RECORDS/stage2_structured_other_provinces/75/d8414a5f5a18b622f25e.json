@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:40:38",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "75",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\75.json",
+    "record_index": 6,
+    "record_key": "d8414a5f5a18b622f25e",
+    "origin_filename": "小米科技有限责任公司、永康市合安工贸有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)浙****民初1665号"
+  },
+  "extracted": {
+    "case_number": "(2024)浙****民初1665号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告店铺侵权产品销量为90天内9000＋件，单价为27元，以此计算的营业额至少为243000元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "小米科技有限责任公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告为工贸公司，文书中仅描述销售行为未明确生产；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：原告主张了具体销量和金额数据；commercial_scale_signal=1：数据9000+件和24万以上营业额显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：答辩人的经营模式是接受网络订单从永康当地市场采购产品，再快递打包发货。；经营规模：被告店铺侵权产品销量为90天内9000＋件，单价为27元，以此计算的营业额至少为243000元。；行政处罚：文中未提及。；重复侵权：文中未提及。"
+  }
+}

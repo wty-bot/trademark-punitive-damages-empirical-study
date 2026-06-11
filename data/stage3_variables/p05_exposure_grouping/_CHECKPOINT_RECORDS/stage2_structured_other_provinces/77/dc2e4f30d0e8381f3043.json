@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:43:38",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "77",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\77.json",
+    "record_index": 0,
+    "record_key": "dc2e4f30d0e8381f3043",
+    "origin_filename": "DKH零售有限公司（DKH RETAIL LIMITED）、刘某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)浙****民初16808号"
+  },
+  "extracted": {
+    "case_number": "(2021)浙****民初16808号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "已售10件，累计评论83；已售6件，累计评论13。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "DKH零售有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告是淘宝店铺经营者，经营规模不明；admin_or_criminal=0:文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1:存在另案调解书后再次侵权；quantified_data_present=1:文中有具体销售数量数据；commercial_scale_signal=0:销售数量小，未显示规模化经营。",
+    "extraction_evidence": "被告角色：‘被告经营的“安妮原单3件包邮外贸工厂一手货源”淘宝店铺’；重复侵权：‘被告因第一次侵权行为与原告和解赔偿后，再次实施相同的侵权行为’；经营规模：‘已售10件’、‘已售6件’。"
+  }
+}

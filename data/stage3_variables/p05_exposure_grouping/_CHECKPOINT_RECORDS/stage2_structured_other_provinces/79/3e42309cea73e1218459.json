@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:49:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "79",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\79.json",
+    "record_index": 24,
+    "record_key": "3e42309cea73e1218459",
+    "origin_filename": "ＨＤＭＩ许可管理公司与宁波新隆电线制造有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)浙****民初1910号"
+  },
+  "extracted": {
+    "case_number": "(2020)浙****民初1910号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "当事人共生产了标注“”数据线27377条，销售了27373条，库存4条；共计销售金额323292元，利润32329.2元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "HDMI许可管理公司",
+    "extraction_reason": "defendant_role=source_or_controller:被告是生产者，从事组装加工；admin_or_criminal=1:有行政处罚决定书针对被告；admin_criminal_same_defendant=1:行政处罚明确针对本案被告；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99:不适用；quantified_data_present=1:有生产数量和销售金额数据；commercial_scale_signal=1:生产27377条，销售额32万元显示规模化；legal_source_defense=1:被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "defendant_role:被告实际经营项目为：专门接受国内客户订单，组装加工各类数据线。；admin_or_criminal:作出甬新市监处字［2019］17号行政处罚决定书。；repeat_or_post_notice:文中未提及。；commercial_scale_signal:当事人共生产了标注“”数据线27377条，销售了27373条，库存4条；共计销售金额323292元，利润32329.2元。"
+  }
+}

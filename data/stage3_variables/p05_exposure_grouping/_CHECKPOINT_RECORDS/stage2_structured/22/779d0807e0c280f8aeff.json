@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:58:11",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "22",
+    "source_json_path": "data\\stage2_structured\\22.json",
+    "record_index": 22,
+    "record_key": "779d0807e0c280f8aeff",
+    "origin_filename": "西某姐妹花竹签烤肉店、西安小竹签餐饮管理有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)陕**知民初957号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初957号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "西安小竹签餐饮管理有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是沿街门面房的烤肉店，经营范围为餐饮零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告多次通知被告后被告继续侵权；quantified_data_present=0：无具体经营数据；legal_source_defense=0：被告未提出抗辩。",
+    "extraction_evidence": "被告角色：被告姐妹花烤肉店成立于2017年3月17日，经营范围为：餐饮、服务食品经营零售；重复侵权：原告多次通知被告要求整改，办理加盟手续或自行拆除门头店招，但被告至今依然存在冒用经营行为；行政处罚：文中未提及；经营规模：文中未提及。"
+  }
+}

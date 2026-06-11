@@ -1,0 +1,422 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:56:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 0,
+      "record_key": "2869fc0088c296e542cb",
+      "origin_filename": "七波辉（中国）有限公司与晋江市蓝豚鞋服商贸有限公司、许某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽**民初11**号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽**民初11**号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "在“拼多多”平台上的“尚品童鞋店”购买旅游鞋一双（价格49.9元，已拼13068件）",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "七波辉（中国）有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：蓝豚公司为制造商，文书中载明其生产被控侵权产品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文书中有关于销售数量的数据如“已拼13068件”；commercial_scale_signal=99：数据为销售端数量，未直接显示被告规模化经营，无法判断；legal_source_defense=2：林晨公司提出合法来源抗辩，法院采信其不承担赔偿责任。",
+      "extraction_evidence": "被告角色：“吊牌、合格证及鞋盒均载明制造商为蓝豚公司”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：“价格49.9元，已拼13068件”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 1,
+      "record_key": "dfd7ff93927957143e09",
+      "origin_filename": "安德阿镆有限公司与福建省廷飞龙体育用品有限公司侵害商标权及不正当竞争纠纷一审民事----.docx",
+      "case_number": "(2016)闽民初78号"
+    },
+    "extracted": {
+      "case_number": "(2016)闽民初78号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "安德阿镆有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书描述被告生产、销售侵权产品并有工厂；admin_or_criminal=0：无行政处罚或刑事关联记载；repeat_or_post_notice=1：被告收到法院行为保全裁定后继续侵权；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未获法院采信",
+      "extraction_evidence": "defendant_role：廷飞龙公司实施了生产、销售和宣传标有侵权商标的鞋类、运动服装、篮球等体育产品；repeat_or_post_notice：在收到本院（2016）闽民初78号行为保全的民事裁定后，并未停止使用⼑、⼒标识；legal_source_defense：廷飞龙公司宣传的是从他人受让的已经注册的及自己申请注册的商标，有合法来源"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:41",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 2,
+      "record_key": "e54dbe8ba15472ec5958",
+      "origin_filename": "安格洛联营公司与石狮市唯爆贸易有限公司、浙江天猫网络有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽**民初168号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽**民初168号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "销售金额为6045461.88元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "安格洛联营公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain: 被告是电商经营者，经营规模不明；admin_or_criminal=0: 文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书未提及重复侵权或通知后继续侵权；quantified_data_present=1: 文书有销售金额数据；commercial_scale_signal=1: 销售金额6045461.88元显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：'龙王城堡旗舰店淘宝店铺为唯爆公司经营'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：'销售金额为6045461.88元'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:53",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 3,
+      "record_key": "e707b0e599f910984037",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门映博贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初4034号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初4034号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain: 被告为京东平台电商经营者，经营规模不明；admin_or_criminal=0: 文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 被告在收到通知后继续侵权；scale=0: 无具体侵权行为经营数据；legal_source_defense=1: 被告提出合法来源抗辩但未被采信",
+      "extraction_evidence": "defendant_role: 映博公司在京东平台上的网店“映博家居专营店”主要从事批发业务；repeat_or_post_notice: 花亦浓公司采取电话通知和发起平台投诉等维权手法要求映博公司停止侵权行为，映博公司对此置之不理，继续从事侵权行为；legal_source_defense: 映博公司确实是销售不知道是侵犯注册商标专用权的商品；admin_or_criminal: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:56:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 4,
+      "record_key": "ab3e652c68cd17ca6578",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门牛禾贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初3071号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初3071号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是京东平台电商经营者，文书未明确其经营规模；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告采取电话通知和平台投诉后，被告置之不理继续侵权；quantified_data_present=0：文中无侵权行为具体数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化经营；legal_source_defense=1：被告提出销售不知道是侵权商品，但法院未采信",
+      "extraction_evidence": "被告角色：牛禾公司在京东平台上的网店“牛禾家居专营店”；行政处罚：文中未提及；重复侵权：采取电话通知和发起平台投诉等维权手法要求牛禾公司停止侵权行为。牛禾公司对此置之不理，继续从事侵犯花亦浓公司注册商标的违法行为；经营规模：文中未提及具体数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:57",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 5,
+      "record_key": "84da52ab9a88277b339b",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门舒探贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初5628号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初5628号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电商平台经营者，经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：原告电话通知和平台投诉后被告继续侵权；quantified_data_present=0：文书中无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未答辩，未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：文中提及“网店‘舒探运动户外专营店’内销售的商品”；行政处罚：文中未提及；重复侵权：文中提及“舒探公司对此置之不理，继续从事侵犯花亦浓公司注册商标的违法行为”；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:56:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 6,
+      "record_key": "3ab1108a0141010feccc",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门豫雅贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初4033号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初4033号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电商平台经营者，经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：原告主张被告收到通知后继续侵权；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "被告角色：豫雅公司在京东平台上的网店‘豫雅家居专营店’内销售的商品；行政处罚：文中未提及；重复侵权：采取电话通知和发起平台投诉等维权手法要求豫雅公司停止侵权行为。豫雅公司对此置之不理，继续从事侵犯；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:56:04",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 7,
+      "record_key": "9c3cc196aa8aa8611824",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门赛狐贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初5629号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初5629号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是京东平台电商经营者，但经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告通知被告停止侵权，被告置之不理继续侵权；quantified_data_present=0：文书中无具体侵权经营数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：赛狐公司在京东平台开设“赛狐运动户外专营店”销售商品；行政处罚：文中未提及；重复侵权：采取电话通知和发起平台投诉等维权手法要求赛狐公司停止侵权行为，赛狐公司置之不理继续侵权；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:56:09",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 8,
+      "record_key": "719a0d8e047171cd7098",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门迈儿郎贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初5627号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初5627号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是京东平台电商经营者，经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：原告通知和平台投诉后被告继续侵权；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "重复侵权：原告事实理由中提到“采取电话通知和发起平台投诉等维权手法要求迈儿郎公司停止侵权行为。迈儿郎公司对此置之不理”；其他字段：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:56:18",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 9,
+      "record_key": "e2205daad5edfd3e8559",
+      "origin_filename": "广州市花亦浓贸易有限公司与福州市宇飞凡电子商务有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)闽**民初611号"
+    },
+    "extracted": {
+      "case_number": "(2**9)闽**民初611号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电商平台经营者，规模不明；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告电话通知和平台投诉后被告继续侵权；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=99：无数据判断规模化；legal_source_defense=0：被告未提出抗辩。",
+      "extraction_evidence": "被告角色：被告宇飞凡公司在“京东”平台上注册、经营“宇飞凡户外运动专营店”店铺。；行政处罚：文中未提及；重复侵权：原告已委托代理人到公证机关并采取电话通知和发起平台投诉等维权手法要求其停止侵权行为。被告置之不理，继续从事侵犯原告注册商标的违法行为。；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:56:21",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 10,
+      "record_key": "895a9b0aa49df54b0b6e",
+      "origin_filename": "广州市花亦浓贸易有限公司与福州诚尚佳贸易有限公司侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2**9)闽**民初609号"
+    },
+    "extracted": {
+      "case_number": "(2**9)闽**民初609号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是京东平台电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告电话通知和平台投诉后，被告继续侵权；quantified_data_present=0：无侵权数量或金额数据；commercial_scale_signal=99：无数据，无法判断规模化；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：被告诚尚佳公司在“京东”平台上注册、经营“诚尚佳功能箱包专营店”店铺。；行政处罚：文中未提及；重复侵权：原告采取电话通知和平台投诉要求被告停止侵权，被告置之不理继续侵权；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:56:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 11,
+      "record_key": "0ef93d7f93a527318903",
+      "origin_filename": "广州市花亦浓贸易有限公司与福州诚尚佳贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)闽**民初610号"
+    },
+    "extracted": {
+      "case_number": "(2**9)闽**民初610号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告是京东平台电商经营者，经营规模不明；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1:原告电话通知和平台投诉后被告继续侵权；quantified_data_present=0:文书中无具体数量或金额数据",
+      "extraction_evidence": "defendant_role:被告诚尚佳公司在‘京东’平台上注册、经营‘诚尚佳箱包专营店’店铺；admin_or_criminal:文中未提及；repeat_or_post_notice:原告已委托代理人到公证机关并采取电话通知和发起平台投诉要求其停止侵权行为，被告置之不理继续侵权；scale:文中未提及具体数量或金额数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:56:31",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 12,
+      "record_key": "f9586c84d5330b1a7f3d",
+      "origin_filename": "广州市花亦浓贸易有限公司与莆田市杨杨得意贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽**民初6号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽**民初6号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告在京东平台开设专营店，为电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告电话通知和平台投诉后被告继续侵权；quantified_data_present=0：无侵权行为具体数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出抗辩",
+      "extraction_evidence": "被告角色：'杨杨得意公司开设在京东平台的“杨杨得意户外专营店”店铺'；行政处罚：文中未提及；重复侵权：'花亦浓公司采取电话通知和平台投诉，杨杨得意公司置之不理继续侵权'；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:56:38",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 13,
+      "record_key": "e69e9cb568eaed051e81",
+      "origin_filename": "特步（中国）有限公司与李进侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)闽****民初14301号"
+    },
+    "extracted": {
+      "case_number": "(2018)闽****民初14301号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "查获标有‘’商标标识的鞋面1020双，侵权违法经营额共计8160元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "特步（中国）有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书中查明被告擅自生产鞋面；admin_or_criminal=1：文书中明确提到行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有具体数量1020双和金额8160元；commercial_scale_signal=1：查扣鞋面1020双，超过500件；legal_source_defense=0：被告未答辩，未提出抗辩。",
+      "extraction_evidence": "被告角色：法院查明“被告未经商标注册人许可，擅自于2017年5月初开始生产标有‘’商标标识的鞋面1020双”；行政处罚：“晋江市市场监督管理局作出《行政处罚决定书》[晋市监（2017）17-49号]”；重复侵权：文中未提及；经营规模：“查获标有‘’商标标识的鞋面1020双，侵权违法经营额共计8160元”。"
+    }
+  }
+]

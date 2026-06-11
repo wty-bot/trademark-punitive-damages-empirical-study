@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:52:04",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "132",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\132.json",
+    "record_index": 19,
+    "record_key": "6779f270a7fd7d03cdc7",
+    "origin_filename": "维沃移动通信有限公司与深圳市优品通电子科技有限公司及深圳市华唐迪讯科技有限公司侵害商标权纠纷民事----.docx",
+    "case_number": "(2019)粤****民初3587号"
+  },
+  "extracted": {
+    "case_number": "(2019)粤****民初3587号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告华唐迪讯公司销售vivi手机的交易金额已达到956314元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "维沃移动通信有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告优品通公司确认其有生产、销售手机；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=1：销售数据显示规模化经营；legal_source_defense=1：被告华唐迪讯公司提出合法来源抗辩但未被采信",
+    "extraction_evidence": "defendant_role: \"被告优品通公司确认其有生产、销售使用“VIVI”标识的手机\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"文中未提及\"；commercial_scale_signal: \"被告华唐迪讯公司销售vivi手机的交易金额已达到956314元\"；legal_source_defense: \"被告华唐迪讯公司虽提交了《商标注册证》《品牌授权书》等证据，但并不足以证明其销售的涉案手机具有合法来源\""
+  }
+}

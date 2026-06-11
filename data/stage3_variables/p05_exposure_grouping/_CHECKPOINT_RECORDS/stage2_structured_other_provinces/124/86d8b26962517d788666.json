@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:34:53",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "124",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\124.json",
+    "record_index": 1,
+    "record_key": "86d8b26962517d788666",
+    "origin_filename": "嘉兴市经济开发区水果市场奕鲜果业、广州西果记农业产品有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初9363号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初9363号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "嘉兴市经济开发区水果市场奕鲜果业",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告是电商经营者，通过微信公众号、小程序销售苹果，经营规模不明；admin_or_criminal=0:文书中没有涉及本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0:文书中无相关记载；quantified_data_present=0:文书中没有具体的侵权经营数据；commercial_scale_signal=0:没有数据显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role:被告广州西果记公司、广东西果记公司通过微信公众号‘西果记FruitSeeker’及其他渠道销售‘彝山红’苹果；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；commercial_scale_signal:文中未提及。"
+  }
+}

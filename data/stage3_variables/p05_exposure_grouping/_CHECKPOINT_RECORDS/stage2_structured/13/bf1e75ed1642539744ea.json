@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:51:27",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "13",
+    "source_json_path": "data\\stage2_structured\\13.json",
+    "record_index": 10,
+    "record_key": "bf1e75ed1642539744ea",
+    "origin_filename": "西某、云南白药集团健康产品有限公司侵害商标权纠纷民事一审民事----(2).docx",
+    "case_number": "(2022)陕**知民初187号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕**知民初187号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "云南白药集团健康产品有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为百货店，零售业务；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文书中无重复侵权或通知后侵权证据；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出正规渠道进货主张但未采信",
+    "extraction_evidence": "被告建辉百货店成立于2019年3月13日，经营者为吴建辉。经营范围：日用百货、鞋帽、箱包、针纺织品、劳保用品、玩具、五金交电的零售；文中未提及；文中未提及；文中未提及"
+  }
+}

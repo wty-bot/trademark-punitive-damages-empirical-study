@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:50:02",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "11",
+    "source_json_path": "data\\stage2_structured\\11.json",
+    "record_index": 16,
+    "record_key": "643c56947c8b8d8802a8",
+    "origin_filename": "恒安（中国）纸业有限公司、西安市碑林区ＸＸ店侵害商标权纠纷民事一审民事----(9).docx",
+    "case_number": "(2022)陕****知民初415号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初415号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为便利店个体工商户，终端零售；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；quantified_data_present=0:无具体侵权经营数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=1:被告提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "defendant_role: '被告系处于商品销售链末端的个体工商户'；admin_or_criminal: '文中未提及'；repeat_or_post_notice: '文中未提及'；commercial_scale_signal: '案涉商品单价及销量均极低'；legal_source_defense: '被告提交的证据不能证明其自具有合法销售资质的商家处购买案涉商品。'"
+  }
+}

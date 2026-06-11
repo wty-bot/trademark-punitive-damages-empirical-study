@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:07:24",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 22,
+    "record_key": "3f4e40b03cab48da9676",
+    "origin_filename": "某某公司与陈某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)沪****民初83283号"
+  },
+  "extracted": {
+    "case_number": "(2024)沪****民初83283号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "经审计，2019年11月至案发，上述店铺共销售假冒注册商标的商品的金额共计约200万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司2",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在淘宝网开设多个店铺销售假冒商品，为电商经营者；admin_or_criminal=1：文书记载被告因销售假冒注册商标的商品罪被判刑；admin_criminal_same_defendant=1：刑事判决直接针对本案被告陈某；repeat_or_post_notice=0：文书中未记载重复侵权或通知后继续侵权的事实；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文书记载销售金额约200万元等具体数据；commercial_scale_signal=1：销售金额200万元及多家店铺显示规模化经营；legal_source_defense=0：被告未作答辩，未提出合法来源抗辩；plaintiff_name_raw：原告为某某公司2。",
+    "extraction_evidence": "被告角色相关：\"被告在未取得原告许可的情况下，在淘宝网开设了名为“环球品牌工业胶水”“快递品牌工业胶水”等店铺，从案外人处购入假冒包括涉案商标在内的多个品牌的胶水及清洗剂，并销售至上海市杨浦区等地。\"；行政处罚相关：\"被告因涉及销售假冒注册商标的商品罪，被上海市杨浦区人民检察院提起公诉。2022年7月6日，上海市杨浦区人民法院作出（2022）沪0110刑初187号判决，判决被告犯销售假冒注册商标的商品罪，判处有期徒刑三年，罚金人民币一百一十万元。\"；重复侵权相关：文中未提及；经营规模相关：\"经审计，2019年11月至案发，上述店铺共销售假冒注册商标的商品的金额共计约200万元。\""
+  }
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "67",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+      "record_index": 3,
+      "record_key": "d860ba33f7508e972cde",
+      "origin_filename": "路易威登马利蒂与耿某、大连双兴商品城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)辽****民初5408号"
+    },
+    "extracted": {
+      "case_number": "(2019)辽****民初5408号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "67",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+      "record_index": 4,
+      "record_key": "68aede2c7b322bb324aa",
+      "origin_filename": "路某与沈阳春天百货有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)辽****民初307号"
+    },
+    "extracted": {
+      "case_number": "(2020)辽****民初307号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:09:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "67",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+      "record_index": 6,
+      "record_key": "f2700fff40d8e29b5284",
+      "origin_filename": "ＭＣＭ控股公司与沈阳五爱物业管理有限公司、沈阳五爱实业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)辽****民初375号"
+    },
+    "extracted": {
+      "case_number": "(2018)辽****民初375号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及惩罚性赔偿的恶意审查，但认定被告在帮助侵权中存在主观过错。",
+      "serious_circumstances_reason": "文中未提及惩罚性赔偿的情节严重审查，但认定被告在生效判决后仍反复侵权。",
+      "base_reason": "法院认定各方当事人均不能提供实际损失证据，侵权商品销售具体数量和侵权数额无法查明。",
+      "gatekeeping_reason": "恶意=99，未审查；情节严重=99，未审查；基数=0，法院认定实际损失、侵权获利无法确定，基数无法查明；主要理由=no_calculation_base；举证门槛=1，法院因基数证据不足而不支持惩罚性赔偿；法定赔偿替代=1，法院因基数难以确定而适用法定赔偿。",
+      "gatekeeping_evidence": "本案中，各方当事人均不能提供其实际损失的证据，涉案商品销售侵权商品的具体数量和侵权数额均无法查明，故本案适用法定赔偿方式确定赔偿数额。"
+    }
+  }
+]

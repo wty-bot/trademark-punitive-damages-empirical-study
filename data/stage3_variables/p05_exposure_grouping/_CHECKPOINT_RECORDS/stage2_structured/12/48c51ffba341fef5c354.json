@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:50:34",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "12",
+    "source_json_path": "data\\stage2_structured\\12.json",
+    "record_index": 2,
+    "record_key": "48c51ffba341fef5c354",
+    "origin_filename": "宁波ＸＸ股份有限公司与西咸新区ＸＸ百货店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)陕**知民初975号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕**知民初975号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "交易成功3；累计评论675；库存146件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "宁波ＸＸ股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是百货店，从事零售销售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；scale=99：数据不足以明确显示规模化经营",
+    "extraction_evidence": "被告在淘宝网开设的网店使用原告注册商标进行宣传，并大量销售使用原告注册商标的服饰；所购买被控侵权产品‘交易成功3；累计评论675；库存146件’；文中未提及行政处罚和重复侵权。"
+  }
+}

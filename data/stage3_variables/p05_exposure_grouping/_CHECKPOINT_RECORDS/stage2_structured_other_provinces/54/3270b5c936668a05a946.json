@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:06:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 7,
+    "record_key": "3270b5c936668a05a946",
+    "origin_filename": "某某公司1与某某公司2等侵害商标权纠纷一审民事----(5).docx",
+    "case_number": "(2025)沪****民初2986号"
+  },
+  "extracted": {
+    "case_number": "(2025)沪****民初2986号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "截至该商品下架之日，剔除退货及退款后的被诉商品销售数量为8,001件，实际销售金额共计53.21元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "某某公司2",
+    "extraction_reason": "defendant_role=terminal_seller：庞某是自然人，经营店铺销售商品，未提及生产或制造；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；quantified_data_present=1：有销售数量和金额数据；commercial_scale_signal=1：销售数量8,001件显示规模化经营；legal_source_defense=1：庞某提出一件代发抗辩，法院未采信。",
+    "extraction_evidence": "被告角色：庞某辩称其经营的涉案店铺从事一件代发业务，实际发货方为第三方；经营规模：销售数量为8,001件，实际销售金额共计53.21元；行政处罚：文中未提及；重复侵权：文中未提及。"
+  }
+}

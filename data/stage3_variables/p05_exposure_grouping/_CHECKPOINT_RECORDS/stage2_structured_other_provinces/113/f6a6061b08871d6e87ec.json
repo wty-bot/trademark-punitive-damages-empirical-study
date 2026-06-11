@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:16:07",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "113",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+    "record_index": 8,
+    "record_key": "f6a6061b08871d6e87ec",
+    "origin_filename": "新疆伊力特实业股份有限公司与昌吉市恒定商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)新**民初27号"
+  },
+  "extracted": {
+    "case_number": "(2019)新**民初27号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告销售剩余26瓶“伊力”系列白酒",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "新疆伊力特实业股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体零售商店；admin_or_criminal=1：有行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：无相关记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有具体查扣数量和进售价数据；commercial_scale_signal=0：查扣数量小，属小额零售；scale_detail_raw：摘录规模数据原文；legal_source_defense=1：被告提出合法来源抗辩但未采信；plaintiff_name_raw：新疆伊力特实业股份有限公司",
+    "extraction_evidence": "被告作为个体零售商店；行政处罚决定书；文中未提及；被告销售剩余26瓶“伊力”系列白酒"
+  }
+}

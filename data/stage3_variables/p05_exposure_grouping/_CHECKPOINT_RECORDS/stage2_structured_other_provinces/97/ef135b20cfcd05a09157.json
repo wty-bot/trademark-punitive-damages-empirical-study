@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:00:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "97",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\97.json",
+    "record_index": 23,
+    "record_key": "ef135b20cfcd05a09157",
+    "origin_filename": "维沃移动通信有限公司与通某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)鄂****知民初187号"
+  },
+  "extracted": {
+    "case_number": "(2023)鄂****知民初187号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "维沃移动通信有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是阿里巴巴1688平台网店经营者，经营规模未明确；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中没有侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断规模化经营。",
+    "extraction_evidence": "被告角色：通某未经许可，擅自在阿里巴巴1688平台经营的“通某”网店内销售侵犯原告注册商标专用权的商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

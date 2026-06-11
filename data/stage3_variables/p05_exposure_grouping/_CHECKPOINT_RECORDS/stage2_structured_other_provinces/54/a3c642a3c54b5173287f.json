@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:06:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 14,
+    "record_key": "a3c642a3c54b5173287f",
+    "origin_filename": "某某公司与冷某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)沪****民初91842号"
+  },
+  "extracted": {
+    "case_number": "(2024)沪****民初91842号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "经审计，2018年3月至2021年5月，销售假冒汉高乐泰牌胶水所涉及的获利金额共计4,986,226.21元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司2",
+    "extraction_reason": "defendant_role=source_or_controller：被告自行灌装制作假冒胶水并设置仓库销售，是生产者和销售者；admin_or_criminal=1：文中有刑事判决针对被告；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；quantified_data_present=1：有销售金额和获利数据；commercial_scale_signal=1：销售金额超400万元，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色相关证据：在浙江省义乌市设置作坊仓库，对外销售涉案商标的胶水。行政处罚相关证据：被告因涉及假冒注册商标罪以及销售假冒注册商标的商品罪，被某某院1提起公诉，判处有期徒刑三年九个月，罚金人民币一百万元。重复侵权相关证据：文中未提及。经营规模相关证据：经审计，2018年3月至2021年5月，销售假冒汉高乐泰牌胶水所涉及的获利金额共计4,986,226.21元。"
+  }
+}

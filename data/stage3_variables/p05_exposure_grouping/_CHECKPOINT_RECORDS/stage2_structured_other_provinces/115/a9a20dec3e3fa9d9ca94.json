@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:18:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "115",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\115.json",
+    "record_index": 0,
+    "record_key": "a9a20dec3e3fa9d9ca94",
+    "origin_filename": "东方某有限公司、上海某有限公司等侵害商标权纠纷一审----.docx",
+    "case_number": "(2025)粤****民初13330号"
+  },
+  "extracted": {
+    "case_number": "(2025)粤****民初13330号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被诉侵权产品销量586件；销售额共计32933.2元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "东方某有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事终端销售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有具体销量和销售额数据；commercial_scale_signal=0：销量586件、销售额3.3万不足以显示规模化经营。",
+    "extraction_evidence": "被告角色：'被告成立于2023年10月23日，系个体工商户，经营范围：日用品销售、日用百货销售等。'；行政处罚：'文中未提及'；重复侵权：'文中未提及'；经营规模：'被诉侵权产品销量586件；销售额共计32933.2元。'"
+  }
+}

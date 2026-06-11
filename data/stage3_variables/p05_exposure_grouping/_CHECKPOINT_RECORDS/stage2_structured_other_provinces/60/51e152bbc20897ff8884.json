@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:19:58",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "60",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\60.json",
+    "record_index": 24,
+    "record_key": "51e152bbc20897ff8884",
+    "origin_filename": "西门子(中国)有限公司与上海黎西机电设备有限公司、袁某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)沪****民初9125号"
+  },
+  "extracted": {
+    "case_number": "(2020)沪****民初9125号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "销售假冒“西门子”注册商标商品164,450.95元；查扣前连接器153个、总线插头419个、导轨20个、电缆33个、电线6,000米。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "西门子(中国)有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告通过淘宝店铺销售，为电商经营者，但经营规模未明确；admin_or_criminal=1：文中有刑事判决针对被告；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=1：有销售金额和查扣数量数据；commercial_scale_signal=1：数据显示多个店铺和较大销售金额。",
+    "extraction_evidence": "被告角色：黎西公司主要是在百度B2B行业网站上注册免费会员发布产品信息，并由各出资人分别开设淘宝店铺销售商品。行政处罚：2016年12月16日，本院作出(2016)沪0104刑初1179号刑事判决，对三被告判处了相应的刑罚。重复侵权：文中未提及。经营规模：销售假冒“西门子”注册商标商品164,450.95元；查扣前连接器153个、总线插头419个、导轨20个、电缆33个、电线6,000米。"
+  }
+}

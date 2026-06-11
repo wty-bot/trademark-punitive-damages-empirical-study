@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:52:43",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "14",
+    "source_json_path": "data\\stage2_structured\\14.json",
+    "record_index": 22,
+    "record_key": "2c8112076168d0593892",
+    "origin_filename": "铂爵旅拍文化集团有限公司与杨某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)陕**知民初369号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初369号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "铂爵旅拍文化集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户经营摄影服务；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的证据；quantified_data_present=0：文书中无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "杨凌铂爵摄影店于2018年9月3日注册成立，系个体工商户；文中未提及行政处罚或刑事关联；文中未提及重复侵权或通知后继续；文中未提及具体数量或金额数据"
+  }
+}

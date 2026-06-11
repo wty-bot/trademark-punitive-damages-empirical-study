@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:00:08",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "51",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\51.json",
+    "record_index": 3,
+    "record_key": "55828a81ab387dbbb510",
+    "origin_filename": "五常市大米协会与北京京东广能贸易有限公司等一审民事----.docx",
+    "case_number": "(2020)京****民初22579号"
+  },
+  "extracted": {
+    "case_number": "(2020)京****民初22579号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "累计评价15万+、20万+；销售总额至少为39 989 860元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "五常市大米协会",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：京东广能公司为电商经营者，经营规模有数据但角色为电商销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续证据；scale=1：有累计评价和销售总额数据。",
+    "extraction_evidence": "被告角色：京东广能公司经营“三人行大米京东自营旗舰店”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：“累计评价15万+”、“销售总额至少为39 989 860元”。"
+  }
+}

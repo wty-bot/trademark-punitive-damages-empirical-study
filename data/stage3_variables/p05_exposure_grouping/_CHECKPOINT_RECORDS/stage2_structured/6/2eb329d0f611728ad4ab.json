@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:46:53",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "6",
+    "source_json_path": "data\\stage2_structured\\6.json",
+    "record_index": 20,
+    "record_key": "2eb329d0f611728ad4ab",
+    "origin_filename": "重庆金夫人实业有限公司、宝鸡鑫萝亚文化传媒有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)陕****知民初331号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初331号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "重庆金夫人实业有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是文化传媒有限公司，在电商平台上经营，经营规模不明；admin_or_criminal=1：文书记载原告举报后，市场监督管理局对被告作出行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：被告在美团和大众点评×××ｐｐ上经营名称为‘萝亚文化传媒有限公司’的店铺；行政处罚：2022年7月26日，原告就被告侵犯其‘萝亚婚礼’商标权向宝鸡市陈仓区市场监督管理局进行了举报，该局于2023年5月17日作出行政处罚决定书，责令被告公司立即改正并处罚款5000元；重复侵权：文中未提及；经营规模：文中未提及"
+  }
+}

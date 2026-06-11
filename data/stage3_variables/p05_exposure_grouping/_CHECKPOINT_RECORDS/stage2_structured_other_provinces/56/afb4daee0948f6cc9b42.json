@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:11:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "56",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\56.json",
+    "record_index": 23,
+    "record_key": "afb4daee0948f6cc9b42",
+    "origin_filename": "某某有限公司与某某有限公司侵害商标权一审民事----.docx",
+    "case_number": "(2023)沪****民初8065号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初8065号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "单价为17.3元起的洗鼻器月销量为2万+；单价为9.9元起的洗鼻器月销量为1,000+；单价为16.5元起的洗鼻器月销量为1,000+；单价为9.5元起的洗鼻器月销量为2,000+",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司2",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是天猫网店经营者，无生产或供货证据；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文书中有关于月销量的具体数据；commercial_scale_signal=1：月销量数据如2万+显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告在天猫网上开设的“某某医疗器械专营店”网店；文中未提及；文中未提及；单价为17.3元起的洗鼻器月销量为2万+；单价为9.9元起的洗鼻器月销量为1,000+"
+  }
+}

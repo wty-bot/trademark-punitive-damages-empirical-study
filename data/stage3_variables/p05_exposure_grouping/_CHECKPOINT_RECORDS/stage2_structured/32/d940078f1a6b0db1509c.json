@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:05:58",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "32",
+    "source_json_path": "data\\stage2_structured\\32.json",
+    "record_index": 21,
+    "record_key": "d940078f1a6b0db1509c",
+    "origin_filename": "泸州老窖股份有限公司与西安经济技术开发区闪闪烟酒店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初1510号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初1510号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了两瓶‘国窖1573’，共支付1700元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是烟酒店，从事终端零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=1：有购买数量和金额数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：‘西安市未××区××西段凤城家园南门西侧“闪闪烟酒店”’；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：‘购买了两瓶“国窖1573”，共支付1700元’"
+  }
+}

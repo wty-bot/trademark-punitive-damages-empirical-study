@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:08:53",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "105",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\105.json",
+    "record_index": 17,
+    "record_key": "c7c2c17df8909b6b7337",
+    "origin_filename": "浙江某某机电工业有限公司与高某某、浙江某某网络有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)川****民初2717号"
+  },
+  "extracted": {
+    "case_number": "(2024)川****民初2717号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查明被诉商品链接从2021年1月10日至实际成交销量合计件,销售金额合计465750.00元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "浙江某某机电工业有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告高某某在淘宝平台开设店铺销售侵权商品，未提及生产或供货角色，经营规模不明；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；scale=1：文书中提及具体销售额465750元，显示规模化经营。",
+    "extraction_evidence": "被告角色：被告高某某在淘宝网平台开设“机麻大王”网络店铺。；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：查明被诉商品链接从2021年1月10日至实际成交销量合计件,销售金额合计465750.00元。"
+  }
+}

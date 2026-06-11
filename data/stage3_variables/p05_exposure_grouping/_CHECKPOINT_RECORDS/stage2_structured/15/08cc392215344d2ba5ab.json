@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:52:43",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "15",
+    "source_json_path": "data\\stage2_structured\\15.json",
+    "record_index": 1,
+    "record_key": "08cc392215344d2ba5ab",
+    "origin_filename": "慕某、山东金号家纺集团有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初2622号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初2622号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "付款金额为10元；被告提交的出库单显示其所购进的条码为6925704415247，货号为S1206的金号毛巾单价为12.2元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "山东金号家纺集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是终端零售个体户，经营“鹏飞毛巾”店铺；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：文书中提到另案涉及本案被告的商标侵权；repeat_notice_same_defendant=1：确认针对本案被告；quantified_data_present=1：文书中有关于购买金额和进货价的具体数据；commercial_scale_signal=0：数据仅涉及单次交易，不足以显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信",
+    "extraction_evidence": "defendant_role: 被告慕某经营“鹏飞毛巾”店铺；repeat_or_post_notice: 在另案中，原告以商标侵权为由将被告诉至本院；quantified_data_present: 付款金额为10元；进货价为12.2元；legal_source_defense: 被告提交了产品合格证、购销合同、出库单及收款收据等证据欲证明其店铺销售的金号毛巾产品均从有经销权的供应商处进货所得，有合法来源"
+  }
+}

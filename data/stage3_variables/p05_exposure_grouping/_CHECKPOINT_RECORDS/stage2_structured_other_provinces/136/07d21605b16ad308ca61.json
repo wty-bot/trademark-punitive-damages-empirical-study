@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:57:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "136",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+    "record_index": 5,
+    "record_key": "07d21605b16ad308ca61",
+    "origin_filename": "MICHAELKORS（SWITZERLAND）INTERNATIONALGMBH与深圳金罗湖商业城有限公司深某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)粤****民初901号"
+  },
+  "extracted": {
+    "case_number": "(2017)粤****民初901号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 0,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "迈克寇斯（瑞士）国际股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告深某为个体工商户，在市场内销售假冒商品，属于终端零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发出律师函后，被告深某继续销售侵权商品；scale=0：文书中无具体经营数量或金额数据。",
+    "extraction_evidence": "被告深某为个体工商户，经营场所为深圳市罗湖区罗湖商业城五楼百货广场15号铺；2016年4月18日发出律师函，原告复查发现被告深某继续销售假冒商品；文中未提及经营数据。"
+  }
+}

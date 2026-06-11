@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:48:15",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "79",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\79.json",
+    "record_index": 3,
+    "record_key": "f9cd5cb1bfa10370e5b6",
+    "origin_filename": "内蒙古鹿王羊绒有限公司、清河县涵骏羊绒制品有限公司、史金南等商标权权属纠纷一审民事----.docx",
+    "case_number": "(2019)浙****民初1722号"
+  },
+  "extracted": {
+    "case_number": "(2019)浙****民初1722号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "案涉店铺交易成功的订单数为446条，交易总金额为160240.5元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "内蒙古鹿王羊绒有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 涵骏公司经营淘宝店铺销售侵权商品，属电商经营者；admin_or_criminal=0: 文书未提及针对被告的行政处罚或刑事关联；admin_criminal_same_defendant=99: 不适用；repeat_or_post_notice=1: 被告收到淘宝平台投诉后继续侵权；repeat_notice_same_defendant=1: 确认投诉针对涵骏公司；quantified_data_present=1: 文书中有订单数和金额数据；commercial_scale_signal=0: 销售额160240.5元未超过20万，销量不大；scale_detail_raw: 摘录交易数据；legal_source_defense=0: 被告未提出合法来源抗辩；plaintiff_name_raw: 内蒙古鹿王羊绒有限公司",
+    "extraction_evidence": "被告角色: 涵骏公司经营淘宝店铺“鹿王山羊绒电商直销”；行政处罚: 文中未提及；重复侵权: 原告于2018年10月11日向淘宝网知识产权投诉平台发起投诉，卖家申诉不成立，涵骏公司继续实施侵权行为；经营规模: 案涉店铺交易成功的订单数为446条，交易总金额为160240.5元。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:02:32",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "28",
+    "source_json_path": "data\\stage2_structured\\28.json",
+    "record_index": 5,
+    "record_key": "a7f2855cd6d30ce11c7a",
+    "origin_filename": "上海家化联合股份有限公司与西某侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2020)陕**知民初1458号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初1458号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "上海家化联合股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为柠檬超市，经营场所为小吃城，属于小规模终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为本身的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+    "extraction_evidence": "被告角色：被告西某成立于2017年7月7日，经营者为张明坤，经营场所为西安市灞桥区柳鸣路西都小吃城**。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。合法来源抗辩：被告主张合法来源抗辩，提交进货凭证及付款截图证明其销售的被控侵权产品有合法来源，经审查，其提交的证据不足以证明其主张，其合法来源抗辩不能成立。"
+  }
+}

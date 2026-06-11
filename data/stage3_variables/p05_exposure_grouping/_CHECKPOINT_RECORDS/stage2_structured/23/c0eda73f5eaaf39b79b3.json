@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:58:46",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "23",
+    "source_json_path": "data\\stage2_structured\\23.json",
+    "record_index": 6,
+    "record_key": "c0eda73f5eaaf39b79b3",
+    "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区呼特阀五金水暖建材经销处侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2083号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2083号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了地漏两个，付款100元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告为个体工商户从事零售；admin_or_criminal=0: 无行政处罚或刑事关联记载；repeat_or_post_notice=0: 无重复侵权或通知后继续记载；quantified_data_present=1: 有具体购买数量和金额；commercial_scale_signal=0: 数据显示为小额零售；legal_source_defense=1: 被告提出合法来源抗辩但未被采信",
+    "extraction_evidence": "被告系个体工商户，经营范围为水暖器材、五金、洁具等批发零售；文中未提及行政处罚；文中未提及重复侵权；购买了地漏两个，付款100元；因被控侵权产品属“三无”产品，被告以合法来源抗辩，不予采信。"
+  }
+}

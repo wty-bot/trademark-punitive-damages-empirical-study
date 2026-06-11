@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:25:38",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 21,
+    "record_key": "49c66033341a88d84351",
+    "origin_filename": "珠海双某电器股份有限公司、江门市双某电器有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初16596号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初16596号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "珠海双某电器股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告江门双某公司和某某公司是生产者和监制方，陈某是商标注册人，共同生产侵权产品；admin_or_criminal=0：文书中没有针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：没有针对本案被告的另案判决或警告函后继续侵权；quantified_data_present=0：没有本案被告的具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断规模化经营；legal_source_defense=1：被告某某公司提出合法来源抗辩，法院判决赔偿表明未采信。",
+    "extraction_evidence": "defendant_role证据：被诉侵权产品为被告江门双某公司、某某公司、陈某所共同生产、销售。；admin_or_criminal证据：文中未提及。；repeat证据：文中未提及。；scale证据：文中未提及。"
+  }
+}

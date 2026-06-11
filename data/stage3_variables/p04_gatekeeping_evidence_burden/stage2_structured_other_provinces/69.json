@@ -1,0 +1,698 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:10:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 0,
+      "record_key": "6f35eaa7a1691d70cb50",
+      "origin_filename": "北京链家房地产经纪有限公司、长春市链家房地产代理有限公司民事一审民事----.docx",
+      "case_number": "(2**8)吉**民初393号"
+    },
+    "extracted": {
+      "case_number": "(2**8)吉**民初393号",
+      "malice_found": 1,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定长春链家公司的行为具有明显的主观故意，利用了'链家'的商业影响力。",
+      "serious_circumstances_reason": "文中未提及法院对情节严重的判断。",
+      "base_reason": "法院认定实际损失、侵权获利和许可使用费均难以确定。",
+      "gatekeeping_reason": "恶意=1，法院认定具有明显的主观故意；情节严重=99，未审查；基数=0，法院认定实际损失、侵权获利和许可使用费均难以确定；主要理由=no_calculation_base；举证门槛=1，因基数证据不足而不支持惩罚性赔偿；法定赔偿替代=1，因基数难以确定，法院酌定赔偿。",
+      "gatekeeping_evidence": "长春链家公司的上述行为利用了“链家”的商业影响力，且具有明显的主观故意。北京链家公司因被侵权所受到的实际损失、长春链家公司因侵权所获得的利益以及注册商标许可使用费均难以确定。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:10:53",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 1,
+      "record_key": "df2a238aefb3886e352e",
+      "origin_filename": "吉林省长春皓月清真肉业股份有限公司、王某等民事一审民事----(13).docx",
+      "case_number": "(2021)吉**民初1712号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初1712号",
+      "malice_found": 1,
+      "serious_circumstances_found": 1,
+      "calculation_base_found": 1,
+      "punitive_denial_reason_main": "supported",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "法院综合考虑被告主观恶意程度，包括其在其他店铺实施同样侵权行为，但本案不重复评价，认定恶意存在。",
+      "serious_circumstances_reason": "法院综合考虑侵权行为的性质、情节和后果等因素，认定情节严重。",
+      "base_reason": "法院根据加盟合同内容、双方权利义务、商标知名度等，酌定商标许可使用费为1万元作为计算基数。",
+      "gatekeeping_reason": "恶意=1+法院综合考虑被告主观恶意程度，包括其在其他店铺实施同样侵权行为，但本案不重复评价；情节严重=1+法院综合考虑侵权行为的性质、情节和后果等因素；基数=1+法院根据加盟合同等酌定商标许可使用费为1万元；主要理由=supported；举证门槛=0+法院支持惩罚性赔偿，无举证困难障碍；法定赔偿替代=0+未适用法定赔偿。",
+      "gatekeeping_evidence": "综合考虑本案被告的主观恶意程度、侵权行为的性质、情节和后果等因素，本案以商标许可使用费1万元的1倍由被告向原告进行赔偿。根据本案现有证据，权利人的损失或者侵权人获得的利益均难以确定，本院酌定商标许可使用费为1万元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:14",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 2,
+      "record_key": "d18a0584d00e25d5f436",
+      "origin_filename": "吉林省长春皓月清真肉业股份有限公司、王某等民事一审民事----.docx",
+      "case_number": "(2021)吉**民初1715号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初1715号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 1,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "法院在讨论惩罚性赔偿时提及'主观恶意程度'，但未明确认定恶意存在。",
+      "serious_circumstances_reason": "法院提及'侵权行为的性质、情节和后果等因素'，但未明确认定情节严重。",
+      "base_reason": "法院根据现有证据，认定商标许可使用费为1万元作为赔偿基数。",
+      "gatekeeping_reason": "恶意=99+法院提及但未认定；情节严重=99+法院提及但未认定；基数=1+法院认定许可使用费1万元；主要理由=uncertain；举证门槛=0+基数已认定；法定赔偿替代=0+基于基数赔偿",
+      "gatekeeping_evidence": "法院认为'综合考虑本案被告的主观恶意程度、侵权行为的性质、情节和后果等因素'，并认定'商标许可使用费为1万元'。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 3,
+      "record_key": "d070256154c86a61b727",
+      "origin_filename": "浙江宜格企业管理集团有限公司与陈某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**0)吉**民初333号"
+    },
+    "extracted": {
+      "case_number": "(2**0)吉**民初333号",
+      "malice_found": 0,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院未认定恶意存在，仅认定主观过失",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定原告未举证证明实际损失、侵权获利、许可使用费，无法确定计算基数",
+      "gatekeeping_reason": "恶意=0(法院未认定恶意存在，仅认定主观过失)；情节严重=99(文中未提及)；基数=0(法院认定原告未举证证明实际损失、侵权获利、许可使用费)；主要理由=no_calculation_base；举证门槛=1(法院因基数举证困难而不支持惩罚性赔偿)；法定赔偿替代=1(法院因基数难以确定而适用法定赔偿)",
+      "gatekeeping_evidence": "宜格公司在未举证证明其因被侵权行为所受实际损失、陈某因侵权行为所获利益以及案涉注册商标许可使用费的数额的情况下，其主张按照法定赔偿方式确定赔偿数额，符合法律规定，本院予以支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 4,
+      "record_key": "5948ff7474771e78f172",
+      "origin_filename": "深圳市奥鑫福珠宝有限公司、九台区九台鑫旺珠宝行等民事一审民事----.docx",
+      "case_number": "(2021)吉**民初5235号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5235号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 5,
+      "record_key": "3d70bffb19ea49f41588",
+      "origin_filename": "深圳市奥鑫福珠宝有限公司、朝阳区长百大楼梦金园金银珠宝店等民事一审民事----.docx",
+      "case_number": "(2021)吉**民初5238号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5238号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 6,
+      "record_key": "e554af625ec7b9c35ef1",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(1).docx",
+      "case_number": "(2021)吉**民初5194号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5194号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:20",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 7,
+      "record_key": "286e38b1256a8b03b205",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(10).docx",
+      "case_number": "(2021)吉**民初5183号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5183号",
+      "malice_found": 0,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认为原告现有证据无法认定被告具有恶意",
+      "serious_circumstances_reason": "法院认为原告现有证据无法认定情节严重",
+      "base_reason": "法院认为原告未举证证明实际损失、侵权获利、许可使用费，无法确定计算基数",
+      "gatekeeping_reason": "恶意=0: 法院认为证据无法认定恶意；情节严重=0: 法院认为证据无法认定情节严重；基数=0: 法院认为原告未举证证明实际损失、侵权获利、许可使用费；主要理由=no_malice；举证门槛=0: 惩罚性赔偿驳回不涉及基数举证困难；法定赔偿替代=1: 法院因损失、获利、许可费难以确定而适用法定赔偿",
+      "gatekeeping_evidence": "原告现有证据无法认定被告机械工业出版社具有侵害原告知识产权的恶意且情节严重，所以对于原告要求适用惩罚性赔偿的请求，本院不予以支持。本案原告并未举证证明其因商标专用权被侵害而受到的实际损失、被告因侵权所获得的利益以及涉案商标许可使用费。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:31",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 8,
+      "record_key": "9bce429cdfb71d13f309",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(11).docx",
+      "case_number": "(2021)吉**民初1763号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初1763号",
+      "malice_found": 0,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认为原告现有证据无法认定被告具有恶意",
+      "serious_circumstances_reason": "法院认为原告现有证据无法认定情节严重",
+      "base_reason": "法院在惩罚性赔偿中未审查计算基数，因已认定恶意和情节严重不足",
+      "gatekeeping_reason": "恶意=0+法院认为原告现有证据无法认定恶意；情节严重=0+法院认为原告现有证据无法认定情节严重；基数=99+法院未审查惩罚性赔偿计算基数；主要理由=no_malice；举证门槛=0+驳回理由与基数证明困难无关；法定赔偿替代=1+法院因损失、获利、许可费难以确定转向法定赔偿",
+      "gatekeeping_evidence": "原告现有证据无法认定被告天津人民美术出版社具有侵害原告知识产权的恶意且情节严重，所以对于原告要求适用惩罚性赔偿的请求，本院不予以支持。本案原告并未举证证明其因商标专用权被侵害而受到的实际损失、被告因侵权所获得的利益以及涉案商标许可使用费"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:39",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 9,
+      "record_key": "aa7f4367a901c5a4d8cc",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(12).docx",
+      "case_number": "(2021)吉**民初1764号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初1764号",
+      "malice_found": 0,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认为原告现有证据无法认定被告具有恶意。",
+      "serious_circumstances_reason": "法院认为原告现有证据无法认定情节严重。",
+      "base_reason": "法院认定原告未举证证明实际损失、侵权获利或许可使用费，无法确定计算基数。",
+      "gatekeeping_reason": "恶意=0(无法认定恶意)；情节严重=0(无法认定情节严重)；基数=0(无法确定计算基数)；主要理由=no_malice；举证门槛=0(驳回理由不涉及基数证明困难)；法定赔偿替代=1(因基数难以确定适用法定赔偿)",
+      "gatekeeping_evidence": "根据《最高人民法院关于审理侵害知识产权民事案件适用惩罚性赔偿的解释》第一条的规定，原告现有证据无法认定被告天津人民美术出版社具有侵害原告知识产权的恶意且情节严重，所以对于原告要求适用惩罚性赔偿的请求，本院不予以支持。本案原告并未举证证明其因商标专用权被侵害而受到的实际损失、被告因侵权所获得的利益以及涉案商标许可使用费，根据《中华人民共和国商标法》第六十三条第三款“权利人因被侵权所受到的实际损失、侵权人因侵权所获得的利益、注册商标许可使用费难以确定的，由人民法院根据侵权行为的情节判决给予五百万元以下的赔偿。”的规定，本院综合考虑侵权行为的性质、期间、后果、商标的声誉及制止侵权行为的合理开支等因素酌情确定赔偿数额（含原告为制止侵权行为所支付的合理开支）。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 10,
+      "record_key": "904431b4ae5b9ce60b1a",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(2).docx",
+      "case_number": "(2021)吉**民初5195号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5195号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99+文中未提及；情节严重=99+文中未提及；基数=99+文中未提及；主要理由=uncertain；举证门槛=0+法院未审查惩罚性赔偿，因认定不构成侵权；法定赔偿替代=0+未转向法定赔偿",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:19",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 11,
+      "record_key": "45542bd1d5628c7cf17f",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(3).docx",
+      "case_number": "(2021)吉**民初5188号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5188号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99+法院未审查恶意问题；情节严重=99+法院未审查情节严重问题；基数=99+法院未审查计算基数问题；主要理由=uncertain；举证门槛=0+法院直接认定不侵权，未涉及举证困难；法定赔偿替代=0+法院未判赔，未转向法定赔偿",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:27",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 12,
+      "record_key": "81ffac7349cff288baad",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(4).docx",
+      "case_number": "(2021)吉**民初5199号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5199号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99，文中未提及；情节严重=99，文中未提及；基数=99，文中未提及；主要理由=uncertain；举证门槛=99，无法判断；法定赔偿替代=0，法院未转向法定赔偿",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:48",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 13,
+      "record_key": "62bb9175f5337dd1df88",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(5).docx",
+      "case_number": "(2021)吉**民初5186号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5186号",
+      "malice_found": 0,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认为原告现有证据无法认定被告具有侵害原告知识产权的恶意",
+      "serious_circumstances_reason": "法院认为原告现有证据无法认定被告侵权情节严重",
+      "base_reason": "原告未举证证明其因商标专用权被侵害而受到的实际损失、被告因侵权所获得的利益以及涉案商标许可使用费",
+      "gatekeeping_reason": "恶意=0+证据无法认定恶意；情节严重=0+证据无法认定情节严重；基数=0+原告未举证证明实际损失、侵权获利或许可使用费；主要理由=no_malice；举证门槛=0+驳回理由与基数证明困难无关；法定赔偿替代=1+因损失、获利或许可费难以确定转而酌定赔偿",
+      "gatekeeping_evidence": "原告现有证据无法认定被告机械工业出版社具有侵害原告知识产权的恶意且情节严重，所以对于原告要求适用惩罚性赔偿的请求，本院不予以支持。本案原告并未举证证明其因商标专用权被侵害而受到的实际损失、被告因侵权所获得的利益以及涉案商标许可使用费"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:38",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 14,
+      "record_key": "5c3cb6be58627419cae1",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(6).docx",
+      "case_number": "(2021)吉**民初5198号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5198号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99（未审查）；情节严重=99（未审查）；基数=99（未审查）；主要理由=uncertain；举证门槛=0（法院未因基数不足而不支持）；法定赔偿替代=0（法院未转向法定赔偿）",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:56",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 15,
+      "record_key": "217c20cd23ec01657834",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(7).docx",
+      "case_number": "(2021)吉**民初5187号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5187号",
+      "malice_found": 0,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认为原告现有证据无法认定被告具有恶意。",
+      "serious_circumstances_reason": "法院认为原告现有证据无法认定侵权情节严重。",
+      "base_reason": "原告未举证证明实际损失、侵权获利或许可使用费，计算基数无法确定。",
+      "gatekeeping_reason": "恶意=0，法院认为证据无法认定恶意；情节严重=0，法院认为证据无法认定情节严重；基数=0，原告未举证证明损失、获利或许可费；主要理由=no_malice；举证门槛=0，驳回理由是恶意和情节严重证据不足，与基数证明困难无关；法定赔偿替代=1，法院因损失、获利、许可费难以确定而适用法定赔偿。",
+      "gatekeeping_evidence": "原告现有证据无法认定被告机械工业出版社具有侵害原告知识产权的恶意且情节严重，所以对于原告要求适用惩罚性赔偿的请求，本院不予以支持。本案原告并未举证证明其因商标专用权被侵害而受到的实际损失、被告因侵权所获得的利益以及涉案商标许可使用费。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:12:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 16,
+      "record_key": "fff4078c18bf77aab65d",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(8).docx",
+      "case_number": "(2021)吉**民初1762号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初1762号",
+      "malice_found": 0,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认为原告现有证据无法认定被告具有侵害原告知识产权的恶意",
+      "serious_circumstances_reason": "法院认为原告现有证据无法认定情节严重",
+      "base_reason": "法院认为原告并未举证证明实际损失、侵权获利或许可使用费，基数无法确定",
+      "gatekeeping_reason": "恶意=0，法院认为原告现有证据无法认定恶意；情节严重=0，法院认为原告现有证据无法认定情节严重；基数=0，法院认为原告未举证证明实际损失、侵权获利或许可使用费，基数无法确定；主要理由=no_malice；举证门槛=0，驳回理由只涉及恶意和情节严重，与基数证明困难无关；法定赔偿替代=1，法院因基数难以确定而酌情确定赔偿数额",
+      "gatekeeping_evidence": "原告现有证据无法认定被告天津人民美术出版社具有侵害原告知识产权的恶意且情节严重；本案原告并未举证证明其因商标专用权被侵害而受到的实际损失、被告因侵权所获得的利益以及涉案商标许可使用费"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:51",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 17,
+      "record_key": "a1094eeeeaab5f76d9a0",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)吉**民初5200号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5200号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99，未审查；情节严重=99，未审查；基数=99，未审查；主要理由=uncertain；举证门槛=0，因侵权不成立未涉及基数举证；法定赔偿替代=0，未转向法定赔偿",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:50",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 18,
+      "record_key": "b2055784087f84a816fe",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等民事一审民事----(9).docx",
+      "case_number": "(2021)吉**民初5189号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5189号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 99,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99，法院未审查恶意或故意问题；情节严重=99，法院未审查情节严重问题；基数=99，法院未审查惩罚性赔偿计算基数问题；主要理由=uncertain；举证门槛=99，法院未审查惩罚性赔偿举证问题；法定赔偿替代=99，法院未涉及法定赔偿或酌定赔偿的转换",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:11:53",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 19,
+      "record_key": "a90377c561561c9f41e3",
+      "origin_filename": "王某、清泉文化传媒（吉林）有限公司等民事一审民事----.docx",
+      "case_number": "(2021)吉**民初5197号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初5197号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99，法院未审查；情节严重=99，法院未审查；基数=99，法院未审查；主要理由=uncertain；举证门槛=99，法院未审查；法定赔偿替代=0，法院未适用法定赔偿",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 10:32:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 20,
+      "record_key": "0e1c9e03f4a3e1e85cba",
+      "origin_filename": "王某与被告清泉文化传媒（吉林）有限公司、天津人民美术出版社有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)吉**民初1765号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉**民初1765号",
+      "malice_found": 0,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认为原告证据无法认定被告具有故意",
+      "serious_circumstances_reason": "法院认为原告证据无法认定情节严重",
+      "base_reason": "法院在惩罚性赔偿部分未审查计算基数",
+      "gatekeeping_reason": "恶意=0+法院认为原告证据无法认定被告具有故意；情节严重=0+法院认为原告证据无法认定情节严重；基数=99+法院在惩罚性赔偿部分未审查计算基数；主要理由=no_malice；举证门槛=0+法院驳回惩罚性赔偿的理由是恶意和情节严重不足，不涉及赔偿基数举证困难；法定赔偿替代=1+法院因实际损失、侵权获利、许可使用费难以确定而适用法定赔偿",
+      "gatekeeping_evidence": "原告现有证据无法认定被告天津人民美术出版社具有侵害原告知识产权的故意且情节严重，所以对于原告要求适用惩罚性赔偿的请求，本院不予以支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:12:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 21,
+      "record_key": "8a1e60f32ee838aa8d44",
+      "origin_filename": "王竹、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)吉01民初5190号"
+    },
+    "extracted": {
+      "case_number": "(2021)吉01民初5190号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99+未审查；情节严重=99+未审查；基数=99+未审查；主要理由=uncertain；举证门槛=0+法院未因基数证据不足而不支持，而是因未认定侵权；法定赔偿替代=0+未适用法定赔偿",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 22,
+      "record_key": "5d13fe2f9859e58f3bfe",
+      "origin_filename": "珠海横琴好唱文化投资管理有限公司与四平市铁西区楽都商务会所侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)吉**民初247号"
+    },
+    "extracted": {
+      "case_number": "(2020)吉**民初247号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:12:20",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "69",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+      "record_index": 24,
+      "record_key": "4c4ab288418582a6c643",
+      "origin_filename": "长春福寿德食品有限公司、绿某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)吉**民初681号"
+    },
+    "extracted": {
+      "case_number": "(2020)吉**民初681号",
+      "malice_found": 1,
+      "serious_circumstances_found": 1,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "supported",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "法院认定春城福寿德烧鸡店在产品包装、牌匾、宣传单上使用'福寿德'字样，'搭便车'的主观故意明显，侵权行为性质恶劣。",
+      "serious_circumstances_reason": "法院认定春城福寿德烧鸡店自2006年注册，经营十余年，侵权获利较大，属于情节严重。",
+      "base_reason": "法院认定原告未举证实际损失、侵权获利或许可费数额，计算基数不存在。",
+      "gatekeeping_reason": "恶意=1+法院认定'搭便车'的主观故意明显；情节严重=1+法院认定经营十余年、侵权获利较大；基数=0+原告未举证损失、获利或许可费；主要理由=supported；举证门槛=0+法院支持惩罚性赔偿，未因基数困难而不支持；法定赔偿替代=0+法院适用惩罚性赔偿，未转向法定赔偿。",
+      "gatekeeping_evidence": "关于恶意：'春城福寿德烧鸡店...“搭便车”的主观故意明显，侵权行为性质恶劣。' 关于情节严重：'本案属于故意侵犯商标专用权且情节严重的情形，...春城福寿德烧鸡店自2006年注册，至2020年已经营十余年，...侵权获利较大。' 关于基数：'由于福寿德公司未向本院举证春城福寿德烧鸡店因侵权所得利益、福寿德公司因被侵权所受的实际损失及注册商标许可使用费数额，依法应当根据侵权行为的情节确定赔偿数额。'"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:48:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "79",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\79.json",
+    "record_index": 11,
+    "record_key": "34151c4519f5b8b458d5",
+    "origin_filename": "新疆方冠杨氏化妆品有限公司与邱志强、浙江淘宝网络有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)浙****民初10818号"
+  },
+  "extracted": {
+    "case_number": "(2019)浙****民初10818号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "已售23，交易成功15，库存92177",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "新疆方冠杨氏化妆品有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告邱志强为淘宝网店经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：原告投诉多次，但法院未认定重复侵权；quantified_data_present=1：文书中有关于侵权商品销售数量和库存的具体数据；commercial_scale_signal=0：销售数据显示小额零售，不足以显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：淘宝公司确认邱志强系掌柜名为“漂亮女人5969”的淘宝店铺的注册经营人；行政处罚：文中未提及；重复侵权：原告针对涉案店铺的投诉虽经淘宝公司审核通过，但是否最终侵权并未经司法或行政审查确定，进而无法认定被告邱志强是否存在重复侵权；经营规模：页面显示商品售价138-9800，已售23，交易成功15，累计评论10，库存92177"
+  }
+}

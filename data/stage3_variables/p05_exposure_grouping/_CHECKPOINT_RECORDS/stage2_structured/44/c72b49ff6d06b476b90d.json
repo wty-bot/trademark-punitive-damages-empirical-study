@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:49:27",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "44",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+    "record_index": 0,
+    "record_key": "c72b49ff6d06b476b90d",
+    "origin_filename": "上海永沛实业有限公司与陕西宝宇建材有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初924号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初924号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买‘0.6美岩水泥板’85张，支付购买费10200元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "上海永沛实业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为建材市场店铺，从事零售销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续证据；quantified_data_present=1：有购买数量和金额数据；commercial_scale_signal=0：数量85张未达规模化；legal_source_defense=1：被告提出合法来源抗辩但未采信。",
+    "extraction_evidence": "defendant_role: 门头为‘阳光吊顶’的店铺；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 购买‘0.6美岩水泥板’85张，支付购买费10200元；legal_source: 被告辩称从原告合法购进美岩板，法院认定超过合理销售期。"
+  }
+}

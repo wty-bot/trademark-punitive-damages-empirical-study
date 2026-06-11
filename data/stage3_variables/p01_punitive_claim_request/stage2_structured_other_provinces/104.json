@@ -1,0 +1,60 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:23:51",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "104",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\104.json",
+      "record_index": 0,
+      "record_key": "b7b2608e9663e9661ce8",
+      "origin_filename": "屯昌县某吉安伟才幼儿园;广东某有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)琼****民初3355号"
+    },
+    "extracted": {
+      "case_number": "(2025)琼****民初3355号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "被告应承担侵害原告商标专用权及构成不正当竞争的侵权惩罚性赔偿责任",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿234000元及律师费20000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1（规则编号1.1，原告诉求与事实理由中明确提及“侵权惩罚性赔偿责任”）；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "被告应承担侵害原告商标专用权及构成不正当竞争的侵权惩罚性赔偿责任"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:23:58",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "104",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\104.json",
+      "record_index": 1,
+      "record_key": "295e407614169f949ef5",
+      "origin_filename": "深圳某公司;海口某店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)琼****民初12277号"
+    },
+    "extracted": {
+      "case_number": "(2025)琼****民初12277号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "适用惩罚性赔偿，判令被告向原告赔偿因商标侵权及不正当竞争行为所致的经济损失及合理开支共200000元",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "经济损失及合理开支共200000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=Condition 1.1明确主张惩罚性赔偿；来源=plaintiff_claims；清晰度=explicit；金额=有；基数=无；倍数=无",
+      "claim_evidence": "适用惩罚性赔偿，判令被告向原告赔偿因商标侵权及不正当竞争行为所致的经济损失及合理开支共200000元"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:55:32",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "93",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\93.json",
+    "record_index": 22,
+    "record_key": "d62ea05e912268a4f444",
+    "origin_filename": "辣潮国际贸易（上海）有限公司与商丘妈咪全知道商贸有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)豫****知民初162号"
+  },
+  "extracted": {
+    "case_number": "(2023)豫****知民初162号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "辣潮国际贸易（上海）有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告取得授权以零售形式销售；admin_or_criminal=1:市场监管局查扣被告店内产品；repeat=0:无相关记载；scale=99:无侵权经营数据",
+    "extraction_evidence": "被告角色:被告商丘妈咪全知道商贸有限公司取得郑州普吉蓝商贸有限公司的授权...以零售形式销售以上品牌产品。;行政处罚:商丘市梁园区市场监督管理局查扣了被告商丘妈咪全知道商贸有限公司所经营店铺内的所有产品包含涉案商品。;重复侵权:文中未提及;经营规模:文中未提及"
+  }
+}

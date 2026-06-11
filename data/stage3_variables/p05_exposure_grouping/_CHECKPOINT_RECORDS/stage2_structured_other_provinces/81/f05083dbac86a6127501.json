@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:51:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "81",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+    "record_index": 9,
+    "record_key": "f05083dbac86a6127501",
+    "origin_filename": "安徽古井贡酒股份有限公司、镜某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)皖****民初3834号"
+  },
+  "extracted": {
+    "case_number": "(2021)皖****民初3834号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "查获该店“古井贡酒年份原浆献礼版”白酒4瓶、“古井贡酒年份原浆”古8白酒8瓶；购买侵权白酒4瓶",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "安徽古井贡酒股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营烟酒零售；admin_or_criminal=1：文中提及针对本案被告的行政处罚；admin_criminal_same_defendant=1：行政处罚决定书明确针对本案被告；repeat_or_post_notice=1：被告在行政处罚后再次侵权；repeat_notice_same_defendant=1：重复侵权行为针对本案被告；quantified_data_present=1：文中有具体数量数据如查扣12瓶白酒；commercial_scale_signal=0：数量较小属于零售；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告镜某于2020年7月30日注册，类型为个体工商户；2021年3月4日，芜湖市镜湖区市场监督管理局依法作出镜市监罚〔2021〕18号行政处罚决定书；被告镜某曾于2021年1月8日实施侵权行为，2021年3月6日再次销售侵权白酒；查扣侵权白酒12瓶；购买侵权白酒4瓶"
+  }
+}

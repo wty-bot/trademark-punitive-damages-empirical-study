@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:44:15",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "32",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\32.json",
+    "record_index": 0,
+    "record_key": "3c3df2c0b868da52c191",
+    "origin_filename": "中粮集团有限公司与井某侵害商标权纠纷一审民事----(1).docx",
+    "case_number": "(2020)陕**知民初1099号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初1099号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "原告委托代理人以普通消费者身份购买了“长城”葡萄酒三瓶，使用微信支付货款380元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是店铺销售者，无生产或批发描述；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有购买三瓶葡萄酒支付380元的数据；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=0：被告未明确提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告系从别人处接手的店铺，被控侵权产品系被告销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：原告委托代理人以普通消费者身份购买了“长城”葡萄酒三瓶，使用微信支付货款380元。"
+  }
+}

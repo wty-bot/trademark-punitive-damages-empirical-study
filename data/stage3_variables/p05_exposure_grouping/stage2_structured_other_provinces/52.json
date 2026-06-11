@@ -1,0 +1,482 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 0,
+      "record_key": "ac9857107dfc4e3239a4",
+      "origin_filename": "MCM控股公司与北京中鸿物业管理有限公司新一代商城服装市场等商标权权属、侵权纠纷一审民事----.docx",
+      "case_number": "(2018)京****民初26039号"
+    },
+    "extracted": {
+      "case_number": "(2018)京****民初26039号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "MCM控股公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告是市场经营管理者，提供经营场所和管理服务，角色不明确；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告在收到律师函后，市场内仍有侵权行为，甚至同一摊位重复侵权；quantified_data_present=0：无侵权行为具体经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告新一代商城系市场的经营管理者。重复侵权：但之后MCM公司仍在新一代商城内的多个商户处甚至第一次公证购买的同一摊位处公证购买到涉案侵权商品。行政处罚：文中未提及。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 1,
+      "record_key": "485a636b52c36ac0c8ad",
+      "origin_filename": "MCM控股公司（MCM HOLDING AG）与北京红桥市场有限责任公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2016)京****民初13403号"
+    },
+    "extracted": {
+      "case_number": "(2016)京****民初13403号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "MCM控股公司（MCM HOLDING AG）",
+      "extraction_reason": "defendant_role=mixed_or_unclear: 被告是市场经营管理者，非生产者或直接销售者；admin_or_criminal=0: 文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 原告发送律师函后仍有侵权行为发生；quantified_data_present=0: 无具体经营数据；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: \"被告红桥市场公司系红桥市场的经营管理者\"；admin_or_criminal: \"广州、武汉等地工商行政局管理局针对侵犯原告注册商标专用权的行为做出多个行政处罚决定\"但非针对本案被告；repeat_or_post_notice: \"MCM公司在第一次公证购买涉案侵权商品后已向红桥市场公司致函提出交涉，但在此之后，MCM公司仍在红桥市场内的多个商户处甚至第一次公证购买的同一摊位处公证购买到涉案侵权商品。\"；scale: 文中未提及具体经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:58",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 2,
+      "record_key": "9b61c43c4df1fbf7b8d3",
+      "origin_filename": "北京出版集团有限责任公司与北京理工大学出版社有限责任公司商标权权属、侵权纠纷一审民事----.docx",
+      "case_number": "(2019)京****民初48372号"
+    },
+    "extracted": {
+      "case_number": "(2019)京****民初48372号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "7种图书的印刷数量均为每种10 000册；实洋631 871．76元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京出版集团有限责任公司",
+      "extraction_reason": "defendant_role=source_or_controller:被告是侵权商品的出版者；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文中无重复侵权或通知后继续侵权记载；quantified_data_present=1:文中有印刷数量和销售额数据；commercial_scale_signal=1:印刷数量和销售额显示规模化经营",
+      "extraction_evidence": "defendant_role:北理工出版社出版的被诉“大家小书”丛书一套共7本；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；scale_detail_raw:7种图书的印刷数量均为每种10 000册；实洋631 871．76元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:31",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 3,
+      "record_key": "8e31d8ed5339aae237cc",
+      "origin_filename": "北京康祝医疗器械有限公司;黄某;义乌市保益健身器材有限公司;北京京东叁佰陆拾度电子商务有限公司...docx",
+      "case_number": "(2019)京****民初4133号"
+    },
+    "extracted": {
+      "case_number": "(2019)京****民初4133号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "悦泰方泽公司在京东销售康祝真拔罐器1546件，金额71586.12元；保益公司在拼多多实际销售90755.8元。",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "北京康祝医疗器械有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：保益公司被描述为生产者和销售者，有工厂和出货量；admin_or_criminal=1：文中有武穴市市场监督管理局对保益公司的处罚决定书；admin_criminal_same_defendant=1：处罚决定书明确针对保益公司；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有销售数量和金额数据；commercial_scale_signal=0：数据显示销售额在几万到十几万，未达到规模化标准；legal_source_defense=2：悦泰方泽公司提出合法来源抗辩，法院采信。",
+      "extraction_evidence": "defendant_role依据：保益公司在其生产和销售的拔罐器，工厂面积5000平方，日出货量两万多套；admin_or_criminal依据：武穴市市场监督管理局的处罚决定书载明由保益公司生产康祝真空拔罐器2套；repeat依据：文中未提及；scale依据：悦泰方泽公司在京东销售1546件金额71586.12元，保益公司在拼多多销售90755.8元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:26",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 4,
+      "record_key": "fa9ae749c1df75eb005d",
+      "origin_filename": "北京微视新纪元科技有限公司与北京京东世纪贸易有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)京****民初20559号"
+    },
+    "extracted": {
+      "case_number": "(2019)京****民初20559号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "涉案店铺销售的“腾讯微视智能眼镜”数量为268台，销售额328967元；销售的“腾讯微视EKEN防水运动摄像机”数量为1309台，销售额为897383元",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "北京微视新纪元科技有限公司",
+      "extraction_reason": "defendant_role=source_or_controller: 文书明确腾讯科技公司生产销售侵权产品；admin_or_criminal=0: 文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书未提及重复侵权或通知后继续侵权；quantified_data_present=1: 文书有具体销售数量和金额数据；commercial_scale_signal=1: 销售数量和金额显示规模化经营；legal_source_defense=2: 被告世纪贸易公司提出合法来源抗辩且法院采信",
+      "extraction_evidence": "被告角色: 腾讯科技公司生产销售、世纪贸易公司销售智能眼镜和摄像机的事实均予认可；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: 涉案店铺销售的“腾讯微视智能眼镜”数量为268台，销售额328967元；销售的“腾讯微视EKEN防水运动摄像机”数量为1309台，销售额为897383元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:27",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 5,
+      "record_key": "671c10441aa26e141731",
+      "origin_filename": "北京炎黄盈动科技发展有限责任公司与亚马逊通技术服务（北京）有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": ""
+    },
+    "extracted": {
+      "case_number": "文中未提及",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "光环新网公司云计算及其服务营业收入约为28.71亿元，利润约为2.92亿元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京炎黄盈动科技发展有限责任公司",
+      "extraction_reason": "defendant_role=source_or_controller: 被告是云服务运营方和提供方，使用原告商标，属于品牌经营方；admin_or_criminal=0: 文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1: 文书中有具体金额数据；commercial_scale_signal=1: 数据显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: 被告运营和提供AWS云服务；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 光环新网公司云计算及其服务营业收入约为28.71亿元，利润约为2.92亿元；legal_source_defense: 文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:39",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 6,
+      "record_key": "01b1301226a06ce9f201",
+      "origin_filename": "卡尔斯伯格有限公司与张为臣等商标权权属、侵权纠纷一审民事----.docx",
+      "case_number": "(2017)京****民初18968号"
+    },
+    "extracted": {
+      "case_number": "(2017)京****民初18968号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "其进货不超过1000元，销售额仅几百元",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "卡尔斯伯格有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院认定被告嘉士伯公司和金孚龙公司共同生产侵权商品；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：戴晓君提供了具体销售数据；commercial_scale_signal=0：数据为小额零售；legal_source_defense=2：戴晓君提出合法来源抗辩并被法院采信",
+      "extraction_evidence": "被告角色：被诉侵权商品系由被告嘉士伯公司、金孚龙公司共同生产并对外销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：其进货不超过1000元，销售额仅几百元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:48",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 7,
+      "record_key": "4dc652e8c02f8de8e82e",
+      "origin_filename": "成都健心食品有限公司与谯勇等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)京****民初59231号"
+    },
+    "extracted": {
+      "case_number": "(2019)京****民初59231号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "目前涉案商品还剩下几十箱，一箱12瓶，销售价格在每箱110元左右。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "成都健心食品有限公司",
+      "extraction_reason": "defendant_role=source_or_controller: 广汉卓越公司认可涉案商品为其生产；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1: 谯勇陈述了库存数量和销售价格；commercial_scale_signal=0: 库存数量几十箱，未达到规模化经营标准；legal_source_defense=1: 谯勇提出合法来源抗辩，但法院未采信",
+      "extraction_evidence": "被告角色: \"广汉卓越公司认可涉案商品为其生产\"；行政处罚: \"文中未提及\"；重复侵权: \"文中未提及\"；经营规模: \"目前涉案商品还剩下几十箱，一箱12瓶，销售价格在每箱110元左右。\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:41",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 8,
+      "record_key": "f017a85c68412553d970",
+      "origin_filename": "比亚乔股份有限公司与南京金城机械有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)京****民初34325号"
+    },
+    "extracted": {
+      "case_number": "(2017)京****民初34325号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "比亚乔股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告金城集团公司和金城机械公司是侵权摩托车的生产者；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告曾向被告寄送律师函，被告复函后继续侵权；quantified_data_present=0：文书中无具体侵权数量或金额数据。",
+      "extraction_evidence": "被告角色：'本院认定涉案摩托车由金城集团公司和金城机械公司共同生产。'；重复侵权：'比亚乔公司曾于2017年6月就被控侵权行为向金城集团公司、金城机械公司寄送律师函，发函后经与金城集团公司、金城机械公司交涉，金城集团公司、金城机械公司仍然继续实施被控侵权行为。'；其他未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:58",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 9,
+      "record_key": "02e5cc3f52672f94bb3a",
+      "origin_filename": "河北欧力重工有限公司诉北京合力互邦数码科技有限公司等侵害商标权纠纷一案(1).docx",
+      "case_number": "初字第00223号"
+    },
+    "extracted": {
+      "case_number": "初字第00223号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "河北欧力重工有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书记载被告廊坊雷沃公司是电动三轮车生产者；admin_or_criminal=1：文书中提到原告提供多地工商机关对被告廊坊雷沃公司的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚明确针对本案被告；repeat_or_post_notice=0：无另案判决、警告函或授权终止证据；quantified_data_present=0：无侵权行为具体数量或金额数据；commercial_scale_signal=99：无足够数据判断规模化；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告廊坊雷沃公司亦为电动车生产、销售企业；原告欧力公司提供多地工商机关对被告廊坊雷沃公司的行政处罚决定书；文中未提及重复侵权相关证据；文中未提及侵权行为具体经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 10,
+      "record_key": "5e406f8aac781f9c1c60",
+      "origin_filename": "河北欧力重工有限公司诉北京合力互邦数码科技有限公司等侵害商标权纠纷一案.docx",
+      "case_number": "2015年西民(知)初字第00223号"
+    },
+    "extracted": {
+      "case_number": "2015年西民(知)初字第00223号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "年生产加工能力在整车2000辆以上，年均存货在100万以上",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "河北欧力重工有限公司",
+      "extraction_reason": "defendant_role=source_or_controller: 文书明确被告廊坊雷沃公司生产电动三轮车；admin_or_criminal=1: 文书提及对被告廊坊雷沃公司的行政处罚决定书；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续的记载；quantified_data_present=1: 文书中有年生产加工能力等数据；commercial_scale_signal=1: 数据显示规模化经营",
+      "extraction_evidence": "被告角色: \"被告廊坊雷沃公司生产、销售电动三轮车\"；行政处罚: \"原告欧力公司提供多地工商机关对被告廊坊雷沃公司的行政处罚决定书\"；重复侵权: 文中未提及；经营规模: \"工商企业年检报告证实廊坊雷沃公司的年生产加工能力在整车2000辆以上，年均存货在100万以上\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 11,
+      "record_key": "c9c2b01c7be2624f46f2",
+      "origin_filename": "海南功夫燕实业有限公司与云南云罕食品有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)京****民初37109号"
+    },
+    "extracted": {
+      "case_number": "(2019)京****民初37109号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "成交记录有6854条；成交的数量约25 000袋",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "海南功夫燕实业有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告云南云罕公司是侵权商品的生产者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；scale=1：文书中有关于侵权商品成交数量的具体数据且显示规模化经营。",
+      "extraction_evidence": "被告角色：云南云罕公司生产的涉案产品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：成交记录有6854条；成交的数量约25 000袋。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 12,
+      "record_key": "47a3997a6676e9433057",
+      "origin_filename": "美国奶油王后公司与北京时代凯美餐饮管理有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)京****民初29262号"
+    },
+    "extracted": {
+      "case_number": "(2018)京****民初29262号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "美国奶油王后公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告广州凯美公司经营网站并授权北京凯美公司使用商标，属于品牌经营方；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无被告侵权行为的具体数量或金额数据；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: 广州凯美公司经营的网站使用涉案标识；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；quantified_data_present: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:14",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 13,
+      "record_key": "9770939f80e09c38d8c6",
+      "origin_filename": "腾讯科技（深圳）有限公司与北京力天无限网络技术有限公司等商标权权属、侵权纠纷一审民事----.docx",
+      "case_number": "(2018)京****民初44475号"
+    },
+    "extracted": {
+      "case_number": "(2018)京****民初44475号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "累计下载量为5152682",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "腾讯科技（深圳）有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告全旗公司和融宜公司共同开发运营侵权应用程序，是侵权商品的运营者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未记载针对本案被告的重复侵权或通知后继续侵权；quantified_data_present=1：文书中有关于下载量和销售额的具体数据；commercial_scale_signal=1：累计下载量达5152682，显示规模化经营。",
+      "extraction_evidence": "被告角色证据：‘融宜公司和全旗公司共同开发运营的5款×××’；行政处罚：‘文中未提及’；重复侵权：‘文中未提及’；经营规模：‘累计下载量为5152682’。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:37",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 14,
+      "record_key": "f0251d7d4cbd2b337d43",
+      "origin_filename": "艾维泰克销售有限公司（Envitech　Distribution　LTD）与大连义锐进出口代理有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2016)京****民初16771号"
+    },
+    "extracted": {
+      "case_number": "(2016)京****民初16771号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "27台被诉侵权产品；正品总价543,560元；中标价2,580,000元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "艾维泰克销售有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear: 文书中未明确被告为生产者或终端零售，涉及销售和代理角色；admin_or_criminal=0: 无行政处罚或刑事关联记载；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权证据；quantified_data_present=1: 有具体数量27台和金额数据；commercial_scale_signal=1: 销售额超过20万显示规模化；legal_source_defense=1: 被告提出合法来源抗辩但未被采信。",
+      "extraction_evidence": "被告角色: 法院认定被告北新钢联公司购买并销售侵权产品；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: 查明27台被诉产品及正品总价543,560元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "52",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+      "record_index": 15,
+      "record_key": "5f6ea6318759310e9f7c",
+      "origin_filename": "西门子（中国）有限公司与北京华业环球科技有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)京****民初14142号"
+    },
+    "extracted": {
+      "case_number": "(2018)京****民初14142号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "两部分商品货值金额共计人民币987 386元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "西门子（中国）有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告是授权系统集成商，销售假冒商品并持有库存，视为货源供应方；admin_or_criminal=1：文书中明确提到刑事判决；admin_criminal_same_defendant=1：刑事判决针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=1：有具体货值金额数据；commercial_scale_signal=1：货值金额近百万，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：民警从华业公司另起获大量未销售的假冒西门子商标的商品；行政处罚或刑事关联：北京市石景山区人民法院（2018）京0107刑初4号刑事判决书载明：华业公司为经西门子（中国）有限公司授权的系统集成商；重复侵权：文中未提及；经营规模：两部分商品货值金额共计人民币987 386元。"
+    }
+  }
+]

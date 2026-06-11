@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:38:26",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "125",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\125.json",
+    "record_index": 24,
+    "record_key": "f7f8631b6a3b1bc01c33",
+    "origin_filename": "高雅德圣奥诺雷股份有限公司、钟某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初6458号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初6458号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "两款侵权产品分别达到单价980元，销量1145个与单价为750元，销量251个，销售总额达1310350元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "高雅德圣奥诺雷股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是微店店铺经营者，电商角色，无生产或供货描述；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文中有具体销量和销售额数据；commercial_scale_signal=1：销量和销售额显示规模化经营；legal_source_defense=0：被告无辩称，未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：微店店铺“小猪1854”的经营者为被告；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：销售总额达1310350元。"
+  }
+}

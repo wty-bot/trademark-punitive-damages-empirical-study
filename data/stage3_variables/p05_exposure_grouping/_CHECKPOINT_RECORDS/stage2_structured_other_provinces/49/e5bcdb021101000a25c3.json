@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:57:35",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "49",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\49.json",
+    "record_index": 20,
+    "record_key": "e5bcdb021101000a25c3",
+    "origin_filename": "贵州某某酒业（集团）有限责任公司与贵州省仁怀市某某酒厂、贵州省仁怀市某某商贸有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)黔****知民初70号"
+  },
+  "extracted": {
+    "case_number": "(2022)黔****知民初70号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "贵州某某酒业（集团）有限责任公司",
+    "extraction_reason": "defendant_role=source_or_controller: 文书认定某某酒厂为生产商；admin_or_criminal=0: 无行政处罚或刑事关联记载；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；scale=0: 无具体数量或金额数据。",
+    "extraction_evidence": "defendant_role: “某某酒厂作为‘元和**宾酒·蓬某’的生产商”；admin_or_criminal: “文中未提及”；repeat_or_post_notice: “文中未提及”；scale: “文中未提及”。"
+  }
+}

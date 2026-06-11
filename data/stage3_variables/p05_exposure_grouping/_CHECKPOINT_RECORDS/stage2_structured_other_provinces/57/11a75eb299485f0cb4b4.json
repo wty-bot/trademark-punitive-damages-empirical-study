@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:12:23",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "57",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\57.json",
+    "record_index": 9,
+    "record_key": "11a75eb299485f0cb4b4",
+    "origin_filename": "广州哥弟真的好贸易有限公司与王某等侵害商标权纠纷一审民事----(1).docx",
+    "case_number": "(2022)沪****民初7513号"
+  },
+  "extracted": {
+    "case_number": "(2022)沪****民初7513号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "销售数量为10件，销售金额共计1,645元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州哥弟真的好贸易有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告王某系拼多多店铺经营者，销售服装；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=1：文中有销售数量和金额数据；commercial_scale_signal=0：销售10件金额1645元为小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告王某系拼多多网络交易平台原名为“品牌服装形象店”的店铺经营者。；销售数量为10件，销售金额共计1,645元。；文中未提及行政处罚、重复侵权。"
+  }
+}

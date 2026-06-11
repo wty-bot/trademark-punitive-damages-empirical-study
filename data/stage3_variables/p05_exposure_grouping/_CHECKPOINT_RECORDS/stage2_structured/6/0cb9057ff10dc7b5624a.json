@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:46:17",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "6",
+    "source_json_path": "data\\stage2_structured\\6.json",
+    "record_index": 5,
+    "record_key": "0cb9057ff10dc7b5624a",
+    "origin_filename": "四川仁众投资管理有限公司、宝鸡小龙坎餐饮有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)陕****知民初170号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初170号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "四川仁众投资管理有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是授权终止后继续使用商标的主体；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：被告在合同到期后继续使用商标；scale=0：无具体侵权数据。",
+    "extraction_evidence": "defendant_role和repeat: '被告在《小龙坎老火锅（宝鸡市区域经营）合同书》到期后，未能与原告续约，其继续使用原告标示'；admin_or_criminal和scale：文中未提及。"
+  }
+}

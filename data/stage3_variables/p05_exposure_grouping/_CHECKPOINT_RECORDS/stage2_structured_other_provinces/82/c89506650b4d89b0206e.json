@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:52:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "82",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\82.json",
+    "record_index": 4,
+    "record_key": "c89506650b4d89b0206e",
+    "origin_filename": "保涂新材料(福州)有限公司;福建某有限公司;江西某有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)闽****民初6052号"
+  },
+  "extracted": {
+    "case_number": "(2025)闽****民初6052号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "货架上存放的20罐耐磨修补剂",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "江西某有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 法院认定被告某甲公司实施侵权行为，原告指控生产、销售；admin_or_criminal=0: 文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1: 有具体数量'20罐'；commercial_scale_signal=0: 20罐为小额零售，无规模化经营证据；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色: 被告某甲公司未经商标权人许可，在被诉侵权产品使用\"POETAA964\"标识；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: 货架上存放的20罐耐磨修补剂。"
+  }
+}

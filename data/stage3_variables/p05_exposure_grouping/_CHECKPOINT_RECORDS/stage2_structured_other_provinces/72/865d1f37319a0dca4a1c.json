@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:35:50",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "72",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\72.json",
+    "record_index": 19,
+    "record_key": "865d1f37319a0dca4a1c",
+    "origin_filename": "福建柒牌时装科技股份有限公司、润某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)苏**民初78号"
+  },
+  "extracted": {
+    "case_number": "(2021)苏**民初78号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "2020年11月24日公证取证时，被告店铺所有商品的销售额共计202480元；2021年7月15日时间戳取证时被告店铺所有商品的销售额为481138元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "福建柒牌时装科技股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告是个体工商户从事淘宝零售；admin_or_criminal=0: 文中无行政处罚或刑事关联记载；repeat_or_post_notice=1: 被告收到起诉材料后仍持续侵权；quantified_data_present=1: 文中有具体销售额数据；commercial_scale_signal=1: 销售额超过20万元显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告系个体工商户，经营范围为日用百货、服装销售。；原告在2021年7月15日取证显示被告仍在销售侵权商品。；2020年11月24日销售额共计202480元，2021年7月15日销售额为481138元。"
+  }
+}

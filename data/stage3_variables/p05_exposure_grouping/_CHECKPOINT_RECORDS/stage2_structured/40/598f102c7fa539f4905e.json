@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:13:36",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "40",
+    "source_json_path": "data\\stage2_structured\\40.json",
+    "record_index": 23,
+    "record_key": "598f102c7fa539f4905e",
+    "origin_filename": "西咸新区沣西新城文海印刷厂与湖北双佳纸品有限公司、西某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初818号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初818号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "西咸新区沣西新城文海印刷厂",
+    "extraction_reason": "defendant_role=source_or_controller：被告湖北双佳为生产者，被告玲利经营部为生产者和销售者；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：无数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "对于defendant_role：被告湖北双佳实际生产了被控侵权产品；被告玲利经营部同为涉案被控侵权产品的生产者。其他字段：文中未提及。"
+  }
+}

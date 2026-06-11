@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:12:49",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "40",
+    "source_json_path": "data\\stage2_structured\\40.json",
+    "record_index": 8,
+    "record_key": "aaeae0490fd0454ad29e",
+    "origin_filename": "中粮集团有限公司与西某侵害商标权纠纷一审民事----(9).docx",
+    "case_number": "(2**9)陕**知民初491号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初491号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了“长城”葡萄酒四瓶，使用其微信支付货款248元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为便利店，从事终端零售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有具体数量（四瓶）和金额（248元）；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：文中提及“被告在其店铺内销售”和“芙蓉兴盛便利超市阿涵百货便利店”；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：购买了“长城”葡萄酒四瓶，使用其微信支付货款248元。"
+  }
+}

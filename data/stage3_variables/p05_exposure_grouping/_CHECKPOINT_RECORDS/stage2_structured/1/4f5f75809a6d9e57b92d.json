@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:42:53",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "1",
+    "source_json_path": "data\\stage2_structured\\1.json",
+    "record_index": 5,
+    "record_key": "4f5f75809a6d9e57b92d",
+    "origin_filename": "常州市某餐饮管理有限公司与张某某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)陕****知民初316号"
+  },
+  "extracted": {
+    "case_number": "(2025)陕****知民初316号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "三个先森：500中盒和1000中袋",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "常州市某餐饮管理有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是自然人，通过微信销售侵权包装产品，无生产或供货来源描述；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未记载针对本案被告的另案判决或通知后继续侵权；quantified_data_present=1：文中有具体数量数据；commercial_scale_signal=1：数量数据1500件，显示规模化经营；legal_source_defense=0：被告未答辩，未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role证据：文中未提及生产行为，销售行为描述为“销售伪造、擅自制造的注册商标标识的行为”；admin_or_criminal证据：文中未提及；repeat_or_post_notice证据：文中未提及；scale证据：“三个先森：500中盒和1000中袋”"
+  }
+}

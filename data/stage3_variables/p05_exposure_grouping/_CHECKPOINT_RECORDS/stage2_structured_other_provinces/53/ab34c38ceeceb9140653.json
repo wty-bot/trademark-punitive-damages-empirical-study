@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:03:40",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "53",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+    "record_index": 2,
+    "record_key": "ab34c38ceeceb9140653",
+    "origin_filename": "勃贝雷有限公司与吴斯元侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2016)津****民初2841号"
+  },
+  "extracted": {
+    "case_number": "(2016)津****民初2841号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "勃贝雷有限公司(BURBERRYLIMITED)",
+    "extraction_reason": "defendant_role=terminal_seller：被告为商铺经营者，从事小规模零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role: 其主要销售箱包、皮带等皮具用品；admin_or_criminal: 文中未提及；repeat: 文中未提及；scale: 文中未提及"
+  }
+}

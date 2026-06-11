@@ -1,0 +1,60 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "107",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\107.json",
+      "record_index": 1,
+      "record_key": "d2ca408cafea49668bf2",
+      "origin_filename": "原告泸州老窖股份有限公司与被告罗某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)川**民初99号"
+    },
+    "extracted": {
+      "case_number": "(2018)川**民初99号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:53:40",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "107",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\107.json",
+      "record_index": 2,
+      "record_key": "19f26446d6553eb8cc14",
+      "origin_filename": "泸州老窖股份有限公司与泸州市曲酒三厂、河北花冠酒业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)川**民初2198号"
+    },
+    "extracted": {
+      "case_number": "(2**7)川**民初2198号",
+      "malice_found": 0,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "现有证据不足以证明恶意，因之前的判决未认定构成侵权",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "未能证明侵权损失、侵权获益以及商标许可使用费",
+      "gatekeeping_reason": "恶意=0+现有证据不足以证明恶意，因之前的判决未认定构成侵权；情节严重=99+文中未提及情节严重认定；基数=0+未能证明侵权损失、侵权获益以及商标许可使用费；主要理由=no_malice；举证门槛=0+驳回理由为恶意不足，不涉及基数证明困难；法定赔偿替代=1+因损失、获利、许可费难以确定，法院酌定赔偿",
+      "gatekeeping_evidence": "本案现有证据不足以证明曲酒三厂属于商标法所认定的恶意侵权；基于本案现有证据未能证明侵权损失、侵权获益以及商标许可使用费的情况"
+    }
+  }
+]

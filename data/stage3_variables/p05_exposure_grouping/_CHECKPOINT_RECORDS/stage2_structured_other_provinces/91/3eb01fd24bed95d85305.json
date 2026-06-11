@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:50:56",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "91",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\91.json",
+    "record_index": 0,
+    "record_key": "3eb01fd24bed95d85305",
+    "origin_filename": "先正达参股股份有限公司与青岛先正达生物科技有限公司、朱某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)鲁**民初25号"
+  },
+  "extracted": {
+    "case_number": "(2019)鲁**民初25号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "先正达参股股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告生产销售侵权产品；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=1：原告向被告发出警告函；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无数据。",
+    "extraction_evidence": "被告角色：被告青岛先正达公司生产、销售被控侵权的肥料产品；行政处罚：文中未提及；重复侵权：2018年7月25日，原告委托代理人就涉案产品侵权事宜向青岛先正达公司发出警告函；经营规模：文中未提及。"
+  }
+}

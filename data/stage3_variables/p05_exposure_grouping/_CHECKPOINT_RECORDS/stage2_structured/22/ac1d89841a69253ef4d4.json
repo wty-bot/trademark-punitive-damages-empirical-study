@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:58:15",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "22",
+    "source_json_path": "data\\stage2_structured\\22.json",
+    "record_index": 17,
+    "record_key": "ac1d89841a69253ef4d4",
+    "origin_filename": "西安市莲湖区腾发食品商行、烟台张裕葡萄酿酒股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)陕**知民初2307号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2307号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买印有“张裕”字样的葡萄酒一箱，共计六瓶，花费300元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "烟台张裕葡萄酿酒股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为食品商行，从事小规模终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有公证购买的具体数量和金额数据；commercial_scale_signal=0：数据显示为小额零售，如6瓶葡萄酒；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+    "extraction_evidence": "被告角色：本案被控侵权产品系腾发食品商行销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买印有“张裕”字样的葡萄酒一箱，共计六瓶，花费300元。"
+  }
+}

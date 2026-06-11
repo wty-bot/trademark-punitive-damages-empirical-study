@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:53:29",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "82",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\82.json",
+    "record_index": 16,
+    "record_key": "42c9b1cf7a37156ef89c",
+    "origin_filename": "某某贸易（上海）有限公司与潘某明、泉州市某某商贸有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)闽**民初1345号"
+  },
+  "extracted": {
+    "case_number": "(2022)闽**民初1345号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被控侵权商品链接呈现的总销量不低于202676件，商品销售单价在79元至128元不等。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "卡某庚公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院查明被告公司实施生产、销售行为，属于侵权商品生产者和经营者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未记载重复侵权或通知后继续侵权的情形；quantified_data_present=1：文中有具体销量数据；commercial_scale_signal=1：销量数据显示规模化经营；legal_source_defense=1：被告提出从批发而来的抗辩，但法院认定为生产，未采信。",
+    "extraction_evidence": "被告角色：'某丙公司实施了生产、销售涉案侵权产品的行为。''某乙公司实施了销售涉案侵权产品的行为。'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：'被控侵权商品链接呈现的总销量不低于202676件，商品销售单价在79元至128元不等。'"
+  }
+}

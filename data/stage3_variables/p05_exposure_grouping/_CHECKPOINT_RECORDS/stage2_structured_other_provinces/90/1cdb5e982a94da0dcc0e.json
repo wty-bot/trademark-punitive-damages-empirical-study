@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:50:15",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "90",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+    "record_index": 11,
+    "record_key": "1cdb5e982a94da0dcc0e",
+    "origin_filename": "某某体育有限公司与陈某东侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)鲁****民初10610号"
+  },
+  "extracted": {
+    "case_number": "(2021)鲁****民初10610号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查获并扣押耐克运动鞋4663双、阿迪达斯运动鞋1672双、新百伦运动鞋222双、斐乐运动鞋287双...涉案物品价值人民币385115元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某体育有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告是自然人销售者，文书中仅描述其销售假冒商品，未提及生产或供货来源；admin_or_criminal=1: 文书明确提及针对本案被告的刑事判决；repeat_or_post_notice=1: 刑事判决为同一商标的另案生效判决；quantified_data_present=1: 有具体查获数量和涉案金额；commercial_scale_signal=1: 查扣假货数量远超500件，金额显示规模化经营",
+    "extraction_evidence": "被告角色: \"陈某东明知购买的是假冒...运动鞋的情况下仍对外销售\"；刑事关联: \"后山东省青岛市即墨区人民法院判决陈某东犯销售假冒注册商标的商品罪\"；重复侵权: \"生效（2019）鲁0282刑初558号刑事判决载明\"；经营规模: \"查获并扣押耐克运动鞋4663双...涉案物品价值人民币385115元\""
+  }
+}

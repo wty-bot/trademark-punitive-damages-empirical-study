@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:31:54",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "122",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\122.json",
+    "record_index": 5,
+    "record_key": "c357710cc9767f8c4e5d",
+    "origin_filename": "广东三角某某电器股份有限公司、佛山＊＊乐电器有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初18366号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初18366号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "涉案天猫店铺“**乐旗舰店”商品名称包含“钻石”的风幕机商品交易成功的销售金额为3842330.5元；1688网店销售金额总和为19860元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "广东三角某某电器股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 文书明确被告**乐公司生产并销售侵权产品；admin_or_criminal=0: 未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；quantified_data_present=1: 有具体销售金额数据；commercial_scale_signal=1: 销售金额达384万元显示规模化经营；legal_source_defense=1: 被告提出合法来源抗辩但未获法院采信",
+    "extraction_evidence": "defendant_role: “本院可以认定被告**乐公司生产并销售了案涉被诉产品”；admin_or_criminal: 文中未提及；repeat: 文中未提及；scale: “涉案天猫店铺“**乐旗舰店”商品名称包含“钻石”的风幕机商品交易成功的销售金额为3842330.5元”"
+  }
+}

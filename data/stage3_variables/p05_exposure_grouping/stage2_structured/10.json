@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:12",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 0,
+      "record_key": "d0ade8af3f0c6d65f0fd",
+      "origin_filename": "414西安市碑林区福盛多文具店、恒安纸业有限公司侵害商标权纠纷(9395)民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初414号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初414号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "恒安纸业公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为便利店，从事小规模终端销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为的具体经营数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+      "extraction_evidence": "被告角色：招牌标有“福星园便利店”等字样的店铺；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及具体数量或金额数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:01",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 1,
+      "record_key": "a61e44f5735673fba9e4",
+      "origin_filename": "417西安市碑林区仁人乐商店、恒安纸业有限公司侵害商标权纠纷(9395)民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初417号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初417号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:法院认定被告为处于商品销售链末端的个体工商户；admin_or_criminal=0:文中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知后继续侵权的证据；quantified_data_present=0:无具体经营数量或金额数据；commercial_scale_signal=0:法院指出案涉商品单价及销量均极低；legal_source_defense=1:被告提出合法来源抗辩但未被采信",
+      "extraction_evidence": "defendant_role: '被告系处于商品销售链末端的个体工商户'；admin_or_criminal: '文中未提及'；repeat_or_post_notice: '文中未提及'；scale: '案涉商品单价及销量均极低'；legal_source: '被告提交了...收款收据...但未提交其他有效证据佐证'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:06",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 2,
+      "record_key": "01cec4995db8b70b5e0f",
+      "origin_filename": "李某与武某,付某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)陕****知民初84号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初84号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "以微信方式支付购买款人民币214.88元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "李某",
+      "extraction_reason": "defendant_role=terminal_seller：被告付某是个体工商户，经营店铺进行终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的具体记载；quantified_data_present=1：文中有公证购买金额数据；commercial_scale_signal=0：数据显示为单次小额购买，不足以显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：西安市高新区XX店系个体工商户，经营者为付某；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：以微信方式支付购买款人民币214.88元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:04",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 3,
+      "record_key": "dc9af8dccb6dac2b6a5f",
+      "origin_filename": "西安市碑林区仁人乐商店、恒安纸业有限公司侵害商标权纠纷(9395)民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初431号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初431号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买产品的费用为20元，购买了卫生巾两包",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "恒安纸业公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是小商铺个体工商户；admin_or_criminal=0:文书中无行政处罚或刑事关联；admin_criminal_same_defendant=99:不适用；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权；repeat_notice_same_defendant=99:不适用；quantified_data_present=1:有购买数量和金额数据；commercial_scale_signal=0:数据显示小额零售；legal_source_defense=1:被告提出合法来源抗辩但法院未采信；plaintiff_name_raw=恒安纸业公司",
+      "extraction_evidence": "被告角色：被告系处于商品销售链末端的个体工商户；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买产品的费用为20元，购买了卫生巾两包；合法来源抗辩：被告为证明其所销售的被诉侵权商品具有合法来源...但本院不予采信"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:06",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 4,
+      "record_key": "324cb36047b03195bbc9",
+      "origin_filename": "西安市碑林区伟康商店、恒安纸业有限公司侵害商标权纠纷(9395)民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初424号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初424号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "恒安纸业公司",
+      "extraction_reason": "defendant_role=terminal_seller: 法院查明被告为个体工商户且处于销售链末端；admin_or_criminal=0: 文中无行政处罚或刑事记载；repeat_or_post_notice=0: 文中无重复侵权或通知记载；quantified_data_present=0: 文中无具体侵权经营数据；commercial_scale_signal=0: 数据不足或显示小额零售；legal_source_defense=1: 被告提出合法来源抗辩但未提交证据，法院未采信",
+      "extraction_evidence": "defendant_role: \"被告系处于商品销售链末端的个体工商户\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"文中未提及\"；scale: \"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:07",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 5,
+      "record_key": "6cf929a0f60d1d45c59f",
+      "origin_filename": "西安市碑林区张永平商店、恒安纸业有限公司侵害商标权纠纷(9395)民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初419号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初419号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "恒安纸业公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户从事终端销售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但法院未采信；",
+      "extraction_evidence": "defendant_role：被告系处于商品销售链末端的个体工商户；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present和commercial_scale_signal：文中未提及具体数量或金额；legal_source_defense：被告提交了收款收据两份及营业执照复印件，法院未采信；"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:15",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 6,
+      "record_key": "e09ca962c69316121538",
+      "origin_filename": "西安市碑林区张永平商店、恒安纸业有限公司侵权责任纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初432号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初432号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "恒安纸业公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是小规模终端零售个体户；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=2：法院认定合法来源抗辩成立。",
+      "extraction_evidence": "被告系处于商品销售链末端的个体工商户；文中未提及行政处罚；文中未提及重复侵权；公证购买两包卫生巾，费用14元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:11",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 7,
+      "record_key": "1a59e04ec35120b28eca",
+      "origin_filename": "西安市碑林区强桐烟酒百货店、恒安纸业有限公司侵害商标权纠纷(9395)民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初428号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初428号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "恒安纸业公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为烟酒百货店个体工商户，从事零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=2：被告提出合法来源抗辩，法院采信",
+      "extraction_evidence": "被告角色：被告系处于商品销售链末端的个体工商户；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:09",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 8,
+      "record_key": "e6bac478a6029d7089a4",
+      "origin_filename": "西安市碑林区强氏果品店、恒安纸业有限公司侵害商标权纠纷(9395)民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初427号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初427号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "恒安纸业公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户从事终端零售；admin_or_criminal=0:文书未涉及行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；scale=0:无规模化经营数据",
+      "extraction_evidence": "被告角色:被告系处于商品销售链末端的个体工商户；行政处罚:文中未提及；重复侵权:文中未提及；经营规模:文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:15",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 9,
+      "record_key": "ee2b07dac7073618e372",
+      "origin_filename": "西安市碑林区朝祥超市、恒安纸业有限公司侵害商标权纠纷(9395)民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初437号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初437号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "恒安纸业公司",
+      "extraction_reason": "defendant_role=terminal_seller：法院认定被告为个体工商户且处于销售链末端；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无具体经营数量或金额数据；commercial_scale_signal=0：数据显示小额零售。",
+      "extraction_evidence": "defendant_role依据：法院认定‘被告系处于商品销售链末端的个体工商户’；admin_or_criminal依据：文中未提及；repeat依据：文中未提及；scale依据：文中未提及具体经营规模数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:15",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 10,
+      "record_key": "a1d73cbca462caf904f3",
+      "origin_filename": "西安市碑林区永康商店、恒安纸业有限公司侵权责任纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初422号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初422号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "恒安纸业公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为零售店铺从事终端销售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续记载；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=99：数据不足无法判断规模化；legal_source_defense=2：被告提出合法来源抗辩且法院采信。",
+      "extraction_evidence": "被告角色：“在招牌为‘XX店’等字样的店铺销售”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源：“被告为证明其所销售的被诉侵权商品具有合法来源，提交了其在‘拼多多’网络交易平台中的交易记录”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:43",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 11,
+      "record_key": "93d48411dd1e8c59d6d3",
+      "origin_filename": "西安市莲湖区飞走百货店、上海寻梦信息技术有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****民初14828号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****民初14828号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "高教出版社",
+      "extraction_reason": "defendant_role=terminal_seller:XX店为个体工商户零售销售；admin_or_criminal=0:未涉及行政处罚或刑事；repeat_or_post_notice=0:未提及重复侵权或通知后侵权；quantified_data_present=0:无具体经营数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告西安市莲湖区XX店系个体工商户，经营范围为日用百货、服装服饰、文化用户、鞋帽等；文中未提及行政处罚或刑事关联；文中未提及重复侵权或通知后侵权；文中未提及经营规模数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:20",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 12,
+      "record_key": "e887c9c1bd2956f103d3",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸ副食烟酒商行侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初101号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初101号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为副食烟酒商行，从事终端零售；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续记载；quantified_data_present=0：无侵权经营具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但未提供证据，法院未采信。",
+      "extraction_evidence": "被告角色：‘张SS以消费者的身份在该店购买了二包“七度空间”商品’；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：‘被告辩称对被诉侵权产品有合法来源，但未提供证据予以证明’。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:22",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 13,
+      "record_key": "f04889c55e67d84eb5b6",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸ商店侵害商标权纠纷民事一审民事----(2).docx",
+      "case_number": "(2022)陕****知民初153号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初153号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为商店零售者，无生产或供货描述；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0:文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99:无数据显示规模化经营；legal_source_defense=1:被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "defendant_role:被告所销售的“七度空间”卫生巾系从正规批发商处进货；legal_source_defense:被告辩称对被诉侵权产品有合法来源，但未提供充分证据予以证明；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；commercial_scale_signal:文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:23",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 14,
+      "record_key": "67ebdd1e7d718abf30ce",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸ商店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初107号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初107号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为商店，从事小规模零售；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后侵权记载；quantified_data_present=0：无具体侵权经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但未被法院采信。",
+      "extraction_evidence": "defendant_role：文中提及“进入店内察看到该店内的《营业执照》显示有“卢海霞富县XX商店”等内容。”；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及；legal_source_defense：被告辩称“被告所销售的“七度空间”卫生巾系从正规批发商处进货”；法院认为“被告辩称对被诉侵权产品有合法来源，但未提供充分证据予以证明”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:28",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 15,
+      "record_key": "a264e9d7378431e9f798",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸ平价商店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初121号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初121号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告为个体工商户平价商店，从事终端零售销售；admin_or_criminal=0: 文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0: 文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0: 无数据显示规模化经营；legal_source_defense=1: 被告提出合法来源抗辩但未提供证据，法院未采信",
+      "extraction_evidence": "“平价商店”；文中未提及；文中未提及；文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:24",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 16,
+      "record_key": "99b212cbb5790f2d4377",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸ百货超市侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初125号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初125号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX(中国)纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告是百货超市，从事终端销售；admin_or_criminal=0: 文书未提及行政处罚或刑事关联；repeat_or_post_notice=0: 无重复侵权或通知后证据；quantified_data_present=0: 无具体侵权经营数据；commercial_scale_signal=0: 无规模化经营数据；legal_source_defense=1: 被告提出抗辩但未被采信",
+      "extraction_evidence": "被告角色: 被告辩称从正规批发商处进货，但法院查明其为销售终端；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: 文中未提及；合法来源抗辩: 被告辩称从正规批发商处进货，法院未予采纳"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:35",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 17,
+      "record_key": "c680952229a2974dd7a9",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸ超市侵害商标权纠纷民事一审民事----(1).docx",
+      "case_number": "(2022)陕****知民初133号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初133号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是超市从事终端零售销售；admin_or_criminal=0:文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书未提及重复侵权或通知后继续侵权；quantified_data_present=0:文书无被告侵权行为的具体数量或金额数据；commercial_scale_signal=0:无数据显示规模化经营；legal_source_defense=1:被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告角色：'被告销售'七度空间'牌卫生巾'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:24",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 18,
+      "record_key": "ea1597aa35b5fb321115",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸ超市侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初110号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初110号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX(中国)纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为超市零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "defendant_role：在该店购买了二包“七度空间”商品；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及；legal_source：被告辩称从正规批发商处进货，法院认为未提供充分证据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:28",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 19,
+      "record_key": "4ce69f926abcaa42f69a",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸ零便利店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初106号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初106号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为便利店，从事终端零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无数据显示规模化；legal_source_defense=1：被告提出合法来源抗辩但未采信",
+      "extraction_evidence": "被告在招牌为“XXX便利店”等字样的店铺销售；文中未提及行政处罚或重复侵权；未提供具体经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:31",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 20,
+      "record_key": "774c2d6fc0556a915872",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸＸＸ商店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初119号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初119号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告为商店，从事终端销售；admin_or_criminal=0: 文中无行政处罚或刑事关联；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权；quantified_data_present=0: 无具体数量或金额数据；legal_source_defense=1: 被告提出合法来源抗辩但未采信。",
+      "extraction_evidence": "被告角色：'被告所销售的“七度空间”卫生巾系从正规批发商处进货'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 21,
+      "record_key": "bef0298d5dc73c6bda4d",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸＸＸ烟酒副食门市侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初132号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初132号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为烟酒副食门市，从事小规模零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；scale=0：无具体经营数据显示规模化；legal_source_defense=1：被告提出合法来源抗辩但未举证，法院未采信。",
+      "extraction_evidence": "defendant_role: 进入店内察看到该店内的《营业执照》显示有“XXX富县XXXX烟酒副食门市”等内容。; admin_or_criminal: 文中未提及。; repeat_or_post_notice: 文中未提及。; commercial_scale_signal: 张AA以消费者的身份在该店购买了二包“七度空间”商品，并使用手机“微信”方式支付了商品价款10元。; legal_source_defense: 被告辩称对被诉侵权产品有合法来源，但未提供充分证据予以证明。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:35",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 22,
+      "record_key": "7f6b09633283ea07d5ad",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸＸＸ综合超市侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初141号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初141号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是综合超市，从事终端销售；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据，被告辩称规模小；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告角色：张AA以消费者的身份在该店购买了二包“七度空间”商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告经营的店面仅仅只有十几平米，经营规模小。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:34",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 23,
+      "record_key": "0f5a0c4eb4ea41c9c0ce",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸＸＸ超市侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初111号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初111号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "XX（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为超市终端零售；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续的证据；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：文中提及‘位于陕西省富县的富县XXXX超市’；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:49:40",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "10",
+      "source_json_path": "data\\stage2_structured\\10.json",
+      "record_index": 24,
+      "record_key": "b6fa15c2e2aa66c11ee2",
+      "origin_filename": "ＸＸ（中国）纸业有限公司、富县ｘｘ生活部侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)陕****知民初100号"
+    },
+    "extracted": {
+      "case_number": "(2022)陕****知民初100号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "XX（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营生活超市，属于终端零售；admin_or_criminal=0：文中无行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但未采信。",
+      "extraction_evidence": "被告角色：张AA以消费者的身份在该店购买了二包“七度空间”商品；该店内的《营业执照》显示有“XX富县xx生活部”等内容。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。合法来源抗辩：被告辩称对被诉侵权产品有合法来源，但未提供充分证据予以证明。"
+    }
+  }
+]

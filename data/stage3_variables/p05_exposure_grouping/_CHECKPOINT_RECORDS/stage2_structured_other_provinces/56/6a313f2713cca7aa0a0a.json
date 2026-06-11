@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:11:21",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "56",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\56.json",
+    "record_index": 20,
+    "record_key": "6a313f2713cca7aa0a0a",
+    "origin_filename": "某某有限公司1与某某有限公司2等侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2022)沪****民初155号"
+  },
+  "extracted": {
+    "case_number": "(2022)沪****民初155号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "两款总计为10,951；4808001大师杯英文版销量汇总8,934（2016销量汇总2,000，2017年销量汇总2,908，2018年销量汇总1,685，2019年销量汇总1,333，2020年销量汇总1,008）；4808001大师杯中文版销量汇总2,017（2019年销量汇总1,644，2020年销量汇总373）。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "某某公司1",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告某某公司3贴牌生产、林某1授权生产，属于侵权源头；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发送律师函后被告继续侵权，且授权终止后继续使用商标；quantified_data_present=1：文中有具体生产数量和销售数量数据；commercial_scale_signal=1：总产量超过10,000个，显示规模化经营；legal_source_defense=1：被告某某公司2提出进货时不知情，但法院未采信抗辩。",
+    "extraction_evidence": "被告某某公司3贴牌生产1,000个红酒杯；林某1未经授权的情况下，私自与被告某某公司3进行合作生产；原告曾某律师函某被告某某公司3停止上述商标侵权行为，但被告某某公司3接函后置若罔闻无动于衷；合作期限届满时，如双方不再续约，则甲方拥有...相关知识产权，乙方不再享有使用权；两款总计为10,951；4808001大师杯英文版销量汇总8,934（2016销量汇总2,000，2017年销量汇总2,908，2018年销量汇总1,685，2019年销量汇总1,333，2020年销量汇总1,008）；文中未提及行政处罚或刑事关联。"
+  }
+}

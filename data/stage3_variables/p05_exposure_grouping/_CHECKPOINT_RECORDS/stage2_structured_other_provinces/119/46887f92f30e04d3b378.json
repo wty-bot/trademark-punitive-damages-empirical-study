@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:26:45",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "119",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\119.json",
+    "record_index": 12,
+    "record_key": "46887f92f30e04d3b378",
+    "origin_filename": "济南某有限公司、廖某某等侵害商标权纠纷一审----.docx",
+    "case_number": "(2023)粤****民初3959号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初3959号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "扣押了某甲公司位于罗定市××街道泷××路××号的冰雪时代PP环保杯34箱（每箱500个），冰雪时光注塑杯（磨砂）462个",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "济南某有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是广州某甲有限公司和罗定市某有限公司的股东，公司分别为销售者和生产者；admin_or_criminal=1：文书中提到针对罗定市某有限公司的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对罗定市某有限公司，其股东为本案被告；repeat_or_post_notice=1：被告在知道被查后仍继续尝试销售；repeat_notice_same_defendant=1：微信聊天记录直接涉及被告蒋某；quantified_data_present=1：文书中有关于扣押侵权商品的具体数量；commercial_scale_signal=1：扣押PP环保杯17000个，显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+    "extraction_evidence": "被告角色：本院认为，被告蒋某、陈某甲、廖某向本院提供江某向其提供的《授权书》主张合法来源；行政处罚：罗市监强制字[2022]第37号强制措施决定书；重复侵权：被告蒋某告知江某“因为最近你们冰雪时光的总部那边经常查杯子”；经营规模：扣押了某甲公司位于罗定市××街道泷××路××号的冰雪时代PP环保杯34箱（每箱500个），冰雪时光注塑杯（磨砂）462个"
+  }
+}

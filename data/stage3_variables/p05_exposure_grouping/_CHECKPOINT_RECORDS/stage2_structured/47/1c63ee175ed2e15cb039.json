@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:55:13",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "47",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\47.json",
+    "record_index": 17,
+    "record_key": "1c63ee175ed2e15cb039",
+    "origin_filename": "西咸新区沣西新城文海印刷厂与西安众联文化用品有限公司、吴某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**7)陕**民初1337号"
+  },
+  "extracted": {
+    "case_number": "(2**7)陕**民初1337号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买数学作业本10本、语文作业本90本、英语本30本、笔记本20本、小字本50本",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "西咸新区沣西新城文海印刷厂",
+    "extraction_reason": "defendant_role=source_or_controller: 文书明确写“众联公司生产”侵权产品；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 文书提到之前的判决生效后被告继续侵权；quantified_data_present=1: 文书有公证购买的具体数量；commercial_scale_signal=0: 购买数量200本不足以显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色:“众联公司生产、吴某经营的店铺销售了涉案被控侵权产品”；行政处罚:“文中未提及”；重复侵权:“判决生效后，第一被告不仅不履行金钱给付义务，而且还在开学季通过多家商户大肆批发、零售该侵权产品。”；经营规模:“数学作业本（大本、一包、共10本）、语文作业本（大本、九包、共90本）”"
+  }
+}

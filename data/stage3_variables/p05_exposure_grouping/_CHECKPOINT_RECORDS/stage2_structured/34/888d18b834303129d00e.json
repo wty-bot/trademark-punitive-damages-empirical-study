@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:08:20",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "34",
+    "source_json_path": "data\\stage2_structured\\34.json",
+    "record_index": 22,
+    "record_key": "888d18b834303129d00e",
+    "origin_filename": "潍柴动力股份有限公司、西安国际港务区鸿鑫炜工程机械销售部侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1418号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1418号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "侵权商品的价值为900元；查扣潍柴空压机2台，潍柴发动机垫片修理包3套，潍柴水泵总成1台，共6件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "潍柴动力股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为销售部，从事终端销售；admin_or_criminal=1:文书提到行政处罚决定书；repeat_or_post_notice=0:无相关记载；quantified_data_present=1:有具体数量金额数据；commercial_scale_signal=0:数据为小额；legal_source_defense=0:被告未提出抗辩。",
+    "extraction_evidence": "被告角色：被告作为专门从事汽车配件的经销商；行政处罚：西安市市场监督管理局国际港务区分局于2019年9月5日对其作出了行政处罚；重复侵权：文中未提及；经营规模：侵权商品的价值为900元；查扣潍柴空压机2台，潍柴发动机垫片修理包3套，潍柴水泵总成1台，共6件。"
+  }
+}

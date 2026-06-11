@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:20:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "61",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\61.json",
+    "record_index": 7,
+    "record_key": "6a9efa89dcc2eccc43cc",
+    "origin_filename": "宜宾某股份有限公司与王某某,胡某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)渝****民初46502号"
+  },
+  "extracted": {
+    "case_number": "(2023)渝****民初46502号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "胡某、王某某以约4000元的价格从王明龙处购进15箱共计180瓶‘85年五粮液白酒’，并以50000元的价格卖与方彪，共计获利45000余元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "宜宾某股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告为自然人从事销售假冒白酒行为；admin_or_criminal=1: 文书提及针对被告的刑事判决；admin_criminal_same_defendant=1: 刑事判决针对本案被告；repeat_or_post_notice=1: 存在针对被告的生效刑事判决；repeat_notice_same_defendant=1: 刑事判决确认针对本案被告；quantified_data_present=1: 文书有具体销售数量和金额数据；commercial_scale_signal=0: 销售数量和金额未达规模化经营标准；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role: '胡某、王某某向重庆市奉节县的方某销售明知是假冒注册商标的商品'; admin_or_criminal: '重庆市奉节县人民法院2020年12月15日作出（2020）渝0236刑初347号刑事判决:被告人胡某、王某某犯销售假冒注册商标的商品罪'; repeat_or_post_notice: '2020年7月，胡某再次以2640元的价格从王明龙处购进11箱共计132瓶‘85年五粮液白酒’，并以28000元的价格卖与方彪'; commercial_scale_signal: '胡某、王某某以约4000元的价格从王明龙处购进15箱共计180瓶‘85年五粮液白酒’，并以50000元的价格卖与方彪，共计获利45000余元。'"
+  }
+}

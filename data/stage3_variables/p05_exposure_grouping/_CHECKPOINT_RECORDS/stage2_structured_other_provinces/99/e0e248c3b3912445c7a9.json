@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:03:48",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "99",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\99.json",
+    "record_index": 17,
+    "record_key": "e0e248c3b3912445c7a9",
+    "origin_filename": "晶华宝岛（北京）眼镜有限公司、宜某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)鄂**知民初183号"
+  },
+  "extracted": {
+    "case_number": "(2020)鄂**知民初183号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "宝岛眼镜公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事眼镜验配等终端零售；admin_or_criminal=1：文书记载市场监督管理局对被告下达责令改正通知书；repeat_or_post_notice=1：原告发送函件后被告继续侵权；scale=99：文中未提及侵权经营规模数据。",
+    "extraction_evidence": "被告角色：港岛眼镜店为个体工商户,经营范围为验光眼镜；行政处罚：该局执法人员于2020年10月27日到该商铺调查,向港岛眼镜店下达了《责令改正通知书》；重复侵权：宝岛眼镜公司已及时书面向港岛眼镜店发送函件,但均遭港岛眼镜店拒绝,侵权行为一直在持续；经营规模：文中未提及"
+  }
+}

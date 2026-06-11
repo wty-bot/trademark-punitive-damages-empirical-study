@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:52:15",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "81",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+    "record_index": 19,
+    "record_key": "482e5a3726c37be3a810",
+    "origin_filename": "衢州市莳荷园艺有限公司、泗县翠沛花卉农场民事一审民事----.docx",
+    "case_number": "(2023)皖****民初4092号"
+  },
+  "extracted": {
+    "case_number": "(2023)皖****民初4092号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "侵权链接的销售数量为177件。侵权链接销售额为3009元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "衢州市莳荷园艺有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是拼多多平台电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告曾联系被告要求下架侵权链接，被告不予理会；quantified_data_present=1：原告提供了销售数量和销售额数据；commercial_scale_signal=0：数据显示销售额3009元，数量177件，未达规模化标准；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：在拼多多平台上经营的店铺“百花晓球根”的实际经营者为被告泗县翠沛花卉农场；行政处罚：文中未提及；重复侵权：原告曾通过交易平台客服工具与被告联系要求其下架侵权链接,被告不予理会；经营规模：侵权链接的销售数量为177件。侵权链接销售额为3009元。"
+  }
+}

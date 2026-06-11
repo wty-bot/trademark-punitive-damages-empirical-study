@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:51:19",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "13",
+    "source_json_path": "data\\stage2_structured\\13.json",
+    "record_index": 7,
+    "record_key": "98c19895f4f42096a935",
+    "origin_filename": "西安市高新区志标烟酒商店、泸州老窖股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初2774号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初2774号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为烟酒商店，销售侵权白酒；admin_or_criminal=0：文书中无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=0：无侵权经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：公证人员与原告委托代理人来到陕西省西安市雁塔区XX路与唐兴路十字东南角一家门头显示“志标烟酒店”的商店，原告委托代理人进店购买了外包装标识为“国窖1573”的白酒一瓶；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；commercial_scale_signal：文中未提及。"
+  }
+}

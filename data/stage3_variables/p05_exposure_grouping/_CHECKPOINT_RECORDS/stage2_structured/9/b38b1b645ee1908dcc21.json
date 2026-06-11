@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:48:52",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "9",
+    "source_json_path": "data\\stage2_structured\\9.json",
+    "record_index": 18,
+    "record_key": "b38b1b645ee1908dcc21",
+    "origin_filename": "西某、恒安纸业有限公司侵害商标权纠纷民事一审民事----(2).docx",
+    "case_number": "(2022)陕****知民初109号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初109号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营便利店，从事小规模终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无被告侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未获采信",
+    "extraction_evidence": "defendant_role证据：在招牌标有“政明便利店”字样的店铺内；admin_or_criminal证据：文中未提及；repeat证据：文中未提及；scale证据：文中未提及"
+  }
+}

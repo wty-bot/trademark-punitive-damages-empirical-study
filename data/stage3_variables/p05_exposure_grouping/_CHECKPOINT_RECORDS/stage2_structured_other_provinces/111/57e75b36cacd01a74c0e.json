@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:15:12",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "111",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+    "record_index": 9,
+    "record_key": "57e75b36cacd01a74c0e",
+    "origin_filename": "泸州某某股份有限公司与常某旗侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)甘****知民初289号"
+  },
+  "extracted": {
+    "case_number": "(2025)甘****知民初289号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "在被告处扣押了正在销售的涉嫌侵犯原告商标权的泸州老窖中华老字号特曲（52%ＶＯＬ，500ｍｌ）192瓶。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州某某股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为自然人销售假冒商品；admin_or_criminal=1:文书中提及针对被告的刑事判决；repeat_or_post_notice=0:无相关记载；quantified_data_present=1:有扣押192瓶的数据；commercial_scale_signal=0:数量未达规模化标准。",
+    "extraction_evidence": "被告角色：‘在被告处扣押了正在销售的涉嫌侵犯原告商标权的泸州老窖中华老字号特曲（52%ＶＯＬ，500ｍｌ）192瓶。’；行政处罚：‘常某旗因犯销售假冒注册商标的商品罪，本院于2023年9月8日作出（2023）甘0102刑初677号刑事判决书’；重复侵权：文中未提及；经营规模：‘在被告处扣押了正在销售的涉嫌侵犯原告商标权的泸州老窖中华老字号特曲（52%ＶＯＬ，500ｍｌ）192瓶。’"
+  }
+}

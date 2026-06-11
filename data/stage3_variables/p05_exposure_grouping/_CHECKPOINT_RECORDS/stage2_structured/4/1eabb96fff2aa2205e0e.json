@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:45:03",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "4",
+    "source_json_path": "data\\stage2_structured\\4.json",
+    "record_index": 11,
+    "record_key": "1eabb96fff2aa2205e0e",
+    "origin_filename": "广州某某有限公司与西安市浐灞生态区某某生活超市侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)陕****知民初322号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初322号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "广州某某有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是生活超市，从事终端销售；admin_or_criminal=0：文书中没有行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无相关记载；quantified_data_present=0：文中没有侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "defendant_role：系有人直接向被告送货，好像有进货单据；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及；legal_source_defense：系有人直接向被告送货，好像有进货单据。"
+  }
+}

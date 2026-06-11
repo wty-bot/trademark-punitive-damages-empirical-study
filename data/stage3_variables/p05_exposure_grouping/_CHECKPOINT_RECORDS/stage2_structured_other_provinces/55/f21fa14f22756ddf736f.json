@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:08:32",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "55",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\55.json",
+    "record_index": 17,
+    "record_key": "f21fa14f22756ddf736f",
+    "origin_filename": "某某公司与施某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)沪****民初32751号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初32751号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "涉案链接下共计销售商品98,686件，销售金额101,203.18元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司2",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告施某系拼多多网店经营者，经营规模不明；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有具体销售数据；commercial_scale_signal=1：销售件数98,686件显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：施某系拼多多网络交易平台名为“某某Hardworder”的店铺经营者；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：涉案链接下共计销售商品98,686件，销售金额101,203.18元。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:30:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "121",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\121.json",
+    "record_index": 8,
+    "record_key": "68faf47f08240788e29e",
+    "origin_filename": "慕思健康睡眠股份有限公司、佛山市某某家具有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初30498号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初30498号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "慕思健康睡眠股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告某某公司从事生产、销售，被告王某丰为商标注册人和授权方；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：商标无效宣告后被告仍继续使用；quantified_data_present=0：仅有商品单价8888元，无总销量或销售额数据；commercial_scale_signal=0：无具体数据支撑规模化经营。",
+    "extraction_evidence": "defendant_role：被告梦耶公司使用商标进行生产、销售，被告王某丰将商标授权给被告梦耶公司从事生产、销售床垫和家具；repeat_or_post_notice：被控侵权商标于2022年9月28日经裁定无效宣告后，被告仍继续使用；其他：文中未提及。"
+  }
+}

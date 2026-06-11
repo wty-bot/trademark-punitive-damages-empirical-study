@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:52:01",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "91",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\91.json",
+    "record_index": 13,
+    "record_key": "db0cdc4d4cac7152f311",
+    "origin_filename": "潍柴动力股份有限公司与青州市华一石油科技有限公司、牟某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)鲁**民初1122号"
+  },
+  "extracted": {
+    "case_number": "(2020)鲁**民初1122号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "潍柴动力股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：根据“被告华一石油公司当庭认可被控侵权商品是由其生产销售的”，表明被告是生产者；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无相关记载；quantified_data_present=0：文中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：“被告华一石油公司当庭认可被控侵权商品是由其生产销售的。”；行政处罚：“文中未提及”；重复侵权：“文中未提及”；经营规模：“文中未提及”。"
+  }
+}

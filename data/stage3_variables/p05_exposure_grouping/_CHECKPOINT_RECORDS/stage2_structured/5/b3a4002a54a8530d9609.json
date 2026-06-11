@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:45:58",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "5",
+    "source_json_path": "data\\stage2_structured\\5.json",
+    "record_index": 15,
+    "record_key": "b3a4002a54a8530d9609",
+    "origin_filename": "锦江区鹿屿森林商贸部与李兵、北京三快科技有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)陕****知民初260号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初260号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "店铺数据显示月售1000+，评价599条；月售500+，评价234",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "锦江区鹿屿森林商贸部",
+    "extraction_reason": "defendant_role=terminal_seller：被告李兵经营个体工商户蛋糕店，从事终端零售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：公证书中提到月售数据；commercial_scale_signal=1：月售1000+显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：'公示经营者主体为西安市航天基地鹿屿森林蛋糕店'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：'店铺数据显示月售1000+，评价599条'"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:44:40",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "129",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\129.json",
+    "record_index": 1,
+    "record_key": "1907d0e33ecbe91976a4",
+    "origin_filename": "厦门市瑞行体育用品有限公司、广州珠穆朗玛户外用品有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初6785号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初6785号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "涉案被诉侵权商品的总销量有80双，月销量有10双，库存230件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "厦门市瑞行体育用品有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：骆驼公司为生产者，珠穆朗玛公司为销售商，角色不同；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及针对本案被告的另案生效判决、警告函或授权终止后继续侵权；quantified_data_present=1：文书中有关于侵权商品的总销量、月销量、库存等具体数据；commercial_scale_signal=0：数据显示销量和库存较小，属于小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告骆驼公司确认其生产了上述被诉侵权商品，珠穆朗玛公司为销售商。文中未提及。文中未提及。涉案被诉侵权商品的总销量有80双，月销量有10双，库存230件。"
+  }
+}

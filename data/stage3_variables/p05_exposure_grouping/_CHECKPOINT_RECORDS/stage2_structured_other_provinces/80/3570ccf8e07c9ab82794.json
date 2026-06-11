@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:49:51",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "80",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\80.json",
+    "record_index": 1,
+    "record_key": "3570ccf8e07c9ab82794",
+    "origin_filename": "南方中金环境股份有限公司与杭州康成农业科技有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)浙****民初1460号"
+  },
+  "extracted": {
+    "case_number": "(2019)浙****民初1460号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "当事人在递铺街道鲁家微滴灌工程中使用侵犯注册商标专用权的水泵产品4台，违法经营额28000元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "南方中金环境股份有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告为工程公司，使用侵权水泵，未生产；admin_or_criminal=1：有行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=1：有具体数量4台和金额28000元；commercial_scale_signal=0：数据小额；legal_source_defense=1：被告提出合法来源抗辩未被采信",
+    "extraction_evidence": "被告角色：康成公司销售字样侵权水泵之行为；行政处罚：杭州市余杭区市场监督管理局作出杭余市管罚处字（2018）423号行政处罚决定书；重复侵权：文中未提及；经营规模：当事人在递铺街道鲁家微滴灌工程中使用侵犯注册商标专用权的水泵产品4台，违法经营额28000元。"
+  }
+}

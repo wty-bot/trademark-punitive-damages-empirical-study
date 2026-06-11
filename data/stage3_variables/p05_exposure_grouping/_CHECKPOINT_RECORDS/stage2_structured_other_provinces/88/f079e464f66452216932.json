@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:47:29",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "88",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\88.json",
+    "record_index": 23,
+    "record_key": "f079e464f66452216932",
+    "origin_filename": "＊＊普照明股份有限公司与烟台某甲电气科技有限公司、烟台某乙电气科技有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)鲁**民初338号"
+  },
+  "extracted": {
+    "case_number": "(2022)鲁**民初338号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "＊＊普照明股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：判决结果要求被告停止生产、使用、销售侵权产品，表明被告是生产者或控制者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；commercial_scale_signal=0：文书中无具体数量或金额数据显示规模化经营。",
+    "extraction_evidence": "被告角色：判决结果要求被告“立即停止生产、使用、销售含有“XX”等被诉商标标识的宣传物料、产品”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

@@ -1,0 +1,379 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:02:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 0,
+      "record_key": "2869fc0088c296e542cb",
+      "origin_filename": "七波辉（中国）有限公司与晋江市蓝豚鞋服商贸有限公司、许某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽**民初11**号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽**民初11**号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿七波辉公司经济损失及为制止侵权行为所支出的合理费用（包含调查取证差旅费、公证费、律师代理费等合理费用）合计人民币80万元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:02:46",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 2,
+      "record_key": "339829d2740bf53f8ef4",
+      "origin_filename": "安格洛联营公司与石狮市唯爆贸易有限公司、浙江天猫网络有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽**民初168号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽**民初168号",
+      "punitive_claimed": 99,
+      "punitive_claim_source": "uncertain",
+      "punitive_claim_clarity": "uncertain",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿经济损失人民币3500000元（含安格洛公司调查取证、制止侵权、聘请律师所支出的合理费用）",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=99-Exception 1.6: 原告诉求部分未明确提及惩罚性赔偿，但法院认为中有回应'安格洛公司惩罚性赔偿的请求不予支持'，无法从原告诉请确认；来源=court_reasoning_reference；清晰度=uncertain；金额=无；基数=无；倍数=无",
+      "claim_evidence": "本院认为...安格洛公司惩罚性赔偿的请求不予支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:02:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 3,
+      "record_key": "84134112b8031b778751",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门映博贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初4034号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初4034号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "映博公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1（Condition 1.1，原告诉求明确出现惩罚性赔偿）；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "映博公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:02:30",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 4,
+      "record_key": "cc57269db94b0ab2cec1",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门牛禾贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初3071号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初3071号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "牛禾公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1（原告诉讼请求中明确包含“惩罚性赔偿”）；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "牛禾公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:02:50",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 5,
+      "record_key": "70b58a6f8b29f73881b0",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门舒探贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初5628号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初5628号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "舒探公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=Condition 1.1,原告诉讼请求明确提到惩罚性赔偿；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "“舒探公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:02:58",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 6,
+      "record_key": "8174ac3c5e1c569d5124",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门豫雅贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初4033号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初4033号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "4.豫雅公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿侵权行为给花亦浓公司造成的损失80000元（根据商标授权费的合理倍数及授权经营的损失综合计算）；支付公证费800元、律师费6000元（含取证、诉状、证据整理、出庭、和解等）、维权差旅费、工作人员工资费及相关维权费用共计15000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1（Condition 1.1：原告诉讼请求中明确出现‘惩罚性赔偿’）；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "4.豫雅公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:02:41",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 7,
+      "record_key": "5ca95f157c4c0d5220ed",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门赛狐贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初5629号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初5629号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "赛狐公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1（规则1.1，原告在诉讼请求中明确提及惩罚性赔偿）；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "赛狐公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:02:45",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 8,
+      "record_key": "9d04ebb06cbc64f49652",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门迈儿郎贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初5627号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初5627号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "迈儿郎公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "迈儿郎公司支付花亦浓公司惩罚性赔偿并承担本案诉讼费用。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:02:56",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 9,
+      "record_key": "da15c69e082da4a07d2e",
+      "origin_filename": "广州市花亦浓贸易有限公司与福州市宇飞凡电子商务有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)闽**民初611号"
+    },
+    "extracted": {
+      "case_number": "(2**9)闽**民初611号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "判令被告惩罚性赔偿及承担本案诉讼费用。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1 Condition 1.1 原告诉讼请求明确提及“惩罚性赔偿”；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "判令被告惩罚性赔偿及承担本案诉讼费用。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:02:57",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 10,
+      "record_key": "683d6d6122f7d5a7c288",
+      "origin_filename": "广州市花亦浓贸易有限公司与福州诚尚佳贸易有限公司侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2**9)闽**民初609号"
+    },
+    "extracted": {
+      "case_number": "(2**9)闽**民初609号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "判令被告惩罚性赔偿及承担本案诉讼费用。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1（Condition 1.1，原告在诉讼请求中明确请求'惩罚性赔偿'）；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "判令被告惩罚性赔偿及承担本案诉讼费用。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:03:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 11,
+      "record_key": "76594d1d299fcfb08793",
+      "origin_filename": "广州市花亦浓贸易有限公司与福州诚尚佳贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)闽**民初610号"
+    },
+    "extracted": {
+      "case_number": "(2**9)闽**民初610号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "判令被告惩罚性赔偿",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1 (Condition 1.1: 原告诉讼请求明确出现'惩罚性赔偿')；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "判令被告惩罚性赔偿及承担本案诉讼费用。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:03:09",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 12,
+      "record_key": "ad398f209d79c915d54c",
+      "origin_filename": "广州市花亦浓贸易有限公司与莆田市杨杨得意贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽**民初6号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽**民初6号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "依法判处杨杨得意公司惩罚性赔偿及承担本案诉讼费用。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=Condition 1.1; 来源=plaintiff_claims; 清晰度=explicit; 金额=无; 基数=无; 倍数=无",
+      "claim_evidence": "依法判处杨杨得意公司惩罚性赔偿及承担本案诉讼费用。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:03:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 13,
+      "record_key": "c88ea657e7f67673b0ba",
+      "origin_filename": "特步（中国）有限公司与李进侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)闽****民初14301号"
+    },
+    "extracted": {
+      "case_number": "(2018)闽****民初14301号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "被告赔偿因其侵权行为给原告造成的经济损失200000元",
+      "claim_includes_reasonable_expenses": 0,
+      "claim_reason": "是否主张=0(规则1.4:原告只请求赔偿经济损失，未见惩罚性赔偿或倍数赔偿请求)；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  }
+]

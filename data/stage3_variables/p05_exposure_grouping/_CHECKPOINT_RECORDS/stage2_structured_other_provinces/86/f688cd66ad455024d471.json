@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:59:44",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "86",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\86.json",
+    "record_index": 21,
+    "record_key": "f688cd66ad455024d471",
+    "origin_filename": "恒安（中国）纸业有限公司、广某侵害商标权纠纷民事一审民事----(6).docx",
+    "case_number": "(2021)赣**民初633号"
+  },
+  "extracted": {
+    "case_number": "(2021)赣**民初633号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买二包商品，费用9元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，经营范围为零售，销售假冒产品，无生产或供货证据；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文中提及购买二包商品，费用9元；commercial_scale_signal=0：数据显示为小额零售，无规模化经营迹象；legal_source_defense=0：被告未到庭答辩，未提出抗辩。",
+    "extraction_evidence": "被告广某系个体工商户，经营范围为日用百货；文中未提及行政处罚；文中未提及重复侵权；购买二包商品，费用9元。"
+  }
+}

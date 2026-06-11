@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:54:30",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "47",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\47.json",
+    "record_index": 4,
+    "record_key": "5fae44781ad3cfb1fd67",
+    "origin_filename": "中粮集团有限公司与咸阳市秦都区聚瑞商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)陕**民初264号"
+  },
+  "extracted": {
+    "case_number": "(2018)陕**民初264号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是商行，在店铺内销售，无生产或供货证据；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的证据；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告辩称供货商供货，但法院未采信。",
+    "extraction_evidence": "被告角色证据：被告辩称“酒不是我们生产的，供货商供的货”；行政处罚证据：文中未提及；重复侵权证据：文中未提及；经营规模证据：文中未提及。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:25:26",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 19,
+    "record_key": "9f7d11e6abde6e467ab8",
+    "origin_filename": "株式会社富士、东莞市旭仁电子科技有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初14683号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初14683号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "嘉远公司已制造灼印有?标志的吸嘴产品392只，每只售价50元，已销售80只，案值合计19600元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "株式会社富士",
+    "extraction_reason": "defendant_role=mixed_or_unclear：两被告分别为生产者和销售者，角色混合；admin_or_criminal=1：有针对嘉远公司的行政处罚和针对旭仁公司的不予行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有具体数量数据如案值19600元；commercial_scale_signal=0：数据显示为小额经营；legal_source_defense=1：被告旭仁公司提出合法来源抗辩但未被法院采信。",
+    "extraction_evidence": "被告嘉远公司承认其未经授权生产销售了被诉吸嘴产品；湖口县市场监督管理局行政处罚决定书载明嘉远公司制造吸嘴392只，案值19600元；旭仁公司销售吸嘴21个；文中未提及重复侵权相关证据。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:00:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "51",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\51.json",
+    "record_index": 8,
+    "record_key": "2aac4956bc5d1054c99f",
+    "origin_filename": "壳牌（中国）有限公司等与宋某等不正当竞争纠纷一审民事----.docx",
+    "case_number": ""
+  },
+  "extracted": {
+    "case_number": "文中未提及",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "各市级代理每年的采购金额不低于100万；已发展40多个代理商；签署全国经销协议20余份，合同金额超5亿元人民币。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "壳牌国际公司、壳牌中国公司",
+    "extraction_reason": "defendant_role=source_or_controller: 被告王某精心策划并设立公司生产销售侵权产品，剑驰公司和安耐驰公司生产，北壳公司推广销售，属于侵权源头和控制者；admin_or_criminal=0: 文书中行政处罚针对经销商，未明确针对本案被告；repeat_or_post_notice=1: 行政处罚认定侵权后被告未停止，继续侵权；scale=1: 文书中有合同金额超5亿元等数据。",
+    "extraction_evidence": "被告角色: 王某是侵权案件的核心人物，他精心策划和组织了生产、销售仿冒原告商标的润滑油产品；行政处罚: 原告在打假行动中，已有的行政处罚决定书均认定涉案侵权产品侵犯了原告的注册商标权；重复侵权: 尽管大量行政处罚决定书已经作出了侵权认定，但被告并未停止，继续实施侵权行为；经营规模: 合同金额超5亿元人民币。"
+  }
+}

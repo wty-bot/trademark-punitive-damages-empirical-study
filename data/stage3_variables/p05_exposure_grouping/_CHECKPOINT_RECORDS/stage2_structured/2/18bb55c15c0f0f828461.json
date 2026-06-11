@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:43:55",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "2",
+    "source_json_path": "data\\stage2_structured\\2.json",
+    "record_index": 23,
+    "record_key": "18bb55c15c0f0f828461",
+    "origin_filename": "ｘｘｘ股份有限公司与ｘｘｘ商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)陕****知民初83号"
+  },
+  "extracted": {
+    "case_number": "(2024)陕****知民初83号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "xxx10盒，违法经营额共计9xxx元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "xxx股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，从事零售经营；admin_or_criminal=1：文书中明确提到针对本案被告的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚决定书针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有具体数量（10盒）和金额（9xxx元）数据；commercial_scale_signal=0：数据显示为小额零售，非规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：'xxx公司注册日期为2021年1月18日，经营范围为：烟、酒、茶叶、预包装食品等'；admin_or_criminal：'2023年9月20日，铜川市市场监督管理局作出铜市监知处罚xxx行政处罚决定书'；repeat：文中未提及；scale：'查扣有xxx10盒，本案违法经营额共计9xxx元'。"
+  }
+}

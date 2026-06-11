@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:26:11",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 23,
+    "record_key": "f3965d10d3120394406e",
+    "origin_filename": "苏州某有限公司、陈某等侵害商标权纠纷一审----.docx",
+    "case_number": "(2023)粤****民初8367号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初8367号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "单价74元已拼1064件、单价139元已拼1026件、单价39.92元已拼10000件，销售额暂计620553元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "苏州某某某牌管理有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为自然人销售者，通过电商销售侵权商品；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中未提及重复侵权或通知后继续侵权；quantified_data_present=1:文书中有关于侵权销售额的具体数据；commercial_scale_signal=1:数据显示销售额超20万，销量10000件，显示规模化经营；legal_source_defense=1:被告提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "被告角色：“被告陈某、陈某某、李某某应赔偿原告苏州某某某牌管理有限公司经济损失及合理维权费用30000元”；经营规模：“单价74元已拼1064件、单价139元已拼1026件、单价39.92元已拼10000件，销售额暂计620553元”；其他未提及"
+  }
+}

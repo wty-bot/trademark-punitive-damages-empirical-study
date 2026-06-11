@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:31:15",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "121",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\121.json",
+    "record_index": 20,
+    "record_key": "7a625cc3a1ec8f390eb8",
+    "origin_filename": "路易威登马利蒂、王某侵害商标权纠纷民事一审民事----(1).docx",
+    "case_number": "(2023)粤****民初2056号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初2056号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 99,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "路易威登马利蒂",
+    "extraction_reason": "defendant_role=terminal_seller：被告是自然人，通过微信朋友圈销售假冒商品，属于终端零售个体户；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=99：文中提到有关联案件，但未明确是否生效或构成重复侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：文中无被告侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断规模化经营；scale_detail_raw=\"\"；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "被告角色：被告当庭自认微信号“yyds550888”由其注册并使用，被控侵权商品由其销售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+  }
+}

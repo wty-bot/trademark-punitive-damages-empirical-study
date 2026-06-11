@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:08:50",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "35",
+    "source_json_path": "data\\stage2_structured\\35.json",
+    "record_index": 15,
+    "record_key": "70a77f2185eade5be82c",
+    "origin_filename": "小米科技有限责任公司与蓝某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初162号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初162号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "小米科技有限责任公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户从事终端销售；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文中未提及重复侵权或通知后继续；quantified_data_present=0:文中无具体经营数据；commercial_scale_signal=99:数据不足无法判断规模化；legal_source_defense=1:被告提出合法来源抗辩但未获采信",
+    "extraction_evidence": "defendant_role:店铺内悬挂的营业执照显示为‘蓝某’字样；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；quantified_data_present:文中未提及；commercial_scale_signal:文中未提及；legal_source_defense:被告辩称被控侵权产品是别人的货，在其店铺内销售，其仅代他人收款"
+  }
+}

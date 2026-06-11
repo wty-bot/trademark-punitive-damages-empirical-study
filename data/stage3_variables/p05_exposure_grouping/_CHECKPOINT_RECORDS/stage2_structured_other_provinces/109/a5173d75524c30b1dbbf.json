@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:13:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "109",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\109.json",
+    "record_index": 6,
+    "record_key": "a5173d75524c30b1dbbf",
+    "origin_filename": "荷花数据科技有限公司、贵州溢淳酒业有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)黔**民初143号"
+  },
+  "extracted": {
+    "case_number": "(2021)黔**民初143号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "包裹内装有“荷花酒”6瓶，每瓶为500ml。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "荷花数据科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院认定两被告共同生产侵权产品；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中提及查扣侵权产品6瓶；commercial_scale_signal=0：查扣6瓶属小额零售，无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色证据：“可以认定被告相约酒业与溢淳酒业共同生产了该产品”；行政处罚证据：文中未提及；重复侵权证据：文中未提及；经营规模证据：“包裹内装有“荷花酒”6瓶，每瓶为500ml。”"
+  }
+}

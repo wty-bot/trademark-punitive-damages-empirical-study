@@ -1,0 +1,602 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 0,
+      "record_key": "a6bff5902db36b121f67",
+      "origin_filename": "广州市花亦浓贸易有限公司与分宜县春佰电子商务有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)赣**民初121号"
+    },
+    "extracted": {
+      "case_number": "(2019)赣**民初121号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为京东平台电商经营者，经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：原告多次通知后被告继续侵权；quantified_data_present=0：无侵权行为具体数量或金额数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告开设在京东平台的“春佰服饰专营店”店铺；原告多次电话通知并发起平台投诉，被告置之不理，继续侵权；文中未提及行政处罚或经营规模数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:59:53",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 1,
+      "record_key": "5d040d75c18a31e47348",
+      "origin_filename": "广州市花亦浓贸易有限公司与分宜县歆茗服饰有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)赣**民初181号"
+    },
+    "extracted": {
+      "case_number": "(2019)赣**民初181号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain: 被告是京东商城电商经营者，经营规模不明；admin_or_criminal=0: 文书中未提及行政处罚或刑事关联；repeat=1: 原告称被告收到通知后继续侵权；scale=99: 无数据，无法判断",
+      "extraction_evidence": "defendant_role: 被告开设在京东商城的‘歆茗服饰专营店’店铺销售；admin_or_criminal: 文中未提及；repeat: 原告称被告置之不理，继续从事侵犯原告注册商标的违法行为；scale: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:10",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 2,
+      "record_key": "62ee1b7a7ac9bb2578ff",
+      "origin_filename": "广州市花亦浓贸易有限公司与分宜县耀景贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)赣**民初182号"
+    },
+    "extracted": {
+      "case_number": "(2019)赣**民初182号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为京东商城网店经营者，无生产或供货描述，规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告诉称通知和投诉后被告继续侵权；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：经营范围为网上销售服装、服饰、鞋帽、箱包、皮具等；行政处罚：文中未提及；重复侵权：原告已委托公证机关对上述店铺的侵权行为进行了网页公证等证据固定措施，并结合电话通知和发起平台投诉等维权手法要求其停止侵权行为，但被告置之不理；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:14",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 3,
+      "record_key": "793c51fdf1ab2c2cf404",
+      "origin_filename": "广州市花亦浓贸易有限公司与新余享臻电子商务有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)赣**民初131号"
+    },
+    "extracted": {
+      "case_number": "(2019)赣**民初131号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电子商务公司，在京东平台开设店铺销售，文书未明确其具体角色或规模；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告称多次电话通知并平台投诉后被告继续侵权；quantified_data_present=0：文书中未提供侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断规模；legal_source_defense=0：被告未到庭未提出抗辩。",
+      "extraction_evidence": "被告角色：被告经营范围为网上销售服装、服饰、鞋帽、箱包、皮具等。；重复侵权：原告多次电话通知并发起平台投诉要求停止侵权，但被告继续侵权；行政处罚：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 4,
+      "record_key": "5a93679857670f75676a",
+      "origin_filename": "广州市花亦浓贸易有限公司与新余伟兴电子商务有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)赣**民初177号"
+    },
+    "extracted": {
+      "case_number": "(2019)赣**民初177号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是电子商务公司，经营范围网上销售，但规模不明；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告进行了电话通知和平台投诉，被告置之不理继续侵权；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告成立于2018年6月26日，注册资本为50万元，经营范围为网上销售服装、服饰、鞋帽、箱包、皮具等。；行政处罚：文中未提及；重复侵权：原告已委托公证机关对上述店铺的侵权行为进行了网页公证等证据固定措施，并结合电话通知和发起平台投诉等维权手法要求其停止侵权行为，但被告置之不理，继续从事侵犯原告注册商标的违法行为。；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:20",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 5,
+      "record_key": "25fe828dcad7254700b6",
+      "origin_filename": "广州市花亦浓贸易有限公司与新余绿州电子商务有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)赣**民初127号"
+    },
+    "extracted": {
+      "case_number": "(2019)赣**民初127号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告是电子商务公司，经营网上销售，规模不明；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1:原告多次通知并投诉，被告继续侵权；quantified_data_present=0:无侵权行为的具体数量或金额数据；commercial_scale_signal=99:无数据判断经营规模；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告成立于2018年6月6日，经营范围为网上销售服装、服饰、鞋帽、箱包、皮具等；原告多次电话通知并发起平台投诉等维权手法要求其停止侵权行为，但被告置之不理，继续从事侵犯原告注册商标的违法行为；文中未提及行政处罚和规模化经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:23",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 6,
+      "record_key": "5cdddba2df5909295eda",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(1).docx",
+      "case_number": "(2021)赣**民初389号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初389号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买产品的费用为8元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，经营范围为零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无相关记载；quantified_data_present=1：有购买费用数据；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=恒安（中国）纸业有限公司",
+      "extraction_evidence": "被告上某系个体工商户，经营范围为零售；文中未提及行政处罚；文中未提及重复侵权；购买产品的费用为8元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:32",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 7,
+      "record_key": "b879efcb87363f740ec8",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(10).docx",
+      "case_number": "(2021)赣**民初397号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初397号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，经营范围为零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无具体侵权经营数量或金额数据；commercial_scale_signal=0：仅购买二包，无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告上某系个体工商户，经营者徐荣富，经营范围为预包装食品、散装食品、烟、酒、日用品，零售。；文中未提及行政处罚或刑事关联。；文中未提及重复侵权或通知后继续侵权。；购买产品的费用为18元，购买了二包。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:14",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 8,
+      "record_key": "f12581e78d6a918d1585",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(2).docx",
+      "case_number": "(2021)赣**民初398号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初398号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户从事零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat=0：文中无重复侵权或通知记载；scale=0：无具体经营数据。",
+      "extraction_evidence": "被告角色：被告上某系个体工商户，经营者曾祥宝，2017年6月1日核准成立，经营范围为预包装食品、烟、酒零售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 9,
+      "record_key": "b7ad911c384bbb860204",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(3).docx",
+      "case_number": "(2021)赣**民初436号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初436号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户经营便利店，从事小规模零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；quantified_data_present=0：文书中没有被告侵权行为的具体数量或金额数据；commercial_scale_signal=99：无具体数据，无法判断规模化经营；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+      "extraction_evidence": "defendant_role：被告上某系个体工商户，经营范围为烟、酒、水果、预包装食品、散装食品、副食品、日用品零售；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；legal_source_defense：被告虽辩称其销售的产品有合法来源，但所提供的证据无法达到其证明目的。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 10,
+      "record_key": "55368e47253dd0137802",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(4).docx",
+      "case_number": "(2021)赣**民初394号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初394号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告上某系个体工商户，经营范围为零售，销售一包侵权商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；scale=0：仅单次购买数据，无规模化经营证据",
+      "extraction_evidence": "被告上某系个体工商户；文中未提及行政处罚；文中未提及重复侵权；购买产品的费用为10元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:46",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 11,
+      "record_key": "44bac2eef7d6542c53ce",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(5).docx",
+      "case_number": "(2021)赣**民初403号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初403号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了二包外包装标有“七度空间”的卫生巾，费用为9.5元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营范围为零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知；quantified_data_present=1：有具体购买数量和金额；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=1：被告提出不知道侵权但未采信。",
+      "extraction_evidence": "defendant_role: 被告上某系个体工商户，经营范围为预包装食品、烟草、日用百货零售；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 购买了二包外包装标有“七度空间”的卫生巾，费用为9.5元；legal_source_defense: 被告上某辩称，我没有侵权的故意，事先并不知道销售的是侵权产品。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 21:00:39",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 12,
+      "record_key": "faa453e2a90303cdc4e6",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(6).docx",
+      "case_number": "(2021)赣**民初399号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初399号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买的二包外包装标有“七度空间”的卫生巾，购买产品的费用为9元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户从事零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=1：有购买数量和金额数据；commercial_scale_signal=0：数据显示小额零售。",
+      "extraction_evidence": "被告角色：被告上某系个体工商户，经营范围为文体用品、预包装食品、日用品、饰品零售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买的二包外包装标有“七度空间”的卫生巾，购买产品的费用为9元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:43:52",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 13,
+      "record_key": "50ea7ab69503eb873d14",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(7).docx",
+      "case_number": "(2021)赣**民初396号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初396号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事零售业务；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无具体侵权经营数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色相关：被告上某系个体工商户，经营范围为预包装食品、散装食品、日用品、保健食品、乳制品（不含婴幼儿配方乳粉）烟酒零售；行政处罚相关：文中未提及；重复侵权相关：文中未提及；经营规模相关：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:43:44",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 14,
+      "record_key": "02cd07a3a2dd01e91571",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(8).docx",
+      "case_number": "(2021)赣**民初401号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初401号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户经营便利店；admin_or_criminal=0：未提及行政处罚或刑事关联；repeat_or_post_notice=0：未提及重复侵权或通知后；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: 被告上某系个体工商户，经营范围为百货零售；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 文中未提及；legal_source_defense: 被告上某未作答辩。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:43:58",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 15,
+      "record_key": "01aeec7e9a1929bff0be",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**民初395号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初395号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事小规模零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告上某系个体工商户，经营者周琴仙，2019年9月17日核准成立，经营范围为预包装食品、散装食品、日用百货、烟酒零售；文中未提及行政处罚；文中未提及重复侵权；文中未提及规模化经营数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:43:45",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 16,
+      "record_key": "1e7a936ae71d29a1b949",
+      "origin_filename": "恒安（中国）纸业有限公司、信某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**民初437号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初437号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是‘清萍超市’个体工商户，从事零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中仅有单次购买金额16元，无整体经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：‘该店门头标牌为“清萍超市”’；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：‘购买产品的费用为16元’；legal_source_defense：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:43:56",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 17,
+      "record_key": "f7bae9435970a6aba2ff",
+      "origin_filename": "恒安（中国）纸业有限公司、广信区黄斌食品商行侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**民初407号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初407号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户，从事小规模零售；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文中未提及重复侵权或通知；quantified_data_present=0:文中无具体经营数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=1:被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "defendant_role:被告广信区黄斌食品商行系个体工商户，经营者黄武芪，经营范围为预包装食品、散装食品、乳制品（不含婴幼儿配方奶粉）、酒批发、零售；烟草零售。；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；quantified_data_present:文中未提及；commercial_scale_signal:文中未提及；legal_source_defense:被告虽提供了销货清单，但经查询，未有名为“上饶华芳批发配货中心”字样的登记企业，故被告因未能提供被诉侵权产品的直接供货方身份信息，不构成法定的免责事由。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:43:52",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 18,
+      "record_key": "f7bb62cc933436c53ac2",
+      "origin_filename": "恒安（中国）纸业有限公司、广某侵害商标权纠纷民事一审民事----(9).docx",
+      "case_number": "(2021)赣**民初404号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初404号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事零售业务，无证据表明是生产者或供货源；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat=0：文书中无重复侵权或通知后继续侵权记载；scale=0：文书中无具体经营数量或金额数据",
+      "extraction_evidence": "被告角色：被告广某系个体工商户，经营范围为预包装食品、散装食品、乳制品（含婴幼儿配方乳粉）、日用百货批发及零售、烟酒零售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:43:53",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "87",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+      "record_index": 19,
+      "record_key": "ddbe6911287ea3f9b17b",
+      "origin_filename": "恒安（中国）纸业有限公司、广某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**民初438号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初438号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户经营小超市；admin_or_criminal=0:文中无行政处罚或刑事记载；repeat_or_post_notice=0:文中无重复侵权或通知记载；quantified_data_present=0:文中无具体经营数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=0:被告未提合法来源抗辩",
+      "extraction_evidence": "被告广某系个体工商户；文中未提及行政处罚；文中未提及重复侵权；文中未提及经营规模"
+    }
+  }
+]

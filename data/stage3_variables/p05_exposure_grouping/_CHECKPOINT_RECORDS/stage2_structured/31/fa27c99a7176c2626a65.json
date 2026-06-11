@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:05:48",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "31",
+    "source_json_path": "data\\stage2_structured\\31.json",
+    "record_index": 20,
+    "record_key": "fa27c99a7176c2626a65",
+    "origin_filename": "西安小竹签餐饮管理有限公司与西某侵害商标权纠纷一审民事----(7).docx",
+    "case_number": "(2020)陕**知民初1597号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初1597号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "西安小竹签餐饮管理有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为餐饮店经营者，从事终端零售服务；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=99：无数据判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：被告经营‘川竹签烤肉’店；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及；legal_source_defense：文中未提及。"
+  }
+}

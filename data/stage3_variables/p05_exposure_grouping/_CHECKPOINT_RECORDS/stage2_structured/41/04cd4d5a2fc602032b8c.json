@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:14:12",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "41",
+    "source_json_path": "data\\stage2_structured\\41.json",
+    "record_index": 22,
+    "record_key": "04cd4d5a2fc602032b8c",
+    "origin_filename": "浪莎针织有限公司与西安市莲湖区鑫金烟酒商店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初1098号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初1098号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "浪莎针织有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为烟酒商店，从事终端销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无相关记载；quantified_data_present=0：文书中无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "文中未提及行政处罚；被告为“西安市莲湖区玉XX路XX超市”；购买了“男袜两双”；无规模化数据"
+  }
+}

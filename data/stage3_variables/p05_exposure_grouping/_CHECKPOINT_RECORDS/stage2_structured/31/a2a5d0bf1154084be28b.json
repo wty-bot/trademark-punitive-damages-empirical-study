@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:05:28",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "31",
+    "source_json_path": "data\\stage2_structured\\31.json",
+    "record_index": 8,
+    "record_key": "a2a5d0bf1154084be28b",
+    "origin_filename": "四川绵竹剑南春酒厂有限公司与张某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初1114号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初1114号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "店内查获“剑南春”52度白酒8盒，违法经营额共计5320元；没收14盒",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "四川绵竹剑南春酒厂有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营烟酒店，从事终端零售；admin_or_criminal=1：文书中明确提到针对本案被告的行政处罚决定书；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体数量（14盒）和金额（5320元）数据；commercial_scale_signal=0：数据显示为小额零售，查扣14盒金额5320元，非规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：张某经营的店铺销售“剑南春”52度白酒；行政处罚：西安市莲湖区市场监督管理局作出莲市监工罚字[2019]第119号行政处罚决定书；重复侵权：文中未提及；经营规模：店内查获“剑南春”52度白酒8盒，违法经营额共计5320元。"
+  }
+}

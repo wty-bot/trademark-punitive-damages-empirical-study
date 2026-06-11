@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:53:41",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "16",
+    "source_json_path": "data\\stage2_structured\\16.json",
+    "record_index": 6,
+    "record_key": "955572993be497965698",
+    "origin_filename": "成都市郫都区食品工业协会、张某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初241号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初241号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "成都市郫都区食品工业协会",
+    "extraction_reason": "defendant_role=mixed_or_unclear: 文书仅提及被告销售侵权产品，未明确其经营规模或批发角色；admin_or_criminal=0: 文中未提及行政处罚或刑事关联；repeat=0: 无重复侵权或通知后继续侵权记载；scale=0: 无具体数量或金额数据。",
+    "extraction_evidence": "被告角色：原告称‘被告在其经营的店铺内销售’，法院查明‘购买‘蜀湘源’豆瓣酱一瓶’；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

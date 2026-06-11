@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:28:38",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "120",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\120.json",
+    "record_index": 12,
+    "record_key": "96dc0d14f092dec6cfc7",
+    "origin_filename": "樱花卫厨（中国）股份有限公司、淮滨县拓豪电器有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初11390号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初11390号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "其中一款产品月销量超过300件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "樱花卫厨（中国）股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是淘宝网店经营者，经营规模不明；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：存在另案调解书且被告保证不再侵权后继续侵权；quantified_data_present=1：文中有月销量数据；commercial_scale_signal=0：月销量300件不足以显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告在淘宝网开设店铺，宣传、销售热水器产品；行政处罚：文中未提及；重复侵权：（2022）豫1521知民初64号调解书证明被告侵害原告商标专用权，并保证不再侵权；经营规模：其中一款产品月销量超过300件。"
+  }
+}

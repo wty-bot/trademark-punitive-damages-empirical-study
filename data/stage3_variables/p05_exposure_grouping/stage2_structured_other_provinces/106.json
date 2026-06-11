@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:09:43",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 0,
+      "record_key": "112802ae448a093a97d7",
+      "origin_filename": "华润三九医药股份有限公司与卫辉市三九生物科技有限公司、卫辉市康盛有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)川**民初150号"
+    },
+    "extracted": {
+      "case_number": "(2019)川**民初150号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "华润三九医药股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告卫辉三九公司委托加工、卫辉康盛公司生产侵权商品；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：有针对本案被告的另案生效判决；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据。",
+      "extraction_evidence": "被告角色：\"卫辉三九公司委托卫辉康盛公司生产足光粉商品\"；重复侵权：\"卫辉康盛公司未经华润三九公司许可生产含有“999”标示的驱虫消食咀嚼糖，侵犯了华润三九公司的注册商标专用权\"；行政处罚和经营规模：\"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:09:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 1,
+      "record_key": "5b6931e0990f84b119a7",
+      "origin_filename": "四川省古蔺郎酒厂有限公司与四川古蔺喜庆郎酒业有限公司、四川大明坊酒业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)川**民初3254号"
+    },
+    "extracted": {
+      "case_number": "(2**9)川**民初3254号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "四川省古蔺郎酒厂有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告喜庆郎公司委托生产、宣传销售被诉侵权商品，大明坊公司接受委托生产，明星公司共同参与；admin_or_criminal=0：文中提到对泸州鑫霸实业股份有限公司的行政处罚，非本案被告；repeat=1：原告陈述喜庆郎公司在行政处罚后继续侵权；scale=99：无具体数量或金额数据，无法判断规模化经营",
+      "extraction_evidence": "defendant_role：被诉侵权商品上印制有委托单位为喜庆郎公司以及生产单位为大明坊公司的字样；admin_or_criminal：泸州市龙马潭区工商局对泸州鑫霸实业股份有限公司进行检查；repeat：喜庆郎公司在被泸州市龙马潭区工商局行政处罚后，仍继续在全国酒类商品交易会上展销；scale：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:09:35",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 2,
+      "record_key": "26752c1c672228b1a033",
+      "origin_filename": "四川省古蔺郎酒厂有限公司与四川古蔺喜庆郎酒业有限公司、四川省喜庆郎酿酒有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)川**民初3405号"
+    },
+    "extracted": {
+      "case_number": "(2**9)川**民初3405号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "四川省古蔺郎酒厂有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书中认定被告共同实施生产、销售被诉侵权商品的行为；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中提到另案生效判决要求被告停止使用企业名称；scale=99：文书中未提供具体数量或金额数据。",
+      "extraction_evidence": "被告角色：被诉侵权商品上印制有委托单位为喜庆郎公司以及生产单位为喜庆郎酿酒公司的字样；行政处罚：文中未提及；重复侵权：本院在（2017）川01民初2200号案件中已经确定了喜庆郎公司停止在被诉侵权商品上使用企业名称；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:09:53",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 3,
+      "record_key": "7eaf0ee1635406cddfcb",
+      "origin_filename": "四川省古蔺郎酒厂有限公司与四川省古蔺喜乡酒业有限公司、泸州鑫霸实业股份有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)川**民初2203号"
+    },
+    "extracted": {
+      "case_number": "(2**7)川**民初2203号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "龙马潭区工商局对鑫霸公司现场进行检查，发现其生产的1095件“喜庆郎”白酒涉嫌侵犯他人注册商标专用权",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "四川省古蔺郎酒厂有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书记载喜乡公司委托鑫霸公司生产侵权产品，明星公司共同生产；admin_or_criminal=1：文书记载对喜庆郎公司的行政处罚；admin_criminal_same_defendant=1：行政处罚针对本案被告喜庆郎公司；repeat_or_post_notice=1：行政处罚后被告继续生产侵权产品；repeat_notice_same_defendant=1：重复侵权证据针对本案被告；quantified_data_present=1：文书记载查扣1095件侵权产品；commercial_scale_signal=1：查扣数量超过500件显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=原告名称原文为“四川省古蔺郎酒厂有限公司”。",
+      "extraction_evidence": "被告角色：“被诉侵权产品由喜乡公司、鑫霸公司生产”；行政处罚：“龙马潭区工商局于2016年5月5日对喜庆郎公司作出行政处罚”；重复侵权：“喜庆郎公司作为已经接受了行政处罚的主体，其继续生产被诉侵权产品”；经营规模：“发现其生产的1095件“喜庆郎”白酒”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:09:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 4,
+      "record_key": "4f39025f0328991ae399",
+      "origin_filename": "宁波市福达刀片有限公司与都江堰周芬五金经营部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)川**民初872号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**民初872号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为五金经营部，从事终端销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权记载；quantified_data_present=0：无侵权行为具体数据；commercial_scale_signal=0：无数据显示规模化；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：'被告销售侵权商品'；行政处罚：'文中未提及'；重复侵权：'文中未提及'；经营规模：'文中未提及'。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:09:50",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 5,
+      "record_key": "54fd59931eb30597de86",
+      "origin_filename": "宁波市福达刀片有限公司与都江堰市世辉五金经营部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)川**民初870号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**民初870号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为经营部，从事销售；admin_or_criminal=0：文书中无行政处罚或刑事记载；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：无重复侵权或通知记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=99：无数据无法判断；legal_source_defense=0：被告未提出抗辩。",
+      "extraction_evidence": "被告角色：被告在其经营场所销售了被诉侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:09:56",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 6,
+      "record_key": "97431223aa6e50a1cb07",
+      "origin_filename": "宁波市福达刀片有限公司与都江堰市川旺建材经营部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)川**民初866号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**民初866号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是经营部，在经营场所销售侵权商品，属于终端零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断规模化经营",
+      "extraction_evidence": "被告角色：被告在其经营场所销售了被诉侵权商品。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:09:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 7,
+      "record_key": "de3d2417b7f376eb4f77",
+      "origin_filename": "尹某与锦江区蚝想要鱿鱼小吃店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)川****民初12502号"
+    },
+    "extracted": {
+      "case_number": "(2019)川****民初12502号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "尹某",
+      "extraction_reason": "defendant_role=terminal_seller: 被告系个体工商户小吃店，从事终端零售；admin_or_criminal=0: 文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 原告明确告知被告侵权事实后，被告变更名称继续使用商标；quantified_data_present=0: 文中无侵权行为的具体数量或金额数据；commercial_scale_signal=99: 无数据判断规模化；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色: \"被告系个体工商户\"；行政处罚: 文中未提及；重复侵权: \"在原告明确告知被告侵权事实要求停止侵权后，被告将‘锦江区史小毛甜品店’变更为‘锦江区冰粉孃孃小吃店’\"；经营规模: 文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:09",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 8,
+      "record_key": "2150793a85e83f2cb2f5",
+      "origin_filename": "张平、渝某等与遂宁市河东新区渝味楠火锅店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)川**知民初160号"
+    },
+    "extracted": {
+      "case_number": "(2020)川**知民初160号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "张**、渝某、重庆晓宇餐饮文化管理有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是从事餐饮服务的个体工商户；admin_or_criminal=0：文书中未明确提及针对本案被告的行政处罚决定书或刑事判决；repeat_or_post_notice=1：文书中记载被告在前案执行完毕后重复侵权；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：法院查明“被告主要经营火锅类餐饮服务”；admin_or_criminal：文中未提及；repeat_or_post_notice：原告主张“被告在执行终结后又重新实施侵权行为”；commercial_scale_signal：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 9,
+      "record_key": "6536744d4a4e0d6d3964",
+      "origin_filename": "德盈商贸（深圳）有限公司与杨某、金牛区蒋显国生活日用品经营部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)川**民初1423号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**民初1423号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "销售2双鞋子仅获利30元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "德盈商贸（深圳）有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：杨某被查明为侵权商品制造者；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续记载；quantified_data_present=1：被告辩称销售数量；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=0：未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：杨某经营的吴川市博铺正达鞋厂制造了被诉侵权商品。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：销售2双鞋子仅获利30元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 10,
+      "record_key": "55bcf09ed3cfed4d6413",
+      "origin_filename": "德盈商贸（深圳）有限公司与金牛区敏艳生活日用品经营部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)川**民初1426号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**民初1426号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "德盈商贸（深圳）有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是生活日用品经营部，从事终端销售；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0:文书中无具体侵权数据；commercial_scale_signal=99:无数据，无法判断；legal_source_defense=1:被告提出合法来源抗辩但未被采信",
+      "extraction_evidence": "被告在其经营场所销售了被诉侵权商品；文中未提及行政处罚或重复侵权相关证据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 11,
+      "record_key": "8b42f11f36d43f6d3519",
+      "origin_filename": "江苏梦达日用品有限公司、简某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)川**民初8162号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**民初8162号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "江苏梦达日用品有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院查明侵权产品从被告经营的简某购进，被告是供货来源；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：有另案生效判决显示侵权产品来自本案被告；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据，无法显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：销售的侵权产品均是从被告经营的简某购进。；行政处罚：文中未提及。；重复侵权：在本院审理的的（2021）川01民初2707、2710、2717、2727、2733、2743号已经发生法律效力的民事判决书中，认定前述六案的被告销售了原告第1816227号注册商标专用权的杀虫剂，且上述六案中销售的侵权产品均是从被告经营的简某购进。；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:20",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 12,
+      "record_key": "b81e9b45be4a021c8c9f",
+      "origin_filename": "泸州老窖股份有限公司与四川省泸州宏窖酒业有限公司侵害商标权纠纷一审民事----(2).docx",
+      "case_number": "(2**9)川**民初2448号"
+    },
+    "extracted": {
+      "case_number": "(2**9)川**民初2448号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "泸州老窖股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告是白酒生产销售公司，在糖酒会上展销侵权商品，被认定为侵权商品的生产者和销售者；admin_or_criminal=1：文书中明确提到被告多次受到行政处罚；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=1：被告多次因相同侵权被判决和处罚，仍继续侵权；repeat_notice_same_defendant=1：重复侵权证据针对本案被告；quantified_data_present=0：文书中没有本案侵权行为的具体数量或金额数据；commercial_scale_signal=99：无具体数据，无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩，而是否认侵权。",
+      "extraction_evidence": "被告角色：经营范围：白酒生产、销售。行政处罚：宏窖公司曾因侵犯原告注册商标专用权于2005年、2011年、2012年、2013年先后5次受到行政处罚。重复侵权：泸州宏窖公司自2011年起就多次因侵犯泸州老窖公司的注册商标专用权而被工商处罚，但其仍屡罚屡犯；2015年该判决作出后，泸州宏窖公司显然已经知道其在企业名称中以改变字形、字体的方式使用“瀘州宏窖”字样的行为就是侵犯泸州老窖公司第915681号“瀘州老窖”注册商标的行为。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:18",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 13,
+      "record_key": "61a2fce691712071e0bc",
+      "origin_filename": "泸州老窖股份有限公司与四川省泸州宏窖酒业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)川01民初2428号"
+    },
+    "extracted": {
+      "case_number": "(2019)川01民初2428号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "销毁被查封的350件“老窖特曲”（八年洞藏）酒的侵权标识；销毁被查封的200件共1200瓶“泸州喜结良缘”预包装白酒的侵权标识",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "泸州老窖股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院认定被告生产被控侵权酒；admin_or_criminal=1：文书记载多次行政处罚；repeat_or_post_notice=1：被告多次被罚且有另案判决；scale_detail_raw=1：查扣数据显示规模化经营",
+      "extraction_evidence": "被告角色：“足以证明当日参加展会的主体以及生产被控侵权酒的主体就是泸州宏窖公司”；行政处罚：“川工商泸县处字[2013]第0125号处罚决定”；重复侵权：“泸州宏窖公司自2011年起就多次因侵犯泸州老窖公司的注册商标专用权而被工商处罚，但其仍屡罚屡犯”；经营规模：“销毁被查封的350件“老窖特曲”（八年洞藏）酒的侵权标识”、“销毁被查封的200件共1200瓶“泸州喜结良缘”预包装白酒的侵权标识”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 14,
+      "record_key": "8c57a83ccdeb32c7d069",
+      "origin_filename": "泸州老窖股份有限公司与山东阳春英雄酒业股份有限公司、四川泸州泸川酒厂侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)川**民初3080号"
+    },
+    "extracted": {
+      "case_number": "(2**9)川**民初3080号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "泸州老窖股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller: 法院认定被告为侵权产品生产者和销售者；admin_or_criminal=0: 文书未涉及行政处罚或刑事关联；repeat_or_post_notice=0: 无证据证明重复侵权或通知后继续；scale=0: 无具体数量或金额数据。",
+      "extraction_evidence": "defendant_role: 泸川酒厂与英雄酒业公司均系被控侵权产品1、2、3的生产者；admin_or_criminal: 文中未提及；repeat_or_post_notice: 本案现有证据不足以证明泸川酒厂属于商标法所认定的恶意侵权；commercial_scale_signal: 文中未提及具体数量或金额数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:34",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 15,
+      "record_key": "20fed225e6f71592eaed",
+      "origin_filename": "泸州老窖股份有限公司与泸州市曲酒三厂、河北花冠酒业有限公司侵害商标权纠纷一审民事----(3).docx",
+      "case_number": "(2017)川0502民初2196号"
+    },
+    "extracted": {
+      "case_number": "(2017)川0502民初2196号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "泸州老窖股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller: 曲酒三厂是生产商和委托方，花冠酒业公司是受托生产方；admin_or_criminal=0: 文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文中无重复侵权或通知后继续侵权的记载；quantified_data_present=0: 文中无侵权行为具体数量或金额数据；commercial_scale_signal=99: 无数据无法判断规模化；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：现有证据足以证明曲酒三厂生产了被诉侵权酒；花冠酒业公司与曲酒三厂共同实施了生产上述七款被诉侵权酒的行为。其他：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:27",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 16,
+      "record_key": "dd1e7ca32355705d19d1",
+      "origin_filename": "泸州老窖股份有限公司与泸州市曲酒三厂、河北花冠酒业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)川**民初2198号"
+    },
+    "extracted": {
+      "case_number": "(2**7)川**民初2198号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "泸州老窖股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告曲酒三厂和花冠酒业公司被法院认定为生产者；admin_or_criminal=0：文书中仅提及李建永刑事调查，未涉及本案被告行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的证据；scale=99：无具体数量或金额数据，无法判断规模化经营。",
+      "extraction_evidence": "被告角色：\"曲酒三厂生产了被诉侵权酒\"；\"花冠酒业公司生产了‘中国瀘州三十珍藏’‘老窖特麯精品特曲’等2款被诉侵权酒\"。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 17,
+      "record_key": "28542c11c9fc69689869",
+      "origin_filename": "福州市稻花香米业集团有限责任公司、四川博泽源商贸有限公司等侵害商标权纠纷民事一审民事----(1).docx",
+      "case_number": "(2021)川**知民初77号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**知民初77号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "福州市稻花香米业集团有限责任公司",
+      "extraction_reason": "defendant_role=source_or_controller:法院查明江陵和顺米业生产侵权商品；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0:文书中无被告侵权行为的具体数量或金额数据；commercial_scale_signal=99:无数据显示规模化经营；legal_source_defense=2:四川博泽源商贸提出合法来源抗辩，法院采信。",
+      "extraction_evidence": "被告角色:\"被告江陵和顺米业对其生产被诉侵权商品,并销售给内江卢家商贸的事实无异议\"；行政处罚:文中未提及；重复侵权:文中未提及；经营规模:文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:52",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 18,
+      "record_key": "3fa8c8a62b77a2b21a62",
+      "origin_filename": "福州市稻花香米业集团有限责任公司、四川博泽源商贸有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)川**知民初53号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**知民初53号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "福州市稻花香米业集团有限责任公司",
+      "extraction_reason": "defendant_role=source_or_controller: 江陵和顺米业生产侵权商品；admin_or_criminal=0: 文中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；scale=99: 无量化数据，无法判断规模化经营。",
+      "extraction_evidence": "被告角色: '江陵和顺米业对其生产被诉侵权商品,并销售给内江卢家商贸的事实无异议'；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: 文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:53",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 19,
+      "record_key": "ecbc3789ab637da273a1",
+      "origin_filename": "福州市稻花香米业集团有限责任公司、密山市兴利米业有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)川**民初4620号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**民初4620号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "福州市稻花香米业集团有限责任公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书明确被告自认生产侵权商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据判断规模化经营；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+      "extraction_evidence": "被告角色：兴利公司在庭审中也自认生产了被控侵权的大米，湖锦霞公司自认使用了被控侵权标识；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:43",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 20,
+      "record_key": "8d349331bcd3b1bd0834",
+      "origin_filename": "纳爱斯集团有限公司、金某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)川**民初2457号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**民初2457号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "纳爱斯集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：法院查明被告销售侵权商品，未提及生产；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续的记载；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告未经许可销售侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及具体数量或金额；合法来源抗辩：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:11:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 21,
+      "record_key": "5d9288ec2a338a4fc90f",
+      "origin_filename": "纳爱斯集团有限公司与金牛区均均日用品经营部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)川**民初2464号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**民初2464号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "纳爱斯集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为日用品经营部，从事零售销售，无生产证据；admin_or_criminal=0：文中无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据，不能显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告未经许可销售侵权商品；文中未提及行政处罚；文中未提及重复侵权；被诉侵权商品的数量、价格被提及但无具体数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 22,
+      "record_key": "b0cd5fb0dc440c9e625e",
+      "origin_filename": "纳爱斯集团有限公司与金牛区郑想珍日用品经营部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)川**民初2459号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**民初2459号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "纳爱斯集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为日用品经营部，从事销售，无生产或制造描述；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0:文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99:数据不足或模糊，无法判断规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：被告未经许可销售侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:10:56",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 23,
+      "record_key": "c39fd5befcad7b2f39c9",
+      "origin_filename": "纳爱斯集团有限公司与金牛区雲霄日用品经营部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)川**民初2455号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**民初2455号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "纳爱斯集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是经营部从事销售，无生产描述；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知；quantified_data_present=0：文中无具体侵权数据；commercial_scale_signal=99：无数据无法判断；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role：文中提到'被告未经许可销售侵权商品'；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及具体数量或金额；legal_source_defense：被告辩称'公证取证程序有瑕疵，怀疑公证封存实物不是被告销售'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:11:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "106",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+      "record_index": 24,
+      "record_key": "0e45af35995f59e3d096",
+      "origin_filename": "ＴＣＬ实业控股股份有限公司与邻某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)川**知民初15号"
+    },
+    "extracted": {
+      "case_number": "(2021)川**知民初15号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了三台案涉商品在店铺内进行销售",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "TCL实业控股股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，在乡镇经营小家电店，从事零售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=1：被告提到购买三台商品；commercial_scale_signal=0：数量仅三台，属小额零售；legal_source_defense=1：被告提出合法来源抗辩，但法院未明确采信。",
+      "extraction_evidence": "defendant_role: \"被告经营地点位于偏僻乡镇，所售商品仅限于农村，被告也非案涉侵权商品生产厂家\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"文中未提及\"；scale: \"购买了三台案涉商品在店铺内进行销售\""
+    }
+  }
+]

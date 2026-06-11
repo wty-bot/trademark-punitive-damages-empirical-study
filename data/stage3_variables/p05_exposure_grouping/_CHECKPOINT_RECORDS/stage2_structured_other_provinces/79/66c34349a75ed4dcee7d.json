@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:48:57",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "79",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\79.json",
+    "record_index": 18,
+    "record_key": "66c34349a75ed4dcee7d",
+    "origin_filename": "红船投资股份有限公司与嘉兴市元运酒业有限公司、浙江喜盈门啤酒有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)浙****民初2302号"
+  },
+  "extracted": {
+    "case_number": "(2020)浙****民初2302号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "红船投资股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：元运公司委托喜盈门公司生产侵权啤酒，两者均为生产者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=99：无数据显示规模化经营；legal_source_defense=1：元运公司提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "defendant_role：文中提及“元运公司委托喜盈门公司所生产”；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及经营数据；commercial_scale_signal：文中未提及。"
+  }
+}

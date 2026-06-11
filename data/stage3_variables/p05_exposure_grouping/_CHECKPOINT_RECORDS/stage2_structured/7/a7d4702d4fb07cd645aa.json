@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:47:40",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "7",
+    "source_json_path": "data\\stage2_structured\\7.json",
+    "record_index": 22,
+    "record_key": "a7d4702d4fb07cd645aa",
+    "origin_filename": "ＸＸ（中国）纸业有限公司、黄陵县田庄ＸＸ商行侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)陕****知民初68号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初68号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "XX（中国）纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为小商行，以售卖文具为主，属于终端零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后记载；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩；",
+    "extraction_evidence": "被告商店位于小学门口，以售卖文具为主；文中未提及行政处罚；文中未提及重复侵权；文中未提及经营规模数据；被告辩称未销售被诉侵权产品，但未提供证据予以证明。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:16:06",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "113",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+    "record_index": 3,
+    "record_key": "73407b62ec62f6f567a0",
+    "origin_filename": "成都市某某食品工业协会、呼图壁县某某食品有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2024)新****民初9726号"
+  },
+  "extracted": {
+    "case_number": "(2024)新****民初9726号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "2024年7月18日乌鲁木齐市沙依巴克区市场监督管理局在某某副食品店查货各种规格“郫见豆瓣”11752瓶（箱、桶）。同日呼图壁县市场监督管理局在某某食品公司查货“一东红油豆瓣”62桶、“喜盛源红油郫见豆瓣”463瓶、“郫见红油郫见豆瓣”93桶、未粘贴标签的豆瓣266桶。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "成都市某某食品工业协会",
+    "extraction_reason": "defendant_role=source_or_controller：文书查明被控侵权豆瓣商品由某某食品公司生产；admin_or_criminal=1：文书记载市场监督管理局对五被告经营场所进行查处；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有查扣侵权产品的具体数量数据；commercial_scale_signal=1：查扣数量显示规模化经营。",
+    "extraction_evidence": "被告角色：‘被控侵权豆瓣商品由某某食品公司生产’；行政处罚：‘乌鲁木齐市市场监督管理局、呼图壁县市场监督管理局于2024年7月18日对五被告的经营场所进行查处’；重复侵权：文中未提及；经营规模：‘仅在当天现场就查扣了侵权产品多达15,271公斤’。"
+  }
+}

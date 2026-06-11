@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:55:35",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "83",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+    "record_index": 23,
+    "record_key": "21f9c7a626925a74fc3e",
+    "origin_filename": "霞浦县鸿看日用品经营部、山西定坤生物工程有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)闽**民初103号"
+  },
+  "extracted": {
+    "case_number": "(2022)闽**民初103号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "山西定坤生物工程有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营范围包括日用品零售和互联网销售，在淘宝店铺销售商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：仅有销售单价和累计评论，无具体数量或金额数据；commercial_scale_signal=0：数据显示销售规模小；legal_source_defense=0：被告未答辩，未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：鸿看日用品经营部于2021年2月24日成立，性质为个体工商户，经营范围包括日用品销售、化妆品零售、互联网销售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：销售单价为107元，累计评论为1。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:14:02",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "58",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\58.json",
+    "record_index": 9,
+    "record_key": "d28ad408ce07ebd3cfe9",
+    "origin_filename": "日丰企业集团有限公司与林某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)沪****民初30670号"
+  },
+  "extracted": {
+    "case_number": "(2021)沪****民初30670号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被控侵权商品1实际成交数量为3903件，销售额46,796.10元；被控侵权商品2实际成交数量为40582件，销售额295,448.67元；被控侵权商品3成交数量为17359件，销售额92,086.19元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "日丰企业集团有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告林某为电商平台店铺经营者，经营规模不明；admin_or_criminal=0：文书中无本案被告行政处罚或刑事关联记载；repeat_or_post_notice=1：存在和解协议后继续侵权的证据；repeat_notice_same_defendant=1：重复侵权证据针对本案被告林某；quantified_data_present=1：文中有具体成交数量和销售额数据；commercial_scale_signal=1：成交数量巨大和销售额高显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，但未提供证据，法院未采信。",
+    "extraction_evidence": "defendant_role：林某未经许可，在寻梦公司运营的电商平台开设店铺公开宣传并销售侵权商品；admin_or_criminal：文中未提及；repeat_or_post_notice：在该案外店铺的商标侵权纠纷与日丰公司和解后，仍然在涉案店铺销售侵权产品；scale：被控侵权商品1实际成交数量为3903件，销售额46,796.10元；被控侵权商品2实际成交数量为40582件，销售额295,448.67元；legal_source_defense：林某就其陈述的商品来源均未能提供相应证据。"
+  }
+}

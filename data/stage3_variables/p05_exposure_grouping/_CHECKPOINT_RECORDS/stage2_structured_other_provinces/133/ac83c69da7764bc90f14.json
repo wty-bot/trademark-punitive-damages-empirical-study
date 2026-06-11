@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:52:28",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "133",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\133.json",
+    "record_index": 3,
+    "record_key": "ac83c69da7764bc90f14",
+    "origin_filename": "卡地亚国际有限公司与广州华锦信息技术有限公司、刘友华侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)粤****民初20092号"
+  },
+  "extracted": {
+    "case_number": "(2018)粤****民初20092号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "月销量分别为46件、16件、7件",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "卡地亚国际有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:法院认定被告华锦公司生产并销售侵权产品；admin_or_criminal=1:文中有明确的行政处罚决定书；admin_criminal_same_defendant=1:行政处罚针对本案被告华锦公司；repeat_or_post_notice=1:被告曾受行政处罚后再次销售侵权产品；repeat_notice_same_defendant=1:重复侵权证据针对本案被告；quantified_data_present=1:文中有销售数量、金额等具体数据；commercial_scale_signal=0:销售数量未达到规模化标准；legal_source_defense=1:被告提出合法来源抗辩但法院未采信；plaintiff_name_raw=卡地亚国际有限公司",
+    "extraction_evidence": "被告角色：被控侵权手镯、戒指、项链由被告华锦公司生产并销售；行政处罚：天河区工商局作出罚款150000元的行政处罚决定；重复侵权：华锦公司曾于2014年被处罚后再次侵权；经营规模：月销量分别为46件、16件、7件"
+  }
+}

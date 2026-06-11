@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:08:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "105",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\105.json",
+    "record_index": 11,
+    "record_key": "2f2e552a19422940298c",
+    "origin_filename": "成都轻风忽起电子商务有限公司、石狮市新佰伦领航体育用品有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)川**民初9369号"
+  },
+  "extracted": {
+    "case_number": "(2021)川**民初9369号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "成都轻风忽起电子商务有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告经营淘宝店铺，经营规模不明；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:未提及重复侵权或通知后继续；quantified_data_present=0:无侵权行为具体数量或金额数据；commercial_scale_signal=0:无数据支持规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role:领航体育公司在网店店铺网页上使用了被诉侵权标识；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；commercial_scale_signal:文中未提及"
+  }
+}

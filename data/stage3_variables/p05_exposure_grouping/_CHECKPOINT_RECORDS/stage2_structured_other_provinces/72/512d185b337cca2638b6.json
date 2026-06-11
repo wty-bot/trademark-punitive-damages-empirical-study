@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:35:49",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "72",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\72.json",
+    "record_index": 18,
+    "record_key": "512d185b337cca2638b6",
+    "origin_filename": "深圳市富安娜家居用品股份有限公司、海门市紫洛蓝纺织品有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)苏****民初1381号"
+  },
+  "extracted": {
+    "case_number": "(2021)苏****民初1381号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "价格1484-1888元、累计评论114、交易成功5",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "深圳市富安娜家居用品股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：文书中被告为淘宝店铺经营者，未明确其生产或供货角色；admin_or_criminal=0：未发现针对本案被告的行政处罚或刑事记录；repeat_or_post_notice=1：有前案生效判决证明重复侵权；quantified_data_present=1：公证书记载了商品价格、评论和交易数据；commercial_scale_signal=0：交易成功5件，未显示规模化经营；legal_source_defense=0：被告未答辩，未提出抗辩",
+    "extraction_evidence": "被告紫洛蓝公司未经原告许可，在其销售的商品网页上使用的文字标识与原告第1395959号注册商标构成近似；另查明，南通市中级人民法院曾于2019年5月14日立案受理原告富安娜公司与被告紫洛蓝公司、张跃侵害商标权纠纷一案；价格1484-1888元、累计评论114、交易成功5"
+  }
+}

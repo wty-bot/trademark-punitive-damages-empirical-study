@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:14:32",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "111",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+    "record_index": 0,
+    "record_key": "6d6594bae4507c5f0223",
+    "origin_filename": "中粮集团有限公司、西峰区高歌综合门市部侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)甘**知民初24号"
+  },
+  "extracted": {
+    "case_number": "(2020)甘**知民初24号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户零售店铺；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事记载；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：存在另案生效判决针对本案被告；repeat_notice_same_defendant=1：确认针对本案被告；quantified_data_present=0：文书中无具体侵权经营数据；commercial_scale_signal=0：无规模化经营证据；scale_detail_raw=\"\"；legal_source_defense=1：被告提及进货渠道但未提供证据，法院未采信；plaintiff_name_raw=中粮集团有限公司",
+    "extraction_evidence": "defendant_role:位于甘肃省庆阳市西峰区兰州路门头显示为“高歌烟酒行”的店内；admin_or_criminal:文中未提及；repeat_or_post_notice:原告起诉被告侵犯其商标注册号第3244773、1968460号文字商标，在本院审理的（2020）甘10知民初25号判决书中已得到支持；commercial_scale_signal:文中未提及"
+  }
+}

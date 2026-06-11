@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:13:53",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "41",
+    "source_json_path": "data\\stage2_structured\\41.json",
+    "record_index": 1,
+    "record_key": "3c000bc6c6413e95da79",
+    "origin_filename": "中国建筑股份有限公司,中建丝路建设投资有限公司与中建华融建设工程有限公司不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初493号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初493号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "中建华融公司先后于2017年12月中标西安城市锦上住宅小区9#住宅楼及商业裙房、1#商业A段及地下车库二期II标段工程施工，中标金额为98889169.87元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中国建筑股份有限公司、中建丝路建设投资有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是建筑施工企业，在施工项目中使用商标，是侵权行为实施者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有中标金额等具体数据；commercial_scale_signal=1：中标金额巨大，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw：原文提取。",
+    "extraction_evidence": "被告角色：文中提及“被告在其施工项目现场……突出使用与‘中建’相近似的标识”；规模数据：“中建华融公司先后于2017年12月中标……中标金额为98889169.87元”；行政处罚：文中未提及；重复侵权：文中未提及；合法来源抗辩：文中未提及。"
+  }
+}

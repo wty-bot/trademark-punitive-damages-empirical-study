@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:52:39",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "14",
+    "source_json_path": "data\\stage2_structured\\14.json",
+    "record_index": 24,
+    "record_key": "056a96ee958fc071d00d",
+    "origin_filename": "陕西绿盛餐饮服务有限责任公司、问某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初2614号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初2614号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "问某",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告为加盟方，经营餐饮店铺，角色不完全明确；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续记载；quantified_data_present=0：文中无具体侵权数据；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "被告角色：绿盛餐饮公司与西安张家民院餐饮服务有限责任公司签订《加盟合同书》；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：被告辩称涉案产品销售有合法来源"
+  }
+}

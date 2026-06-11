@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:36:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "124",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\124.json",
+    "record_index": 21,
+    "record_key": "ca3b25fee4558a4f2375",
+    "origin_filename": "荷花数据科技有限公司、贵州杜酱酒业股份有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初38012号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初38012号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了两箱白酒（每箱六瓶）及一瓶白酒，付款708元；出货单载明数量2，单价138元，金额276元。",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "荷花数据科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被诉侵权产品系由被告贵州杜酱公司生产、销售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告在起诉前曾向被告贵州杜酱公司寄送律师函，但被告并未停止其侵权行为；quantified_data_present=1：文中有购买数量和出货单金额数据；commercial_scale_signal=0：数据显示为小额交易，无规模化经营证据；legal_source_defense=2：被告温某提出合法来源抗辩，法院认为成立。",
+    "extraction_evidence": "被告角色：\"被诉侵权产品系由被告贵州杜酱公司生产、销售\"；重复侵权：\"原告在起诉前曾向被告贵州杜酱公司寄送律师函，但被告并未停止其侵权行为\"；经营规模：\"购买了两箱白酒（每箱六瓶）及一瓶白酒\"、\"出货单记载“品名：2.5Ｌ杜酱荷花”，件价150元\"；行政处罚：文中未提及。"
+  }
+}

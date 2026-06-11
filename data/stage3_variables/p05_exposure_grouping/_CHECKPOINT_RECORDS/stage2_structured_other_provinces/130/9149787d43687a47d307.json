@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:47:46",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "130",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\130.json",
+    "record_index": 17,
+    "record_key": "9149787d43687a47d307",
+    "origin_filename": "清远楼邦建材科技有限公司、楼邦（广东）建材有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初306号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初306号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "存放“楼邦背?胶”65桶货值7000元、263桶货值32970元；销售310桶销售金额30000元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "清远楼邦建材科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告生产、销售侵权商品并委托加工；admin_or_criminal=1：文书中明确记载针对本案被告的行政处罚决定书；repeat_or_post_notice=0：文书中无相关另案判决或通知后继续侵权的记载；quantified_data_present=1：文中有具体数量和金额数据；commercial_scale_signal=0：数据显示涉案金额和数量未达到规模化经营标准；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色证据：“楼邦（广东）建材有限公司...生产、销售...委托...生产”；行政处罚证据：“阳江市市场监督管理局于2020年10月22日作出...《行政处罚决定书》”；重复侵权证据：文中未提及；经营规模证据：“存放有“楼邦背?胶”65桶，货值7000元；...加工厂内存放有“楼邦背?胶”263桶，货值32970元”"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:06:25",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 12,
+    "record_key": "71b9a55929da631b14f3",
+    "origin_filename": "某某公司1等与某某公司2等侵害商标权纠纷，不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2024)沪****民初16997号"
+  },
+  "extracted": {
+    "case_number": "(2024)沪****民初16997号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "静享网络公司、李某通过银行账户、微信、支付宝等方式收取案外人支付的广告费合计438,048元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "抖音信息公司、抖音科技公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告是服务提供者，使用商标进行虚假宣传推广，角色不完全匹配其他类别；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；scale=0：经营规模数据较小（被告自认获利4,607.64元），不足以显示规模化经营。",
+    "extraction_evidence": "被告角色：'被告静享网络公司通过...网站推销抖音平台广告服务，并收取一定比例的服务费'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：'静享网络公司、李某通过银行账户、微信、支付宝等方式收取案外人支付的广告费合计438,048元'"
+  }
+}

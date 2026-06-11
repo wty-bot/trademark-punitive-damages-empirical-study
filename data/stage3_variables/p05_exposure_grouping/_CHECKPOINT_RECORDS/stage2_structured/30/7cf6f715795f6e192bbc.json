@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:05:10",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "30",
+    "source_json_path": "data\\stage2_structured\\30.json",
+    "record_index": 20,
+    "record_key": "7cf6f715795f6e192bbc",
+    "origin_filename": "香港一慕集团有限公司与西某,浙江淘宝网络有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初612号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初612号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "售价96元，交易成功72件，库存3576件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "香港一慕集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告西某个体工商户从事化妆品销售；admin_or_criminal=0：文书中未提及行政处罚；repeat_or_post_notice=0：文书中无重复侵权记载；scale=0：销售数据未达规模化标准",
+    "extraction_evidence": "被告角色：'被告西某是个体工商户，成立于2019年4月18日，经营者张少彬，经营场所在陕西省西咸新区XX城XX街XX村XX号。经营范围包括日用百货、服装鞋帽、箱包皮具、化妆品等。'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：'售价96元，交易成功72件，库存3576件。'"
+  }
+}

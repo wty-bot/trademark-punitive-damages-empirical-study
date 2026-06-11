@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:39:28",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "74",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\74.json",
+    "record_index": 19,
+    "record_key": "c95833abe2ec4fff39f9",
+    "origin_filename": "深圳某有限公司;陈某;临海市某眼镜商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)浙****民初3933号"
+  },
+  "extracted": {
+    "case_number": "(2025)浙****民初3933号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买时显示已售411件；链接二已售120件；后续取证显示链接一销量659件。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "深圳某有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：陈某自认贴标，法院认定贴标为生产行为；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告多次投诉后被告继续侵权；quantified_data_present=1：文中有被告商品已售数量数据；commercial_scale_signal=0：销量数据不足以显示规模化经营；legal_source_defense=1：被告提出采购自第三方，但法院认定其为生产者。",
+    "extraction_evidence": "被告角色：陈某自认涉案被诉侵权眼镜系其贴标；该种贴标行为...均应认定为生产行为。行政处罚：文中未提及。重复侵权：某电商公司曾就某商行在售的被诉侵权眼镜...进行多次投诉。经营规模：购买时显示已售411件；链接二已售120件。"
+  }
+}

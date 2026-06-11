@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:48:07",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "43",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\43.json",
+    "record_index": 5,
+    "record_key": "af2f9486140c6d488780",
+    "origin_filename": "成都市郫都区食品工业协会与西某侵害商标权纠纷一审民事----(14).docx",
+    "case_number": "(2**9)陕**知民初575号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初575号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告从瑞祥公司购进了30桶该品牌的豆瓣酱。",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "成都市郫都区食品工业协会",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告名称为批发部，文书描述为销售商，无实际批发行为描述；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续的证据；quantified_data_present=1：有购进30桶的具体数据；commercial_scale_signal=0：30桶数据不足以显示规模化经营；legal_source_defense=2：被告提出合法来源抗辩，法院采信。",
+    "extraction_evidence": "defendant_role：标有“明宇副食粮油批发部”的店铺；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：被告从瑞祥公司购进了30桶该品牌的豆瓣酱；legal_source：被告提交了其合法取得的证据并明确了被控侵权产品的提供者。"
+  }
+}

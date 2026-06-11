@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:16:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "59",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\59.json",
+    "record_index": 9,
+    "record_key": "9719d9d30d066dfec535",
+    "origin_filename": "希尔思仪表(深圳)有限公司与上海熠恒能源设备有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)沪****民初3125号"
+  },
+  "extracted": {
+    "case_number": "(2020)沪****民初3125号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "希尔思仪表(深圳)有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电商经营者，经营规模不明；admin_or_criminal=0：文中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发律师函要求停止侵权，被告未停止；quantified_data_present=0：文中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：数据不足无法判断规模化经营。",
+    "extraction_evidence": "被告在“百度爱采购”、“搜好货网”、“中国供应商网”等电商平台上经营有“上海熠恒能源设备有限公司”商铺；原告提交律师函，证明原告曾就被告的侵权行为向其发函，但被告仍未停止相关行为；被告通过多个网站平台实施侵权行为，侵权链接数量较大。"
+  }
+}

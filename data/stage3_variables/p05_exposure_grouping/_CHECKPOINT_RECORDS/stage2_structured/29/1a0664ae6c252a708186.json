@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:03:44",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "29",
+    "source_json_path": "data\\stage2_structured\\29.json",
+    "record_index": 21,
+    "record_key": "1a0664ae6c252a708186",
+    "origin_filename": "海飞安妃有限公司与西某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初955号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初955号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "公证书显示卖家为“西某”的店铺在阿里巴巴网络平台销售有“韩国Dr.Jart+/蒂佳婷银管BB霜40ml控油定妆遮瑕白皙妆前乳SPF35”,3支起售，最低批发价50元，库存8813支。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "海飞安妃有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是从事销售的个体工商户；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：无重复侵权记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有库存8813支的数据；commercial_scale_signal=1：库存量大显示规模化经营；legal_source_defense=0：被告未提出抗辩。",
+    "extraction_evidence": "被告角色：“被告安彦百货店是个体工商户，成立于2018年10月7日，经营者王伟，经，经营场所在陕西省西安市高新区细柳街办恭张村”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：“库存8813支”。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:16:57",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "59",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\59.json",
+    "record_index": 20,
+    "record_key": "8e66a6d38e40889475a0",
+    "origin_filename": "欧普照明股份有限公司与王某侵害商标权纠纷民事一审案件民事----(1).docx",
+    "case_number": "(2020)沪****民初94280号"
+  },
+  "extracted": {
+    "case_number": "(2020)沪****民初94280号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告销售假冒欧普品牌的商品金额为572,243.08元，其中，刷单金额为125,777.50元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "欧普照明股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告采购配件、组装、销售假冒商品，属于生产者；admin_or_criminal=1：文书提到公安机关查处和刑事判决；admin_criminal_same_defendant=1：刑事处罚针对本案被告王某；repeat_or_post_notice=0：未提及重复侵权；quantified_data_present=1：有具体销售额数据；commercial_scale_signal=1：销售额达数十万显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：被告采购各类配件，将与原告注册商标完全相同的标识附着于灯体、灯罩、镇流器（驱动器）、说明书、包装盒等配件上，并组装成吸顶灯等灯具后销售。；admin_or_criminal：公安人员至常州市XX镇XX村XX号将被告王某抓获，当场查获已印制‘OPPLE’‘欧普照明’的灯具等物品。被告王某犯假冒注册商标罪，判处有期徒刑3年，罚金23万元。；repeat_or_post_notice：文中未提及；scale：被告销售假冒欧普品牌的商品金额为572,243.08元，其中，刷单金额为125,777.50元。；legal_source_defense：文中未提及"
+  }
+}

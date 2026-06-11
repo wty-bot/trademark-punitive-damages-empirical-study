@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:55:35",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "19",
+    "source_json_path": "data\\stage2_structured\\19.json",
+    "record_index": 0,
+    "record_key": "6aaf5486c66474d30f51",
+    "origin_filename": "中粮集团有限公司、刘某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初675号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初675号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "原告委托代理人以普通消费者身份购买了“长城葡萄酒”二瓶，使用其微信支付货款150元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营便利店，属于终端零售；admin_or_criminal=0：文书未提及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文书未提及重复侵权或通知后继续侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有购买数量和金额数据；commercial_scale_signal=0：数据显示小额零售，不足以显示规模化；legal_source_defense=0：被告未答辩，未提出合法来源抗辩；plaintiff_name_raw=中粮集团有限公司。",
+    "extraction_evidence": "被告角色：被告在其店铺内销售的葡萄酒；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：原告委托代理人以普通消费者身份购买了“长城葡萄酒”二瓶，使用其微信支付货款150元。"
+  }
+}

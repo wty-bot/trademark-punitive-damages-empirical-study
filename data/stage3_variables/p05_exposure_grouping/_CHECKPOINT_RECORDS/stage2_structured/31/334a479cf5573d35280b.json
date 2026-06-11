@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:05:26",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "31",
+    "source_json_path": "data\\stage2_structured\\31.json",
+    "record_index": 3,
+    "record_key": "334a479cf5573d35280b",
+    "origin_filename": "中粮集团有限公司与西某侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2020)陕**知民初1629号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初1629号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为烟酒店小规模零售；admin_or_criminal=0：未提及行政处罚或刑事关联；repeat_or_post_notice=0：未提及重复侵权或通知后继续；quantified_data_present=0：无具体经营数据；commercial_scale_signal=99：无法判断规模化；legal_source_defense=0：被告未提出抗辩。",
+    "extraction_evidence": "被告角色：店铺门头为“天豪烟酒”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

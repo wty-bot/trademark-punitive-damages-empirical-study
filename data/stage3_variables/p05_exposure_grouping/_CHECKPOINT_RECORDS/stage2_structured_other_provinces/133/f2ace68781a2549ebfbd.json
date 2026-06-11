@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:52:26",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "133",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\133.json",
+    "record_index": 6,
+    "record_key": "f2ace68781a2549ebfbd",
+    "origin_filename": "广州市花亦浓贸易有限公司与曾某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)粤****民初1614号"
+  },
+  "extracted": {
+    "case_number": "(2019)粤****民初1614号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "第一款商品已售数量为25件、交易成功数量为18件；第二款商品已售数量为41件、交易成功数量为34件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告是淘宝电商经营者，规模不明；admin_or_criminal=0:未提及行政处罚或刑事关联；admin_criminal_same_defendant=99:不适用；repeat_or_post_notice=1:原告通知后被告继续侵权；repeat_notice_same_defendant=1:通知针对本案被告；quantified_data_present=1:有销售数量和价格数据；commercial_scale_signal=0:数据显示小额零售；scale_detail_raw:摘录销售数据；legal_source_defense=0:未提出合法来源抗辩；plaintiff_name_raw:广州市花亦浓贸易有限公司。",
+    "extraction_evidence": "被告开设在淘宝网平台的“时光机个性服饰”店铺；文中未提及；原告采取电话通知和平台投诉，被告继续侵权；第一款商品已售数量为25件、交易成功数量为18件。"
+  }
+}

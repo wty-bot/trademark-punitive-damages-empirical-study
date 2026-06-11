@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:37:45",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "125",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\125.json",
+    "record_index": 15,
+    "record_key": "8c2b5740d411fa135f0e",
+    "origin_filename": "深圳市南方网通信息技术有限公司中山分公司、中山市德云客信息科技有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初38070号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初38070号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "深圳市南方网通信息技术有限公司中山分公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告是科技公司及股东，从事网络服务经营，角色不明确；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；scale=0：无具体数量或金额数据",
+    "extraction_evidence": "defendant_role: '被告曹某系被告德云客公司法定代表人，被告耿某系被告德云客公司股东'; admin_or_criminal: '文中未提及'; repeat: '文中未提及'; scale: '文中未提及'"
+  }
+}

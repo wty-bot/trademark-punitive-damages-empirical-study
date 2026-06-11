@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:49:49",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "131",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+    "record_index": 24,
+    "record_key": "72f38516e1745ca304ee",
+    "origin_filename": "ＬＥＶＩＳＴＲＡＵＳＳ＆ＣＯ与郑某、雷某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)粤****民初18851号"
+  },
+  "extracted": {
+    "case_number": "(2020)粤****民初18851号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "加工生产包括上述注册商标的服装共计7738件，其中标注有上述商标的T恤共210件；被查获的服装市场价格共计479004.68元，其中T恤市场价格为41790元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "利惠公司",
+    "extraction_reason": "defendant_role=source_or_controller:文书中明确被告委托加工生产；admin_or_criminal=1:文书中提及刑事判决针对本案被告；admin_criminal_same_defendant=1:刑事判决直接针对本案被告；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的证据；repeat_notice_same_defendant=99:不适用；quantified_data_present=1:文中有具体数量和金额数据；commercial_scale_signal=1:查获服装总数7738件显示规模化；scale_detail_raw:摘录相关原文；legal_source_defense=0:文书中未提及合法来源抗辩；plaintiff_name_raw:原文原告名称为利惠公司。",
+    "extraction_evidence": "被告角色：「被告郑某在未经注册商标所有人许可情况下委托被告雷某在其经营的制衣厂内加工生产」；行政处罚/刑事关联：「本院于2018年5月8日作出（2018）粤0105刑初414号刑事判决书，判决郑某犯假冒注册商标罪」；重复侵权：「利惠公司亦未能举证证明两被告存在重复侵权的情形」；经营规模：「加工生产包括上述注册商标的服装共计7738件，其中标注有上述商标的T恤共210件」"
+  }
+}

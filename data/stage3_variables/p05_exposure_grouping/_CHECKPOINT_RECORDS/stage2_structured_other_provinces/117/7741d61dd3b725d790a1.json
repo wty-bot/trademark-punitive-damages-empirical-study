@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:22:31",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "117",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+    "record_index": 5,
+    "record_key": "7741d61dd3b725d790a1",
+    "origin_filename": "北京某股份有限公司、张某侵害商标权纠纷一审----.docx",
+    "case_number": "(2024)粤****民初1128号"
+  },
+  "extracted": {
+    "case_number": "(2024)粤****民初1128号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "北京某某科技股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告经营母婴用品店，属于终端零售个体户；admin_or_criminal=0: 文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 原告曾于2021年起诉判决，被告继续侵权；quantified_data_present=0: 文中无侵权行为经营数据；commercial_scale_signal=0: 无规模化经营数据。",
+    "extraction_evidence": "defendant_role: '被告经营的东莞市清溪某某母婴用品店的经营范围为母婴日用品等'；repeat_or_post_notice: '原告主张进行惩罚性赔偿，符合...‘被告经原告或者利害关系人通知、警告后，仍继续实施侵权行为的’的情形'；admin_or_criminal: 文中未提及；quantified_data: 文中未提及。"
+  }
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:13",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 0,
+      "record_key": "58dd3840a0f058b14e83",
+      "origin_filename": "DKH零售有限公司与张某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初875号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初875号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "显示库存44件；显示库存17件。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "DKH零售有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为淘宝网店经营者，经营规模不明；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=1：文中有库存数量和付款金额数据；commercial_scale_signal=0：库存数据仅为44件和17件，不足以显示规模化经营；legal_source_defense=0：被告未答辩，未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：掌柜名为“米袋咔咔”的淘宝网店经营者为张某；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：显示库存44件；显示库存17件。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:06:59",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 1,
+      "record_key": "4074fe108963b9234459",
+      "origin_filename": "上海粮全其美食品有限公司与西安粮全食美餐饮管理有限公司、西安闽台食品有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初485号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初485号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海粮全其美食品有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：两被告分别生产与销售，角色混合；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1：商标被宣告无效后继续使用；quantified_data_present=0：无具体侵权数量或金额数据",
+      "extraction_evidence": "被告角色：庭审中，被告闽台公司认可涉案产品系其生产，被告西安粮全食美公司认可涉案产品系其销售；行政处罚：文中未提及；重复侵权：被告西安粮全食美公司曾注册'粮全食美'商标被宣告无效后仍然销售使用该标识的产品；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:06:31",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 2,
+      "record_key": "b204b4fda1f101b382bb",
+      "origin_filename": "中粮集团有限公司与西安市雁塔区朝晖烟酒商店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初900号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初900号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是烟酒商店，从事终端零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文中无被告侵权行为的具体经营数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营",
+      "extraction_evidence": "被告经营的店铺销售了被控侵权产品；文中未提及行政处罚；文中未提及重复侵权；文中未提及经营规模数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:06:41",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 3,
+      "record_key": "a8c42d0035da06d622ee",
+      "origin_filename": "农夫山泉股份有限公司与西安经济技术开发区雨好果品商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初521号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初521号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "农夫山泉股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为商行，从事终端销售；admin_or_criminal=0：文中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；scale=0：无规模化经营数据。",
+      "extraction_evidence": "被告角色：'根据现有证据本院认定被控侵权产品的销售者为被告四毛水果商行'；行政处罚、重复侵权、经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:03",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 4,
+      "record_key": "238d86c4ec160cfbd4b6",
+      "origin_filename": "厦门爱亦锐光学有限公司与西某不正当竞争纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初1161号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初1161号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "厦门爱亦锐光学有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是淘宝网店经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: \"被告经营的掌柜名为“星星贸易商城88”的涉案淘宝网店\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"文中未提及\"；commercial_scale_signal: \"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:06:55",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 5,
+      "record_key": "ba53a34f0491ad138c17",
+      "origin_filename": "小米科技有限责任公司与胡某,西某人民南路宏灵通讯部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初869号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初869号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "小米科技有限责任公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户从事零售；admin_or_criminal=0：无行政处罚或刑事记录；repeat_or_post_notice=0：无重复侵权证据；quantified_data_present=0：无具体经营数据；legal_source_defense=0：被告未提出抗辩",
+      "extraction_evidence": "被告角色：该店铺的注册地址位于西某XX路与人民西路交口西南角，与涉案公证书所载明购买被控侵权产品的地址一致；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及具体数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:06:52",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 6,
+      "record_key": "bbd611bc648008cec46a",
+      "origin_filename": "小米科技有限责任公司与西安市万弘通讯设备有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初865号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初865号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "小米科技有限责任公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是商店销售者；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权；scale=0：无具体数量或金额数据，经营规模为小额零售",
+      "extraction_evidence": "被告角色：'原告委托代理人与公证人员来到位于陕西省西安市周至县中心西街周至中医院斜对面的一家名为“万弘通讯”的商店'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：'销售单上显示货品名称为小米充电器，日期为2018年12月4日，价格为25元'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:07",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 7,
+      "record_key": "00160accb82d329f1b75",
+      "origin_filename": "小米科技有限责任公司与西安超达通讯有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初863号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初863号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "小米科技有限责任公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为销售侵权商品的商店，未涉及生产或上游角色；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：仅有原告购买的一个产品，无侵权行为本身的经营数据；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+      "extraction_evidence": "被告超达公司辩称，其从别人处购进被控侵权产品；庭审中，被告认可其销售了涉案被控侵权产品；文中未提及行政处罚和重复侵权信息；无规模化经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:44:21",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\33.json",
+      "record_index": 8,
+      "record_key": "f35d4af24507792b5873",
+      "origin_filename": "小米科技有限责任公司与西某人民东路易佳通讯店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初867号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初867号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "小米科技有限责任公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户通讯店，从事终端销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；quantified_data_present=0：文书中无具体侵权数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告提出有进货来源，但法院未采信或未讨论。",
+      "extraction_evidence": "被告角色：\"被告并非生产者，且有进货来源\"、\"西某XX路XX店于2018年3月19日经西安市工商行政管理局临潼分局核准注册\"；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:06:25",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 9,
+      "record_key": "850aaa0e7714cca581e6",
+      "origin_filename": "小米科技有限责任公司与陕西祥龙通讯有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初864号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初864号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "小米科技有限责任公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告销售侵权产品，为终端零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；scale=0：无规模化经营数据",
+      "extraction_evidence": "店铺内悬挂的营业执照显示为‘陕西祥龙通讯有限公司’字样；文中未提及行政处罚；文中未提及重复侵权；文中未提及规模化经营数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:10",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 10,
+      "record_key": "d70501b397ad13dd538d",
+      "origin_filename": "成都市郫都区食品工业协会与西某天旭粮油干货批发部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初733号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初733号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营店铺销售，未提及生产或供货来源；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后证据；quantified_data_present=0：无具体经营数据；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "defendant_role：被告天旭批发部认可涉案店铺是其经营，被控侵权产品系其销售。；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale_detail_raw：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:00",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 11,
+      "record_key": "d8f3ec082fb03cada707",
+      "origin_filename": "晶华宝岛(北京)眼镜有限公司与宝鸡宝岛眼镜有限公司侵害商标权及不正当竞争纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初98号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初98号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "晶华宝岛(北京)眼镜有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是眼镜零售店铺，主要经营验光配镜及零售，属于终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；scale=0：文书中没有侵权行为的具体数量或金额数据，经营面积描述不足以显示规模化经营",
+      "extraction_evidence": "被告角色：主要经营验光配镜及零售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：经营面积高达200多平米，经营时间长达8年"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:00",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 12,
+      "record_key": "b3fbde59e0b0369ed173",
+      "origin_filename": "泸州老窖股份有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初1262号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初1262号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "2019年8月16日购买两瓶支付1700元；2020年1月12日购买两瓶支付1640元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "泸州老窖股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，经营烟酒商行，从事零售业务；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无证据显示被告收到通知后继续侵权或存在另案判决；quantified_data_present=1：文中有具体购买数量和金额数据；commercial_scale_signal=0：数据仅显示小额零售，未达规模化；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+      "extraction_evidence": "被告角色依据：被告鼎鑫商店辩称，被告确实销售了被控侵权产品；行政处罚依据：文中未提及；重复侵权依据：文中未提及；经营规模依据：购买了两瓶“国窖1573”，共支付人民币壹仟柒佰元整；购买了外包装标识为“国窖1573”的白酒两瓶，收款金额为1640元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:28",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 13,
+      "record_key": "c32c6ccdda4c25200427",
+      "origin_filename": "潍柴动力股份有限公司与西安扬帆远航进出口有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初532号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初532号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查获假冒原告商标标识的不同型号的燃油滤清器67件、除水放心滤5件，节温器13件，发电机8台，起动机4台，共计97件，涉案金额达8286.8元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "潍柴动力股份有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear:被告是销售商品的经销商，具体角色不清楚；admin_or_criminal=1:文书中明确有行政处罚决定书；repeat=0:文书中无重复侵权或通知后继续侵权的记载；scale=0:数据显示为小额零售，不是规模化经营。",
+      "extraction_evidence": "被告作为专门从事汽车配件的经销商；西安市工商行政管理局国际港务区分局作出行政处罚决定书；文中未提及重复侵权或通知后继续侵权；查扣97件侵权商品。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:35",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 14,
+      "record_key": "7a718e98a9738166e4eb",
+      "origin_filename": "潍柴动力股份有限公司与西安新动力工程机械有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初542号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初542号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "查获假冒原告商标标识的不同型号的燃油滤清器373件、机油滤清器233个，共计606件",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "潍柴动力股份有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear: 被告为汽车配件销售公司，文书未明确其为生产者或终端零售个体户；admin_or_criminal=1: 文书明确提及针对被告的行政处罚决定书；repeat_or_post_notice=0: 文书无重复侵权或通知后继续侵权的记载；quantified_data_present=1: 文书中有查获侵权商品数量和违法经营额的具体数据；commercial_scale_signal=1: 查扣侵权商品共计606件，超过500件，显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：其主要销售汽车配件，销量不大；行政处罚：西安市工商行政管理局国际港务区分局作出西市监工港处字[2019]第21号《行政处罚决定书》；重复侵权：文中未提及；经营规模：查获假冒原告商标标识的不同型号的燃油滤清器373件、机油滤清器233个，共计606件。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:07",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 15,
+      "record_key": "b57b93ae7c0ed1dd8a17",
+      "origin_filename": "潍柴动力股份有限公司与西安金铂锐轴承有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初531号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初531号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查获假冒原告商标标识的空压机2台，发动机垫片修理包3套，水泵总成1台，涉案金额2584.78元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "潍柴动力股份有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear: 被告为汽车配件经销商，文书中未明确其具体角色；admin_or_criminal=1: 文书中明确记载行政处罚决定书；admin_criminal_same_defendant=1: 行政处罚针对本案被告；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99: 不适用；quantified_data_present=1: 文书中有具体数量和金额数据；commercial_scale_signal=0: 查扣数量少，金额小，显示小额零售；scale_detail_raw: 摘录相关数据原文；legal_source_defense=1: 被告提出合法来源抗辩，法院未采信；plaintiff_name_raw: 原告名称原文。",
+      "extraction_evidence": "被告作为专门从事汽车配件的经销商；西咸新区市场监督管理局沣东新城分局于2019年6月10日对其作出了行政处罚；查获假冒原告商标标识的空压机2台，发动机垫片修理包3套，水泵总成1台，按照原告的市场销售价计算涉案金额达2584.78元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:06",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 16,
+      "record_key": "c0c82c0d3e80f5e90407",
+      "origin_filename": "潍柴动力股份有限公司与西安鑫兆兴汽车配件有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初548号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初548号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查获假冒原告商标标识的扬柴4102电喷35台，违法经营额为855元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "潍柴动力股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是汽车配件经销商，从事小规模销售；admin_or_criminal=1：文中有行政处罚决定书针对被告；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=1：有查扣数量和违法经营额；commercial_scale_signal=0：数据量小，不构成规模化；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "行政处罚决定书认定违法经营额为855元，没收侵权商品水泵21台；查扣扬柴4102电喷35台。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:03",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 17,
+      "record_key": "e3b54ca9ece1c31517fa",
+      "origin_filename": "潍柴动力股份有限公司与西某沛东新城飞雪汽车配件销售经销部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初550号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初550号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查获假冒原告商标标识的商品共计139件，涉案金额3950.1元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "潍柴动力股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为汽车配件销售经销部，从事终端销售；admin_or_criminal=1:文中有行政处罚决定书；admin_criminal_same_defendant=1:行政处罚针对本案被告；repeat_or_post_notice=0:文书未提及重复侵权或通知；quantified_data_present=1:有查扣数量和金额数据；commercial_scale_signal=0:数据规模小，不足以显示规模化；legal_source_defense=0:被告未作答辩，未提出抗辩",
+      "extraction_evidence": "被告角色：'西某XX城飞雪汽车配件销售经销部'；行政处罚：'西某市场监督管理局XX城分局于2019年6月10日对其作出了行政处罚'；重复侵权：'文中未提及'；经营规模：'查获假冒原告商标标识的的主轴瓦84片，连杆轴瓦48片，活塞6套，水泵1台共计139件，涉案金额3950.1元'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:46",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 18,
+      "record_key": "3a73e6acae821dd2b8db",
+      "origin_filename": "潍柴动力股份有限公司与陕西达嘉汽车配件有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初543号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初543号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "查获假冒原告商标标识的不同型号的燃油滤清器368件，机油滤清器213件，共计581件",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "潍柴动力股份有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear: 文书只说明被告是汽车配件经销商，未明确其为生产者或终端零售商；admin_or_criminal=1: 文书中提到工商国际港务区分局对被告作出行政处罚；admin_criminal_same_defendant=1: 行政处罚决定书明确针对本案被告达嘉公司；repeat_or_post_notice=0: 文书中无被告重复侵权或收到通知后继续侵权的记载；repeat_notice_same_defendant=99: 不适用；quantified_data_present=1: 文书中提供了查扣数量581件和违法经营额646.4元；commercial_scale_signal=1: 查扣假货581件超过500件，显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: \"被告作为专门从事汽车配件的经销商\"; admin_or_criminal: \"工商国际港务区分局于2019年7月5日对其作出了行政处罚\"; repeat: \"文中未提及\"; scale: \"查获假冒原告商标标识的不同型号的燃油滤清器368件，机油滤清器213件，共计581件\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:44",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 19,
+      "record_key": "130ef81ebdb9d83d36ea",
+      "origin_filename": "福州米厂与西安经济技术开发区小榕树超市、西安市兴粮发粮油商贸有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初51号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初51号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "被告小榕树超市销售‘红宇稻花香米（5KG）’、‘真空装稻花香米’、‘兴粮发稻花香米（5KG）’商品各一袋，单价分别为39元、45元、48元，合计132元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "福州米厂",
+      "extraction_reason": "defendant_role=source_or_controller：法院查明兴粮发公司是生产者并供货，属于货源供应方；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有销售数量和金额数据；commercial_scale_signal=0：数据显示小额零售，三袋大米合计132元；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告兴粮发公司认可被控侵权产品系其公司生产并供货给小榕树超市；被告小榕树超市销售被控侵权产品各一袋，合计132元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:39",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 20,
+      "record_key": "5cabd79fab3268898f9d",
+      "origin_filename": "绥化双源米业有限责任公司、西安经济技术开发区小榕树超市等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)陕**知民初51号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初51号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "2019年10月7日，被告小榕树超市销售“红宇稻花香米（5KG）”、“真空装稻花香米”、“兴粮发稻花香米（5KG）”商品各一袋，单价分别为39元、45元、48元，合计132元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "福州米厂",
+      "extraction_reason": "defendant_role=source_or_controller: 文书认定兴粮发公司与双源公司共同生产被控侵权产品；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中未提及重复侵权或通知后继续侵权；quantified_data_present=1: 文书中有销售金额数据；commercial_scale_signal=0: 销售金额132元显示为小额零售；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：兴粮发公司认可被控侵权产品由其公司生产；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告小榕树超市销售“兴粮发稻花香米（5KG）”商品各一袋，合计132元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:38",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 21,
+      "record_key": "8d0759dc75466cdc002e",
+      "origin_filename": "西安云睿网络科技有限公司与西安雪狼网络科技有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": ""
+    },
+    "extracted": {
+      "case_number": "文中未提及",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "游戏下载次数为25363次，显示该软件有57万次安装",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "云睿公司",
+      "extraction_reason": "defendant_role=source_or_controller:被告是软件开发者和运营者，属于品牌经营方；admin_or_criminal=0:文书中没有涉及行政处罚或刑事关联；repeat_or_post_notice=1:原告关联公司发起投诉后被告继续侵权；quantified_data_present=1:有具体下载和安装次数数据；commercial_scale_signal=1:数据规模显示规模化经营",
+      "extraction_evidence": "被告角色：雪狼公司所开发‘手狼游戏软件’V1.0于2016年10月31日开发完成；行政处罚：文中未提及；重复侵权：2017年5月4日，游星公司就雪狼公司在苹果公司‘App Store’上发布的‘手狼 – 狼人杀online语音游戏’发起商标权侵权投诉；经营规模：游戏下载次数为25363次，显示该软件有57万次安装"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:42",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 22,
+      "record_key": "a483c1e2a92d607ec778",
+      "origin_filename": "香奈儿股份有限公司与张某,陕西银邦经营管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初398号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初398号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：依据文书描述张某通过商铺销售假冒商品，是终端零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：依据原告向银邦公司发函，银邦公司通知张某停止侵权，但张某在通知后继续销售；quantified_data_present=0：文书中没有侵权行为的具体数量或金额数据；commercial_scale_signal=99：无量化数据，无法判断规模；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：“被告张某通过位于西安市XX路的西北商贸中心内负一层D012号商铺长期从事销售假冒原告涉案注册商标的商品。”；重复侵权：“2019年4月8日,原告的代理人在公证人员的监督下,再次来到西北商贸中心,在负一层编号D012号的一家门头为“香香名品包”的店铺内购买了标识为“CHANEL”的包一个”；“2019年2月28日，银邦公司向涉案商户发出停止售假行为通知书，涉案商户在通知书上承诺签名。”；行政处罚：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:14",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 23,
+      "record_key": "948f74ea222d2611765b",
+      "origin_filename": "香奈儿股份有限公司与陕西银邦经营管理有限公司,王某侵害商标权纠纷一审民事----.docx",
+      "case_number": ""
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初397号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "2018年12月13日购买价格为200元，2019年4月8日购买价格为280元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 王某是销售假冒商品的个体户，从事小规模终端销售；admin_or_criminal=0: 文书中没有提到针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 原告向银邦公司发律师函后，王某继续侵权；scale=0: 数据显示小额零售，无规模化证据",
+      "extraction_evidence": "被告角色：被告王某通过位于西安市XX路的西北商贸中心内负一层D269号商铺长期从事销售假冒原告涉案注册商标的商品；重复侵权：原告此后对在涉案市场进行了复查，发现涉案商铺继续销售假冒原告涉案注册商标的商品；经营规模：购买价格为200元；购买价格为280元；行政处罚：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:58",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "33",
+      "source_json_path": "data\\stage2_structured\\33.json",
+      "record_index": 24,
+      "record_key": "e94c31dc105f7c49f93b",
+      "origin_filename": "香奈儿股份有限公司与陕西银邦经营管理有限公司,西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初399号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初399号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告西某为销售假冒商品的终端商铺；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发律师函后被告继续侵权；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：文中未直接描述，但隐含销售行为；重复侵权：原告向银邦公司发出律师函后，再次公证购买到假冒商品；行政处罚：文中未提及；经营规模：文中未提及。"
+    }
+  }
+]

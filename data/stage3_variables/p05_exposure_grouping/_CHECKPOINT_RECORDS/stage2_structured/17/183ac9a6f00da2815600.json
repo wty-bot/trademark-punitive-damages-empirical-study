@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:54:18",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "17",
+    "source_json_path": "data\\stage2_structured\\17.json",
+    "record_index": 3,
+    "record_key": "183ac9a6f00da2815600",
+    "origin_filename": "中升（大连）集团有限公司、陕西中星行实业发展有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1779号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1779号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中升（大连）集团有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告为公司，经营汽车销售，角色不明确；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中未提供侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营。",
+    "extraction_evidence": "被告角色：'被告位于陕西省，成立于2014年11月18日'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

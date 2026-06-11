@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:46:41",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "6",
+    "source_json_path": "data\\stage2_structured\\6.json",
+    "record_index": 17,
+    "record_key": "6397847fa760721a4fff",
+    "origin_filename": "西安市莲湖区兴坛百货店、上海飞科电器股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)陕****民初6768号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****民初6768号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "商品界面显示交易成功56件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海飞科电器股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，从事零售业务；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后证据；quantified_data_present=1：文中有交易成功56件的数据；commercial_scale_signal=0：56件属于小额零售，无规模化经营证据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：'淘宝店铺经营者证照信息显示,“戴家IT电器”店铺的经营者为被告兴坛百货店。兴坛百货店成立于2019年9月23日，属于个体工商户'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：'商品界面显示交易成功56件'"
+  }
+}

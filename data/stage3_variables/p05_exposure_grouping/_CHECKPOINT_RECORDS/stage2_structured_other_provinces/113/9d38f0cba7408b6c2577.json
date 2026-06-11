@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:16:23",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "113",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+    "record_index": 5,
+    "record_key": "9d38f0cba7408b6c2577",
+    "origin_filename": "新疆伊力特实业股份有限公司与新某、单某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)新**民初435号"
+  },
+  "extracted": {
+    "case_number": "(2020)新**民初435号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "单某自述，其从2018年8月初至2019年9月期间，从案外人处进购假冒原告“伊力牌”、“伊力柔雅”注册商标的“伊力老窖”（500ml）126瓶、“伊力老窖”（250ml）280瓶、“伊力柔雅”（元青花）18瓶、“伊力柔雅”（蓝花瓷）78瓶，合计502瓶在其与李连成共同经营的新某进行销售。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "新疆伊力特实业股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为零售店铺经营者，销售侵权商品；admin_or_criminal=1：文书中提及针对金鑫商店的行政处罚决定书，且金鑫商店与本案被告关联；repeat_or_post_notice=1：存在先前行政处罚和调解书，表明重复侵权；quantified_data_present=1：文书中列明侵权白酒合计502瓶；commercial_scale_signal=1：销售数量502瓶显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告新悦购物经营范围：销售食品、日用品。行政处罚决定书针对金鑫商店。单某自认金鑫商店实际系其经营。单某进购假冒白酒合计502瓶。"
+  }
+}

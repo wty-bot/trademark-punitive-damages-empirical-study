@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:24:18",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 5,
+    "record_key": "2b65c67ea46fcd0457ae",
+    "origin_filename": "广州宝洁有限公司、朱某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初17633号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初17633号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "当场查获大量的假冒注册商标的汰渍、立白、雕牌洗衣粉成品一批（正品市场中间价格合计为40972.04元）",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州宝洁有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告朱某委托被告何某生产灌装假冒商品；admin_or_criminal=1：刑事判决书判决被告犯假冒注册商标罪；repeat_or_post_notice=1：刑事判决书是针对本案被告的另案生效判决；commercial_scale_signal=0：查获金额4万余元但无具体件数显示规模化经营。",
+    "extraction_evidence": "被告角色：‘被告朱某委托被告何某在东莞市中堂镇...生产灌装假冒注册商标的汰渍、立白、雕牌等洗衣粉。’；行政处罚/刑事关联：‘东莞市第一人民法院作出的（2022）粤1971刑初2449号刑事判决书判决被告朱某、何某犯假冒注册商标罪。’；经营规模：‘当场查获大量的假冒注册商标的汰渍、立白、雕牌洗衣粉成品一批（正品市场中间价格合计为40972.04元）’。"
+  }
+}

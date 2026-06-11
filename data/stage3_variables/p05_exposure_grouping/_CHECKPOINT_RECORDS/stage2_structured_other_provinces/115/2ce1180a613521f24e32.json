@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:20:11",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "115",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\115.json",
+    "record_index": 20,
+    "record_key": "2ce1180a613521f24e32",
+    "origin_filename": "苏州某公司;骆某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)粤****民初2461号"
+  },
+  "extracted": {
+    "case_number": "(2025)粤****民初2461号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告骆某经营的拼多多网店销售链接显示“已拼192件”。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "苏州某有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是拼多多平台电商经营者，经营规模不明；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文书中有关于销售数量的具体数据；commercial_scale_signal=0：销售数据显示未达到规模化经营标准；legal_source_defense=1：被告提出合法来源抗辩但未被法院采信。",
+    "extraction_evidence": "被告角色：被告骆某经营的拼多多网店；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：该商品页面显示“已拼192件”。"
+  }
+}

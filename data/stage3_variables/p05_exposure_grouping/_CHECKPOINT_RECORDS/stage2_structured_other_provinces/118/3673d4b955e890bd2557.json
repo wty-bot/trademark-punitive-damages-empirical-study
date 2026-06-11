@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:25:12",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 17,
+    "record_key": "3673d4b955e890bd2557",
+    "origin_filename": "某某（中国）热水器有限公司、郑某森等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初15420号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初15420号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "天猫平台交易金额达到7000万余元；京东平台交易金额达到2300万余元；店铺评价数量达100000＋。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "某某（中国）热水器有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告某乙公司生产制造销售侵权商品，被告某某公司代加工，被告郑某森、郑某深度参与；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无另案生效判决、通知后继续侵权或授权终止后继续使用的记载；quantified_data_present=1：文书中提供了天猫7000万余元、京东2300万余元等具体销售数据；commercial_scale_signal=1：销售金额巨大，显示规模化经营；legal_source_defense=1：被告某某公司提出信赖利益抗辩，法院未采信。",
+    "extraction_evidence": "被告角色：被告某乙公司自2019年5月开始生产制造销售储水式电热水器；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：天猫平台交易金额达到7000万余元，京东平台交易金额达到2300万余元。"
+  }
+}

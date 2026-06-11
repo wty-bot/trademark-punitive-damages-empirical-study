@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:16:40",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "113",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+    "record_index": 14,
+    "record_key": "c44c2b4cf164c338227f",
+    "origin_filename": "泸州老窖股份有限公司与焉某侵害商标权纠纷一审民事----(1).docx",
+    "case_number": "(2020)新**知民初11号"
+  },
+  "extracted": {
+    "case_number": "(2020)新**知民初11号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户零售店，无生产或供货行为；admin_or_criminal=1:文中有针对被告的行政处罚决定书；repeat_or_post_notice=1:被告连续两次被行政处罚销售假酒；scale=0:仅查获1瓶假酒，无规模化经营数据；legal_source_defense=1:被告辩称商品系朋友赠送但未提供证据。",
+    "extraction_evidence": "被告角色：萌萌商店系个体工商户，经营范围零售；行政处罚：2018年和2019年分别被行政处罚；重复侵权：被告接连销售假酒；经营规模：查获1瓶假酒。"
+  }
+}

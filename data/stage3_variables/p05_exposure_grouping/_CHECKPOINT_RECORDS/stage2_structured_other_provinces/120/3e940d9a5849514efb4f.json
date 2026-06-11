@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:28:07",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "120",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\120.json",
+    "record_index": 3,
+    "record_key": "3e940d9a5849514efb4f",
+    "origin_filename": "佛山市真格信息技术有限公司、广州雪果商贸商行等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初1206号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初1206号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "佛山市真格信息技术有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告是电商经营者，经营规模不明；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后继续侵权的记载；commercial_scale_signal=99:无法判断规模化经营。",
+    "extraction_evidence": "雪果商行系个人独资企业，投资人为颜某，成立于2021年8月9日，经营范围包括互联网销售（除销售需要许可的商品）、服装服饰零售、服装服饰批发等。文中未提及行政处罚、重复侵权及具体经营规模数据。"
+  }
+}

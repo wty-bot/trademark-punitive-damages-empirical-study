@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:11:36",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "38",
+    "source_json_path": "data\\stage2_structured\\38.json",
+    "record_index": 18,
+    "record_key": "73f8d9908e007218b0da",
+    "origin_filename": "江苏雪豹日化有限公司与西某天永百货批发部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初141号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初141号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "江苏雪豹日化有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear:被告为批发部，文书中描述其从事批发和销售，但未明确其为生产者或供货来源；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0:文书中没有具体侵权行为的数量或金额数据；commercial_scale_signal=99:无数据，无法判断规模化经营；legal_source_defense=1:被告提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "defendant_role:在其经营的场所内批发、销售标有原告注册商标的油污净产品；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；scale_detail_raw:文中未提及；legal_source_defense:被告主张合法来源抗辩...本院不予采信。"
+  }
+}

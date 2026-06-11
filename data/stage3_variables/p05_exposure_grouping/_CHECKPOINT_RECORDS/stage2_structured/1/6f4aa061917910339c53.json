@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:42:42",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "1",
+    "source_json_path": "data\\stage2_structured\\1.json",
+    "record_index": 14,
+    "record_key": "6f4aa061917910339c53",
+    "origin_filename": "某科技有限责任公司与彭某某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)陕****知民初498号"
+  },
+  "extracted": {
+    "case_number": "(2025)陕****知民初498号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "该链接包含多款小米电视机，价格在1968元起，已售25",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某科技有限责任公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是淘宝店铺经营者，经营规模不明；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有已售25件的具体数量数据；commercial_scale_signal=0：已售25件和销售额约5万元不足以显示规模化经营；legal_source_defense=0：被告未答辩，未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：淘宝网披露的‘米电器’店铺经营者为本案被告彭某某；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：该链接包含多款小米电视机，价格在1968元起，已售25"
+  }
+}

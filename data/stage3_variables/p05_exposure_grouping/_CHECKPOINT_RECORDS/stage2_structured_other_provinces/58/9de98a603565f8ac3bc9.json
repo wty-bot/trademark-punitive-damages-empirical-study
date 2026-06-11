@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:14:02",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "58",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\58.json",
+    "record_index": 2,
+    "record_key": "9de98a603565f8ac3bc9",
+    "origin_filename": "上海赛一环保设备有限公司与常州溢水环境工程有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)沪****民初44661号"
+  },
+  "extracted": {
+    "case_number": "(2021)沪****民初44661号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告溢水公司向上证所基地项目的供货金额为510,560元。",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "上海赛一环保设备有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 被告溢水公司生产销售侵权产品，法院认定其为侵权商品的生产者；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 被告溢水公司曾收到原告警告函并承诺不再侵权，但后续又实施侵权行为；scale=1: 文书中有具体合同金额和供货金额数据，显示规模化经营。",
+    "extraction_evidence": "被告溢水公司未经许可与他人签订协议，生产、销售涉案侵权产品的行为构成商标侵权；文中未提及；2013年1月7日，原告向被告溢水公司发函告知其使用“SCII”的行为构成商标侵权，被告回函承诺不再侵权；被告溢水公司向上证所基地项目的供货金额为510,560元；被告皖能公司系销售不知道是侵犯注册商标专用权的商品，能证明该商品是自己合法取得并说明提供者，不承担赔偿责任。"
+  }
+}

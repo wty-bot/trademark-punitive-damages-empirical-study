@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:14:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "58",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\58.json",
+    "record_index": 13,
+    "record_key": "b6c4075ab309ce29ee2f",
+    "origin_filename": "某某公司与某某酒店侵害商标权纠纷，不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2021)沪****民初31896号"
+  },
+  "extracted": {
+    "case_number": "(2021)沪****民初31896号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "房间总数50间，平均入住率40%，平均客房单价80元，经营时间从2015年9月1日至2021年10月27日",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某集团1",
+    "extraction_reason": "defendant_role=source_or_controller：被告是原授权终止后继续使用商标；admin_or_criminal=0：文中未提及行政处罚或刑事；repeat_or_post_notice=1：授权终止后继续使用商标；quantified_data_present=1：文中有房间数、入住率、单价等数据；commercial_scale_signal=1：50间客房和营业收入计算显示规模化；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：李某于解约后注册被告并擅自使用“骏怡”标识；行政处罚：文中未提及；重复侵权：李某于2015年8月31日原告同意解约后擅自使用；经营规模：房间总数50间，平均入住率40%，平均客房单价80元。"
+  }
+}

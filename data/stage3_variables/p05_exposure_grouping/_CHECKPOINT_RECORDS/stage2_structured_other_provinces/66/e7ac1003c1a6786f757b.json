@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:27:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "66",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+    "record_index": 24,
+    "record_key": "e7ac1003c1a6786f757b",
+    "origin_filename": "辽宁大禹防水科技发展有限公司与辽阳市辽盘防水材料厂侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)辽**民初274号"
+  },
+  "extracted": {
+    "case_number": "(2021)辽**民初274号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查扣4个厚的防水材料305卷和3个厚的防水材料276卷，共计581卷；3个厚防水材料单价为40元，4个厚的防水材料单价为50元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "辽宁大禹防水科技发展有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确提到被告生产侵权产品；admin_or_criminal=1：有市场监管局的行政强制措施；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：无相关记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有查扣数量和单价数据；commercial_scale_signal=1：查扣581卷，超过500件；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=辽宁大禹防水科技发展有限公司",
+    "extraction_evidence": "被告角色：被告生产的防水卷材上印有“”图案、“高升大禹”、“GAOSHENGDAYU”及“大禹防水”字样；行政处罚：灯塔市市场监督管理局的执法人员对被告进行了现场检查，发现涉嫌侵犯商标专用权的防水卷材581卷，并实施了先行登记保存；重复侵权：文中未提及；经营规模：查扣4个厚的防水材料305卷和3个厚的防水材料276卷，共计581卷。"
+  }
+}

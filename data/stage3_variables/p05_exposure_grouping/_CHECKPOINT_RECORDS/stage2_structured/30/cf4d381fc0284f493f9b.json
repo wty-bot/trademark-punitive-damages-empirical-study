@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:04:45",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "30",
+    "source_json_path": "data\\stage2_structured\\30.json",
+    "record_index": 17,
+    "record_key": "cf4d381fc0284f493f9b",
+    "origin_filename": "香港一慕集团有限公司与西某,浙江淘宝网络有限公司侵害商标权纠纷一审民事----(4).docx",
+    "case_number": "(2020)陕**知民初613号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初613号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "交易成功5件，库存2963件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "香港一慕集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：西某是个体工商户，从事小规模终端销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；scale=1：文书中有具体数量数据（交易成功5件，库存2963件），库存2963件显示规模化经营。",
+    "extraction_evidence": "被告角色：『被告西某是个体工商户，成立于2019年5月20日，经营者周志民，经营场所在陕西省西安市长安区XX街道XX村XX组XX号。经营范围包括服装鞋帽、家具、化妆品等。』；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：『交易成功5件，库存2963件』。"
+  }
+}

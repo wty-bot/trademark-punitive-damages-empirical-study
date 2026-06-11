@@ -1,0 +1,66 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 02:11:56",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "107",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\107.json",
+      "record_index": 1,
+      "record_key": "d2ca408cafea49668bf2",
+      "origin_filename": "原告泸州老窖股份有限公司与被告罗某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)川**民初99号"
+    },
+    "extracted": {
+      "case_number": "(2018)川**民初99号",
+      "claimed_economic_loss_raw": "100000元",
+      "claimed_reasonable_expenses_raw": "5000元",
+      "claimed_total_raw": "",
+      "awarded_total_raw": "20000元",
+      "awarded_economic_loss_raw": "",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "statutory",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 1,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 1,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有；判赔金额=有；计算方法=statutory（法院明确写明侵权获利可计算但适用法定赔偿更公平，依据Condition 3.5）；证据=侵权获利1，销售数据1，实际损失0，许可费0；基数=0（法院未认定明确计算基数，仅酌定赔偿）",
+      "damage_amount_evidence": "罗某每销售一瓶酒可以获得20元利润，其可获得的利益为84×20=1680元。适用法定赔偿对于泸州老窖公司更为公平。本院酌定由罗某赔偿泸州老窖公司侵犯商标专用权和为制止侵权行为的合理支出共计20000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 02:11:54",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "107",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\107.json",
+      "record_index": 2,
+      "record_key": "19f26446d6553eb8cc14",
+      "origin_filename": "泸州老窖股份有限公司与泸州市曲酒三厂、河北花冠酒业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)川**民初2198号"
+    },
+    "extracted": {
+      "case_number": "(2**7)川**民初2198号",
+      "claimed_economic_loss_raw": "人民币50万元",
+      "claimed_reasonable_expenses_raw": "21400元（包括公证费1200元、律师费2万元、打印复印费200元）",
+      "claimed_total_raw": "",
+      "awarded_total_raw": "共计22万元",
+      "awarded_economic_loss_raw": "",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "discretionary",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 0,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 0,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有；判赔金额=有；计算方法=discretionary: 法院未采用实际损失、侵权获利或许可费计算，综合因素酌定；证据=实际损失0/侵权获利0/许可费0/销售数据0；基数=不存在，法院认定未能证明侵权损失、侵权获益以及商标许可使用费",
+      "damage_amount_evidence": "基于本案现有证据未能证明侵权损失、侵权获益以及商标许可使用费的情况，本院综合考虑侵权行为的性质、涉案商标知名度、泸州老窖公司为本案诉讼聘请律师等，酌情确定曲酒三厂应承担包括维权合理开支在内22万元的赔偿责任"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:55:53",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "84",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+    "record_index": 3,
+    "record_key": "e707b0e599f910984037",
+    "origin_filename": "广州市花亦浓贸易有限公司与厦门映博贸易有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)闽****民初4034号"
+  },
+  "extracted": {
+    "case_number": "(2019)闽****民初4034号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 被告为京东平台电商经营者，经营规模不明；admin_or_criminal=0: 文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 被告在收到通知后继续侵权；scale=0: 无具体侵权行为经营数据；legal_source_defense=1: 被告提出合法来源抗辩但未被采信",
+    "extraction_evidence": "defendant_role: 映博公司在京东平台上的网店“映博家居专营店”主要从事批发业务；repeat_or_post_notice: 花亦浓公司采取电话通知和发起平台投诉等维权手法要求映博公司停止侵权行为，映博公司对此置之不理，继续从事侵权行为；legal_source_defense: 映博公司确实是销售不知道是侵犯注册商标专用权的商品；admin_or_criminal: 文中未提及"
+  }
+}

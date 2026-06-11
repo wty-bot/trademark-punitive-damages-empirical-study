@@ -1,0 +1,89 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:57:08",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "112",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\112.json",
+      "record_index": 0,
+      "record_key": "160c081f63d2ecd07eec",
+      "origin_filename": "北京某有限公司、中卫市某母婴生活馆等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)宁****知民初4号"
+    },
+    "extracted": {
+      "case_number": "(2023)宁****知民初4号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院未明确审查恶意或故意",
+      "serious_circumstances_reason": "法院未明确审查情节严重",
+      "base_reason": "法院认定计算基数不存在，因原告未提交证据证明损失或获利",
+      "gatekeeping_reason": "恶意=99（法院未明确审查恶意）；情节严重=99（法院未明确审查情节严重）；基数=0（原告未提交证据证明损失或获利）；主要理由=uncertain；举证门槛=1（法院因原告未提供损失或获利证据而无法确定计算基数）；法定赔偿替代=1（法院因基数难以确定而酌情确定赔偿金额）",
+      "gatekeeping_evidence": "原告没有提交证据证明被告侵权给其造成的损失大小，也没有提交证据证明被告侵权获得的利润"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 10:32:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "112",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\112.json",
+      "record_index": 1,
+      "record_key": "aa3ad2f10f01d97af4a3",
+      "origin_filename": "四川绵竹剑南春酒厂有限公司、李某甲等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)宁****知民初40号"
+    },
+    "extracted": {
+      "case_number": "(2024)宁****知民初40号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定侵权获利及实际损失均无法确定",
+      "gatekeeping_reason": "恶意=99+文中未提及；情节严重=99+文中未提及；基数=0+法院认定侵权获利及实际损失均无法确定；主要理由=uncertain；举证门槛=0+法院未明确因基数不足而不支持惩罚性赔偿；法定赔偿替代=1+法院因损失和获利无法确定而酌定赔偿",
+      "gatekeeping_evidence": "李某甲的侵权获利及剑南春酒厂因被侵权所受到的实际损失均无法确定"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:57:20",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "112",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\112.json",
+      "record_index": 2,
+      "record_key": "f246a11a1686ceb6136e",
+      "origin_filename": "广州小糊涂仙酒业有限公司、李某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2**1)宁**民初139号"
+    },
+    "extracted": {
+      "case_number": "(2**1)宁**民初139号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "insufficient_evidence",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院未审查恶意或故意要件",
+      "serious_circumstances_reason": "法院未审查情节严重要件",
+      "base_reason": "法院认定原告未提交侵权获利或实际损失的证据，计算基数不存在",
+      "gatekeeping_reason": "恶意=99，法院未审查；情节严重=99，法院未审查；基数=0，原告未提交相关证据，基数不存在；主要理由=insufficient_evidence；举证门槛=0，驳回理由不涉及基数证明困难；法定赔偿替代=1，法院因基数难以确定适用法定赔偿",
+      "gatekeeping_evidence": "广州小糊涂仙公司主张李某承担惩罚性赔偿，因其提交的证据不足以证明大武口区创益佳商行因销售以假充真的小糊涂仙白酒受到行政处罚的事实，该项诉讼请求不能成立，本院不予支持。"
+    }
+  }
+]

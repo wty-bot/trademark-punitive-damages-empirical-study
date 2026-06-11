@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:12:48",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "40",
+    "source_json_path": "data\\stage2_structured\\40.json",
+    "record_index": 0,
+    "record_key": "42c559b432f1067f59af",
+    "origin_filename": "中粮集团有限公司与丁某侵害商标权纠纷一审民事----(3).docx",
+    "case_number": "(2**9)陕**知民初700号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初700号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营烟酒商行销售商品，为终端零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无具体经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：'庭审中，被告对公证书所载涉案店铺系其经营无异议。'；行政处罚：'文中未提及'；重复侵权：'文中未提及'；经营规模：'文中未提及'。"
+  }
+}

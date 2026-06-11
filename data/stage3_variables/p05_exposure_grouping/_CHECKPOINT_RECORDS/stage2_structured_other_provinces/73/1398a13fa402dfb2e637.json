@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:37:23",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "73",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\73.json",
+    "record_index": 15,
+    "record_key": "1398a13fa402dfb2e637",
+    "origin_filename": "康明斯交流发电机技术系统有限公司、康明斯发电机技术（中国）有限公司与北京迈科斯发电机有限公司（原北京市斯坦福发电机有限公司）、扬州领先发电设备有限公司侵.docx",
+    "case_number": "(2**9)苏**民初1395号"
+  },
+  "extracted": {
+    "case_number": "(2**9)苏**民初1395号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "生产区域内有处于生产过程中的发电机数十台；一天的产量为6、7台大型发电机；年销售额约50-60万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "康明斯交流发电机技术系统有限公司、康明斯发电机技术（中国）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告涉及生产、销售，有生产现场和产量描述，是侵权商品的生产者；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文书中有产量、销售额等具体数据；commercial_scale_signal=1：年销售额50-60万元，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=康明斯交流发电机技术系统有限公司、康明斯发电机技术（中国）有限公司",
+    "extraction_evidence": "defendant_role：\"生产区域内有处于生产过程中的发电机数十台\"；\"发电机产品由被告北京迈科斯发电机有限公司生产\"；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：\"一天的产量为6、7台大型发电机\"；\"年销售额约50-60万元\""
+  }
+}

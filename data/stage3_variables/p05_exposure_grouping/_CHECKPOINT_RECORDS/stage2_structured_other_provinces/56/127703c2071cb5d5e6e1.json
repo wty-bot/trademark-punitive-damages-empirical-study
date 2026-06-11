@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:10:05",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "56",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\56.json",
+    "record_index": 6,
+    "record_key": "127703c2071cb5d5e6e1",
+    "origin_filename": "南阳七木生物科技有限公司与庄某等仿冒纠纷一审民事----.docx",
+    "case_number": "(2022)沪****民初9495号"
+  },
+  "extracted": {
+    "case_number": "(2022)沪****民初9495号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "截至商品下架之日，剔除退货及退款后的实际成交销售数量共计1,326件，销售金额共计387,685.67元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "南阳七木生物科技有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：庄某在拼多多平台开设店铺销售侵权商品，为终端销售者；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：庄某收到律师函后继续销售侵权商品；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=1：销售数据1,326件、387,685.67元显示规模化经营；legal_source_defense=0：庄某未作答辩，未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：庄某在“拼多多”网站上开设的“景轩芹”店铺销售了侵犯七木公司对涉案权利商标享有专用权的第20类枕头商品；行政处罚：文中未提及；重复侵权：涉案店铺在收到七木公司发送的律师函和权利商标证书后，仍然继续销售侵权产品；经营规模：截至商品下架之日，剔除退货及退款后的实际成交销售数量共计1,326件，销售金额共计387,685.67元"
+  }
+}

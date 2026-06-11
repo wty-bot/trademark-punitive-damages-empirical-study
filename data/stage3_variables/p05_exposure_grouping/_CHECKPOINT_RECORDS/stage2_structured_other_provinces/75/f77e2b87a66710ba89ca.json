@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:41:39",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "75",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\75.json",
+    "record_index": 20,
+    "record_key": "f77e2b87a66710ba89ca",
+    "origin_filename": "温州吉尔达鞋业有限公司、温州市鹿城区余未电子商务商行等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)浙****民初2245号"
+  },
+  "extracted": {
+    "case_number": "(2023)浙****民初2245号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告余未电子商行共计销售案涉女鞋12244双，销售金额为1212156元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "温州吉尔达鞋业有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院查明柯讷宽公司从案外人购进商品并发货，是侵权商品的供货来源；admin_or_criminal=1：文书中提到温州市鹿城区市场监督管理局对余未电子商行作出行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告余未电子商行；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文书中有销售数量12244双和销售金额1212156元等具体数据；commercial_scale_signal=1：销售数量12244双、金额超120万元，显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "被告角色：柯讷宽公司从案外人处购进并存放在仓库内；行政处罚：温州市鹿城区市场监督管理局于2022年12月5日对其作出行政处罚；重复侵权：文中未提及；经营规模：被告余未电子商行共计销售案涉女鞋12244双，销售金额为1212156元。"
+  }
+}

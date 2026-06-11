@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:52:40",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "91",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\91.json",
+    "record_index": 24,
+    "record_key": "2ee1812d3b2057234ad7",
+    "origin_filename": "高耐大、青岛成量工具有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)鲁****民初11941号"
+  },
+  "extracted": {
+    "case_number": "(2021)鲁****民初11941号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "查扣青岛成量工具有限公司侵犯“KORLOY”商标权的数控刀具共计360盒",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "高耐大因刀具（青岛）有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告为有限责任公司，经营范围包括批发零售，文书中主要体现为销售行为，未明确为生产者或供货来源；admin_or_criminal=1：文书明确提到市场监督管理局查扣被告侵权商品；admin_criminal_same_defendant=1：查扣针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有查扣数量数据；commercial_scale_signal=0：查扣360盒未达500件以上规模化标准；legal_source_defense=1：被告提出商品来源抗辩，法院未采信。",
+    "extraction_evidence": "被告角色：挂有“成量工具”标识的商铺，经确认为销售侵权商品的店铺；行政处罚：胶州市市场监督管理局查扣青岛成量工具有限公司侵犯“KORLOY”商标权的数控刀具共计360盒；重复侵权：文中未提及；经营规模：同行政处罚证据。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:04:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "99",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\99.json",
+    "record_index": 20,
+    "record_key": "15de79c080ea17414986",
+    "origin_filename": "晶华宝岛（北京）眼镜有限公司与利川市宝岛眼镜商行、赵某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)鄂**民初107号"
+  },
+  "extracted": {
+    "case_number": "(2020)鄂**民初107号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户从事眼镜零售；admin_or_criminal=0：文书未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书无重复侵权或通知后继续记载；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化经营证据；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+    "extraction_evidence": "被告角色：赵某于2016年11月23日注册登记“利川市宝岛眼镜商行”，类型为个人独资企业，经营范围为验光、配镜服务；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:47:49",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "8",
+    "source_json_path": "data\\stage2_structured\\8.json",
+    "record_index": 8,
+    "record_key": "eaaa66ee7d1125c0ef77",
+    "origin_filename": "西安市新城区应来日用品商行、江苏雪豹日化有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)陕****知民初28号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初28号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "江苏雪豹日化有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为日用品商行，从事终端零售，无生产或控制证据；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的证据；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：'被告应来日用品商行销售了涉案被控侵权产品'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

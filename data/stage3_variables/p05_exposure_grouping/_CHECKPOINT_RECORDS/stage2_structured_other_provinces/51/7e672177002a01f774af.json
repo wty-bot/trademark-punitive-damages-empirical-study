@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:02:01",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "51",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\51.json",
+    "record_index": 24,
+    "record_key": "7e672177002a01f774af",
+    "origin_filename": "鼎顺方国际品牌管理（北京）有限公司与林某等擅自使用与他人有一定影响的商品名称、包装、装潢等相同或者近似的标识纠纷一审民事----.docx",
+    "case_number": "(2020)京****民初40083号"
+  },
+  "extracted": {
+    "case_number": "(2020)京****民初40083号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "珍源堂公司提交的销售发票中2017年10月13日的开票金额共计217320.12元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "鼎顺方国际品牌管理（北京）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 被告珍源堂公司、春水漾公司、君悦公司被认定为生产者；admin_or_criminal=0: 文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 原告多次发出侵权警告后被告继续侵权；quantified_data_present=1: 有销售发票金额数据；commercial_scale_signal=1: 销售额21.7万显示规模化经营",
+    "extraction_evidence": "defendant_role: \"本院认定珍源堂公司从2016年10月至今所生产、销售的四个版本外包装的避孕套商品均构成侵权\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"我公司曾多次发出侵权警告，但珍源堂公司等被告不仅未收敛其行为\"；scale: \"珍源堂公司提交的销售发票中2017年10月13日的开票金额共计217320.12元\""
+  }
+}

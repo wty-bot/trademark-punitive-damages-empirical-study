@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:57:44",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "136",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+    "record_index": 4,
+    "record_key": "fa186974dbae0ab5e8a2",
+    "origin_filename": "MICHAELKORS（SWITZERLAND）INTERNATIONALGMBH与深圳金罗湖商业城有限公司深圳市罗湖区亭亭商店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)粤****民初904号"
+  },
+  "extracted": {
+    "case_number": "(2017)粤****民初904号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买价格人民币300元；购买价格人民币200元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "迈克寇斯（瑞士）国际股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告为个体工商户从事终端零售；admin_or_criminal=0: 文中未提及行政处罚或刑事关联；repeat_or_post_notice=1: 收到律师函后继续侵权；quantified_data_present=1: 有具体购买价格数据；commercial_scale_signal=0: 数据显示为小额零售；legal_source_defense=1: 被告提出来源抗辩但未采信。",
+    "extraction_evidence": "被告角色：被告深圳市罗湖区亭亭商店为个体工商户，经营场所为深圳市罗湖区南湖街道建设路罗湖商业城5039。重复侵权：2016年4月18日，原告向被告发出律师函，要求制止侵权行为，但被告继续销售假冒商品。经营规模：购买价格人民币300元；购买价格人民币200元。行政处罚：文中未提及。"
+  }
+}

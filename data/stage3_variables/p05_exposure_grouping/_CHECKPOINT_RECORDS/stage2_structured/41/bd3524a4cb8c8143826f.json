@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:14:51",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "41",
+    "source_json_path": "data\\stage2_structured\\41.json",
+    "record_index": 19,
+    "record_key": "bd3524a4cb8c8143826f",
+    "origin_filename": "江苏日工建机润滑系统有限公司与西安新旭腾商贸有限公司、济宁日工嘉禾石油化工有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初780号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初780号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "江苏日工建机润滑系统有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：济宁日工公司是生产者；admin_or_criminal=0：文书中无行政处罚记载；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化数据；legal_source_defense=1：被告提出合法来源抗辩但未采信",
+    "extraction_evidence": "defendant_role：济宁日工公司生产、销售商品；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及；commercial_scale_signal：文中未提及；legal_source_defense：西安新旭腾公司答辩称其销售的商品有合法来源"
+  }
+}

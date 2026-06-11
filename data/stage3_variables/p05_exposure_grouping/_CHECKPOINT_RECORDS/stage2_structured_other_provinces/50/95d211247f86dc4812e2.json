@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:59:21",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "50",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\50.json",
+    "record_index": 22,
+    "record_key": "95d211247f86dc4812e2",
+    "origin_filename": "美国旅安有限公司与玖鹏国际贸易（北京）有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)京****民初22841号"
+  },
+  "extracted": {
+    "case_number": "(2021)京****民初22841号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "货号为H819的行李箱产品销量为1万，货号为H801铝框的行李箱产品销量为500，货号为H807的行李箱产品销量为1000",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "美国旅安有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 法院认定被告是生产者，包装盒和标签显示被告企业名称和厂址；admin_or_criminal=0: 文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 原告提交多次投诉记录，被告收到通知后继续侵权；scale=1: 文书中有具体销量数据显示规模化经营",
+    "extraction_evidence": "defendant_role: \"涉案产品1的包装盒及产品标签上明确标有被告的企业名称及厂址等信息\"; admin_or_criminal: \"文中未提及\"; repeat_or_post_notice: \"编号为TC-2020-1598158842495986的投诉单于2020年8月23日提交成功，被投诉方为玖鹏国际贸易（北京）有限公司\"; scale: \"货号为H819的行李箱产品销量为1万\""
+  }
+}

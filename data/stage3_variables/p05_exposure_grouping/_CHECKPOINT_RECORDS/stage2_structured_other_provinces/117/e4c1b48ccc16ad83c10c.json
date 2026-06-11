@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:22:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "117",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+    "record_index": 9,
+    "record_key": "e4c1b48ccc16ad83c10c",
+    "origin_filename": "广州宝洁有限公司、广州市隆琪儿化妆品有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤0111民初15092号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤0111民初15092号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州宝洁有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文中提及被告生产、销售侵权产品；admin_or_criminal=1：文中有行政处罚决定书摘要；repeat_or_post_notice=0：无重复侵权或通知记载；scale=99：无具体数据无法判断规模化经营。",
+    "extraction_evidence": "被告角色：原告诉求中“停止生产、销售、仓储被诉侵权产品”；行政处罚：法院查明中“（公证书及行政处罚决定书内容摘要）”；重复侵权：文中未提及；经营规模：文中未提及具体数据。"
+  }
+}

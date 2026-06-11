@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:09:24",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "56",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\56.json",
+    "record_index": 0,
+    "record_key": "c3db130e14a8b872c96c",
+    "origin_filename": "ITTManufacturingEnterprisesLLC等与某某有限公司等侵害商标权纠纷,不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2022)沪****民初21313号"
+  },
+  "extracted": {
+    "case_number": "(2022)沪****民初21313号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "ITTManufacturingEnterprisesLLC、某某公司7",
+    "extraction_reason": "defendant_role=source_or_controller：被告是原员工离职后成立公司专营原告品牌；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告发送律师函后被告继续侵权；scale=99：文书中无具体数量或金额数据，无法判断规模化经营",
+    "extraction_evidence": "defendant_role: 被告二从原告处离职后成立了被告一某某公司1，专营原告享有商标权的ITTGoulds品牌泵的备件供应及售后维修；admin_or_criminal: 文中未提及；repeat_or_post_notice: 2016年7月5日，原告ITT公司委托某某律师事务所1向被告某某公司1发送《律师函》；scale: 文中未提及"
+  }
+}

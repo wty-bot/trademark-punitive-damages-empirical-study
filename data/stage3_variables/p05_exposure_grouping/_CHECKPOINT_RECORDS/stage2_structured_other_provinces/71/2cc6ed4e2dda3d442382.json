@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:32:56",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "71",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\71.json",
+    "record_index": 4,
+    "record_key": "2cc6ed4e2dda3d442382",
+    "origin_filename": "宁波罗蒙电子商务有限公司、常熟市斯道科服装贸易有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)苏****民初5180号"
+  },
+  "extracted": {
+    "case_number": "(2022)苏****民初5180号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "经查扣侵权服装共计1918件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "宁波罗蒙电子商务有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告通过淘宝网店销售，经营规模不明；admin_or_criminal=1：文中有行政处罚记载；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有查扣数量1918件；commercial_scale_signal=1：查扣1918件显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：被告通过在淘宝网络平台上开设的“UncleZhang专注精品男装”网店对外销售前述侵权物品；admin_or_criminal：常熟市监局对被告斯道科公司作出行政处罚，没收侵权服装1918件，罚款10万元；repeat_or_post_notice：文中未提及；scale_detail_raw：经查扣侵权服装共计1918件；legal_source_defense：文中未提及。"
+  }
+}

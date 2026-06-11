@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:56:05",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "135",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\135.json",
+    "record_index": 9,
+    "record_key": "b704e6a2df0e122f1ac4",
+    "origin_filename": "浙江洁丽雅针纺织品销售有限公司与新会区司前镇华客百货侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)粤****民初3944号"
+  },
+  "extracted": {
+    "case_number": "(2017)粤****民初3944号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "浙江洁丽雅针纺织品销售有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事小规模零售商店；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据，显示为小额零售。",
+    "extraction_evidence": "被告角色：'被告于2015年6月11日成立，属于个体工商户。'；行政处罚：'文中未提及'；重复侵权：'文中未提及'；经营规模：'文中未提及'。"
+  }
+}

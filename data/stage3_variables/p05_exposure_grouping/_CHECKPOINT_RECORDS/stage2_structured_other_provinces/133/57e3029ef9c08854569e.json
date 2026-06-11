@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:52:23",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "133",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\133.json",
+    "record_index": 1,
+    "record_key": "57e3029ef9c08854569e",
+    "origin_filename": "卡地亚国际有限公司与广州华锦信息技术有限公司、刘友华侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2018)粤****民初20093号"
+  },
+  "extracted": {
+    "case_number": "(2018)粤****民初20093号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "华锦公司于2017年下半年购进手镯18个、戒指132个、双环项链11条，违法经营额分别为718.2元、6864元、328.9元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "卡地亚国际有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 法院认定被告华锦公司生产并销售侵权产品；admin_or_criminal=1: 文书提及针对华锦公司的行政处罚决定书；repeat_or_post_notice=1: 被告2014年受处罚后2017年再次侵权；quantified_data_present=1: 文书有购进数量和违法经营额数据；commercial_scale_signal=0: 查扣量不足500件且销售额小。",
+    "extraction_evidence": "被告角色: '本院认定被控侵权手镯、戒指、项链由被告华锦公司生产并销售。'; 行政处罚: '天河区工商局于2018年8月23日作出穗天工商处字[2018]第2436号《行政处罚决定书》'; 重复侵权: '华锦公司曾在2014年因销售使用了原告第G892848号图形商标的首饰产品受到天河区工商局的行政处罚，继续销售侵权产品'; 经营规模: '华锦公司于2017年下半年购进手镯18个、戒指132个、双环项链11条，违法经营额分别为718.2元、6864元、328.9元。'"
+  }
+}

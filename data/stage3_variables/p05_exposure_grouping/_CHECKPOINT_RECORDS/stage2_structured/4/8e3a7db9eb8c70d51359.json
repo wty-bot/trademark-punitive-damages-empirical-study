@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:45:00",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "4",
+    "source_json_path": "data\\stage2_structured\\4.json",
+    "record_index": 17,
+    "record_key": "8e3a7db9eb8c70d51359",
+    "origin_filename": "福建某某公司与西安市某某百货商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)陕****知民初56号"
+  },
+  "extracted": {
+    "case_number": "(2024)陕****知民初56号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "福建某某公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，从事销售行为；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权经营数量或金额数据；commercial_scale_signal=0：无规模化经营数据，仅有公证购买60粒电池，属小额；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：西安市某某百货商行，类型为个体工商户；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：购买了××号电池60粒和其他若干商品；commercial_scale_signal：文中未提及规模化经营数据；legal_source_defense：文中未提及被告提出合法来源抗辩。"
+  }
+}

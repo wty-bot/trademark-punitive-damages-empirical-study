@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:09:10",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "55",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\55.json",
+    "record_index": 18,
+    "record_key": "2f259ab9190a19a04ffb",
+    "origin_filename": "某某公司与温某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)沪****民初34985号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初34985号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "涉“迪桑特”的商品数量为3,477件，销售金额为263,733.49元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "迪桑特（中国）有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告通过微信视频号直播销售假冒商品，为电商经营者，经营规模数据明确但文书未明确描述规模类型；admin_or_criminal=1：文书中提及针对本案被告的刑事判决；admin_criminal_same_defendant=1：刑事判决确认针对本案被告；repeat_or_post_notice=1：存在针对本案被告的另案生效刑事判决；repeat_notice_same_defendant=1：确认重复侵权证据针对本案被告；quantified_data_present=1：文书中有关于侵权商品数量、销售金额的具体数据；commercial_scale_signal=1：销售数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：从“从他处购进假冒“迪桑特”品牌服饰，并通过网店以微信视频号直播的方式对外销售牟利”；行政处罚：从“上海市普陀区人民法院出具（2022）沪0107刑初228号刑事判决书，认为被告人温某、周某1、周某2销售明知是假冒注册商标的商品”；重复侵权：同上刑事判决；经营规模：从“涉“迪桑特”的商品数量为3,477件，销售金额为263,733.49元”。"
+  }
+}

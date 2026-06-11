@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:27:43",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "120",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\120.json",
+    "record_index": 0,
+    "record_key": "cadeb0dfc07e51c5191c",
+    "origin_filename": "云南某茶业有限公司、罗某1等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初12664号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初12664号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "扣押带有标识的内飞纸10000张、包装纸4500张，内飞纸10100张、包装纸10370张，防伪标识190000张",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "云南某茶业有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 被告罗某1生产侵权商品，罗某2销售，共同实施生产销售行为；admin_or_criminal=1: 文书中提到刑事起诉和判决针对本案被告；admin_criminal_same_defendant=1: 刑事判决直接针对罗某1和罗某2；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；quantified_data_present=1: 有销售金额、扣押物品价值等具体数据；commercial_scale_signal=1: 扣押大量包装材料，库存价值高，显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告罗某1自认其自2017年起开始生产被诉侵权商品；广州市白云区人民检察院以穗云检刑诉﹝2023﹞112号起诉书指控本案被告罗某1、罗某2犯假冒注册商标罪；文中未提及重复侵权；扣押带有标识的内飞纸10000张、包装纸4500张，内飞纸10100张、包装纸10370张，防伪标识190000张。"
+  }
+}

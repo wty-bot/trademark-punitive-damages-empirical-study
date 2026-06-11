@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:24:16",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 3,
+    "record_key": "a57b28d2761a98d6ec15",
+    "origin_filename": "卢某欣、北京市某某科贸公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初33246号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初33246号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "店铺显示“总销量：10万+”；购销订单合同清单显示购买数量各1500个、1000个、500个",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "卢某欣",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告天某某公司为电商经营者，销售侵权产品，未被认定为生产者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；quantified_data_present=1：有店铺销量和购销订单数量数据；commercial_scale_signal=1：销量10万+和批量采购显示规模化经营；legal_source_defense=2：被告提出合法来源抗辩，法院采纳",
+    "extraction_evidence": "与被告角色：被告天某某公司在天猫经营的店铺“漫步者天大专卖店”；与行政处罚：文中未提及；与重复侵权：文中未提及；与经营规模：“总销量：10万+”、“购销订单合同清单显示购买数量各1500个、1000个、500个”"
+  }
+}

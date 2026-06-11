@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:23:20",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "63",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+    "record_index": 8,
+    "record_key": "cd7ef1a8a3f15b314fd5",
+    "origin_filename": "香奈儿股份有限公司与太原市新康隆商城有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**8)晋**民初1088号"
+  },
+  "extracted": {
+    "case_number": "(2**8)晋**民初1088号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "香奈儿股份有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear:被告是商城经营管理者，提供经营场所，未直接生产或销售；admin_or_criminal=0:文书中无针对本案被告的行政处罚或刑事记载；repeat_or_post_notice=1:原告发送律师函后被告市场内仍有售假行为；quantified_data_present=0:文书未提供侵权商品的数量或金额数据；commercial_scale_signal=99:无具体数据判断规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role: \"可以认定太原市新康隆商城有限公司为涉案侵权行为提供了便利条件\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"原告在第一次购买到被控侵权产品后，即函告了太原市新康隆商城有限公司\" \"而太原市新康隆商城有限公司虽然采取了一定措施，但未尽到合理的监督管理责任，致侵权行为持续\"；quantified_data_present: \"文中未提及\"；commercial_scale_signal: \"文中未提及\"；legal_source_defense: \"文中未提及\""
+  }
+}

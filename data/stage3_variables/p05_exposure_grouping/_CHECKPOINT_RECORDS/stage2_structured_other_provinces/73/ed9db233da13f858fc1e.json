@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:37:45",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "73",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\73.json",
+    "record_index": 18,
+    "record_key": "ed9db233da13f858fc1e",
+    "origin_filename": "杭州致荣网络技术有限公司与朱某、上海寻梦信息技术有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)苏****民初1355号"
+  },
+  "extracted": {
+    "case_number": "(2020)苏****民初1355号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "拼多多平台显示案涉侵权商品单价为29.9元，且朱某已通过该平台销售26000件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "杭州致荣网络技术有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：朱某经营拼多多店铺销售假冒商品，为终端零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无相关记载；scale=1：文中有具体销售数量26000件和单价29.9元，显示规模化经营。",
+    "extraction_evidence": "被告角色：该店系朱某经营；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：拼多多平台显示案涉侵权商品单价为29.9元，且朱某已通过该平台销售26000件"
+  }
+}

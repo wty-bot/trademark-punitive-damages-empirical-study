@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:38:10",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "74",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\74.json",
+    "record_index": 0,
+    "record_key": "ca8a7aedddf8b5e749ce",
+    "origin_filename": "XX科技有限责任公司;杭州XX健身用品有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)浙****民初3769号"
+  },
+  "extracted": {
+    "case_number": "(2025)浙****民初3769号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告已售15423件筋膜枪，单品均价售价仅为37元，已售卖商品总价达570651元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "XX科技有限责任公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院认定被告为侵权产品制造者；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文中有被告销售数量和金额数据；commercial_scale_signal=1：数据显示已售15423件、总价570651元，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：认定被告系被诉侵权产品的制造者；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告已售15423件筋膜枪，已售卖商品总价达570651元。"
+  }
+}

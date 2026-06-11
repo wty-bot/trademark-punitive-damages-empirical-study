@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:43:06",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "1",
+    "source_json_path": "data\\stage2_structured\\1.json",
+    "record_index": 16,
+    "record_key": "cd63c5f99f8cfef836e5",
+    "origin_filename": "某科技有限责任公司与杨某某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)陕****知民初368号"
+  },
+  "extracted": {
+    "case_number": "(2025)陕****知民初368号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "已售70；销量70台，单价1988元起。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某科技有限责任公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是淘宝店铺经营者，销售侵权电视机，属于终端销售个体户；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有具体销量（已售70台）和单价（1988元起）；commercial_scale_signal=0：销量70台规模较小，不属于规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=某科技有限责任公司。",
+    "extraction_evidence": "被告角色：被告以其个人名义在‘淘宝’平台注册名称为‘小Mi智能家电’的网购店铺；经营规模：该链接包含多款某电视机，价格在1988元起，已售70；文中未提及行政处罚、重复侵权。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:59:31",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "24",
+    "source_json_path": "data\\stage2_structured\\24.json",
+    "record_index": 9,
+    "record_key": "e87d72cb2cfc34ce473e",
+    "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区昊轩水暖器材经销部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2120号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2120号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，从事小规模零售；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；quantified_data_present=0：文书中无被告经营的具体数量或金额数据；commercial_scale_signal=0：仅有公证购买两个地漏的数据，不足以显示规模化经营。",
+    "extraction_evidence": "defendant_role：被告系个体工商户，经营范围为水暖、器材、五金的批发零售。admin_or_criminal：文中未提及。repeat_or_post_notice：文中未提及。quantified_data_present：王某购买地漏两个，付款70元。"
+  }
+}

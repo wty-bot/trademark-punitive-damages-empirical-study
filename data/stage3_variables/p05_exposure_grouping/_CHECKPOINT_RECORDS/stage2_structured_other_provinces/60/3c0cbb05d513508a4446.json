@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:18:23",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "60",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\60.json",
+    "record_index": 10,
+    "record_key": "3c0cbb05d513508a4446",
+    "origin_filename": "广东兴发铝业有限公司与杭州楠博实业有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2016)沪****民初2207号"
+  },
+  "extracted": {
+    "case_number": "(2016)沪****民初2207号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "非法经营额达156,954.30元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东兴发铝业有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告采购型材并加工制作，贴膜冒充；admin_or_criminal=1：有刑事判决；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=1：有非法经营额数据；commercial_scale_signal=1：非法经营额15万多，显示规模化；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：\"楠博公司采购了大量凤铝牌铝合金型材并进行加工制作。\"；admin_or_criminal：\"本院作出(2015)徐刑(知)初字第22号刑事判决，认定楠博公司...犯假冒注册商标罪\"；quantified_data_present和commercial_scale_signal：\"非法经营额达156,954.30元\"；repeat_or_post_notice：文中未提及；legal_source_defense：文中未提及。"
+  }
+}

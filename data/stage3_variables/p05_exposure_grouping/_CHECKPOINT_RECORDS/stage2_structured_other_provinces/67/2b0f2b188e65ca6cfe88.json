@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:27:20",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "67",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+    "record_index": 0,
+    "record_key": "2b0f2b188e65ca6cfe88",
+    "origin_filename": "博柏利有限公司与沈阳国际纺织服装城开发有限公司、沈阳国际纺织服装城商业管理有限责任公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)辽****民初76号"
+  },
+  "extracted": {
+    "case_number": "(2020)辽****民初76号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "博柏利有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告是市场开办者和管理者，提供管理服务但非直接生产销售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告收到律师函后侵权持续；quantified_data_present=0：无被告自身经营数据",
+    "extraction_evidence": "被告角色：\"两被告经营管理的沈阳国际纺织服装城\"；重复侵权：\"原告向两被告发出律师函...然而原告在复查涉案市场时，发现涉案商铺仍继续销售\"；行政处罚：文中未提及"
+  }
+}

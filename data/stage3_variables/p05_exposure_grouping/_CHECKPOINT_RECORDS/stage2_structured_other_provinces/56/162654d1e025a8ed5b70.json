@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:10:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "56",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\56.json",
+    "record_index": 10,
+    "record_key": "162654d1e025a8ed5b70",
+    "origin_filename": "广州奥蓓斯化妆品有限公司与李某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)沪****民初3597号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初3597号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被控侵权商品剔除退货及退款后的相关实际成交销售数量为108,794件，销售金额共计208,797元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州奥蓓斯化妆品有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：李某是拼多多平台店铺经营者，销售侵权商品，属于终端销售者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无另案判决或通知后继续侵权的记载；quantified_data_present=1：文书中提供了销售数量和金额数据；commercial_scale_signal=1：数据显示销售数量超10万件，金额超20万元，显示规模化经营；legal_source_defense=0：法院指出被告未提交证据证明合法来源，但未明确其是否提出抗辩，视为未提出。",
+    "extraction_evidence": "被告角色：\"李某入驻寻梦公司运营的拼多多平台经营名为‘电视购物精选一店’的店铺\"；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：\"被控侵权商品剔除退货及退款后的相关实际成交销售数量为108,794件，销售金额共计208,797元。\""
+  }
+}

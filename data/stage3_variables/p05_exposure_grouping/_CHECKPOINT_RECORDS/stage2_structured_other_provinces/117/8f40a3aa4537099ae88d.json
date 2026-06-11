@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:23:23",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "117",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+    "record_index": 14,
+    "record_key": "8f40a3aa4537099ae88d",
+    "origin_filename": "某某有限公司、张某财等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2024)粤****民初233号"
+  },
+  "extracted": {
+    "case_number": "(2024)粤****民初233号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "销售订单合计2256单，销售金额合计5376725元；其中销售假冒天梭手表金额4395253元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是网店销售者，分工销售假冒商品；admin_or_criminal=1：文中有刑事判决针对本案被告；admin_criminal_same_defendant=1：刑事判决明确针对本案被告；repeat_or_post_notice=1：存在针对本案被告的生效刑事判决；repeat_notice_same_defendant=1：确认针对本案被告；quantified_data_present=1：文中有具体销售金额4395253元和订单数据；commercial_scale_signal=1：销售金额巨大，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=某某有限公司。",
+    "extraction_evidence": "被告角色：张某财雇请江某烈负责管理仓库和根据网店的订单情况将假冒天梭手表对外销售；行政处罚：中山市第一人民法院作出（2021）粤2071刑初496号刑事判决，认定五被告构成销售假冒注册商标商品罪；重复侵权：同上刑事判决；经营规模：销售金额共计4395253元。"
+  }
+}

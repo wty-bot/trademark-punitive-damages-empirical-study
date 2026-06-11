@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:31:46",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "69",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+    "record_index": 21,
+    "record_key": "8a1e60f32ee838aa8d44",
+    "origin_filename": "王竹、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)吉01民初5190号"
+  },
+  "extracted": {
+    "case_number": "(2021)吉01民初5190号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了59本单册图书及24套成套图书，共计200本",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "王竹",
+    "extraction_reason": "defendant_role=terminal_seller:被告清泉公司为销售侵权图书的终端销售者；admin_or_criminal=0:文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1:存在针对本案被告化学工业出版社的另案生效判决；quantified_data_present=1:文书中有关于侵权图书的具体数量数据；commercial_scale_signal=0:购买数量200本不足以显示规模化经营；legal_source_defense=1:被告清泉公司提出合法来源抗辩但未被法院采信。",
+    "extraction_evidence": "被告清泉文化传媒（吉林）有限公司立即停止销售侵害原告王竹第3365383号“小小孩（指定颜色）”、第6964977号“小小孩”注册商标专用权的《小小孩睡前故事香香卷》；长春市中级人民法院曾就王竹诉化学工业出版社、长春市春艺图书发行有限公司侵害商标权纠纷一案作出（2014）长民三初字第168号民事判决书；购买了59本单册图书及24套成套图书，共计200本；被告清泉公司称其是从网上购进涉案图书，却不能提供该书的合理来源证据。"
+  }
+}

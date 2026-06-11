@@ -1,0 +1,572 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:57:38",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 0,
+      "record_key": "e23cf267c90a594b87a4",
+      "origin_filename": "BOTTEGAVENETASA与深圳金罗湖商业城有限公司、深某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)粤****民初890号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初890号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买价格人民币370元；购买价格人民币320元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "柏蒂•温妮达公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告吴某是终端零售个体户，销售侵权商品；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1:原告发律师函后被告继续销售侵权商品；quantified_data_present=1:有具体购买金额数据；commercial_scale_signal=0:购买金额小，无规模化经营证据",
+      "extraction_evidence": "被告角色：'被告深某为个体工商户，经营场所为深圳市罗湖区建设路罗湖商业城五楼5089铺'；重复侵权：'2016年4月18日，原告向被告深圳金罗湖商业城有限公司发出律师函...原告此后对涉案市场进行了复查，发现被告深某继续销售假冒原告涉案注册商标的商品'；经营规模：'购买价格人民币370元'和'购买价格人民币320元'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:57:14",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 1,
+      "record_key": "eaf3a16c70e348fc81c9",
+      "origin_filename": "BOTTEGAVENETASA与深圳金罗湖商业城有限公司深圳市罗湖区创新皮具店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)粤****民初888号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初888号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "柏蒂•温妮达公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是销售假冒商品的个体工商户；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=1：原告发出律师函后被告继续侵权；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化经营证据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告深圳市罗湖区创意商行通过深圳市罗湖区罗湖商业城五楼4293号铺长期从事销售假冒原告涉案注册商标的商品。重复侵权：2016年4月18日向被告深圳金罗湖商业城有限公司发出律师函，告知包括前述案涉商铺在内的售假事宜。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:57:27",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 2,
+      "record_key": "0323a2fdc252297c6e9f",
+      "origin_filename": "LICHAELKORS（SWITZERLAND）INTERNATIONALGMBH与深圳金罗湖商业城有限公司深圳市罗湖区深明商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)粤****民初903号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初903号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "2016年2月29日公证购买假冒钱包一个200元；2016年6月25日公证购买假冒钱包一个170元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "迈克寇斯（瑞士）国际股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：深明商行为个体工商户，经营小商铺销售；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：被告收到律师函后继续销售；repeat_notice_same_defendant=1：律师函针对本案被告且继续侵权；quantified_data_present=1：有公证购买的具体数量和金额；commercial_scale_signal=0：查扣数量小，为小额零售；legal_source_defense=1：被告提出合法来源抗辩但未采信；plaintiff_name_raw=迈克寇斯（瑞士）国际股份有限公司。",
+      "extraction_evidence": "被告角色：被告深圳市罗湖区深明商行通过罗湖商业城三楼3393号商铺长期从事销售假冒商品。行政处罚：文中未提及。重复侵权：原告发出律师函后，被告继续销售假冒商品。经营规模：公证购买假冒钱包一个200元、一个170元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:57:41",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 3,
+      "record_key": "20c60c92b49487a70693",
+      "origin_filename": "MICHAELKORS（SWITZERLAND）INTERNATIONALGMBH与深圳市东洋国际服装批发广场有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)粤****民初905号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初905号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "迈克寇斯（瑞士）国际股份有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告为市场管理者和个体销售者，角色混合；admin_or_criminal=0：文中未提及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：原告送达律师函后继续侵权；repeat_notice_same_defendant=1：针对本案被告；quantified_data_present=1：有公证购买价格数据；commercial_scale_signal=0：仅单次购买，无规模化数据；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：被告深圳市东洋国际服装批发广场有限公司是案涉东洋国际时装批发市场的管理者；重复侵权：原告向被告公证送达律师函后发现案涉商铺仍继续销售假冒商品；规模数据：支付了人民币叁佰玖拾元；支付了人民币叁佰元；行政处罚：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:57:44",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 4,
+      "record_key": "fa186974dbae0ab5e8a2",
+      "origin_filename": "MICHAELKORS（SWITZERLAND）INTERNATIONALGMBH与深圳金罗湖商业城有限公司深圳市罗湖区亭亭商店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)粤****民初904号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初904号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买价格人民币300元；购买价格人民币200元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "迈克寇斯（瑞士）国际股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告为个体工商户从事终端零售；admin_or_criminal=0: 文中未提及行政处罚或刑事关联；repeat_or_post_notice=1: 收到律师函后继续侵权；quantified_data_present=1: 有具体购买价格数据；commercial_scale_signal=0: 数据显示为小额零售；legal_source_defense=1: 被告提出来源抗辩但未采信。",
+      "extraction_evidence": "被告角色：被告深圳市罗湖区亭亭商店为个体工商户，经营场所为深圳市罗湖区南湖街道建设路罗湖商业城5039。重复侵权：2016年4月18日，原告向被告发出律师函，要求制止侵权行为，但被告继续销售假冒商品。经营规模：购买价格人民币300元；购买价格人民币200元。行政处罚：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:57:37",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 5,
+      "record_key": "07d21605b16ad308ca61",
+      "origin_filename": "MICHAELKORS（SWITZERLAND）INTERNATIONALGMBH与深圳金罗湖商业城有限公司深某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)粤****民初901号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初901号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 0,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "迈克寇斯（瑞士）国际股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告深某为个体工商户，在市场内销售假冒商品，属于终端零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发出律师函后，被告深某继续销售侵权商品；scale=0：文书中无具体经营数量或金额数据。",
+      "extraction_evidence": "被告深某为个体工商户，经营场所为深圳市罗湖区罗湖商业城五楼百货广场15号铺；2016年4月18日发出律师函，原告复查发现被告深某继续销售假冒商品；文中未提及经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:57:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 6,
+      "record_key": "14a7bdff58f159cce404",
+      "origin_filename": "东莞市糖酒集团美宜佳便利店有限公司与李志斌侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2014)东二法知民初字第356号"
+    },
+    "extracted": {
+      "case_number": "(2014)东二法知民初字第356号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "东莞市糖酒集团美宜佳便利店有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是零售个体户；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=1：被告收到律师函后继续侵权；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化数据；legal_source_defense=0：被告未提出抗辩",
+      "extraction_evidence": "被告角色：红雨日用品店主要从事零售业务；重复侵权：律师函已于2014年5月31日显示投递并签收。由于被告并未停止侵权；经营规模：文中未提及；行政处罚：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:58:00",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 7,
+      "record_key": "186594c880942170cdfd",
+      "origin_filename": "勃贝雷有限公司与深圳市南山区萨秋莲精品店、深圳市丰滢世纪服装市场管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)粤****民初1467号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初1467号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "勃贝雷有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告萨秋莲店是终端销售假冒商品的小商铺；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：原告发送律师函后被告继续侵权；commercial_scale_signal=99：无具体经营数据。",
+      "extraction_evidence": "被告角色：\"被告萨秋莲店销售上述侵犯注册商标专用权的商品\"；重复侵权：\"原告于2016年4月13日...向被告丰滢世纪公司发送了律师函...被告萨秋莲店仍然存在着销售侵犯原告注册商标专用权的商品\"；行政处罚：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:57:52",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 8,
+      "record_key": "1f964e3205b8051bcaeb",
+      "origin_filename": "勃贝雷有限公司诉被告欧品站服饰店、东洋有限公司侵害商标权纠纷民事----.docx",
+      "case_number": "(2017)粤****民初939号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初939号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "勃贝雷有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：欧品站服饰店为个体工商户，销售侵权商品；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=1：原告送达律师函后被告继续销售侵权商品；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告欧品站服饰店为个体工商户；行政处罚：文中未提及；重复侵权：原告在复查案涉市场时发现，发现案涉商铺仍继续销售假冒原告案涉注册商标的商品；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:58:16",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 9,
+      "record_key": "b80459365efb93a7fc00",
+      "origin_filename": "勃贝雷有限公司诉被告深圳市东洋国际服装批发广场有限公司、李某侵害商标权纠纷民事----.docx",
+      "case_number": "(2017)粤****民初937、938号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初937、938号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "勃贝雷有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告李某是个体工商户从事小规模终端销售；admin_or_criminal=0: 文书中无针对本案被告的行政处罚或刑事记载；repeat_or_post_notice=1: 原告送达律师函后被告继续侵权；scale=0: 无规模化经营数据。",
+      "extraction_evidence": "被告角色: 刷卡单显示商户名称为“深圳市罗湖区东洋服装批发市场李某”。；重复侵权: 原告的委托代理人...向一位自称姓吴的男性递交了《关于要求你方制止侵犯注册商标专用权行为的律师函》；行政处罚: 文中未提及；经营规模: 文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:58:17",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 10,
+      "record_key": "13d6df4e0cf60130322e",
+      "origin_filename": "勃贝雷有限公司诉被告深某、深圳金罗湖商业城有限公司侵害商标权纠纷民事----(1).docx",
+      "case_number": "(2017)粤****民初933号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初933号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "勃贝雷有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告深某为个体工商户，从事小规模终端销售；admin_or_criminal=0:文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1:原告发出警告函后被告继续侵权；quantified_data_present=0:文书中无被告侵权行为的具体经营数据；commercial_scale_signal=0:数据仅显示小额销售；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: \"被告深某为个体工商户\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"2016年4月13日，原告向被告发出律师函...发现被告深某继续销售假冒原告涉案注册商标的商品。\"；scale: \"购买价格人民币80元\"；legal_source_defense: \"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:58:22",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 11,
+      "record_key": "3a9d06783d0a302435cf",
+      "origin_filename": "勃贝雷有限公司诉被告深某、深圳金罗湖商业城有限公司侵害商标权纠纷民事----.docx",
+      "case_number": "(2017)粤****民初934号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初934号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "勃贝雷有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告深某为个体工商户，经营小商铺销售侵权商品，无生产或制造行为；admin_or_criminal=0：文中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=1：原告发出律师函后被告继续销售侵权商品；quantified_data_present=0：无具体经营数量或金额数据。",
+      "extraction_evidence": "对于被告角色：'被告深某为个体工商户，成立日期为2011年1月17日，资金数额为1万元，经营场所为深圳市罗湖区火车站广场25号罗湖商业城3楼3117号。'；对于重复侵权：'2016年4月13日，原告向被告发出律师函...原告此后对涉案市场进行了复查，发现被告深某继续销售假冒原告涉案注册商标的商品。'；对于行政处罚：文中未提及；对于经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:58:05",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 12,
+      "record_key": "0d59afb8cdeb4451d985",
+      "origin_filename": "厦门雅瑞光学有限公司与宋某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2014)惠城法民三初字第200号"
+    },
+    "extracted": {
+      "case_number": "(2014)惠城法民三初字第200号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "扣押了14副“暴龙”牌眼镜，每副预期获利280元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "厦门雅瑞光学有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告是眼镜商行经营者，零售角色；admin_or_criminal=1: 工商行政管理局对被告罚款；repeat=0: 无重复侵权记载；scale=0: 扣押14副数量小，非规模化；",
+      "extraction_evidence": "被告是惠州市惠城区睛工眼镜商行的经营者；惠州市惠城区工商行政管理局对被告处5000元罚款；扣押了14副“暴龙”牌眼镜；"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:58:46",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 13,
+      "record_key": "b798819567d1ad99111b",
+      "origin_filename": "柏蒂·温妮达公司（BOTTEGA VENETA SA）诉被告深圳市罗湖区深明商行、深圳金罗湖商业城有限公司侵害商标权纠纷民事----.docx",
+      "case_number": "(2017)粤****民初887号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初887号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "柏蒂•温妮达公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告深圳市罗湖区深明商行是销售假冒商品的商铺，属于终端零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的证据；quantified_data_present=0：无侵权行为本身的经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未明确提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：被告深圳市罗湖区深明商行通过深圳市罗湖区罗湖商业城五楼3393号铺长期从事销售假冒原告涉案注册商标的商品。；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及；commercial_scale_signal：文中未提及；legal_source_defense：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:58:25",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 14,
+      "record_key": "f7e7c884f5d2e7a74c14",
+      "origin_filename": "柏蒂温妮达公司诉被告深某、深圳金罗湖商业城有限公司侵害商标权纠纷民事----.docx",
+      "case_number": "(2017)粤****民初889号"
+    },
+    "extracted": {
+      "case_number": "(2017)粤****民初889号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "柏蒂•温妮达公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告深某为个体工商户，从事小规模零售销售侵权商品；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中虽有律师函，但未发给直接侵权人深某，无证据显示深某收到通知后继续侵权；quantified_data_present=0: 文书中仅有公证购买价格，无侵权行为的销量、销售额等具体数据；commercial_scale_signal=0: 无规模化经营数据，被告为个体工商户小规模经营",
+      "extraction_evidence": "被告角色：'被告深某为个体工商户'；行政处罚：'文中未提及'；重复侵权：'文中未提及'；经营规模：'文中未提及'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:58:42",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 15,
+      "record_key": "755a0c8b082a7da8abb5",
+      "origin_filename": "江苏红蚂蚁装饰设计工程有限公司与惠州市红蚂蚁装饰工程有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2016)粤****民初3749号"
+    },
+    "extracted": {
+      "case_number": "(2016)粤****民初3749号",
+      "defendant_role": "unknown",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "江苏红蚂蚁装饰设计工程有限公司",
+      "extraction_reason": "defendant_role=unknown: 文书未明确被告在侵权链条中的具体角色；admin_or_criminal=0: 无行政处罚或刑事关联记载；admin_criminal_same_defendant=99: 不适用；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99: 不适用；quantified_data_present=0: 无侵权行为的具体数量或金额数据；commercial_scale_signal=99: 无法判断规模；scale_detail_raw=\"\"; legal_source_defense=0: 被告未提出合法来源抗辩；plaintiff_name_raw=江苏红蚂蚁装饰设计工程有限公司",
+      "extraction_evidence": "被告角色：'被告在其经营场所使用\"红蚂蚁装饰\"立体文字进行宣传'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:58:37",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 16,
+      "record_key": "b59bc9ebca59527c5b18",
+      "origin_filename": "美商ＮＢＡ产物股份有限公司、上海蛙扑网络技术有限公司等与成都蓝飞互娱科技有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": ""
+    },
+    "extracted": {
+      "case_number": "文中未提及",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "总付费数206905元；下载17万次；支付宝收支总额5847273.13元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "美商ＮＢＡ产物股份有限公司、上海蛙扑网络技术有限公司",
+      "extraction_reason": "defendant_role=source_or_controller:被告零线公司是游戏开发者，蓝飞公司涉及运营，属于侵权源头；admin_or_criminal=0:文中无行政处罚或刑事关联；repeat_or_post_notice=1:原告发送警告函后被告继续侵权；quantified_data_present=1:文中有付费和下载数据；commercial_scale_signal=1:数据显示规模化经营。",
+      "extraction_evidence": "defendant_role:萌卡篮球游戏软件登记著作权人是被告零线公司；admin_or_criminal:文中未提及；repeat_or_post_notice:原告发送《关于：未经授权使用NBA知识产权事宜》的电子邮件；scale:总付费数206905元；下载17万次。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:58:34",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 17,
+      "record_key": "fb9366a6b100d86e9e2e",
+      "origin_filename": "迈可寇斯（瑞士）国际股份有限公司与宋某侵害商标权纠纷2015知民初330一审民事----.docx",
+      "case_number": "(2015)穗南法知民初字第330号"
+    },
+    "extracted": {
+      "case_number": "(2015)穗南法知民初字第330号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "缴获假冒MICHAELKORS注册商标标识的手袋3023个，非法经营数额约20万元，获利200370元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "迈可寇斯（瑞士）国际股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书明确宋某在手袋厂生产假冒手袋；admin_or_criminal=1：有刑事判决书针对宋某；repeat_or_post_notice=0：无重复侵权或通知记载；quantified_data_present=1：有查获3023个手袋和金额20万元；commercial_scale_signal=1：数据显示规模化经营如3023个手袋；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告人宋某未经授权在...经营的无名手袋厂内，雇佣...生产假冒MICHAELKORS注册商标标识的手袋；行政处罚：广州市番禺区人民法院作出的（2015）穗番法知刑初字第6号刑事判决书；重复侵权：文中未提及；经营规模：缴获假冒MICHAELKORS注册商标标识的手袋3023个及吊牌、配件、送货单、登记表等。经查，涉案的非法经营数额约20万元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:58:55",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "136",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+      "record_index": 18,
+      "record_key": "9212af92f10262a7d78f",
+      "origin_filename": "青岛乐家电器有限公司、海尔集团电子商务有限公司等与广东统帅电器有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2015)穗黄法知民初字第11号"
+    },
+    "extracted": {
+      "case_number": "(2015)穗黄法知民初字第11号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "青岛乐家电器有限公司、海尔集团电子商务有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：依据是顺德统帅经营范围包括制造，且被指控生产侵权产品；admin_or_criminal=0：依据是文书中没有涉及本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：依据是文书中无另案判决、警告函或授权终止后继续侵权的记载；quantified_data_present=0：依据是文书中没有关于侵权行为的具体数量或金额数据；commercial_scale_signal=0：依据是文书中无规模化经营数据。",
+      "extraction_evidence": "顺德统帅经营范围包括制造：家用电器及其配件。"
+    }
+  }
+]

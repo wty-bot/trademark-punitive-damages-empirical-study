@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:35:36",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "124",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\124.json",
+    "record_index": 10,
+    "record_key": "b48b727f27bae552411c",
+    "origin_filename": "晶华宝岛（北京）眼镜有限公司、金某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初2908号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初2908号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "原告取证人员购买了眼镜一副，使用微信支付方式支付了68元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营眼镜零售店；admin_or_criminal=0：文中有市场监管局核查但无处罚或刑事关联；repeat_or_post_notice=0：被告在投诉后拆除标识无继续侵权证据；quantified_data_present=1：有购买交易金额68元数据；commercial_scale_signal=0：单笔小额交易无规模化经营；legal_source_defense=1：被告提出加盟协议抗辩但未被法院采信",
+    "extraction_evidence": "defendant_role: 登记的经营者为被告金某；admin_or_criminal: 佛山市南海区市场监督管理局狮山市场监督管理所根据涉嫌侵权的举报线索对涉案店铺进行核查；repeat: 被告在执法部门的监督下拆除了门头；scale: 原告取证人员购买了眼镜一副，使用微信支付方式支付了68元"
+  }
+}

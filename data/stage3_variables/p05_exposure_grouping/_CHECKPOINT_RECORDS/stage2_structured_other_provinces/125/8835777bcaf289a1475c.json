@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:36:55",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "125",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\125.json",
+    "record_index": 3,
+    "record_key": "8835777bcaf289a1475c",
+    "origin_filename": "台州密汐皙迪电子商务有限公司、佛山市密汐皙迪服饰有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初27753号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初27753号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "台州密汐皙迪电子商务有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确写了'被告佛山密汐皙迪公司作为生产厂家'；admin_or_criminal=0：文书中没有行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中没有重复侵权或通知后继续的记载；scale=0：文书中没有具体数量或金额数据。",
+    "extraction_evidence": "defendant_role: '被告佛山密汐皙迪公司作为生产厂家'；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及。"
+  }
+}

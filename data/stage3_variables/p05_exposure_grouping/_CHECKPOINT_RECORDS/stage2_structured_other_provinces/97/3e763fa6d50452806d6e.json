@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:59:40",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "97",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\97.json",
+    "record_index": 11,
+    "record_key": "3e763fa6d50452806d6e",
+    "origin_filename": "广东龚庭健康产业有限公司与陈秀侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)鄂****民初3037号"
+  },
+  "extracted": {
+    "case_number": "(2022)鄂****民初3037号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东龚庭健康产业有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在拼多多开设店铺，经营规模不明；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无具体经营数据",
+    "extraction_evidence": "defendant_role：文中提及“被告在拼多多商城开设了一个店铺，店铺名为‘留恋超市’”；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及"
+  }
+}

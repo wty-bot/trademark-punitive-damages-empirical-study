@@ -1,0 +1,15 @@
+﻿check_id,check_name,outcome,estimand,coef,se,pvalue,signif,nobs,result_for_identification,reporting_implication
+C1,政策前安慰剂 / 预趋势检验,punitive_claimed_clean,2019_pre × high_exposure,0.139535991091151,0.1282636429318523,0.2766462302935444,,213,通过：未发现正式施行前显著差异化变化,支持 2019 主节点前不存在明显预趋势破坏，但因 2018 以前样本已清理，仍需说明可检验窗口有限。
+C1,政策前安慰剂 / 预趋势检验,punitive_supported_clean,2019_pre × high_exposure,0.036859535172135,0.0460647379586587,0.4236133927808598,,214,通过：未发现正式施行前显著差异化变化,支持 2019 主节点前不存在明显预趋势破坏，但因 2018 以前样本已清理，仍需说明可检验窗口有限。
+C2,2021 司法解释强化效应检验,punitive_claimed_clean,post_20210303 × high_exposure,0.2007307329824221,0.0363803925422854,3.437530246500171e-08,***,2110,显著：提示 2021 司法解释存在二次强化,不要写成 2019 节点被推翻；应写成 2019 修法提供制度基础，2021 司法解释明确规则并强化实施。
+C2,2021 司法解释强化效应检验,punitive_supported_clean,post_20210303 × high_exposure,0.0572730354876336,0.0202230623048721,0.0046248385067049,***,2114,显著：提示 2021 司法解释存在二次强化,不要写成 2019 节点被推翻；应写成 2019 修法提供制度基础，2021 司法解释明确规则并强化实施。
+C3,无预期效应 / 修法公布窗口检验,punitive_claimed_clean,2019-05至10月 anticipation_window × high_exposure,0.1201999079265883,0.12400022529572,0.332369425605488,,305,通过：公布后施行前窗口不显著,支持正式施行日作为主政策节点；没有发现显著提前响应。
+C3,无预期效应 / 修法公布窗口检验,punitive_supported_clean,2019-05至10月 anticipation_window × high_exposure,0.031105293787071,0.0387791317703331,0.4224868788063728,,305,通过：公布后施行前窗口不显著,支持正式施行日作为主政策节点；没有发现显著提前响应。
+C4a,同原告溢出风险诊断,punitive_claimed_clean,low组内 Post × same_plaintiff_has_high_post,0.1378410285950622,0.0641433489603924,0.0316381426260854,**,1191,p01 显著，p02 不显著：请求端存在同原告策略扩散风险,需报告污染 low 剔除后的压力测试；不能声称 SUTVA 完全成立。
+C4a,同原告溢出风险诊断,punitive_supported_clean,low组内 Post × same_plaintiff_has_high_post,-0.002979555036871,0.0052991958155032,0.5739351336742806,,1190,p01 显著，p02 不显著：请求端存在同原告策略扩散风险,需报告污染 low 剔除后的压力测试；不能声称 SUTVA 完全成立。
+C4b,剔除同原告污染 low 后重跑主 DID,punitive_claimed_clean,main DID after excluding same-plaintiff contaminated low,0.169843374735977,0.0708123351441792,0.0164623835412872,**,1781,p01 更强且更显著，p02 仍不显著,同原告扩散没有制造 p01 主结果，原始估计可能偏保守。
+C4b,剔除同原告污染 low 后重跑主 DID,punitive_supported_clean,main DID after excluding same-plaintiff contaminated low,0.0229492014441018,0.0244139148321261,0.3472150078971868,,1786,p01 更强且更显著，p02 仍不显著,同原告扩散没有制造 p01 主结果，原始估计可能偏保守。
+C5a,省份-年份区域扩散诊断,punitive_claimed_clean,low组内 Post × top-quartile province_year_high_share,0.1997426879295581,0.0931057826883771,0.0319264207444891,**,1191,p01 显著，p02 不显著：请求端存在区域扩散风险,p01 不能仅解释为个案高暴露强度效应，应纳入区域制度扩散机制。
+C5a,省份-年份区域扩散诊断,punitive_supported_clean,low组内 Post × top-quartile province_year_high_share,0.0169475886155653,0.0112804404812113,0.1329971578265943,,1190,p01 显著，p02 不显著：请求端存在区域扩散风险,p01 不能仅解释为个案高暴露强度效应，应纳入区域制度扩散机制。
+C5b,剔除高区域暴露 low 后重跑主 DID,punitive_claimed_clean,main DID after excluding high-region-exposure low,0.0705484204204163,0.0785515175350292,0.369123399695108,,2067,p01 不再显著，p02 仍不显著,狭义 high-low 相对效应对区域扩散 low 敏感；应把 p01 叙事调整为高暴露案件与高活跃地区共同推动的请求策略扩张。
+C5b,剔除高区域暴露 low 后重跑主 DID,punitive_supported_clean,main DID after excluding high-region-exposure low,0.0308440951704831,0.0268780690799672,0.251151814634009,,2068,p01 不再显著，p02 仍不显著,狭义 high-low 相对效应对区域扩散 low 敏感；应把 p01 叙事调整为高暴露案件与高活跃地区共同推动的请求策略扩张。

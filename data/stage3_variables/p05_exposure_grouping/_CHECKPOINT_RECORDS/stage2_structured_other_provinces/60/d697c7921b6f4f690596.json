@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:18:56",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "60",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\60.json",
+    "record_index": 19,
+    "record_key": "d697c7921b6f4f690596",
+    "origin_filename": "沃尔沃商标控股有限公司与江苏威菱汽车部件有限公司、丹阳市威菱汽车配件有限公司侵害商标权纠纷一审民事----(1).docx",
+    "case_number": "(2017)沪**民初166号"
+  },
+  "extracted": {
+    "case_number": "(2017)沪**民初166号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "沃尔沃商标控股有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告有生产行为，如工厂车间存在侵权产品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告收到律师函后继续侵权；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营。",
+    "extraction_evidence": "defendant_role：在上述工厂装配车间内存在印有涉案注册商标的车前面板；admin_or_criminal：文中未提及；repeat_or_post_notice：向两被告发送律师函要求停止侵权，两被告均未实际履行，官网依然使用侵权标识；scale：文中未提及具体数据。"
+  }
+}

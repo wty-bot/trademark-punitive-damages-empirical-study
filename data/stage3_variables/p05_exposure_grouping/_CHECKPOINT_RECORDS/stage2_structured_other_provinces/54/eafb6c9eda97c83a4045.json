@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:06:53",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 20,
+    "record_key": "eafb6c9eda97c83a4045",
+    "origin_filename": "某某公司与祝某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)沪****民初13657号"
+  },
+  "extracted": {
+    "case_number": "(2024)沪****民初13657号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告自2021年5月15日起至2021年7月29日期间的营业额为5,000元，违法所得为500元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司1",
+    "extraction_reason": "defendant_role=terminal_seller：被告是眼镜店个体工商户，从事零售活动；admin_or_criminal=1：文书中提到针对被告的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚明确针对被告；repeat_or_post_notice=1：被告在行政处罚后继续使用侵权商标；repeat_notice_same_defendant=1：重复侵权证据针对本案被告；quantified_data_present=1：文中有营业额和违法所得数据；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告在其经营场所存在通过店招、店堂标识、发放名片等方式使用“某某”、“某某直通车”等近似商标的行为；2023年6月26日，某某局1作出沪市监静处〔2023〕062021001191号行政处罚决定书，认定被告的行为构成侵犯注册商标专用权；2023年11月14日，上海市某某公证处证实，被告某某眼镜店在上海市某某路1688号100D室从事眼镜店经营活动时在店招及内部装饰墙上使用了“某某洪月”作为商标；被告自2021年5月15日起至2021年7月29日期间的营业额为5,000元，违法所得为500元。"
+  }
+}

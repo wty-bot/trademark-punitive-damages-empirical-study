@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:12:08",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "38",
+    "source_json_path": "data\\stage2_structured\\38.json",
+    "record_index": 23,
+    "record_key": "aa9ce4423e259bae2aaa",
+    "origin_filename": "益海嘉里食品营销有限公司与绥棱县彭宇米业有限公司,西某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初29号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初29号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "在西安市场上只销售了一车，其中涉嫌侵害涉案商标权的大米只有200袋，并且剩余产品已经下架，真正销售量不足一百袋",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "益海嘉里食品营销有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告彭宇米业公司生产侵权商品；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：被告提供具体销售数量数据；commercial_scale_signal=0：数据显示为小额零售，未达规模化经营标准；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role: 被告彭宇米业公司认可公证处封存的被控侵权商品系其生产；quantified_data_present: 在西安市场上只销售了一车，其中涉嫌侵害涉案商标权的大米只有200袋；文中未提及行政处罚和重复侵权。"
+  }
+}

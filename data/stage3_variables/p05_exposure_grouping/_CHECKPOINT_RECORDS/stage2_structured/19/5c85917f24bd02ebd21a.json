@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:55:46",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "19",
+    "source_json_path": "data\\stage2_structured\\19.json",
+    "record_index": 5,
+    "record_key": "5c85917f24bd02ebd21a",
+    "origin_filename": "山东金号家纺集团有限公司、西某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1038号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1038号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "山东金号家纺集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为个体商店从事终端销售；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文中无重复侵权或通知后继续侵权；quantified_data_present=0:文中无具体数量或金额数据；commercial_scale_signal=99:无数据显示规模化经营；legal_source_defense=0:被告未答辩未提出抗辩",
+    "extraction_evidence": "被告麦小乐商店成立于2018年4月19日，经营场所为西安市新城区咸宁东路东城桃园小区2号楼1层03号；文中未提及行政处罚；文中未提及重复侵权；文中未提及规模化数据。"
+  }
+}

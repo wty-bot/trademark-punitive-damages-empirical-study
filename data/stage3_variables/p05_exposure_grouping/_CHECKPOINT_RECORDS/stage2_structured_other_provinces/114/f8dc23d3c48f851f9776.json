@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:18:05",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "114",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\114.json",
+    "record_index": 19,
+    "record_key": "f8dc23d3c48f851f9776",
+    "origin_filename": "深圳某有限公司、深圳某有限公司等侵害商标权纠纷一审----.docx",
+    "case_number": "(2025)粤****民初7817号"
+  },
+  "extracted": {
+    "case_number": "(2025)粤****民初7817号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "两平台公布的总侵权销售额为：2,086,900.44元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "原告某丁公司、原告某庚公司",
+    "extraction_reason": "defendant_role=terminal_seller：法院查明被告某丁为个体工商户，实施终端销售；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1：文书记载原告投诉后被告继续侵权；quantified_data_present=1：有具体销售额数据；commercial_scale_signal=1：销售额显示规模化经营",
+    "extraction_evidence": "defendant_role：被告某丁为个体工商户，经营者为谭某；repeat：原告某庚公司曾多次向被告某己公司投诉其实施侵权行为，但被告某丁和被告某丙仍继续实施本案被控行为；scale：两平台公布的总侵权销售额为：2,086,900.44元"
+  }
+}

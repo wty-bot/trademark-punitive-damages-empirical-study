@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:44:33",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "3",
+    "source_json_path": "data\\stage2_structured\\3.json",
+    "record_index": 17,
+    "record_key": "95e57acf5253f5da5ca0",
+    "origin_filename": "某某酒厂有限公司与某某烟酒店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)陕****知民初113号"
+  },
+  "extracted": {
+    "case_number": "(2024)陕****知民初113号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告作为被询问人称其共有案涉同类商品共6瓶，出卖4瓶给剑南春厂家相关人员，剩余2瓶已由执法人员查扣。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某酒厂有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户烟酒店，从事零售；admin_or_criminal=1：市场监管局作出责令改正通知书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有具体数量数据；commercial_scale_signal=0：数量少，非规模化；scale_detail_raw：摘录规模数据原文；legal_source_defense=0：被告未答辩，无抗辩；plaintiff_name_raw：原告名称原文。",
+    "extraction_evidence": "被告某某烟酒店，系个体工商户；西安市新城区市场监督管理局在市场检查过程中发现被告涉嫌销售侵犯注册商标专用权的商品；文中未提及；被告共有案涉同类商品共6瓶"
+  }
+}

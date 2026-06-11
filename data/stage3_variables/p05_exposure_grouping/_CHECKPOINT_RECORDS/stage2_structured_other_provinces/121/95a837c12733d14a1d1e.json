@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:30:55",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "121",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\121.json",
+    "record_index": 18,
+    "record_key": "95a837c12733d14a1d1e",
+    "origin_filename": "路易威登马利蒂、张某等侵害商标权纠纷民事一审民事----(4).docx",
+    "case_number": "(2022)粤****民初20749号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初20749号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "截止到2020年8月一共在淘宝直播卖出21件商品，总销售金额6000元左右；微信中也仅销售10件左右",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "路易威登马利蒂（LOUISVUITTONMALLETIER）",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告通过淘宝直播和微信销售侵权商品，是电商经营者但经营规模不明；admin_or_criminal=0:文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1:被告自认了销售数量和金额数据；commercial_scale_signal=0:销售数据显示为小额零售。",
+    "extraction_evidence": "被告角色：两被告共同销售了被控侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：截止到2020年8月一共在淘宝直播卖出21件商品，总销售金额6000元左右"
+  }
+}

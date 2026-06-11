@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:08:04",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "55",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\55.json",
+    "record_index": 7,
+    "record_key": "39d9d393b12b103fecfe",
+    "origin_filename": "某某公司1与某某公司2等侵害商标权纠纷一审民事----(6).docx",
+    "case_number": "(2023)沪****民初6721号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初6721号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "共销售一次性电子香烟2307支，换弹电子香烟10支",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司1",
+    "extraction_reason": "defendant_role=source_or_controller: 某某公司3生产并销售侵权商品；admin_or_criminal=0: 文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 原告知悉后被告继续侵权；commercial_scale_signal=1: 销售数量2317支显示规模化经营",
+    "extraction_evidence": "被告角色: 某某公司3销售的电子香烟标注被诉标识1、2；重复侵权: 2019年12月末，某某公司1明确告知某某公司3停止生产电子香烟；规模数据: 共销售一次性电子香烟2307支，换弹电子香烟10支；行政处罚: 文中未提及"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:49:24",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "10",
+    "source_json_path": "data\\stage2_structured\\10.json",
+    "record_index": 16,
+    "record_key": "99b212cbb5790f2d4377",
+    "origin_filename": "ＸＸ（中国）纸业有限公司、富县ＸＸ百货超市侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)陕****知民初125号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初125号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "XX(中国)纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告是百货超市，从事终端销售；admin_or_criminal=0: 文书未提及行政处罚或刑事关联；repeat_or_post_notice=0: 无重复侵权或通知后证据；quantified_data_present=0: 无具体侵权经营数据；commercial_scale_signal=0: 无规模化经营数据；legal_source_defense=1: 被告提出抗辩但未被采信",
+    "extraction_evidence": "被告角色: 被告辩称从正规批发商处进货，但法院查明其为销售终端；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: 文中未提及；合法来源抗辩: 被告辩称从正规批发商处进货，法院未予采纳"
+  }
+}

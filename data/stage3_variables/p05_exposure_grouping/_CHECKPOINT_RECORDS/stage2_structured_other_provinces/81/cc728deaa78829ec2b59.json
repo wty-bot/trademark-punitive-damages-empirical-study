@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:51:15",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "81",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+    "record_index": 7,
+    "record_key": "cc728deaa78829ec2b59",
+    "origin_filename": "安徽古井贡酒股份有限公司、于某等民事一审民事----.docx",
+    "case_number": "(2024)皖****民初959号"
+  },
+  "extracted": {
+    "case_number": "(2024)皖****民初959号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "从焦某驾驶的车辆内扣押古井贡8年20箱、古井贡献礼版第6代10箱；被告人于某收购未销售的古井系列、口子窖系列白酒，价值4.766万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "安徽古井贡酒股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告于某组织制造和销售假冒白酒，王某、焦某协助制造和运输；admin_or_criminal=1：文中有刑事判决书认定假冒注册商标罪；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：有扣押数量和金额数据；commercial_scale_signal=0：扣押量未达规模化标准。",
+    "extraction_evidence": "被告角色：于某明知是假冒注册商标的古井系列白酒仍收购并销售。行政处罚/刑事：安徽省灵璧县人民法院作出(2023)皖1323刑初139号刑事判决书。经营规模：扣押古井贡8年20箱、古井贡献礼版第6代10箱；价值4.766万元。重复侵权：文中未提及。"
+  }
+}

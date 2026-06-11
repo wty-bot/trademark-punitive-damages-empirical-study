@@ -1,0 +1,212 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:06:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "103",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\103.json",
+      "record_index": 0,
+      "record_key": "9fde9cbd60cfb2adcdbc",
+      "origin_filename": "北京某某教育科技有限公司与防城区扶隆镇新启某丙园侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)桂****民初1029号"
+    },
+    "extracted": {
+      "case_number": "(2024)桂****民初1029号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京某某教育科技有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告是加盟方，合同终止后继续使用商标；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=1：合同终止后继续使用商标；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=99：无数据判断规模化；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告在2023年7月6日合同期满后未及时拆除相关标志，继续使用案涉“Yojo”“红缨”标志；文中未提及行政处罚；文中未提及具体经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:07:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "103",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\103.json",
+      "record_index": 1,
+      "record_key": "66d8fe32e54c3de6729d",
+      "origin_filename": "广东某某电气股份有限公司、梁某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)桂****民初200号"
+    },
+    "extracted": {
+      "case_number": "(2023)桂****民初200号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "该商品链接下显示已拼5.8万件，商品评价1198条。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东某某电气股份有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是拼多多电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无相关记载；quantified_data_present=1：文中有销量数据；commercial_scale_signal=1：销量5.8万件显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：文中未提及具体经营规模，仅描述为“被告梁某在拼多多电商平台开设有一家网店‘某某卫浴’”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中提及“该商品链接下显示已拼5.8万件，商品评价1198条”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:07:15",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "103",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\103.json",
+      "record_index": 2,
+      "record_key": "e4a3d824adddc3aa3dc4",
+      "origin_filename": "广州赫思生物科技有限公司、贺州市八步区啸凡百货店等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)桂**民初70号"
+    },
+    "extracted": {
+      "case_number": "(2021)桂**民初70号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "网页显示已售出190件，库存787件",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州赫思生物科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为淘宝网店经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体数量数据如已售出190件、库存787件；commercial_scale_signal=1：库存787件超过500件，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告开设的淘宝网店；类型为个体工商户，经营范围为互联网销售；网页显示已售出190件，库存787件；文中未提及行政处罚；文中未提及重复侵权"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:07:15",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "103",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\103.json",
+      "record_index": 3,
+      "record_key": "c3ff82319d84226eb482",
+      "origin_filename": "广州赫思生物科技有限公司、贺州市八步区裕同百货店等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)桂**民初69号"
+    },
+    "extracted": {
+      "case_number": "(2021)桂**民初69号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "网页显示已售出347件，库存27632件。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州赫思生物科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是淘宝网店经营者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有销量和库存数据；commercial_scale_signal=1：库存27632件显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=广州赫思生物科技有限公司。",
+      "extraction_evidence": "被告角色：被告开设的淘宝网店“艾珂薇店艾珂薇”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：网页显示已售出347件，库存27632件。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:07:38",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "103",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\103.json",
+      "record_index": 4,
+      "record_key": "c9ce633bc2c234408be2",
+      "origin_filename": "杭州莫丽斯科技有限公司、奥普家居股份有限公司等与周某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)桂****民初774号"
+    },
+    "extracted": {
+      "case_number": "(2017)桂****民初774号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "销售金额为56513元，涉案未销售产品鉴定总价为309084.4元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "杭州莫丽斯科技有限公司、奥普家居股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告在门面销售假冒产品，为终端零售个体户；admin_or_criminal=1：文书中明确提到刑事判决认定被告犯罪；admin_criminal_same_defendant=1：刑事判决针对本案被告周某；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有销售金额和库存鉴定价格数据；commercial_scale_signal=1：总涉案金额超过36万元，显示规模化经营；scale_detail_raw=销售金额为56513元，涉案未销售产品鉴定总价为309084.4元；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=杭州莫丽斯科技有限公司、奥普家居股份有限公司",
+      "extraction_evidence": "被告角色：被告在门面销售假冒产品；行政处罚/刑事：桂林市公安局在被告门面控制并查获产品，刑事判决认定被告犯罪；重复侵权：文中未提及；经营规模：销售金额为56513元，涉案未销售产品鉴定总价为309084.4元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:07:52",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "103",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\103.json",
+      "record_index": 5,
+      "record_key": "cb3ecf93bfc838b727d8",
+      "origin_filename": "某某广东某乙通信有限公司、萍乡市某某供应链管理有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)桂****民初2439号"
+    },
+    "extracted": {
+      "case_number": "(2022)桂****民初2439号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "查获被告拟出口到越南的充电器2000个，价值人民币12850元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "某某广东某乙通信有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：海关认定被告某乙公司是侵权商品的生产销售单位；admin_or_criminal=1：文中有行政处罚决定；admin_criminal_same_defendant=1：处罚针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续侵权；quantified_data_present=1：有具体数量2000个和金额12850元；commercial_scale_signal=1：查扣数量超过500件；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：涉案货物报关单上发货人及生产销售单位均为某乙公司；行政处罚：友谊关海关作出行政处罚决定书；经营规模：查获被告拟出口到越南的充电器2000个，价值人民币12850元；重复侵权：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:07:50",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "103",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\103.json",
+      "record_index": 6,
+      "record_key": "c5fe46b2a08c1758d8e9",
+      "origin_filename": "某某教育科技有限公司与防城港市港口区某某园有限公司、广西某某教育咨询有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)桂****民初1028号"
+    },
+    "extracted": {
+      "case_number": "(2024)桂****民初1028号",
+      "defendant_role": "unknown",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "某某教育科技有限公司",
+      "extraction_reason": "defendant_role=unknown:文书中被告是幼儿园运营者，但未明确其在侵权链条中的具体角色；admin_or_criminal=0:文书中没有提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中没有记载重复侵权或通知后继续侵权的情形；quantified_data_present=0:文书中没有关于侵权行为的具体数量或金额数据；commercial_scale_signal=0:由于没有量化数据，无法显示规模化经营；legal_source_defense=0:被告未作答辩，未提出合法来源抗辩",
+      "extraction_evidence": "被告某某园成立于2022年9月21日，系有限责任公司，经营范围为营利性民办幼儿园；被告在其幼儿园大门及园内招牌上使用了“红缨”字样；文中未提及行政处罚、重复侵权及经营规模数据。"
+    }
+  }
+]

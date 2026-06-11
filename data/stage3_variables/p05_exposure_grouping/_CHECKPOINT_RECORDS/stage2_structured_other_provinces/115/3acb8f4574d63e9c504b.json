@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:19:10",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "115",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\115.json",
+    "record_index": 8,
+    "record_key": "3acb8f4574d63e9c504b",
+    "origin_filename": "德柯某有限公司、佛山某有限公司等侵害商标权纠纷一审----.docx",
+    "case_number": "(2025)粤****民初64号"
+  },
+  "extracted": {
+    "case_number": "(2025)粤****民初64号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "截至2024年3月28日，“佛山市某有限公司”最近30天支付订单数6805个。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "德柯某有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：原告声称被告是生产商，但法院查明只确认销售行为；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：有另案生效判决且被告继续侵权；quantified_data_present=1：有订单数和收益数据；commercial_scale_signal=1：订单数6805个和收益38万显示规模化经营；legal_source_defense=0：被告未提出抗辩。",
+    "extraction_evidence": "defendant_role: 文中未提及；admin_or_criminal: 文中未提及；repeat: 原告曾以被告某公司侵犯商标起诉并判决；scale: 案涉网店最近30天支付订单数6805个；所获收益已经超过380439.5元。"
+  }
+}

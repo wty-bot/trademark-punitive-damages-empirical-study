@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:50:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "80",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\80.json",
+    "record_index": 7,
+    "record_key": "303e647e42a9518bc010",
+    "origin_filename": "泰山石膏有限公司与浙江宏丰建筑工程有限公司、宁波市赞美吉草装饰材料有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)浙**民初54号"
+  },
+  "extracted": {
+    "case_number": "(2018)浙**民初54号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "现场查处假泰山耐水纸面石膏板734张，侵权产品数量共计1000张，单价60元，金额60000元。",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "泰山石膏有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear:两被告角色不同，一为销售提供者，一为使用销售者；admin_or_criminal=1:文中有针对被告的行政处罚；admin_criminal_same_defendant=1:行政处罚针对本案被告；repeat_or_post_notice=1:被告在查处后继续侵权；repeat_notice_same_defendant=1:确认针对本案被告；quantified_data_present=1:文书中有侵权产品数量及销售额；commercial_scale_signal=1:查扣数量超过500张且金额达6万元；legal_source_defense=2:被告提出合法来源抗辩，法院采信；plaintiff_name_raw:原文为泰山石膏有限公司。",
+    "extraction_evidence": "被告角色：侵权产品是由赞美吉草装饰公司提供。行政处罚：舟山市市场监督管理局普陀山分局予以查处，现场查处假泰山耐水纸面石膏板734张。重复侵权：两被告并未纠正自己的侵权行为，仍然继续经销被查处过的侵权产品。经营规模：现场查处假泰山耐水纸面石膏板734张，侵权产品数量共计1000张，单价60元，金额60000元。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:05:51",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "101",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\101.json",
+    "record_index": 16,
+    "record_key": "75cbb82c4202e5f004f5",
+    "origin_filename": "泸州某某某某有限公司与韶山某某某酒行一审民事----.docx",
+    "case_number": "(2024)湘****知民初136号"
+  },
+  "extracted": {
+    "case_number": "(2024)湘****知民初136号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "发现其经营场所摆有3瓶“国窖”，共购7瓶，销售4瓶“国窖”。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州某某某某有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户酒行，从事零售业务，无生产证据；admin_or_criminal=1：文书中明确提到针对本案被告的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚直接针对本案被告；repeat_or_post_notice=0：文书中无相关记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文书中有查扣数量、销售数量等具体数据；commercial_scale_signal=0：数据显示查扣3瓶、销售4瓶，属于小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：易某某行营业至案发，从没有白酒合法经营资质的供货人处购进白酒；行政处罚：韶山市市场监督管理局于2023年7月7日作出韶市监处罚[2023]31号行政处罚决定书；重复侵权：文中未提及；经营规模：发现其经营场所摆有3瓶“国窖”，共购7瓶，销售4瓶“国窖”。"
+  }
+}

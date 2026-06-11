@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:49:57",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "131",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+    "record_index": 23,
+    "record_key": "6d95e4e92828ecfe6e75",
+    "origin_filename": "谢某与胡某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)粤****民初2724号"
+  },
+  "extracted": {
+    "case_number": "(2020)粤****民初2724号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "已售共计10035件",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "谢某",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为淘宝店铺经营者，经营规模不明；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告向被告发出律师函后被告继续侵权；commercial_scale_signal=1：已售10035件显示规模化经营。",
+    "extraction_evidence": "被告确认上述被控侵权商品由其销售；文中未提及；2019年10月18日，原告委托律师向被告发出《律师函》；已售共计10035件。"
+  }
+}

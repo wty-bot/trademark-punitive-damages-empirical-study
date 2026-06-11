@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:28:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "68",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\68.json",
+    "record_index": 7,
+    "record_key": "d0065641a2bb32c27b9c",
+    "origin_filename": "和美酒店管理（上海）有限公司与郭某、沈某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)吉**民初6299号"
+  },
+  "extracted": {
+    "case_number": "(2021)吉**民初6299号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "和美酒店管理（上海）有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户经营小旅馆，属于小规模零售服务；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：数据模糊，无法判断规模化经营",
+    "extraction_evidence": "defendant_role：榆树市茹家时尚旅馆成立于2015年6月16日，系个体工商户，经营范围包括住宿服务；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；commercial_scale_signal：文中未提及具体数据"
+  }
+}

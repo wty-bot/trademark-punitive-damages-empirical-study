@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:25:07",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 14,
+    "record_key": "4abaa0793a11da8dbe6b",
+    "origin_filename": "某某、吴某等侵害商标权纠纷民事一审民事----(1).docx",
+    "case_number": "(2022)粤****民初22498号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初22498号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查获假冒的“KIRKLAND/柯克兰”品牌的坚果、巧克力产品126546件；生产各类假冒品牌产品超过人民币1817万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确记载被告吴某、王某生产假冒商品；admin_or_criminal=1：文中有针对被告的刑事判决；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文中有查扣数量126546件和销售额数据；commercial_scale_signal=1：查扣量126546件和销售额超1817万元显示规模化经营",
+    "extraction_evidence": "被告角色：被告吴某、王某生产各类假冒品牌产品；行政处罚：某区人民法院作出刑事判决书，判决被告吴某、王某、王某坤、陈某有期徒刑；重复侵权：文中未提及；经营规模：查获假冒的“KIRKLAND/柯克兰”品牌的坚果、巧克力产品126546件，生产销售金额超过1817万元。"
+  }
+}

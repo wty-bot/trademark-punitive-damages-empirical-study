@@ -1,0 +1,452 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:14:32",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 0,
+      "record_key": "6d6594bae4507c5f0223",
+      "origin_filename": "中粮集团有限公司、西峰区高歌综合门市部侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)甘**知民初24号"
+    },
+    "extracted": {
+      "case_number": "(2020)甘**知民初24号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户零售店铺；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事记载；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：存在另案生效判决针对本案被告；repeat_notice_same_defendant=1：确认针对本案被告；quantified_data_present=0：文书中无具体侵权经营数据；commercial_scale_signal=0：无规模化经营证据；scale_detail_raw=\"\"；legal_source_defense=1：被告提及进货渠道但未提供证据，法院未采信；plaintiff_name_raw=中粮集团有限公司",
+      "extraction_evidence": "defendant_role:位于甘肃省庆阳市西峰区兰州路门头显示为“高歌烟酒行”的店内；admin_or_criminal:文中未提及；repeat_or_post_notice:原告起诉被告侵犯其商标注册号第3244773、1968460号文字商标，在本院审理的（2020）甘10知民初25号判决书中已得到支持；commercial_scale_signal:文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:14:32",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 1,
+      "record_key": "6026f3a8736216affa0e",
+      "origin_filename": "中粮集团有限公司、西某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)甘**知民初20号"
+    },
+    "extracted": {
+      "case_number": "(2020)甘**知民初20号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了一瓶“长城橡木桶干红葡萄酒”，并微信支付货款195元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为超市经营者，从事终端销售；admin_or_criminal=0：文中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的证据；quantified_data_present=1：有销售一瓶葡萄酒的具体金额数据；commercial_scale_signal=0：数据显示小额零售，无规模化经营；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+      "extraction_evidence": "defendant_role: 门头显示为“海丰超市”店铺的实际经营者靳福良，所领取营业执照登记名称为“西某”。；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 购买了一瓶“长城橡木桶干红葡萄酒”，并微信支付货款195元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:14:46",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 2,
+      "record_key": "bffc0e3a4b0f7465338a",
+      "origin_filename": "中粮集团有限公司与七某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)甘****民初1068号"
+    },
+    "extracted": {
+      "case_number": "(2020)甘****民初1068号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 99,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营便利店，从事小规模零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：数据显示为小额零售，仅购买一瓶酒；legal_source_defense=99：被告提出合法来源抗辩但法院未明确评价。",
+      "extraction_evidence": "defendant_role：前往被告所经营的便利店；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：购买了一瓶“长城解百纳干红葡萄酒”；legal_source_defense：被告辩称：酒是供货方供的，就算假酒，应该去追供货方的责任，不应该向我们主张权利。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:14:42",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 3,
+      "record_key": "8aedc8ab350211ec84d4",
+      "origin_filename": "四某公司、张某公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)甘****知民初115号"
+    },
+    "extracted": {
+      "case_number": "(2024)甘****知民初115号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "在被告张某公司经营商品中有52度剑南春白酒5瓶、45度滨河九粮液白酒3瓶涉嫌侵犯注册商标专用权。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "四某公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告张某公司是自然人独资有限责任公司，经营商品销售，被查扣少量白酒，属于终端零售；admin_or_criminal=1: 文书中明确提到张掖市市场监督管理局对被告作出行政处罚决定书；admin_criminal_same_defendant=1: 行政处罚决定书直接针对本案被告；repeat_or_post_notice=0: 行政处罚决定书中认定被告此前未受过其他行政处罚，无相关纠纷；repeat_notice_same_defendant=99: 因repeat_or_post_notice=0，不适用；quantified_data_present=1: 文书中提到查扣5瓶剑南春白酒和3瓶滨河九粮液白酒，有具体数量；commercial_scale_signal=0: 查扣数量为5瓶，经营面积50㎡，显示小额零售；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色: 被告张某公司经营商品中有52度剑南春白酒5瓶；行政处罚: 张掖市市场监督管理局对被告作出张市监罚（2023）6号行政处罚决定书；重复侵权: 文中未提及；经营规模: 查扣的52度剑南春白酒5瓶。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:14:56",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 4,
+      "record_key": "4dd1cd8727900fc3e065",
+      "origin_filename": "广东某有限公司;颉某某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)甘****知民初194号"
+    },
+    "extracted": {
+      "case_number": "(2025)甘****知民初194号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "案涉店铺在淘宝网页上的商品链接共计60个，合计售出商品240件，销售金额合计854228元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东某有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是淘宝电商经营者；admin_or_criminal=0：文中未提及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有销售数量和金额数据；commercial_scale_signal=1：销售金额超过20万显示规模化经营；scale_detail_raw：直接摘录；legal_source_defense=0：被告未作答辩，未提出抗辩；plaintiff_name_raw=广东某有限公司：原文提取。",
+      "extraction_evidence": "被告角色：被告颉某某是案涉‘tb828351181112的小店’店铺的网店经营主体；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：案涉店铺在淘宝网页上的商品链接共计60个，合计售出商品240件，销售金额合计854228元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:14:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 5,
+      "record_key": "0d38131b1ab84fc87df8",
+      "origin_filename": "成都某某文化产业有限公司与兰州某某餐饮管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)甘****民初6061号"
+    },
+    "extracted": {
+      "case_number": "(2024)甘****民初6061号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都某某文化产业有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：文书中被告为餐饮管理有限公司经营酒吧，未明确其在侵权链条中的具体角色；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无证据表明存在重复侵权或通知后继续侵权；quantified_data_present=0：文中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据，故无规模化经营信号；legal_source_defense=0：被告未提出合法来源抗辩，而是主张合同授权。",
+      "extraction_evidence": "被告角色：\"被告在经营其位于兰州市城关区××路××号××大厦××层的酒吧时，在酒吧内显著位置使用“”及“ＴＡＯ”标识\"；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及具体数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:14:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 6,
+      "record_key": "c8752d2b67d101925b70",
+      "origin_filename": "成都某某贸易有限公司与孔某永侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)甘****民初2401号"
+    },
+    "extracted": {
+      "case_number": "(2024)甘****民初2401号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都某某贸易有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是店铺经营者，销售商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无另案判决、警告函等证据；quantified_data_present=0：文书中无具体侵权经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告开店经营销售带有“”、“”、商标、“××雅栀夜ＧＡＲＤＥＮＩＡＦＲＡＧＲＡＮＣＥ”标志的商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:14:58",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 7,
+      "record_key": "a6613376dd697ff7ecf7",
+      "origin_filename": "李某;泸州某有限公司;金川区某店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)甘****知民初19号"
+    },
+    "extracted": {
+      "case_number": "(2025)甘****知民初19号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "扣押了侵犯泸州某公司注册商标专用权的'国窖1573'白酒11箱共66瓶",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "泸州某有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体户从事终端销售；admin_or_criminal=1：文中有针对被告的行政处罚决定书；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=1：有扣押数量66瓶和价格数据；commercial_scale_signal=0：66瓶未达规模化经营；legal_source_defense=1：被告提出合法来源抗辩未被采信",
+      "extraction_evidence": "被告角色：某店、李某销售假冒注册商标的商品；行政处罚：金川区某局遂对某店、李某作出行政处罚；经营规模：扣押了侵犯泸州某公司注册商标专用权的'国窖1573'白酒11箱共66瓶；重复侵权：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 8,
+      "record_key": "7a970c8eca9ab4799e48",
+      "origin_filename": "某公司、某公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)甘****知民初47号"
+    },
+    "extracted": {
+      "case_number": "(2023)甘****知民初47号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "执法人员在被告店铺发现白酒共16瓶，包括剑南春6瓶等。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "某公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为零售店铺销售侵权商品；admin_or_criminal=1：文中有针对被告的行政处罚决定书；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有查扣侵权商品数量；commercial_scale_signal=0：查扣数量仅为16瓶，属小额零售；legal_source_defense=0：被告未提出合法来源抗辩；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_notice_same_defendant=99：不适用。",
+      "extraction_evidence": "被告店铺货架下发现侵权白酒共16瓶；张掖市市场监督管理局对被告作出行政处罚决定书。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 9,
+      "record_key": "57e75b36cacd01a74c0e",
+      "origin_filename": "泸州某某股份有限公司与常某旗侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)甘****知民初289号"
+    },
+    "extracted": {
+      "case_number": "(2025)甘****知民初289号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "在被告处扣押了正在销售的涉嫌侵犯原告商标权的泸州老窖中华老字号特曲（52%ＶＯＬ，500ｍｌ）192瓶。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "泸州某某股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为自然人销售假冒商品；admin_or_criminal=1:文书中提及针对被告的刑事判决；repeat_or_post_notice=0:无相关记载；quantified_data_present=1:有扣押192瓶的数据；commercial_scale_signal=0:数量未达规模化标准。",
+      "extraction_evidence": "被告角色：‘在被告处扣押了正在销售的涉嫌侵犯原告商标权的泸州老窖中华老字号特曲（52%ＶＯＬ，500ｍｌ）192瓶。’；行政处罚：‘常某旗因犯销售假冒注册商标的商品罪，本院于2023年9月8日作出（2023）甘0102刑初677号刑事判决书’；重复侵权：文中未提及；经营规模：‘在被告处扣押了正在销售的涉嫌侵犯原告商标权的泸州老窖中华老字号特曲（52%ＶＯＬ，500ｍｌ）192瓶。’"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 10,
+      "record_key": "9618d0d0f8021c7408d9",
+      "origin_filename": "泸某、朱某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)甘**知民初1号"
+    },
+    "extracted": {
+      "case_number": "(2023)甘**知民初1号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "查扣各类假冒注册商标白酒共计3772瓶，其中'国窖1573'151瓶；销售假冒注册商标的商品价值186万余元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "泸州老窖公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营综合超市销售假冒白酒；admin_or_criminal=1：被告被刑事判决；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=1：有查扣数量和金额；commercial_scale_signal=1：查扣3772瓶，价值186万余元；legal_source_defense=0：被告未提合法来源抗辩",
+      "extraction_evidence": "被告朱某在经营商行期间销售假冒白酒；被告朱某因销售假冒注册商标的商品被刑事判决；查扣各类假冒注册商标白酒共计3772瓶；重复侵权文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:17",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 11,
+      "record_key": "2f6ffcbda2808e26d0a3",
+      "origin_filename": "泸某、石某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)甘****知民初75号"
+    },
+    "extracted": {
+      "case_number": "(2023)甘****知民初75号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "发现该店铺中销售的‘国窖1573’白酒2瓶；被告自称进货价格为980元／瓶，准备销售价为1399元／瓶。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "泸某",
+      "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户经营零售；admin_or_criminal=1:有针对被告的行政处罚决定书；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；quantified_data_present=1:有查扣数量和价格数据；commercial_scale_signal=0:查扣2瓶属小额零售；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：石某食品销售店类型为个体工商户；行政处罚：张掖市市场监督管理局对被告作出行政处罚决定书；重复侵权：文中未提及；经营规模：查扣白酒2瓶"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 12,
+      "record_key": "3f55e7dbf1f474f1373e",
+      "origin_filename": "泸某公司、张某公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)甘****知民初93号"
+    },
+    "extracted": {
+      "case_number": "(2024)甘****知民初93号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "扣押了正在销售的涉嫌侵犯原告商标权的“國窖1573”（52％VOL，500ml）2瓶；被告自称“国窖1573”的进货价格为850元／瓶，准备销售价为1399元／瓶。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "泸州老窖公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是食品销售终端零售商，无生产行为；admin_or_criminal=1:文中有针对被告的行政处罚决定书；repeat_or_post_notice=0:无重复侵权或通知后继续侵权的记载；quantified_data_present=1:有查扣数量和价格数据；commercial_scale_signal=0:数据量小，显示小额零售；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色:文中未提及明确角色；行政处罚:张掖市市场监督管理局对被告盛世嘉年商贸公司经营场所进行现场检查...作出张市监罚字［2022］57号行政处罚决定书；重复侵权:文中未提及；经营规模:扣押了正在销售的涉嫌侵犯原告商标权的“國窖1573”（52％VOL，500ml）2瓶"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:23",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 13,
+      "record_key": "934506aacab0239e49b6",
+      "origin_filename": "深圳合纵文化有限公司与安某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)甘****民初6468号"
+    },
+    "extracted": {
+      "case_number": "(2022)甘****民初6468号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳合纵文化有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是酒吧经营者，个体工商户，从事终端服务销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文中有之前生效判决且法院认定被告有重复侵权的情形；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：被告安某在其店面招牌、广告牌、宣传灯箱、价目表等处使用‘苏荷’标识；admin_or_criminal：文中未提及；repeat_or_post_notice：因本案中被告安某有重复侵权的情形；commercial_scale_signal：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:34",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "111",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+      "record_index": 14,
+      "record_key": "70a235bb12b4bc4dde78",
+      "origin_filename": "贵州某有限公司;霍某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)甘****知民初49号"
+    },
+    "extracted": {
+      "case_number": "(2025)甘****知民初49号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "扣押了正在销售的涉嫌侵犯中国贵州某厂公司注册商标专用权的（53%VOL,500ml）白酒63瓶。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "贵州某有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:文书中霍某为销售者，扣押63瓶白酒，未提及生产或制造，可能为个体零售；admin_or_criminal=1:文书中明确霍某因假冒注册商标罪被判刑；repeat_or_post_notice=0:无重复侵权或通知后继续侵权的记载；quantified_data_present=1:有扣押63瓶的具体数量；commercial_scale_signal=0:63瓶属小额零售，不显示规模化经营。",
+      "extraction_evidence": "被告角色：霍某销售侵犯中国贵州某厂公司第3159141号注册商标专用权的白酒，扣押白酒63瓶。行政处罚：霍某被金昌市金川区人民法院以假冒注册商标罪判处有期徒刑三年十个月。重复侵权：文中未提及。经营规模：扣押63瓶。"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:05:19",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "31",
+    "source_json_path": "data\\stage2_structured\\31.json",
+    "record_index": 1,
+    "record_key": "2b69bb3888a2d00eaba6",
+    "origin_filename": "中粮集团有限公司与西某侵害商标权纠纷一审民事----(1).docx",
+    "case_number": "(2020)陕**知民初1530号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初1530号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告经营烟酒商店销售产品；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；scale=99:无具体经营数据",
+    "extraction_evidence": "被告角色：被告在其店铺内销售印有“长城”字样的瓶装葡萄酒；原告委托代理人与公证人员一同来到位于西安市××一家门头显示为“伟源烟酒商店”的店内；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+  }
+}

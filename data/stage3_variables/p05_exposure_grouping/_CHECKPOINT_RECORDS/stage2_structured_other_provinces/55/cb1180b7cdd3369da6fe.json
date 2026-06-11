@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:09:06",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "55",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\55.json",
+    "record_index": 20,
+    "record_key": "cb1180b7cdd3369da6fe",
+    "origin_filename": "某某有限公司1与某某有限公司2等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)沪****民初4729号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初4729号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "上述27款产品，被告的销售额为19,983,923.86元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司3",
+    "extraction_reason": "defendant_role=source_or_controller: 被告某某公司5委托生产商品，是委托加工方；admin_or_criminal=1: 文书中有针对被告某某公司5的行政处罚决定书；repeat_or_post_notice=1: 有另案生效判决且被告未履行并继续侵权；commercial_scale_signal=1: 文书中有具体销售数据显示规模化经营。",
+    "extraction_evidence": "被告某某公司5委托生产商品50件；2022年9月6日某某局出具沪市监金处〔2022〕282022000183号行政处罚决定书；判决生效后被告尚未履行且未停止侵权；上述27款产品，被告的销售额为19,983,923.86元。"
+  }
+}

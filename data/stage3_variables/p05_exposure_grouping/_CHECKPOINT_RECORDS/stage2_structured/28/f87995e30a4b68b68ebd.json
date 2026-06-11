@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:03:13",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "28",
+    "source_json_path": "data\\stage2_structured\\28.json",
+    "record_index": 13,
+    "record_key": "f87995e30a4b68b68ebd",
+    "origin_filename": "农夫山泉股份有限公司与西安经济技术开发区耀荣果品商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初1961号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初1961号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "农夫山泉股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营小商铺，从事零售，未认定为生产者或供货来源；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未明确主张合法来源抗辩。",
+    "extraction_evidence": "defendant_role：经营者陈耀荣，经营范围：水果的批发兼零售；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：购买了标记显示为“17.5°”字样的橙子一框，使用微信支付人民币175元整。"
+  }
+}

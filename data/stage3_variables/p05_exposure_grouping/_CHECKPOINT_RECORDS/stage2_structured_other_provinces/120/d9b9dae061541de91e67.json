@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:29:44",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "120",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\120.json",
+    "record_index": 23,
+    "record_key": "d9b9dae061541de91e67",
+    "origin_filename": "读某公司、杨某贝等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初3626号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初3626号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "涉案店铺链接数量99个及总销量1000件以上",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "读某公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告杨某贝为淘宝平台电商经营者，经营规模不明；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无相关记载；scale=1:有链接数量99个及总销量1000件以上数据，显示规模化经营。",
+    "extraction_evidence": "defendant_role:被告杨某贝在浙江淘宝网络有限公司运营的淘宝平台注册了一家名为“读xxx”的店铺；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；scale:涉案店铺链接数量99个及总销量1000件以上。"
+  }
+}

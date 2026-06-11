@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:14:08",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "41",
+    "source_json_path": "data\\stage2_structured\\41.json",
+    "record_index": 17,
+    "record_key": "0233860c5d5d882b1b30",
+    "origin_filename": "成都市郫都区食品工业协会与西安市长安区东兴酱菜配送中心侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初573号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初573号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "成都市郫都区食品工业协会",
+    "extraction_reason": "defendant_role=mixed_or_unclear:被告名称为配送中心，文书未明确其在侵权链条中的角色，销售行为显示零售但可能涉及批发；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中未提及重复侵权或通知后继续侵权的证据；quantified_data_present=0:文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0:无数据显示规模化经营；legal_source_defense=0:文书中未提及被告提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：原告委托代理人用手机支付人民币70元，购买了标有“郸县豆瓣”的商品一件及其他商品一件。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+  }
+}

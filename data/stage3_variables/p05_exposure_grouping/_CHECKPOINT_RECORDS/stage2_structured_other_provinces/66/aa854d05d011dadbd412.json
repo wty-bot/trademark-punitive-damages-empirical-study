@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:26:03",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "66",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+    "record_index": 0,
+    "record_key": "aa854d05d011dadbd412",
+    "origin_filename": "中国石化销售股份有限公司辽宁石油分公司、辽中县东玛石化有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)辽****民初556号"
+  },
+  "extracted": {
+    "case_number": "（2022）辽****民初556号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中国石化销售股份有限公司辽宁石油分公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为汽油零售加油站，属于终端销售；admin_or_criminal=1：文书明确记载行政处罚决定书针对本案被告；admin_criminal_same_defendant=1：行政处罚针对被告辽中县东玛石化有限公司；repeat_or_post_notice=0：无重复侵权或通知后继续证据；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：文书未提及侵权经营的具体数量或金额；commercial_scale_signal=0：无数据支撑规模化经营；scale_detail_raw=无；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw：原告名称原文提取。",
+    "extraction_evidence": "被告经营范围为汽油零售；沈阳市市场监督管理局对被告作出行政处罚决定书；文中未提及重复侵权和经营规模。"
+  }
+}

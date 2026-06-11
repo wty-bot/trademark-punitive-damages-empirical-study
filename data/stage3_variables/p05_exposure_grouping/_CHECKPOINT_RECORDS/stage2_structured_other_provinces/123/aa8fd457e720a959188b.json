@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:33:55",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "123",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\123.json",
+    "record_index": 13,
+    "record_key": "aa8fd457e720a959188b",
+    "origin_filename": "某某（中国）股份有限公司、佛山市某某电子商务有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初24277号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初24277号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "销售总额达24.9万元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某（中国）股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_unclear：被告是电商经营者（淘宝店铺），文书中未明确其生产或制造角色；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中提到被告在另案判决后继续侵权；quantified_data_present=1：文书中提到销售总额24.9万元；commercial_scale_signal=1：销售总额24.9万元显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：\"被告在其开设的案涉网店展示销售\"；行政处罚：文中未提及；重复侵权：\"被告在本院判决其停止侵犯原告注册商标专用权后，另行开设新的网店继续侵犯原告注册商标专用权\"；经营规模：\"销售总额达24.9万元\""
+  }
+}

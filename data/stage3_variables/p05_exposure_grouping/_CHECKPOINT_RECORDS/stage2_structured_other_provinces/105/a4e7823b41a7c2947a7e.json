@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:08:15",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "105",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\105.json",
+    "record_index": 8,
+    "record_key": "a4e7823b41a7c2947a7e",
+    "origin_filename": "成都轻风忽起电子商务有限公司、付某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)川**民初9549号"
+  },
+  "extracted": {
+    "case_number": "(2021)川**民初9549号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "成都轻风忽起电子商务有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个人在淘宝店铺销售商品，无生产或供货证据；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无具体数据，无法判断规模化经营；legal_source_defense=1：被告提出授权抗辩，法院未采信。",
+    "extraction_evidence": "defendant_role：付某在网店店铺网页上使用了被诉侵权标识；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；commercial_scale_signal：文中未提及；legal_source_defense：付某主张其使用的商标具有相关来源，但并未提交其主张的商标相关授权证据。"
+  }
+}

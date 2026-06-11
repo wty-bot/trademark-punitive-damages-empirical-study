@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:11:01",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "106",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+    "record_index": 21,
+    "record_key": "5d9288ec2a338a4fc90f",
+    "origin_filename": "纳爱斯集团有限公司与金牛区均均日用品经营部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)川**民初2464号"
+  },
+  "extracted": {
+    "case_number": "(2021)川**民初2464号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "纳爱斯集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为日用品经营部，从事零售销售，无生产证据；admin_or_criminal=0：文中无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据，不能显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告未经许可销售侵权商品；文中未提及行政处罚；文中未提及重复侵权；被诉侵权商品的数量、价格被提及但无具体数据。"
+  }
+}

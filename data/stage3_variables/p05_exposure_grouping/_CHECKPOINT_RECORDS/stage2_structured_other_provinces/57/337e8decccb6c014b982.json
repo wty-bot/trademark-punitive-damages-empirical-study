@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:13:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "57",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\57.json",
+    "record_index": 18,
+    "record_key": "337e8decccb6c014b982",
+    "origin_filename": "科德宝清洁用品贸易（上海）有限公司与德澳生活用品（上海）有限公司等侵害商标权及不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2021)沪****民初15971号"
+  },
+  "extracted": {
+    "case_number": "(2021)沪****民初15971号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "淘宝公司提供了涉案网店2018年9月2日至2021年9月2日期间销售总金额共计210余万元。2020年6月5日之后的销售金额为579361.59元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "科德宝清洁用品贸易（上海）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 文书明确被告德澳公司生产侵权产品；admin_or_criminal=1: 文书提到针对被告世湾易公司的行政处罚；repeat_or_post_notice=0: 文书未提及警告函等；quantified_data_present=1: 文书有销售金额数据；commercial_scale_signal=1: 销售总额210余万元显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色: “被告德澳公司生产侵犯原告注册商标专用权的产品”；行政处罚: “2020年6月5日，上海市嘉定区市场监督管理局...作出处以罚款5000元的行政处罚”；重复侵权: “文中未提及”；经营规模: “淘宝公司提供了涉案网店2018年9月2日至2021年9月2日期间销售总金额共计210余万元”。"
+  }
+}

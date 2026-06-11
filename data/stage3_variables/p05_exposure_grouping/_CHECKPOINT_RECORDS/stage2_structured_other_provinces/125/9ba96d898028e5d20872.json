@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:37:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "125",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\125.json",
+    "record_index": 8,
+    "record_key": "9ba96d898028e5d20872",
+    "origin_filename": "比音勒芬服饰股份有限公司、刘某1等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初1723号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初1723号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告刘某2供述：自2015年至今，被告刘某1、李某共销售了660件左右的假冒比音勒芬服装。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "比音勒芬服饰股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体户在档口销售假冒服装，属于终端零售；admin_or_criminal=1：文中有余干县公安局的搜查、扣押和讯问笔录，以及不起诉决定书，针对本案被告；admin_criminal_same_defendant=1：上述措施针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有销售数量和金额数据；commercial_scale_signal=0：销售数据显示为小额零售，未达到规模化经营标准；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+    "extraction_evidence": "被告角色：被告刘某2与被告刘某1、被告李某租在广州市越秀区御龙服装城的3035档口销售假冒的比音勒芬品牌服装；行政处罚：2018年9月9日，余干县公安局对广州市御龙服装城3035档口、3A126档口进行搜查，并扣押手机、银行卡、车钥匙等物品；重复侵权：文中未提及；经营规模：被告刘某2供述：自2015年至今，被告刘某1、李某共销售了660件左右的假冒比音勒芬服装。"
+  }
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:38",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 0,
+      "record_key": "2b6f988950edfed4757b",
+      "origin_filename": "中粮集团有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初862号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初862号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为便利店超市，从事终端零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续的记载；quantified_data_present=0：文中无具体经营数量或金额数据；commercial_scale_signal=0：无规模化经营数据。",
+      "extraction_evidence": "defendant_role: \"门头显示芙蓉兴盛便利超市字样\"; admin_or_criminal: 文中未提及; repeat_or_post_notice: 文中未提及; quantified_data_present: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:30",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 1,
+      "record_key": "ee89777bf27af16c3a74",
+      "origin_filename": "九牧厨卫股份有限公司与赖某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初187号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初187号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查扣的标识为“JIJOMO+九牧王”坐便器7台",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "九牧厨卫股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事零售；admin_or_criminal=1：文书中提到针对本案被告的行政处罚；repeat_or_post_notice=0：无重复侵权或通知后继续侵权证据；quantified_data_present=1：有查扣7台的数据；commercial_scale_signal=0：7台属小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：文中未提及明确角色描述；行政处罚：西安市工商行政管理局未央分局依法查处，并出具西工商未处字【2017】第021号《行政处罚决定书》；重复侵权：文中未提及；经营规模：查扣的标识为“JIJOMO+九牧王”坐便器7台。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:35",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 2,
+      "record_key": "8052fcee67f4c9e6c42b",
+      "origin_filename": "兰州佛慈制药股份有限公司与西安佛慈制药有限公司不正当竞争纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初892号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初892号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "兰州佛慈制药股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller:被告授权他人代工贴牌并自营销售，属于贴牌方；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1:2011年原告与被告沟通协商，被告继续侵权；scale=99:无具体经营数据",
+      "extraction_evidence": "被告角色:‘西安佛慈公司目前通过授权他人代工贴牌的方式，生产经营有杀菌消毒及外用药物产品十余种，并在“1688”网站上自营上述产品的销售业务。’；重复侵权:‘另查明，2011年，兰州佛慈公司曾与西安佛慈公司就企业名称问题进行过沟通协商，但最终未达成一致意见。’；其他:文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:50",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 3,
+      "record_key": "e249b76e355f9788d65a",
+      "origin_filename": "农夫山泉股份有限公司与西安经济技术开发区强盛水果商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初523号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初523号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "农夫山泉股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是水果商行，从事小规模终端销售；admin_or_criminal=0:文书中未涉及行政处罚或刑事关联；repeat=0:无重复侵权或通知后继续的记载；scale=0:无具体经营数据显示规模化。",
+      "extraction_evidence": "被告角色:涉案被控侵权商品系被告强盛水果商行销售；行政处罚:文中未提及；重复侵权:文中未提及；经营规模:公证购买两箱支付130元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:38",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 4,
+      "record_key": "8c380577f92eaa18b621",
+      "origin_filename": "厦门爱亦锐光学有限公司与西某不正当竞争纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初1160号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初1160号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "厦门爱亦锐光学有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是淘宝网店经营者，未提及生产或供货来源；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat=0：文书中无重复侵权或通知后继续侵权记载；scale=99：无具体数量或金额数据，无法判断规模化经营",
+      "extraction_evidence": "被告角色：被告经营的掌柜名为“tb857701686”的涉案淘宝网店网页产品名称处使用了“暴龙”字样；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:42",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 5,
+      "record_key": "70759cf45c2ba1cbc236",
+      "origin_filename": "安徽省富光实业股份有限公司与西安市临潼区秦陵街办好邻便利店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初533号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初533号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为便利店，从事小规模终端销售；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=2：被告提出合法来源抗辩，法院采信。",
+      "extraction_evidence": "被告角色：营业执照显示为‘西安市临潼区秦陵街办好邻便利店’；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源：《销售单》载明：2019年1月9日好邻便利店购买货号为B-212产品10个、B-213产品10个、B-50产品5个；《证明》载明：‘兹证明（2020）陕01知民初533号所涉产品（口杯）系我公司销售给西安市临潼区秦陵街办好邻便利店。’"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:46",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 6,
+      "record_key": "5777f9c7d2d0c826f35b",
+      "origin_filename": "小米科技有限责任公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初866号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初866号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "小米科技有限责任公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户终端零售商，经营小商铺；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文中无重复侵权或通知后继续记载；quantified_data_present=0:无侵权行为具体数量或金额数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=1:被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "公证书所附照片显示店铺门头为“vivo”，店铺内悬挂有“西某”的营业执照。；文中未提及行政处罚、重复侵权或经营规模数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:46",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 7,
+      "record_key": "4fb9e743bedbc9d2461b",
+      "origin_filename": "山东金号家纺集团有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初154号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初154号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山东金号家纺集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为福佳兴超市，小规模零售；admin_or_criminal=0：文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：未提及重复侵权或通知后继续侵权；quantified_data_present=0：无具体经营数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告福佳兴超市未做答辩；西安市××村‘福佳兴超市’；文中未提及行政处罚或刑事关联；文中未提及重复侵权或通知；文中未提及具体数量或金额数据；文中未提及合法来源抗辩。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:37",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 8,
+      "record_key": "6bf8d4cf2481364f8548",
+      "origin_filename": "山东金号家纺集团有限公司与陕西家园家乐超市有限责任公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**民初138号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**民初138号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山东金号家纺集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为超市公司，从事零售；admin_or_criminal=0：无行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：无重复侵权或通知后继续侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据或数据不足；scale_detail_raw=空字符串；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=山东金号家纺集团有限公司",
+      "extraction_evidence": "公证书记载了公证员公证原告委托代理人从被告所经营店铺购买封存产品的完整过程；文中未提及；文中未提及；文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:03",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 9,
+      "record_key": "873d1199ea415dba5a1d",
+      "origin_filename": "广州卡宾服饰贸易有限公司与西某侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2020)陕**知民初619号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初619号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州卡宾服饰贸易有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告在淘宝网经营小规模店铺，信用评价1，交易成功0；admin_or_criminal=0：文中无针对本案被告的行政处罚或刑事关联；repeat=0：文中无重复侵权或通知后继续侵权记载；scale=0：无具体经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色证据：'涉案淘宝店铺工商注册登记名称为胡那百货店，经营者为朱容福。'和'销售页面显示售价251.3元，累计评论0，交易成功0，涉案店铺累计信用评价1。'；其他未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:12",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 10,
+      "record_key": "a55f1d82a725ef129ac2",
+      "origin_filename": "广州卡宾服饰贸易有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初620号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初620号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "该页面显示售价307.3元，累计评论0，交易成功0，涉案店铺累计信用评价1。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州卡宾服饰贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告在淘宝经营店铺，为电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体经营数据如售价、交易成功数、信用评价；commercial_scale_signal=0：数据显示交易成功0，信用评价1，无规模化经营证据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：被告在其淘宝经营的店铺“篮子小店铺”中，销售；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：该页面显示售价307.3元，累计评论0，交易成功0，涉案店铺累计信用评价1。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:38",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 11,
+      "record_key": "a0db797ca56d9f4a3710",
+      "origin_filename": "广州卡宾服饰贸易有限公司与西某胡那百货店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初621号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初621号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "该页面显示售价349.3元，累计评论0，交易成功0，涉案店铺累计信用评价1",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州卡宾服饰贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是电商经营者，经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文书中有关于销售页面交易成功数量的数据；commercial_scale_signal=0：数据显示交易成功0，信用评价1，规模小；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：“被告在其淘宝经营的店铺“篮子小店铺”中，销售名为“卡宾男装棒球领夹克2019秋冬新款中国风国潮刺绣外套上衣潮青年A”的男士外套”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：“该页面显示售价349.3元，累计评论0，交易成功0，涉案店铺累计信用评价1”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:07:52",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 12,
+      "record_key": "2c4bc2b2a349beb0c407",
+      "origin_filename": "成都市郫都区食品工业协会与谢某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初732号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初732号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营“百惠生活超市”，从事小规模终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及本案被告存在重复侵权或通知后继续侵权；scale=99：无具体经营数据，无法判断规模化；legal_source_defense=2：被告提出合法来源抗辩，法院采信。",
+      "extraction_evidence": "defendant_role:“被告谢某认可涉案店铺由其经营”；admin_or_criminal:“文中未提及”；repeat_or_post_notice:“文中未提及”；quantified_data_present:“文中未提及”；legal_source_defense:“被告谢某辩称，被控侵权产品有合法来源”和“法院认为...被告提供了被控侵权产品的销货凭证及...证明，可以确认被控侵权产品系...制造并销售”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:10",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 13,
+      "record_key": "a0ff14f4d38f7d72e83e",
+      "origin_filename": "晶华宝岛（北京）眼镜有限公司与宁夏宝岛眼镜有限公司西安第二分公司、宁夏宝岛眼镜有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初994号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初994号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告店铺经营面积38平方米，为小规模零售店铺；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及针对本案被告的重复侵权或通知后继续侵权；scale=0：文中无侵权行为的具体数量或金额数据。",
+      "extraction_evidence": "被告角色：\"店铺经营面积为38平方米\"；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:01",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 14,
+      "record_key": "47549f35019930e01a1f",
+      "origin_filename": "晶华宝岛（北京）眼镜有限公司与薛某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初984号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初984号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告经营个体眼镜店，从事零售；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中未提及重复侵权或通知后继续侵权；scale=0:文书中无具体数量或金额数据；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色: '西安市灞桥区新宝岛眼镜店登记的经营者为被告薛某。'; 行政处罚: '文中未提及'; 重复侵权: '文中未提及'; 经营规模: '文中未提及'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:22",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 15,
+      "record_key": "1a1d768a56379879efd3",
+      "origin_filename": "晶华宝岛（北京）眼镜有限公司与西安宝之岛光学眼镜有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初992号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初992号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告是从事眼镜销售和服务的终端零售店铺；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0: 文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99: 无经营规模数据，无法判断是否规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：公证书所附图片显示，被控侵权店铺门头、店内均有字体、大小相同的“宝岛眼镜”字样；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:07",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 16,
+      "record_key": "f7dcd50cb8a52d02be35",
+      "origin_filename": "晶华宝岛（北京）眼镜有限公司与西安市新城区艾伦宝岛眼镜商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初990号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初990号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为眼镜商行，从事眼镜销售，无生产或供货描述；admin_or_criminal=1：被告辩称提及经工商处罚；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的明确记载；quantified_data_present=0：无侵权行为具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：被告销售的眼镜并非宝岛眼镜；admin_or_criminal：店铺门头之前是宝岛眼镜，经工商处罚后；repeat：文中未提及；scale：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:44:28",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\34.json",
+      "record_index": 17,
+      "record_key": "fe0703faef92120aca61",
+      "origin_filename": "晶华宝岛（北京）眼镜有限公司与西安白鹿塬眼镜有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初985号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初985号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为眼镜店，从事零售服务；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: \"被告店铺在农村，现在已经不营业了\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"文中未提及\"；commercial_scale_signal: \"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:24",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 18,
+      "record_key": "1b11937c88e700719ac3",
+      "origin_filename": "晶华宝岛（北京）眼镜有限公司与西安端超商贸有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初993号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初993号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告是小规模零售店铺，注册资金3万元，经营不善；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0: 文书中无具体侵权数量或金额数据；commercial_scale_signal=0: 无数据显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: 被告辩称“被告店铺规模小，注册资金仅3万元。”；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 文中未提及具体数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:24",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 19,
+      "record_key": "c169e2d362ecf545dd8c",
+      "origin_filename": "晶华宝岛（北京）眼镜有限公司与西某侵害商标权纠纷一审民事----(2).docx",
+      "case_number": "(2020)陕**知民初983号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初983号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事小规模终端销售；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营，被告店铺规模小；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：'被告是经过工商部门批准，合法办理营业执照的守法个体工商户。被告店铺规模小，经营面积为34平方米'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：'被告店铺规模小，经营面积为34平方米'。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:05",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 20,
+      "record_key": "2c659b78297e9c873cd8",
+      "origin_filename": "晶华宝岛（北京）眼镜有限公司与西某侵害商标权纠纷一审民事----(3).docx",
+      "case_number": "(2020)陕**知民初989号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初989号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告经营眼镜店铺销售服务；admin_or_criminal=0: 文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文中未提及重复侵权或通知后继续侵权；quantified_data_present=0: 文中无侵权行为具体数量或金额数据；commercial_scale_signal=0: 无数据支持规模化经营；legal_source_defense=0: 被告未答辩，未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色: \"被控侵权店铺门头、店内、产品包装袋上均有字体、大小相同的“宝岛眼镜”字样。\"；行政处罚: 文中未提及；重复侵权: 文中未提及；规模数据: 文中未提及具体数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:44:20",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\34.json",
+      "record_index": 21,
+      "record_key": "f575f8d30ab017bd4357",
+      "origin_filename": "晶华宝岛（北京）眼镜有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初988号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初988号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营小眼镜店，店面小，不到40平方米，面向学生零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=0：文中未提供侵权行为具体数量或金额；commercial_scale_signal=0：店面小，无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role依据：\"被告店面在西安建筑科技大学华清学院内最南边，店面很小，不到40平方米，顾客是学生，产品售价低、利润低\"；admin_or_criminal：文中未提及；repeat：文中未提及；scale：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:20",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 22,
+      "record_key": "888d18b834303129d00e",
+      "origin_filename": "潍柴动力股份有限公司、西安国际港务区鸿鑫炜工程机械销售部侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1418号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1418号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "侵权商品的价值为900元；查扣潍柴空压机2台，潍柴发动机垫片修理包3套，潍柴水泵总成1台，共6件。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "潍柴动力股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为销售部，从事终端销售；admin_or_criminal=1:文书提到行政处罚决定书；repeat_or_post_notice=0:无相关记载；quantified_data_present=1:有具体数量金额数据；commercial_scale_signal=0:数据为小额；legal_source_defense=0:被告未提出抗辩。",
+      "extraction_evidence": "被告角色：被告作为专门从事汽车配件的经销商；行政处罚：西安市市场监督管理局国际港务区分局于2019年9月5日对其作出了行政处罚；重复侵权：文中未提及；经营规模：侵权商品的价值为900元；查扣潍柴空压机2台，潍柴发动机垫片修理包3套，潍柴水泵总成1台，共6件。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 23,
+      "record_key": "b22ed39ec8a698d03dc9",
+      "origin_filename": "福建恒安集团有限公司与西某,浙江淘宝网络有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": ""
+    },
+    "extracted": {
+      "case_number": "文中未提及",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "显示内有涉案侵权产品24包",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "福建恒安集团有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告是电商经营者，经营规模不明；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；admin_criminal_same_defendant=99:不适用；repeat_or_post_notice=0:文书中无相关记载；repeat_notice_same_defendant=99:不适用；quantified_data_present=1:文中有具体数量数据；commercial_scale_signal=0:查扣数量24包属小额零售；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色相关：店铺名为“泡芙小姐的批发店”的淘宝网店的注册公司名称为西某，经营范围为预包装食品、散装食品的零售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：显示内有涉案侵权产品24包"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:08:35",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "34",
+      "source_json_path": "data\\stage2_structured\\34.json",
+      "record_index": 24,
+      "record_key": "c9acb766d0f91f2ab05f",
+      "origin_filename": "西安小竹签餐饮管理有限公司与陈某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初958号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初958号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "西安小竹签餐饮管理有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是餐饮店经营者，个体工商户，从事终端销售；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1：原告多次通知被告要求整改，被告继续侵权；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：法院查明“涉案店铺西安市莲湖区正金烤肉店注册于2018年10月25日，经营者为陈某，经营范围为餐饮服务。”；行政处罚：文中未提及；重复侵权：原告诉称“原告多次通知被告要求整改，办理加盟手续或自行拆除门头店招，但被告至今依然存在冒用经营行为。”；经营规模：文中未提及"
+    }
+  }
+]

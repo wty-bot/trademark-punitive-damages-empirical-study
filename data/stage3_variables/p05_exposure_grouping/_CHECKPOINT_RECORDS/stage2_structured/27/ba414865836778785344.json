@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:01:34",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "27",
+    "source_json_path": "data\\stage2_structured\\27.json",
+    "record_index": 4,
+    "record_key": "ba414865836778785344",
+    "origin_filename": "厦门爱亦锐光学有限公司与西某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2191号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2191号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "收款金额为380元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "厦门爱亦锐光学有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户从事眼镜零售；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99:不适用；repeat_or_post_notice=0:文中无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99:不适用；quantified_data_present=1:有具体销售金额380元；commercial_scale_signal=0:数据不足以显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：被告光明眼镜行；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：收款金额为380元"
+  }
+}

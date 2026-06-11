@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:43:49",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "2",
+    "source_json_path": "data\\stage2_structured\\2.json",
+    "record_index": 19,
+    "record_key": "44c6eec4ea6fbae66385",
+    "origin_filename": "ｘｘｘ有限公司与ｘｘｘ有限公司侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2024)陕****知民初115号"
+  },
+  "extracted": {
+    "case_number": "(2024)陕****知民初115号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "页面显示售价x元，已售600＋件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "xxx有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是电商经营者但经营规模不明；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的证据；quantified_data_present=1：文中有具体销售数据；commercial_scale_signal=1：已售600＋件显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：被告在“x”平台开设“xxxxxxxx”店铺；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：页面显示售价x元，已售600＋件"
+  }
+}

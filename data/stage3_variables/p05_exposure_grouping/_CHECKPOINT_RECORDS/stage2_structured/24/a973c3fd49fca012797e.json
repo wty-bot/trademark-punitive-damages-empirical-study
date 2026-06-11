@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:59:43",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "24",
+    "source_json_path": "data\\stage2_structured\\24.json",
+    "record_index": 22,
+    "record_key": "a973c3fd49fca012797e",
+    "origin_filename": "西咸新区沣东新城欣轩建材经销部、柏瑞润兴科技发展有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)陕**知民初2058号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2058号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "公证购买地漏两个，付款50元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户从事零售销售；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文中未记载重复侵权或通知后继续侵权；quantified_data_present=1:文书中提及公证购买数量和金额；commercial_scale_signal=0:数据显示小额零售",
+    "extraction_evidence": "被告系个体工商户；文中未提及行政处罚；文中未提及重复侵权；公证购买地漏两个，付款50元。"
+  }
+}

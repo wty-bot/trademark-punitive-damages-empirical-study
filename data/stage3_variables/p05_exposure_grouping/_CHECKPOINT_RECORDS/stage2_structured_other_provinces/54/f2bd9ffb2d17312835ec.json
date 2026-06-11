@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:06:50",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 16,
+    "record_key": "f2bd9ffb2d17312835ec",
+    "origin_filename": "某某公司与彭某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)沪****民初5943号"
+  },
+  "extracted": {
+    "case_number": "(2024)沪****民初5943号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "截至禁售之日，被控侵权商品销售数量为2596件，销售金额为31,465元；截至下架之日，被控侵权商品销售数量为1578件，销售金额为14,026.6元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司3",
+    "extraction_reason": "defendant_role=terminal_seller：被告彭某是实际经营主体，通过网络店铺销售侵权商品，未表明是生产者或供货来源；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文书中提供了销售数量和金额数据；commercial_scale_signal=1：销售数量超过500件，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告彭某通过涉案店铺销售侵权商品；文中未提及行政处罚；文中未提及重复侵权；截至禁售之日，被控侵权商品销售数量为2596件，销售金额为31,465元；截至下架之日，被控侵权商品销售数量为1578件，销售金额为14,026.6元。"
+  }
+}

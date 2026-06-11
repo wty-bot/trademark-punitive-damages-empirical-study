@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:39:02",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "74",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\74.json",
+    "record_index": 15,
+    "record_key": "0b3c7df5ab415d94d4b6",
+    "origin_filename": "某有限公司;张某;宁波市鄞州某有限公司;郑某甲侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)浙****民初14122号"
+  },
+  "extracted": {
+    "case_number": "(2024)浙****民初14122号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被诉侵权产品销量为6千余件，销售额累计101万余元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "某有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院认定某公司自他人处采购后加以包装的行为等同于生产行为；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：存在前案生效判决及协议后继续侵权；quantified_data_present=1：有具体销量和销售额数据；commercial_scale_signal=1：销量和销售额数据足以显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "被告角色：某公司的行为等同于生产行为；行政处罚：文中未提及；重复侵权：被告某公司在前案后仍使用侵权标识，继续销售；经营规模：被诉侵权产品销量为6千余件，销售额累计101万余元。"
+  }
+}

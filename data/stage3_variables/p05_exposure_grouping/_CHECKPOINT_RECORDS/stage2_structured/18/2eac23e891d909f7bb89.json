@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:55:19",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "18",
+    "source_json_path": "data\\stage2_structured\\18.json",
+    "record_index": 21,
+    "record_key": "2eac23e891d909f7bb89",
+    "origin_filename": "西某、海南胜杰农业发展有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1640号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1640号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "海南胜杰农业发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是便利店经营个体户，从事小规模终端销售；admin_or_criminal=0：文书中没有提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中没有重复侵权或通知后继续侵权的记载；quantified_data_present=0：没有具体数量或金额数据；commercial_scale_signal=0：没有数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+    "extraction_evidence": "被告角色：涉案店铺由被告麦都便利店经营，经营者吴龙龙，成立于2017年10月16日。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+  }
+}

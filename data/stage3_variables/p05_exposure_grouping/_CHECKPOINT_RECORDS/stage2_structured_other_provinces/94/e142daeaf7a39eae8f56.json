@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:56:52",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "94",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\94.json",
+    "record_index": 16,
+    "record_key": "e142daeaf7a39eae8f56",
+    "origin_filename": "洛阳锅底香集团有限公司与深圳市鹏讯网络科技有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)豫**知民初326号"
+  },
+  "extracted": {
+    "case_number": "(2020)豫**知民初326号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "洛阳锅底香集团有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是网络公司，经营网站发布加盟信息，属于电商经营者，但经营规模不明；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告鹏讯公司成立于2011年1月25日，类型为有限责任公司，经营范围包括电子商务等；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

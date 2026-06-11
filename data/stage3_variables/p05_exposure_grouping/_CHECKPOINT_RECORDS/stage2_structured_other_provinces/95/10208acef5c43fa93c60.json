@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:57:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "95",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\95.json",
+    "record_index": 6,
+    "record_key": "10208acef5c43fa93c60",
+    "origin_filename": "广州末末迪资贸易有限公司与虞城县刘争办公用品经营部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)豫**知民初56号"
+  },
+  "extracted": {
+    "case_number": "(2019)豫**知民初56号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "截至2019年4月27日刘争办公用品部库存商品量为68个，价格57.4元／个，货值3903.2元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州末末迪资贸易有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，从事网上零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文书中有关于库存数量和货值的具体数据；commercial_scale_signal=0：数据显示为小额零售，非规模化经营。",
+    "extraction_evidence": "被告角色：刘争办公用品部为个体工商户，经营者为刘争；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：截至2019年4月27日刘争办公用品部库存商品量为68个，价格57.4元／个，货值3903.2元。"
+  }
+}

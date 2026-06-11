@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:02:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "52",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+    "record_index": 0,
+    "record_key": "ac9857107dfc4e3239a4",
+    "origin_filename": "MCM控股公司与北京中鸿物业管理有限公司新一代商城服装市场等商标权权属、侵权纠纷一审民事----.docx",
+    "case_number": "(2018)京****民初26039号"
+  },
+  "extracted": {
+    "case_number": "(2018)京****民初26039号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "MCM控股公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告是市场经营管理者，提供经营场所和管理服务，角色不明确；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告在收到律师函后，市场内仍有侵权行为，甚至同一摊位重复侵权；quantified_data_present=0：无侵权行为具体经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告新一代商城系市场的经营管理者。重复侵权：但之后MCM公司仍在新一代商城内的多个商户处甚至第一次公证购买的同一摊位处公证购买到涉案侵权商品。行政处罚：文中未提及。经营规模：文中未提及。"
+  }
+}

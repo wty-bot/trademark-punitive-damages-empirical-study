@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:39:03",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "74",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\74.json",
+    "record_index": 13,
+    "record_key": "9088e842e9c71b98db82",
+    "origin_filename": "某商贸有限公司;吴某;杨某甲;林某甲;浙江某有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)浙****民初10249号"
+  },
+  "extracted": {
+    "case_number": "(2025)浙****民初10249号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "商品链接内显示已售700+，评价35",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "某甲公司",
+    "extraction_reason": "defendant_role=source_or_controller: 文书认定吴某生产、销售被诉侵权商品，杨某甲参与发货，林某申请注册商标并使用，共同侵权；admin_or_criminal=0: 文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 前案和解后被告继续侵权；quantified_data_present=1: 文书有销售数量数据；commercial_scale_signal=0: 数据显示累计销量但不足以证明规模化经营；legal_source_defense=1: 吴某提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "defendant_role: '吴某作为淘宝店铺的经营者，在某平台销售了被诉侵权商品。同时吴某在部分被诉侵权商品上添附自己的商标标识，系对外表明其为法律意义上的生产者。'; repeat: '2025年3月27日，某甲公司发现“林小肉妈妈铺”店铺仍有侵权信息，遂对此公证保全。'; scale: '商品链接内显示已售700+，评价35'; legal_source: '吴某抗辩部分商品来源于深圳奥莱专柜，具有合法来源，其仅提供了两张发票，无法证明其待证事实，本院对该抗辩不予采纳。'"
+  }
+}

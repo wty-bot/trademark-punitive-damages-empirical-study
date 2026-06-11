@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:00:08",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "25",
+    "source_json_path": "data\\stage2_structured\\25.json",
+    "record_index": 7,
+    "record_key": "05f9e4fd033e131eb40c",
+    "origin_filename": "山东金号家纺集团有限公司与西某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2**9号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2**9号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "山东金号家纺集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为'人人购物广场'经营者，从事终端零售；admin_or_criminal=0:文中无行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知后继续侵权的具体证据；quantified_data_present=0:无侵权行为的具体数量或金额数据；commercial_scale_signal=0:无数据显示规模化经营；legal_source_defense=1:被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "defendant_role:被告人人超市辩称；legal_source_defense:被告也是合法取得，不应承担赔偿责任；其他：文中未提及。"
+  }
+}

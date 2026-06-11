@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:49:19",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "79",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\79.json",
+    "record_index": 21,
+    "record_key": "c36f89ff97f071716a0d",
+    "origin_filename": "莫迪维克西普哈根牧勒股份及两合公司与莫迪派克包装科技南通有限公司、杭州阿里巴巴广告有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**8)浙**民初2953号"
+  },
+  "extracted": {
+    "case_number": "(2**8)浙**民初2953号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "月产量为300台，年营业额为人民币3001万元-5000万元，年出品额为人民币701万元-1000万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "莫迪维克西普哈根牧勒股份及两合公司",
+    "extraction_reason": "defendant_role=source_or_controller：依据文书中莫迪派克公司月产量300台，显示其生产产品，且为品牌经营方；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：依据文书中律师函发给莫迪派克公司后，被告继续侵权；quantified_data_present=1：文书中有关于月产量、营业额的具体数据；commercial_scale_signal=1：月产量300台、年营业额数千万显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "对于defendant_role：文中提及“月产量为300台，年营业额为人民币3001万元-5000万元”；对于repeat_or_post_notice：文中提及“受莫迪维克公司委托，北京市铸成律师事务所曾于2017年12月27日向莫迪派克公司、腾通公司发出律师函”；对于quantified_data_present和commercial_scale_signal：同上数据；其他字段：文中未提及。"
+  }
+}

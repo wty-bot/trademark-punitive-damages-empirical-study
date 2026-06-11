@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:40:54",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "75",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\75.json",
+    "record_index": 12,
+    "record_key": "67d9c87d4b5c1170fbc4",
+    "origin_filename": "成都曦某有限公司与浙江淘某有限公司、季某侵害商标权纠纷;不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2024)浙****民初14473号"
+  },
+  "extracted": {
+    "case_number": "(2024)浙****民初14473号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "涉案链接总共所销售的产品只有19个，其中18个是刷单的，仅有一个实际销售的就是曦某公司下单",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "成都曦某有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 季某为淘宝电商经营者，经营规模不明；admin_or_criminal=0: 文中未提及行政处罚或刑事关联；repeat_or_post_notice=1: 原告曾告知侵权但被告未下架；quantified_data_present=1: 文中提及销售数量19个；commercial_scale_signal=0: 销售数量小，为小额零售",
+    "extraction_evidence": "被告角色：'淘宝网站上开设的名为“岚秋xxx活馆”店铺'；行政处罚：文中未提及；重复侵权：'曦某公司曾告知季某其所销售商品涉嫌侵犯曦某公司注册商标专用权，要求其下架相关商品，但季某置之不理'；经营规模：'涉案链接总共所销售的产品只有19个，其中18个是刷单的，仅有一个实际销售的就是曦某公司下单'"
+  }
+}

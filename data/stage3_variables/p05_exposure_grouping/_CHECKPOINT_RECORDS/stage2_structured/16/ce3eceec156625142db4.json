@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:53:47",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "16",
+    "source_json_path": "data\\stage2_structured\\16.json",
+    "record_index": 12,
+    "record_key": "ce3eceec156625142db4",
+    "origin_filename": "海南胜杰农业发展有限公司、西安市长安区家福乐商贸有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1645号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1645号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了5件约76斤，销售单价为6.98元，每斤获利1.48元，所购商品全部卖出所获毛利润也仅112.48元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "海南胜杰农业发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为店铺销售者，无生产或供货证据；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续证据；quantified_data_present=1：被告辩称中提供具体购买和销售数据；commercial_scale_signal=0：数据量小，利润低，属小额零售",
+    "extraction_evidence": "被告角色：佳嘉易公司委托代理人在店内购买了蜜瓜一个；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买了5件约76斤，销售单价为6.98元，每斤获利1.48元，所购商品全部卖出所获毛利润也仅112.48元"
+  }
+}

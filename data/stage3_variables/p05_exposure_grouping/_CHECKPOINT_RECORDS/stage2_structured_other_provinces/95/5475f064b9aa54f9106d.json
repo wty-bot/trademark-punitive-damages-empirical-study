@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:57:55",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "95",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\95.json",
+    "record_index": 12,
+    "record_key": "5475f064b9aa54f9106d",
+    "origin_filename": "河南省华中食品有限公司与濮阳市娇美特食品有限公司、河南省天亿源食品有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)豫****知民初184号"
+  },
+  "extracted": {
+    "case_number": "(2020)豫****知民初184号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "当时总共才卖了30箱商品，发现后召回了15箱",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "河南省华中食品有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告生产销售侵权产品；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：被告曾因侵权被制止并出具保证书但继续侵权；scale=0：销售30箱为小额零售，不显示规模化经营",
+    "extraction_evidence": "defendant_role：二被告对该两箱膨化食品系由其生产销售的事实表示认可；admin_or_criminal：文中未提及；repeat：原告经多种法律途径制止被告娇美特公司的侵权行为后，被告娇美特公司向原告承诺不再使用原告公司注册的笑笑狗商标；scale：当时总共才卖了30箱商品，发现后召回了15箱"
+  }
+}

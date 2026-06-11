@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:11:08",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "56",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\56.json",
+    "record_index": 22,
+    "record_key": "2760f42a283ef60166df",
+    "origin_filename": "某某有限公司与某某有限公司2等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)沪****民初8063号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初8063号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司1",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是电商经营者但经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未主张合法来源抗辩。",
+    "extraction_evidence": "“被告某某公司2在天猫平台开设店铺‘雅美特旗舰店’，在拼多多平台开设店铺‘雅美特3C数码配件官方旗舰店’。”；文中未提及行政处罚、重复侵权及经营规模数据。"
+  }
+}

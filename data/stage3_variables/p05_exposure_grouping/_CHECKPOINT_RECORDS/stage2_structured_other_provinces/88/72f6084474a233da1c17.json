@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:45:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "88",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\88.json",
+    "record_index": 14,
+    "record_key": "72f6084474a233da1c17",
+    "origin_filename": "某某食品股份有限公司与菏泽＊＊牧饲料有限公司、张某忠等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)鲁**民初106号"
+  },
+  "extracted": {
+    "case_number": "(2023)鲁**民初106号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "2022年3月至2023年9月**牧公司向案外人转货款750余万元；张某忠、张某凤微信账户入账金额高达3100多万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某食品股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院查明被告**牧公司系侵权商品的生产者；admin_or_criminal=1：曹县市场监督管理局对**牧公司作出行政处罚决定；admin_criminal_same_defendant=1：行政处罚针对本案被告**牧公司；repeat_or_post_notice=1：行政处罚后被告继续侵权；repeat_notice_same_defendant=1：重复侵权针对本案被告；quantified_data_present=1：文中有货款750余万元、微信流水3100多万元等数据；commercial_scale_signal=1：数据显示销售额大，规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=某某食品股份有限公司。",
+    "extraction_evidence": "被控侵权商品标注的生产者信息指向**牧公司；曹县市场监督管理局作出行政处罚决定；**牧公司在2019年被行政处罚后仍未停止侵权；2022年3月至2023年9月**牧公司向案外人转货款750余万元。"
+  }
+}

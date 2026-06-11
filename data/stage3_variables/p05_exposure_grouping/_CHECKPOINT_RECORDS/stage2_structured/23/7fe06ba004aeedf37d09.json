@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:58:29",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "23",
+    "source_json_path": "data\\stage2_structured\\23.json",
+    "record_index": 7,
+    "record_key": "7fe06ba004aeedf37d09",
+    "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区景富建材经销部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初21**号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初21**号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，从事小规模零售，从别家调货销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无被告侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营，购买两个地漏属小额零售；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "被告角色：被告系个体工商户，经营范围为五金、水暖器材的批发零售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：王某在该店铺内购买了包装盒标有“”标识的地漏两个，在用支付宝付款（50元）。合法来源抗辩：被告以合法来源抗辩，不予采信。"
+  }
+}

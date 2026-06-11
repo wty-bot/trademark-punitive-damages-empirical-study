@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:44:22",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "3",
+    "source_json_path": "data\\stage2_structured\\3.json",
+    "record_index": 16,
+    "record_key": "c95c3ec689aacd3742d3",
+    "origin_filename": "某某科技有限公司与某某打字复印部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)陕****知民初169号"
+  },
+  "extracted": {
+    "case_number": "(2024)陕****知民初169号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某科技有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为打字复印部，从事小规模零售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为经营数据；commercial_scale_signal=0：仅单次购买数据，显示小额零售。",
+    "extraction_evidence": "被告角色：该店铺悬挂证照显示名称为“某某打字复印部”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：Ｕ盘一个，金额25元。"
+  }
+}

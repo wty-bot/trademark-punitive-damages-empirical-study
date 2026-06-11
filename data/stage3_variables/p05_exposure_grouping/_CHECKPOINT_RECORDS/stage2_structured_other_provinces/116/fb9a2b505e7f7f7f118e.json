@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:21:39",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "116",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\116.json",
+    "record_index": 17,
+    "record_key": "fb9a2b505e7f7f7f118e",
+    "origin_filename": "温州某有限公司、中山某店侵害商标权纠纷一审----.docx",
+    "case_number": "(2024)粤****民初28666号"
+  },
+  "extracted": {
+    "case_number": "(2024)粤****民初28666号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "温州某有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事按摩保健服务；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：存在前案判决后继续侵权；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=99：无数据，无法判断；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：某店系成立于2014年2月26日的个体工商户；admin_or_criminal：文中未提及；repeat_or_post_notice：该店拒不履行判决，仍继续使用上述标识；在前诉判决生效后，某店已就被控侵权门店招牌进行整改，但未完全拆除被控侵权字样；scale：文中未提及；legal_source_defense：文中未提及。"
+  }
+}

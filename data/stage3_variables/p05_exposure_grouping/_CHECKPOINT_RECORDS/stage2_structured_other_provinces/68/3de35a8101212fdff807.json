@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:28:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "68",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\68.json",
+    "record_index": 3,
+    "record_key": "3de35a8101212fdff807",
+    "origin_filename": "中顺洁柔纸业股份有限公司诉长某侵害商标权纠纷一案民事----.docx",
+    "case_number": "(2022)吉****民初3489号"
+  },
+  "extracted": {
+    "case_number": "(2022)吉****民初3489号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中顺洁柔纸业股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在拼多多平台经营电商店铺，但经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发送律师函后被告继续销售侵权商品；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断规模化经营；legal_source_defense=0：被告未到庭，未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role: 被告在拼多多APP上经营名为“优货心选八店”的店铺；admin_or_criminal: 文中未提及；repeat_or_post_notice: 原告曾于2022年2月21日向被告发送律师函要求被告停止销售案涉商品，但截至2022年2月25日被告仍在继续案涉商品；quantified_data_present: 文中未提及"
+  }
+}

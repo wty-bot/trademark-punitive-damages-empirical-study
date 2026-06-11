@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:20:02",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "61",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\61.json",
+    "record_index": 6,
+    "record_key": "760027cee8f19bb8be10",
+    "origin_filename": "宜宾五粮液股份有限公司与唐某梁某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)渝**民初34号"
+  },
+  "extracted": {
+    "case_number": "(2018)渝**民初34号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "公安机关认定唐某购买假冒五粮液酒21件；唐某向石某飞支付酒款150余万元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "宜宾五粮液股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告康源副食部是副食部从事终端销售，唐某是自然人零售者；admin_or_criminal=1：文书中提到工商扣押和公安机关查处；repeat_or_post_notice=0：文中无警告函、律师函或另案判决记载；scale=1：支付酒款150余万元显示规模化经营。",
+    "extraction_evidence": "被告角色：\"康源副食部于2012年8月14日登记成立，系个人独资企业\"；行政处罚：\"2016年9月18日，原重庆市梁平县工商行政管理局扣押了康源副食部销售的购自石某飞的一批其他品牌酒\"；重复侵权：文中未提及；经营规模：\"公安机关认定2016年12月至2017年1月期间唐某购买了假冒“五粮液”酒21件\"。"
+  }
+}

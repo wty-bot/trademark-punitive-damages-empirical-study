@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:51:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "81",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+    "record_index": 1,
+    "record_key": "3d3d0ae8b95445f0aab7",
+    "origin_filename": "世达工具（上海）有限公司、桂某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)皖**民初397号"
+  },
+  "extracted": {
+    "case_number": "(2021)皖**民初397号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "2018年至2021年期间，两商铺销售世达系列五金工具交易成功金额为2295812.76元；没收侵权商品1435把（套）。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "世达工具（上海）有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear: 有终端销售者（桂某、武某）和仓储方（鑫宇丰公司）；admin_or_criminal=1: 有行政处罚针对桂某；admin_criminal_same_defendant=1: 行政处罚针对桂某；repeat_or_post_notice=1: 通知后继续侵权和重新上线链接；repeat_notice_same_defendant=1: 针对桂某和武某；quantified_data_present=1: 有销售金额和查扣数量；commercial_scale_signal=1: 销售金额200多万显示规模化；legal_source_defense=1: 被告提出合法来源抗辩但未被法院采信。",
+    "extraction_evidence": "defendant_role: “被告桂某于2012年9月12日在淘宝网上以个人名义开设名称为“grace五金工具”的店铺”；“在鑫宇丰公司场所被安徽省潜山市市场监管局查处出侵权产品”；admin_or_criminal: “安徽省潜山市市场监督管理局于2021年2月5日作出行政处罚决定书，当事人载明为桂某”；repeat_or_post_notice: “2020年11月24日后，原告又多次发现被告桂某和被告武某的两家店铺重新上线了部分侵权商品链接”；scale: “2018年至2021年期间，前述两商铺销售名为“世达”系列五金工具交易成功状态的金额为2295812.76元”；legal_source: “桂某、武某虽提供了微信聊天记录以及转款凭证等证据，为证明从第三方合法取得。但上述证据并非规范的销售票据，且也未说明具体数额，不足以证明其取得的产品有合法来源。”"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:08:57",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "105",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\105.json",
+    "record_index": 18,
+    "record_key": "d32d3c62a7effa53b095",
+    "origin_filename": "深圳合纵文化有限公司、武侯区大悦城胡桃里音乐餐厅侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)川**民初5423号"
+  },
+  "extracted": {
+    "case_number": "(2021)川**民初5423号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "北京三快科技有限公司出具《关于<成都市中级人民法院调查令>的复函》，载明其查询到的2020年2月至2021年7月涉案店铺的收银共计14172550.56元、团购共计668240.23元、外卖共计22877.12元，前述共计14863667.91元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "深圳合纵文化有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，经营范围餐饮服务，无生产或供货描述；admin_or_criminal=0：文书中无行政处罚或刑事记载；repeat_or_post_notice=1：调解书确认合同终止后继续使用商标；quantified_data_present=1：有具体收入数据；commercial_scale_signal=1：收入数据超千万，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：大悦城胡桃里餐厅系个体工商户，经营者王毓婵，成立于2015年9月21日，经营场所位于成都市武侯区，经营范围为餐饮服务。；行政处罚：文中未提及。；重复侵权：2019年12月30日，广东省深圳市南山区人民法院出具（2019）粤0305民初17578号《民事调解书》……确认原告与被告一王毓婵于2015年7月24日签订的《胡桃里酒馆经营指导合同》及附件于2019年6月30日解除……被告二大悦城胡桃里餐厅于2020年2月1日前变更其企业名称，新企业名称中不得使用“胡桃里”字号，且在涉案酒馆中不得出现“胡桃里”有关标识。；经营规模：北京三快科技有限公司出具《关于<成都市中级人民法院调查令>的复函》，载明其查询到的2020年2月至2021年7月涉案店铺的收银共计14172550.56元、团购共计668240.23元、外卖共计22877.12元，前述共计14863667.91元。"
+  }
+}

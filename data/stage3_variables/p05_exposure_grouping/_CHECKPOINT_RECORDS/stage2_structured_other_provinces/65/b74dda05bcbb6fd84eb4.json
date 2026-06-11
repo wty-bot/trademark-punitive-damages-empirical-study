@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:25:17",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "65",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\65.json",
+    "record_index": 8,
+    "record_key": "b74dda05bcbb6fd84eb4",
+    "origin_filename": "斐乐体育有限公司、丁某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2**2)辽**民初1193号"
+  },
+  "extracted": {
+    "case_number": "(2**2)辽**民初1193号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "丁某等人销售商品共计76.1176万元；丁某等三人销售商品共计33.5306万元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "斐乐体育有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告包括生产者和销售者；admin_or_criminal=1：文中有刑事判决；admin_criminal_same_defendant=1：刑事判决针对本案被告；repeat_or_post_notice=0：无相关记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有具体销售金额数据；commercial_scale_signal=1：销售金额显示规模化经营；legal_source_defense=0：未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：丁某销售其从董某等人处购进的假冒商品；董某采购假冒商标及服装布料送至刘某处加工；行政处罚：大连市西岗区人民法院刑事判决书认定各被告犯罪；经营规模：销售商品共计76.1176万元；销售商品共计33.5306万元"
+  }
+}

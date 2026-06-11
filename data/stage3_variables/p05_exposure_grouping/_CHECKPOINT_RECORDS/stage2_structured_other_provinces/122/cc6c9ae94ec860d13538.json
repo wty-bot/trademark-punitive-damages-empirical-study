@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:31:36",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "122",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\122.json",
+    "record_index": 3,
+    "record_key": "cc6c9ae94ec860d13538",
+    "origin_filename": "天津某某有限公司、佛山市南海某通信设备有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初23818号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初23818号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "黑色款有2697个可售，银色款有2992个可售",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "天津光电通信技术有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:法院认定被诉侵权产品系被告生产；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1:被告早于2014年诉讼已知悉原告商标后继续使用侵权标识；quantified_data_present=1:文书中记载可售数量和单价；commercial_scale_signal=1:库存量大显示规模化经营；legal_source_defense=1:被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "被告角色:“被诉侵权产品系被告生产”；重复侵权:“被告早于2014年的诉讼已知悉原告涉案商标，却仍在涉案侵权产品上持续使用侵权标识”；经营规模:“黑色款有2697个可售，银色款有2992个可售”；合法来源抗辩:“被告辩称其技术、外观等来源于某某数码公司，但法院认定被告生产侵权产品，未予采信”。"
+  }
+}

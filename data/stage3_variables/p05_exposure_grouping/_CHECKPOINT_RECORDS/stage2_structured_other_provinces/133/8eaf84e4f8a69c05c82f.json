@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:52:59",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "133",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\133.json",
+    "record_index": 9,
+    "record_key": "8eaf84e4f8a69c05c82f",
+    "origin_filename": "广州末末迪资贸易有限公司与深圳市沐澜智能科技有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)粤****民初14666号"
+  },
+  "extracted": {
+    "case_number": "(2019)粤****民初14666号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "库存商品为111万余套，价格人民币4.85元/套，货值达人民币542万余元之巨",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州末末迪资贸易有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 被告在1688平台开设网店销售，但文书中未明确其是否为生产者或供货商；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1: 文书中有具体库存和销售数量数据；commercial_scale_signal=1: 库存111万余套、货值542万余元显示规模化经营；legal_source_defense=0: 被告未到庭，未提出合法来源抗辩",
+    "extraction_evidence": "经营规模：库存商品为111万余套，价格人民币4.85元/套，货值达人民币542万余元之巨；30天内共有11成交，1119570个可售。其他方面文中未提及。"
+  }
+}

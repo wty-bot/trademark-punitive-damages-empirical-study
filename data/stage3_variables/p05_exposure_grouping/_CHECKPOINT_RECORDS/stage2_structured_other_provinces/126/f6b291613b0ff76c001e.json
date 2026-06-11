@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:39:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "126",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\126.json",
+    "record_index": 6,
+    "record_key": "f6b291613b0ff76c001e",
+    "origin_filename": "广东洁而亮科技有限公司、东莞市凯鹏实业投资有限公司等侵害商标权纠纷民事一审民事----(4).docx",
+    "case_number": "(2021)粤****民初29448号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初29448号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "展销产品显示单价及销量如15元26768件、36元28908件等，原告主张销售金额为160万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东洁而亮科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告凯鹏公司生产被诉侵权产品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有具体销量和销售额数据；commercial_scale_signal=1：销量和销售额数据显示规模化经营；scale_detail_raw：摘录相关数据；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw：广东洁而亮科技有限公司。",
+    "extraction_evidence": "被告角色证据：案涉‘洁而亮旗舰店’中下单购买的两款‘潔而亮’清洁产品及‘多面手旗舰店’中使用‘滐而亮’标识的被诉侵权产品由被告凯鹏公司生产。经营规模证据：展销产品共计有十款，显示的单价及销量分别为‘15元、26768件’等；原告主张销售金额为160万元。"
+  }
+}

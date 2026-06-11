@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:57:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "95",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\95.json",
+    "record_index": 5,
+    "record_key": "9977303a89bc33f4805f",
+    "origin_filename": "广州末末迪资贸易有限公司与宁某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)豫**知民初10号"
+  },
+  "extracted": {
+    "case_number": "(2020)豫**知民初10号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州末末迪资贸易有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户利华百货店，从事终端零售；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后侵权记载；quantified_data_present=0:无侵权行为数量或金额数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色:利华百货店为个体工商户，经营范围为日用百货、电子产品、家用电器等；行政处罚:文中未提及；重复侵权:文中未提及；经营规模:文中未提及；合法来源抗辩:利华百货店未提供证据证实其销售行为符合上述法定的不承担赔偿责任情形"
+  }
+}

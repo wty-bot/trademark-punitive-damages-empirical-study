@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:50:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "81",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+    "record_index": 0,
+    "record_key": "d004a0b484756190e017",
+    "origin_filename": "上海家化联合股份有限公司、陈某民事一审民事----.docx",
+    "case_number": "(2023)皖****民初7865号"
+  },
+  "extracted": {
+    "case_number": "(2023)皖****民初7865号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告已销售3379瓶",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海家化联合股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为网上店铺经营者，经营规模不明；admin_or_criminal=1：文中有行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=1：有另案调解协议；repeat_notice_same_defendant=1：另案调解针对本案被告；quantified_data_present=1：有具体销售数量；commercial_scale_signal=1：销售3379瓶显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=上海家化联合股份有限公司",
+    "extraction_evidence": "被告网上经营店铺；泗县市场监督管理局出具的泗市监罚（2022）873号行政处罚决定书载明，被告陈某因销售案涉侵权产品，受到行政处罚；（2022）皖1323诉前调确1198号民事裁定书，裁定双方达成的调解协议有效；被告已销售3379瓶"
+  }
+}

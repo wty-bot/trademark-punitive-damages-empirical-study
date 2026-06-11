@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:47:08",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "7",
+    "source_json_path": "data\\stage2_structured\\7.json",
+    "record_index": 6,
+    "record_key": "3f78c3cbc0af5d6c529c",
+    "origin_filename": "西安书院青年旅舍有限责任公司、广州青年旅舍咨询管理服务有限公司侵权责任纠纷民事一审民事----.docx",
+    "case_number": "(2023)陕****知民初29号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初29号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州青年旅舍咨询管理服务有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是直接经营旅舍的终端服务提供者；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=0：客房数30间不足以显示规模化经营。",
+    "extraction_evidence": "被告在其经营的西安书院青年旅舍使用商标标识；文中未提及行政处罚；文中未提及重复侵权；文中未提及规模化经营数据。"
+  }
+}

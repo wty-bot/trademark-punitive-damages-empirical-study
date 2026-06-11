@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:42:43",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "1",
+    "source_json_path": "data\\stage2_structured\\1.json",
+    "record_index": 12,
+    "record_key": "f4b942ee3e4c7da2d403",
+    "origin_filename": "某科技有限责任公司与唐某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)陕****知民初310号"
+  },
+  "extracted": {
+    "case_number": "(2025)陕****知民初310号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "价格1699起，已售100+",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "某科技有限责任公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在淘宝平台注册店铺，为电商经营者，规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权证据；quantified_data_present=1：文书记载“已售100+”；commercial_scale_signal=99：累计销量数据不足以明确规模化经营；legal_source_defense=1：被告提出代销抗辩，但法院未明确采信。",
+    "extraction_evidence": "被告角色：被告以其个人名义在“淘宝”平台注册名称为“小mi家直营部”的网购店铺；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：价格1699起，已售100+"
+  }
+}

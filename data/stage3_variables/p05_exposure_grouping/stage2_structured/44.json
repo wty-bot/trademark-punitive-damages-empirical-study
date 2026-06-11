@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:27",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 0,
+      "record_key": "c72b49ff6d06b476b90d",
+      "origin_filename": "上海永沛实业有限公司与陕西宝宇建材有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初924号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初924号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买‘0.6美岩水泥板’85张，支付购买费10200元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "上海永沛实业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为建材市场店铺，从事零售销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续证据；quantified_data_present=1：有购买数量和金额数据；commercial_scale_signal=0：数量85张未达规模化；legal_source_defense=1：被告提出合法来源抗辩但未采信。",
+      "extraction_evidence": "defendant_role: 门头为‘阳光吊顶’的店铺；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 购买‘0.6美岩水泥板’85张，支付购买费10200元；legal_source: 被告辩称从原告合法购进美岩板，法院认定超过合理销售期。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:34",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 1,
+      "record_key": "5b445e218c4d48e6caf0",
+      "origin_filename": "北京小罐茶业有限公司与西安百年凤香酒业有限公司、陕西古渡茯砖茶有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)陕民初1352号"
+    },
+    "extracted": {
+      "case_number": "(2019)陕民初1352号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "北京小罐茶业有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书中明确提到被告委托加工和销售；admin_or_criminal=0：文书中提到行政投诉但调查后认为不构成侵权，无处罚决定；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无法判断，因为没有数据；legal_source_defense=2：法院采信了西安市巨鹰食品有限公司的合法来源抗辩",
+      "extraction_evidence": "被告角色：文中提及'被告西安百年凤香酒业有限公司认可被控侵权产品是其委托被告陕西古渡茯砖茶有限公司、西安市巨鹰食品有限公司加工、销售'；行政处罚：文中提及'原告2018年底，在陕西工商局经检大队进行行政投诉被告侵权（工商经检大队调查后，认为小罐茯茶产品不构成侵权，可以正常销售）'；重复侵权：文中未提及；经营规模：文中未提及具体数据；合法来源：文中提及'被告西安市巨鹰食品有限公司所销售的商品系来源于被告西安百年凤香酒业有限公司...能证明该商品是自己合法取得并说明提供者的，不承担赔偿责任'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:25",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 2,
+      "record_key": "4b57aa4f2fc3f296609d",
+      "origin_filename": "四川绵竹剑南春酒厂有限公司与西安市灞桥区名都烟酒店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初732号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初732号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查获剑南春12瓶",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "四川绵竹剑南春酒厂有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事烟酒店销售；admin_or_criminal=1：文中提到行政处罚决定书针对本案被告；admin_criminal_same_defendant=1：行政处罚确认针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：有查扣12瓶的具体数量；commercial_scale_signal=0：查扣12瓶属小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：“被告名都烟酒店经西安市工商行政管理局灞桥分局核准登记为个体工商户”；行政处罚：“西安市工商行政管理局灞桥分局作出灞市监工罚字[2019]第024号行政处罚决定书”；重复侵权：文中未提及；经营规模：“查获剑南春12瓶”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:35",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 3,
+      "record_key": "df2b3f76e702b9795554",
+      "origin_filename": "宁波市福达刀片有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初540号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初540号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告源鼎轩经销部系个体工商户从事小规模零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体经营数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：源鼎轩经销部系个体工商户；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:51",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 4,
+      "record_key": "5957917d7b51be4aeb40",
+      "origin_filename": "成都市郫都区食品工业协会与兴平市鸿源酱菜调味品有限公司、西安市鸿兴副食经销部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初125号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初125号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=source_or_controller：文书中明确被告鸿源公司生产侵权产品；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无被告侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色依据：'该侵权产品系被告鸿源公司生产'；行政处罚、重复侵权、经营规模方面文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:44",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 5,
+      "record_key": "e29364cea1d3c4989d02",
+      "origin_filename": "成都市郫都区食品工业协会与周某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初564号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初564号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller：被告为销售商，在批发市场有店铺，从事销售；admin_or_criminal=0：文中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文中无侵权行为具体数量或金额数据；legal_source_defense=1：被告提出合法来源抗辩但未采信",
+      "extraction_evidence": "被告角色：被告周某销售侵犯原告注册商标专用权的被控侵权产品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:56",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 6,
+      "record_key": "42797375c7da14091692",
+      "origin_filename": "成都市郫都区食品工业协会与西安市新城区文生副食店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初43号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初43号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller：被告为副食店销售者，无生产制造证据；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无侵权行为具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+      "extraction_evidence": "被告角色：文中提及“被告文生副食店销售侵犯原告注册商标专用权的被控侵权产品”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：被告辩称“涉案商品有进货单据和三证...属合法销售”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:50",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 7,
+      "record_key": "18fb1d7e300ef012b063",
+      "origin_filename": "成都市郫都区食品工业协会与西安市新城区晓峰副食干货批发部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初49号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初49号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告名称为'批发部'，但文书中未明确其实际角色；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知；quantified_data_present=0：文中无具体侵权数据；commercial_scale_signal=0：无规模化经营证据。",
+      "extraction_evidence": "被告晓峰批发部销售侵犯原告注册商标专用权的被控侵权产品。文中未提及行政处罚、重复侵权或规模化经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:57",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 8,
+      "record_key": "7cdbdf26a78da221aff7",
+      "origin_filename": "成都市郫都区食品工业协会与西安市新城区蜀西园调味品批发部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初42号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初42号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=mixed_or_unclear: 文书仅提及被告为批发部销售商，未明确其生产或供货角色；admin_or_criminal=0: 文书未涉及行政处罚或刑事关联；repeat_or_post_notice=0: 文书无重复侵权或通知后继续侵权记载；quantified_data_present=0: 文书无侵权行为具体数量或金额数据；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告作为专门从事调味品产品批发的销售商"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:05",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 9,
+      "record_key": "c49182d680a5b4d439b0",
+      "origin_filename": "成都市郫都区食品工业协会与西安市灞桥区乐购便利超市侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初52号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初52号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller：被告是便利超市，辩称自己是零售商；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中没有侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未被法院采信",
+      "extraction_evidence": "被告角色：\"被告乐购便利超市辩称，其只是零售商\"；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：\"被告乐购便利超市辩称，其只是零售商，不知道侵权\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:59",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 10,
+      "record_key": "c695c42ee642f363c9c1",
+      "origin_filename": "成都市郫都区食品工业协会与西安市灞桥区兴福旺超市侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初53号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初53号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller：被告为超市零售商；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续证据；quantified_data_present=0：无具体数量或金额数据；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "被告辩称“其只是零售商”；被告辩称“不知道侵权，应该由供货商承担侵权责任”；文中未提及行政处罚或刑事关联；文中未提及重复侵权或通知后继续；文中未提及具体经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:10",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 11,
+      "record_key": "ddec0b005df95cfa6d7a",
+      "origin_filename": "成都市郫都区食品工业协会与西安市灞桥区高科超市、西安网端电子科技公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初54号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初54号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller：被告高科超市为销售侵犯注册商标专用权产品的超市，属于终端零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：'被告高科超市销售侵犯原告注册商标专用权的被控侵权产品'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:14",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 12,
+      "record_key": "41837d705619793de39a",
+      "origin_filename": "成都市郫都区食品工业协会与西安市莲湖区王根副食经销部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初41号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初41号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller: 被告是零售经销商，从事终端销售；admin_or_criminal=0: 文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；quantified_data_present=0: 无具体侵权数量或金额数据；commercial_scale_signal=0: 无数据显示规模化经营；legal_source_defense=1: 被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "defendant_role: \"其作为零售经销商\"；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:18",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 13,
+      "record_key": "bb603e7518a8389aef42",
+      "origin_filename": "成都市郫都区食品工业协会与西安市莲湖区红贵干菜副食部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初51号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初51号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller：被告是市场内副食部，从事终端销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为具体数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：'原告委托代理人与公证人员一同来到陕西省××××区“方欣副食调味品市场”中标有“红贵干菜调料（原杨光调料）”的店铺。' 行政处罚、重复侵权、经营规模文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:19",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 14,
+      "record_key": "1dc12966230c4a9b51a0",
+      "origin_filename": "成都市郫都区食品工业协会与西安市莲湖区胜兴副食经销部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)陕01知民初40号"
+    },
+    "extracted": {
+      "case_number": "(2019)陕01知民初40号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller：被告是副食经销部，从事销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: 来到陕西省××××区“方欣副食调味品市场”中标有“胜兴双赢副食商行”的店铺；admin_or_criminal: 文中未提及；repeat: 文中未提及；scale: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:28",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 15,
+      "record_key": "7962c9faf6afdb8e0c37",
+      "origin_filename": "成都市郫都区食品工业协会与西某侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2**9)陕**知民初568号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初568号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告名称为“批发部”，未明确生产或终端零售角色；admin_or_criminal=0：无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续证据；quantified_data_present=0：无具体数量或金额数据；legal_source_defense=1：被告提出合法来源抗辩但未被采信",
+      "extraction_evidence": "被告角色：中标有“兴平旭阳调味辣面批发部”的店铺；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：厂家提供了合格证明，才进行销售"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:20",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 16,
+      "record_key": "2ba038ad6d2b0c83a491",
+      "origin_filename": "成都市郫都区食品工业协会与西某侵害商标权纠纷一审民事----(2).docx",
+      "case_number": "(2**9)陕**知民初570号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初570号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "其总共销售了11瓶（售价5元左右）被控侵权豆瓣",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：被告辩称中提供了销售数量和金额数据；commercial_scale_signal=0：销售数据（11瓶）显示为小额零售；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告角色：其只是一个小个体工商户；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：其总共销售了11瓶（售价5元左右）被控侵权豆瓣；合法来源抗辩：该进货单所载明的内容无法证明其购买的是涉案被控侵权产品，故无法证明与本案的关联性，对其抗辩理由不予采信。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:42",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 17,
+      "record_key": "7dfd0959b9ec814f1af4",
+      "origin_filename": "成都市郫都区食品工业协会与西某侵害商标权纠纷一审民事----(3).docx",
+      "case_number": "(2**9)陕**知民初567号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初567号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "支付人民币39元，购买了标有'郫县风味豆瓣'的商品一件",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller:被告为副食批发部，从事终端销售行为，文书未显示其为生产者或货源供应方；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1:文中有购买金额39元和数量一件的数据；commercial_scale_signal=0:数据显示为小额零售，无规模化经营迹象。",
+      "extraction_evidence": "被告角色:被告小崔副食批发部销售侵犯原告注册商标专用权的被控侵权产品；行政处罚:文中未提及；重复侵权:文中未提及；经营规模:原告委托代理人用手机支付人民币39元，购买了标有'郫县风味豆瓣'的商品一件"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:37",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 18,
+      "record_key": "043f8d39ffa4bf26d08c",
+      "origin_filename": "成都市郫都区食品工业协会与西某侵害商标权纠纷一审民事----(4).docx",
+      "case_number": "(2**9)陕**知民初47号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初47号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=terminal_seller：被告辩称为经销商，实际为批发部销售店铺；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断；legal_source_defense=1：被告提出不知情抗辩，但法院未采信。",
+      "extraction_evidence": "被告角色：被告向阳调料批发部辩称，其只是经销商，厂家侵权与否其不知情。；行政处罚：文中未提及。；重复侵权：文中未提及。；经营规模：文中未提及具体数据。；合法来源抗辩：被告辩称，其只是经销商，厂家侵权与否其不知情。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:57",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 19,
+      "record_key": "517749bdd153f94e7b73",
+      "origin_filename": "成都市郫都区食品工业协会与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初574号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初574号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=mixed_or_unclear: 被告为“兴运副食批发部”，从事批发销售，但文书未明确其是否为生产者或供货来源；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0: 文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99: 由于无数据，无法判断规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告兴运副食批发部在销售与“郫县豆瓣”注册商标相近似的豆瓣产品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:57",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 20,
+      "record_key": "fba8ff5c8ce3811340c2",
+      "origin_filename": "成都市郫都区食品工业协会与运城市海生园调味品有限公司、西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初562号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初562号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都市郫都区食品工业协会",
+      "extraction_reason": "defendant_role=source_or_controller：法院认定被告海生园公司生产、销售侵权产品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告海生园公司生产、销售侵犯原告注册商标专用权的被控侵权产品；文中未提及行政处罚或刑事关联；文中未提及重复侵权；文中未提及经营规模数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:51:04",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 21,
+      "record_key": "805042ccbf3290fab030",
+      "origin_filename": "斐乐体育有限公司与福建省泉州市路虎鞋服有限公司、师某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初90号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初90号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了一双鞋子（单价人民币壹佰伍拾圆整）",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "斐乐体育有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院认定路虎公司生产侵权产品；admin_or_criminal=0：文中未提及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文中无相关记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有公证购买的具体金额数据；commercial_scale_signal=0：仅单次购买，无规模化经营数据；scale_detail_raw：摘录了购买数据原文；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw：斐乐体育有限公司",
+      "extraction_evidence": "被告角色：法院认为被控侵权产品系被告路虎公司生产；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买了一双鞋子（单价人民币壹佰伍拾圆整）"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:48",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 22,
+      "record_key": "7909bbac4de4f38f3497",
+      "origin_filename": "杭州临安玛姬儿商贸有限公司与宋某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**民初1524号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**民初1524号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "杭州临安玛姬儿商贸有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是终端零售店铺经营者；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无相关记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "工商登记信息显示经营者为宋某；文中未提及行政处罚、重复侵权或规模化经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:55",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 23,
+      "record_key": "2d8713f7fe01d2fbcb73",
+      "origin_filename": "杭州临安玛姬儿商贸有限公司与郭某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**民初1525号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**民初1525号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "杭州临安玛姬儿商贸有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营者，从事终端零售；admin_or_criminal=0：文中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未答辩，未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：工商登记显示其经营者为本案被告郭某；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:53",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "44",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+      "record_index": 24,
+      "record_key": "af3b8a4345a940685150",
+      "origin_filename": "福建恒安集团有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初444号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初444号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了两包同款标识为“七度空间少女系列”的卫生巾，并通过支付宝付款14元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "福建恒安集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为家葱便利店个体零售者；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：有购买数量和金额数据；commercial_scale_signal=0：数据显示为小额零售。",
+      "extraction_evidence": "defendant_role：“家葱便利店”；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：购买了两包同款标识为“七度空间少女系列”的卫生巾，并通过支付宝付款14元。"
+    }
+  }
+]

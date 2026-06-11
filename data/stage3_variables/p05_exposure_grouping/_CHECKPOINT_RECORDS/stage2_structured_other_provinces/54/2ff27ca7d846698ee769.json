@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:06:04",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 6,
+    "record_key": "2ff27ca7d846698ee769",
+    "origin_filename": "某某公司1与某某公司2等侵害商标权纠纷一审民事----(3).docx",
+    "case_number": "(2024)沪****民初10948号"
+  },
+  "extracted": {
+    "case_number": "(2024)沪****民初10948号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "链接一于2023年9月29日被商家下架，于同年10月4日被删除，该链接下共计销售商品246,867件、销售金额4,076,986.85元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司10",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告王某是拼多多网店经营者，经营规模有数据但角色为销售者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告收到律师函后继续侵权；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=1：销售数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：王某以某某用品店1名义在拼多多网店销售；重复侵权：在2023年4月，某某公司10发现涉案侵权行为后，立即向王某及某某公司1发函，要求其停止侵权，但被告置之不理，并持续侵权；经营规模：链接一销售商品246,867件、销售金额4,076,986.85元"
+  }
+}

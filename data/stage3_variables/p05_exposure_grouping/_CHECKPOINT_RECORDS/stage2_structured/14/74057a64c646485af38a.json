@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:52:00",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "14",
+    "source_json_path": "data\\stage2_structured\\14.json",
+    "record_index": 4,
+    "record_key": "74057a64c646485af38a",
+    "origin_filename": "景德镇陶瓷协会与三某侵害商标权纠纷一审民事----(1).docx",
+    "case_number": "(2021)陕**知民初446号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初446号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被控侵权产品为茶杯六个",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "景德镇陶瓷协会",
+    "extraction_reason": "defendant_role=terminal_seller：法院查明被告为个体工商户，经营范围零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文中提及被控侵权产品为茶杯六个；commercial_scale_signal=0：数量六个属小额零售；legal_source_defense=1：被告提出不知道侵权的抗辩但法院未采信。",
+    "extraction_evidence": "被告角色：三某为个体工商户，经营范围为预包装食品兼散装食品批发及零售；茶具、小家电零售。经营规模：被控侵权产品为茶杯六个。文中未提及行政处罚、重复侵权。"
+  }
+}

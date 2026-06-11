@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:36:32",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "124",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\124.json",
+    "record_index": 19,
+    "record_key": "b239aaf3a45241efb78e",
+    "origin_filename": "肖某、佛某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初10122号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初10122号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "肖某",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营美容服务，属终端销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：被告收到律师函后继续侵权；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告为个体工商户；原告代理人向被告发送律师函后被告仍未停止侵权；文中未提及行政处罚或经营规模数据。"
+  }
+}

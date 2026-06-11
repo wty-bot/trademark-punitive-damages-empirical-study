@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:13:12",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "40",
+    "source_json_path": "data\\stage2_structured\\40.json",
+    "record_index": 24,
+    "record_key": "523ed7a641013005546f",
+    "origin_filename": "黄某、奢悦（北京）生物科技有限公司与西安麦朵网络科技有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初579号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初579号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "黄某、奢悦（北京）生物科技有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告是网络销售平台经营者，规模不明；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文书中未提及重复侵权或通知后继续；quantified_data_present=0:文书中无具体经营数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=1:被告提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "defendant_role:被告认可销售了被控侵权产品；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；quantified_data_present:文中未提及"
+  }
+}

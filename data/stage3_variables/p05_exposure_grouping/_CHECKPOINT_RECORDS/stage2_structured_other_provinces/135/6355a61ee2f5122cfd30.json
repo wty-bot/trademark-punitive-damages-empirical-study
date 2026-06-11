@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:57:12",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "135",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\135.json",
+    "record_index": 24,
+    "record_key": "6355a61ee2f5122cfd30",
+    "origin_filename": "阿贝克隆比•费奇欧洲有限责任公司与汤某、匡某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)粤****民初3698号"
+  },
+  "extracted": {
+    "case_number": "(2018)粤****民初3698号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查获假冒“Abercrombie&Fitch”注册商标的服装成品2900件、服装半成品1630件，假冒“HOLLISTER”注册商标的服装成品600件（以上服装价值532760元）",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "阿贝克隆比•费奇欧洲有限责任公司",
+    "extraction_reason": "defendant_role=source_or_controller: 文书明确被告汤某生产假冒商标服装；admin_or_criminal=1: 文书提及行政处罚和刑事判决；admin_criminal_same_defendant=1: 行政处罚针对本案被告汤某；repeat_or_post_notice=1: 被告在查处后继续售假；repeat_notice_same_defendant=1: 继续侵权针对汤某；quantified_data_present=1: 文书有查获数量和金额数据；commercial_scale_signal=1: 查扣数量显示规模化生产；scale_detail_raw=摘录原文；legal_source_defense=0: 被告未提出合法来源抗辩；plaintiff_name_raw=原告名称原文",
+    "extraction_evidence": "被告角色证据：\"被告汤某在其经营的位于中山市沙溪镇岐江公路乐群路段78号2楼的永兴安制衣厂内，未经原告许可，生产假冒...注册商标的服装。\"；行政处罚证据：\"中山市工商行政管理局沙溪分局在该厂查获假冒...等物品。因扣押的涉嫌侵权产品数量较大，工商行政管理部门将案件移送公安机关处理，中山市公安局沙溪分局于2015年6月3日对汤某涉嫌假冒注册商标案立案侦查。\"；重复侵权证据：\"但即使被查处之后，汤某在取保候审期间仍然通过其支付宝于2016年进行...交易，继续售假。\"；经营规模证据：\"查获假冒“Abercrombie&Fitch”注册商标的服装成品2900件、服装半成品1630件，假冒“HOLLISTER”注册商标的服装成品600件（以上服装价值532760元）\""
+  }
+}

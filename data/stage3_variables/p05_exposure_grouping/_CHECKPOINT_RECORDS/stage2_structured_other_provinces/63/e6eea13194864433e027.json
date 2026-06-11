@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:23:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "63",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+    "record_index": 9,
+    "record_key": "e6eea13194864433e027",
+    "origin_filename": "香奈儿股份有限公司与太某、太原市下元商贸城有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**8)晋**民初1086号"
+  },
+  "extracted": {
+    "case_number": "(2**8)晋**民初1086号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "香奈儿股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：太某经营名品世家店铺，为终端零售个体户；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=1：原告于2017年11月发送律师函，被告太某于2018年6月仍继续销售侵权商品；quantified_data_present=0：文书中无被告侵权行为的经营数量或金额数据；commercial_scale_signal=99：无数据显示经营规模；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：\"原告在该商铺公证购买了假冒原告涉案注册商标的包一个\"；重复侵权：\"2017年11月1日，原告...发送律师函\"、\"2018年6月13日，原告再次...公证购买了假冒原告涉案注册商标的包一个\"；行政处罚：文中未提及；经营规模：文中未提及。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:59:11",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "24",
+    "source_json_path": "data\\stage2_structured\\24.json",
+    "record_index": 2,
+    "record_key": "510773a5a1ead6e95b00",
+    "origin_filename": "柏瑞润兴科技发展有限公司与西安华圆商贸有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2093号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2093号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告辩称从开店以来共销售了5个地漏，原告买了2个。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告从别人调货销售地漏，属终端零售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：被告辩称销售了5个地漏；commercial_scale_signal=0：销售数量仅为5个，属小额零售；legal_source_defense=0：文书中未明确提及合法来源抗辩",
+    "extraction_evidence": "被告辩称是原告来店里购买地漏，从别人处调货销售；文中未提及行政处罚；文中未提及重复侵权；被告辩称从开店以来共销售了5个地漏，原告买了2个。"
+  }
+}

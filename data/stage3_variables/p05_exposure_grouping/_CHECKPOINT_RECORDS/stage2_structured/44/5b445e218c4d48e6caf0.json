@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:49:34",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "44",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+    "record_index": 1,
+    "record_key": "5b445e218c4d48e6caf0",
+    "origin_filename": "北京小罐茶业有限公司与西安百年凤香酒业有限公司、陕西古渡茯砖茶有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)陕民初1352号"
+  },
+  "extracted": {
+    "case_number": "(2019)陕民初1352号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "北京小罐茶业有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确提到被告委托加工和销售；admin_or_criminal=0：文书中提到行政投诉但调查后认为不构成侵权，无处罚决定；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无法判断，因为没有数据；legal_source_defense=2：法院采信了西安市巨鹰食品有限公司的合法来源抗辩",
+    "extraction_evidence": "被告角色：文中提及'被告西安百年凤香酒业有限公司认可被控侵权产品是其委托被告陕西古渡茯砖茶有限公司、西安市巨鹰食品有限公司加工、销售'；行政处罚：文中提及'原告2018年底，在陕西工商局经检大队进行行政投诉被告侵权（工商经检大队调查后，认为小罐茯茶产品不构成侵权，可以正常销售）'；重复侵权：文中未提及；经营规模：文中未提及具体数据；合法来源：文中提及'被告西安市巨鹰食品有限公司所销售的商品系来源于被告西安百年凤香酒业有限公司...能证明该商品是自己合法取得并说明提供者的，不承担赔偿责任'"
+  }
+}

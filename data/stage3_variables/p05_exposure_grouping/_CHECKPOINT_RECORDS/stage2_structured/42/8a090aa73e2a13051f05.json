@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:15:02",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "42",
+    "source_json_path": "data\\stage2_structured\\42.json",
+    "record_index": 22,
+    "record_key": "8a090aa73e2a13051f05",
+    "origin_filename": "安徽省富光实业股份有限公司与西安市阎良区浙南超市侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初823号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初823号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是超市，从事终端零售销售侵权商品；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=2：被告提出合法来源抗辩，法院采信。",
+    "extraction_evidence": "defendant_role：维邦公司委托代理人以普通消费者的身份通过手机“支付宝”软件转账支付人民币12元，购买了一只标有“富虹”等字样的杯子；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及；commercial_scale_signal：文中未提及；legal_source_defense：被告提交了加盖台州市黄岩亿昌塑胶有限公司公章的《证明》一份，法院认为其不承担赔偿责任。"
+  }
+}

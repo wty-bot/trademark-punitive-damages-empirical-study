@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:19:04",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "115",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\115.json",
+    "record_index": 6,
+    "record_key": "8f1d204d7bc22a31fe39",
+    "origin_filename": "广州某有限公司、东莞某店侵害商标权纠纷一审----.docx",
+    "case_number": "(2025)粤****民初5532号"
+  },
+  "extracted": {
+    "case_number": "(2025)粤****民初5532号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州某有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为店铺销售终端，无生产或供货描述；admin_or_criminal=1：文中有针对被告的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚明确针对被告；repeat_or_post_notice=1：被告行政处罚后继续侵权；repeat_notice_same_defendant=1：重复侵权行为确认针对被告；quantified_data_present=0：无具体经营数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化经营；legal_source_defense=0：被告未答辩未提出抗辩；plaintiff_name_raw：直接提取",
+    "extraction_evidence": "案涉被诉店铺销售的案涉被诉产品；东莞市市场监督管理局于2021年7月作出行政处罚决定书，对被告罚款5000元；被告在受到行政处罚之后，仍持续侵权行为；文中未提及经营规模数据"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:00:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "51",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\51.json",
+    "record_index": 11,
+    "record_key": "9788b6ac90183d09b052",
+    "origin_filename": "株式会社良品计画与徐某等侵害商标权纠纷一审民事----(2).docx",
+    "case_number": ""
+  },
+  "extracted": {
+    "case_number": "文中未提及",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "该店月销量超过20万元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "株式会社良品计画",
+    "extraction_reason": "defendant_role=source_or_controller：被告无印良品投资公司、鼎禄公司等是侵权商品的生产者、品牌经营方；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：存在针对本案被告的另案生效判决（2017年12月5日生效）；quantified_data_present=1：文中有具体经营数据如月销量；commercial_scale_signal=1：数据显示规模化经营如月销量20万元和多个加盟商。",
+    "extraction_evidence": "被告角色：鼎禄公司系涉案侵权产品的生产者；行政处罚：文中未提及；重复侵权：其他法院在生效判决中已经认定过无印良品投资公司在第20类服装等商品上使用我社权利商标构成侵权；经营规模：该店月销量超过20万元。"
+  }
+}

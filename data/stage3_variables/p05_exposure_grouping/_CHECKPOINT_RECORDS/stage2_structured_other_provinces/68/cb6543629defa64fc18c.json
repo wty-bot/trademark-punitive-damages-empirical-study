@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:28:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "68",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\68.json",
+    "record_index": 6,
+    "record_key": "cb6543629defa64fc18c",
+    "origin_filename": "吉林省绿某科技有限公司、广西某装饰工程有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2024)吉****民初1892号"
+  },
+  "extracted": {
+    "case_number": "(2024)吉****民初1892号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "周某军供述：销售水性硅藻泥约9万元、干粉硅藻泥最少10万元；刑事判决认定非法所得145289元；查扣水性硅藻泥96桶、干粉硅藻泥402袋",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "吉林省绿某科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告参与制造和销售假冒产品；admin_or_criminal=1：有刑事判决；admin_criminal_same_defendant=1：刑事判决针对法定代表人周某军；repeat_or_post_notice=1：告知函终止合作后继续侵权；repeat_notice_same_defendant=1：告知函针对本案被告；quantified_data_present=1：有销售金额和查扣量数据；commercial_scale_signal=1：查扣量大，销售金额显示规模化；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role：广西某公司法定代表人周某军伙同李某良为其制造假冒‘绿××’注册商标的硅藻泥；admin_or_criminal：刑事判决书认定周某军犯假冒注册商标罪；repeat_or_post_notice：2021年3月19日，吉林绿某公司向广西某公司发布《告知函》终止合作；commercial_scale_signal：查扣仿绿××水性硅藻泥九十六桶、仿绿××干粉硅藻泥四百零二袋"
+  }
+}

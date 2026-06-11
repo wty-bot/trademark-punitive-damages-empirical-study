@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:20:49",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "116",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\116.json",
+    "record_index": 4,
+    "record_key": "55d77fb06cd0b473df0c",
+    "origin_filename": "佛山某有限公司、苏州某有限公司等侵害商标权纠纷一审----.docx",
+    "case_number": "(2023)粤****民初19414号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初19414号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "销售单载明数量27台，单价1300元，金额35100元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某乙公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院认定被告共同生产侵权产品；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1：存在另案生效判决；quantified_data_present=1：销售单载明数量金额；commercial_scale_signal=0：数量27台未达规模化经营标准；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：案涉被控侵权商品由某丙公司、某中山分公司共同生产；某丁公司生产案涉壁挂炉商品的事实具有高度盖然性。行政处罚：文中未提及。重复侵权：某乙公司曾以某丙公司等被告生产、销售...被判令侵权，案号(2020)粤2072民初15976号等。经营规模：销售单载明数量27台，单价1300元，金额35100元。"
+  }
+}

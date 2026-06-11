@@ -1,0 +1,362 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:31:52",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 0,
+      "record_key": "b679ab53e6c0cdff2cc4",
+      "origin_filename": "上海家化联合股份有限公司、大庆市让胡路区阳光华宝楼生鲜超市侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)黑**民初209号"
+    },
+    "extracted": {
+      "case_number": "(2021)黑**民初209号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "本案中被告从他人处进货仅仅十瓶",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是生鲜超市，从事终端零售；admin_or_criminal=0：文书中无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后证据；quantified_data_present=1：有进货数量数据；commercial_scale_signal=0：数据显示小额零售。",
+      "extraction_evidence": "被告角色：'阳光华宝楼超市'销售侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；规模：'被告从他人处进货仅仅十瓶'。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:31:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 1,
+      "record_key": "7f2300fc573ef06872a6",
+      "origin_filename": "上海家化联合股份有限公司、大某侵害商标权纠纷民事一审民事----(1).docx",
+      "case_number": "(2022)黑**民初78号"
+    },
+    "extracted": {
+      "case_number": "(2022)黑**民初78号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是超市，从事终端零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无具体经营数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: '被告阳洋大家庭超市'；admin_or_criminal: '文中未提及'；repeat_or_post_notice: '文中未提及'；commercial_scale_signal: '文中未提及'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:32:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 2,
+      "record_key": "b8b2626b2c9008de5ed5",
+      "origin_filename": "上海家化联合股份有限公司、大某侵害商标权纠纷民事一审民事----(2).docx",
+      "case_number": "(2021)黑**民初2**号"
+    },
+    "extracted": {
+      "case_number": "(2021)黑**民初2**号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "本案被告是从他人处进货仅仅五瓶",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户鑫梦仓买，经营场所为商服，从事终端零售；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=1：被告辩称进货仅五瓶，有具体数量；commercial_scale_signal=0：数量五瓶属小额零售；legal_source_defense=1：法院未采信合法来源抗辩。",
+      "extraction_evidence": "被告角色：鑫梦仓买于2015年8月6日注册成立，经营者郭宝庆，经营场所黑龙江省大庆高新区新阳路联想智慧园B1-29号商服；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：本案被告是从他人处进货仅仅五瓶。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:32:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 3,
+      "record_key": "9be9c63913b9e73ed536",
+      "origin_filename": "上海家化联合股份有限公司、大某侵害商标权纠纷民事一审民事----(3).docx",
+      "case_number": "(2022)黑**民初73号"
+    },
+    "extracted": {
+      "case_number": "(2022)黑**民初73号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告为食杂店从事零售；admin_or_criminal=0: 文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0: 文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0: 数据显示为单次购买一瓶，无规模化经营证据；legal_source_defense=0: 被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: 位于黑龙江省大庆市标有“鑫彦庚食杂店”字样的被告营业场所；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:32:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 4,
+      "record_key": "fa74132c4829295e3688",
+      "origin_filename": "上海家化联合股份有限公司、大某侵害商标权纠纷民事一审民事----(4).docx",
+      "case_number": "(2021)黑**民初205号"
+    },
+    "extracted": {
+      "case_number": "(2021)黑**民初205号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "本案被告是从他人处进货仅仅10瓶",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为小超市，从事终端零售；admin_or_criminal=0：文中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=1：被告辩称进货10瓶；commercial_scale_signal=0：进货10瓶为小额零售，不显示规模化；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：文中提及'六禄超市'销售侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告辩称'本案被告是从他人处进货仅仅10瓶'。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:32:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 5,
+      "record_key": "8b2ada421baeb4c8b768",
+      "origin_filename": "上海家化联合股份有限公司、大某侵害商标权纠纷民事一审民事----(5).docx",
+      "case_number": "(2021)黑**民初208号"
+    },
+    "extracted": {
+      "case_number": "(2021)黑**民初208号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是注册个体工商户从事小规模零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无具体侵权行为数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色证据：海强仓买店于2018年5月22日注册成立，经营者刘海强；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:32:22",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 6,
+      "record_key": "cbcc31149d57810e3913",
+      "origin_filename": "上海家化联合股份有限公司、大某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)黑**民初228号"
+    },
+    "extracted": {
+      "case_number": "(2021)黑**民初228号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体超市从事终端销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；scale=0：无具体侵权行为数量或金额数据。",
+      "extraction_evidence": "被告角色：鑫庆红日超市辩称,我方作为个体经营者不能辨别真假；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及具体数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:32:16",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 7,
+      "record_key": "01575b0c5f8c6cedae1c",
+      "origin_filename": "上海某某联合股份有限公司与哈尔滨市双城区某某超市侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)黑****民初16541号"
+    },
+    "extracted": {
+      "case_number": "(2024)黑****民初16541号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海某某联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户超市，从事终端销售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无具体经营数量或金额数据；commercial_scale_signal=0：单次销售一瓶，无规模化经营信号",
+      "extraction_evidence": "被告角色：'某某超市系个体工商户'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：'购买含有‘六神’字样的花露水一瓶，用手机支付11元'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:32:38",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 8,
+      "record_key": "ea8b3ce49d86d2ea5b5a",
+      "origin_filename": "九三食品股份有限公司、齐齐哈尔百花超市连锁有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2**1)黑**民初10号"
+    },
+    "extracted": {
+      "case_number": "(2**1)黑**民初10号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "九三食品股份有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：文书中被告包括委托方、生产方和销售方，角色多样；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无侵权行为的具体数量或金额数据。",
+      "extraction_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:32:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 9,
+      "record_key": "d939c7f537e163badeb4",
+      "origin_filename": "哈尔滨市大地文化传媒有限公司与通河县讯捷叫车服务有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)黑**民初255号"
+    },
+    "extracted": {
+      "case_number": "(2021)黑**民初255号",
+      "defendant_role": "unknown",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "月经营收入15,000元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "哈尔滨市大地文化传媒有限公司",
+      "extraction_reason": "defendant_role=unknown: 文书未明确被告在侵权链条中的角色；admin_or_criminal=0: 文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；scale=0: 月收入15,000元不足以显示规模化经营。",
+      "extraction_evidence": "被告角色：文中未提及；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：月经营收入15,000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:32:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 10,
+      "record_key": "877d6aa14ca5c3728010",
+      "origin_filename": "某传媒集团有限公司;大庆市让胡路区某小酒馆(个体工商户);任宏亮侵权责任纠纷一审民事----.docx",
+      "case_number": "(2026)黑****民初1965号"
+    },
+    "extracted": {
+      "case_number": "(2026)黑****民初1965号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "某小酒馆在某音及某团中销售额为82,432.70元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "某传媒集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户小酒馆，从事餐饮服务，无证据显示是生产者或供货来源；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：有具体销售额数据；commercial_scale_signal=0：销售额8万多未达规模化标准；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：文中未提及；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：某小酒馆在某音及某团中销售额为82,432.70元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:32:39",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "70",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+      "record_index": 11,
+      "record_key": "4f96cd78f31502555bd7",
+      "origin_filename": "某股份有限公司与林甸县某超市侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)黑**民初87号"
+    },
+    "extracted": {
+      "case_number": "(2022)黑**民初87号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "某股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户且从事终端零售；admin_or_criminal=1：文书中提到市场监督管理局对被告予以行政处罚；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据。",
+      "extraction_evidence": "被告角色：某超市注册日期为2016年3月7日，类型为个体工商户，经营者为苏某。行政处罚：某公司就某超市出售外包装印有某字样的满宴肥羊肉片产品的行为，向黑龙江省林甸县市场监督管理局进行投诉，黑龙江省林甸县市场监督管理局前往某超市调查后，对某超市予以行政处罚。重复侵权：文中未提及。经营规模：文中未提及。"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:49:32",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "90",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+    "record_index": 5,
+    "record_key": "2495fab79655e13a44e4",
+    "origin_filename": "广西柳工机械股份有限公司、山东乾装机械制造有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)鲁**民初1878号"
+  },
+  "extracted": {
+    "case_number": "(2020)鲁**民初1878号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "原告主张年产量100台较为合理；销售人员认可ZL932装载机零售价为35000元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广西柳工机械股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是制造公司，生产装载机；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告关联公司曾被诉并调解，被告继续使用类似标识，构成重复侵权；quantified_data_present=1：文书中提到年产量100台和单价35000元；commercial_scale_signal=1：年产量100台、销售额350万，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告山东乾装、莱州辰宇作为生产装载机产品的专业企业；文中未提及针对本案被告的行政处罚；在（2017）鲁06民初24号案件中，广西柳工集团有限公司已经起诉莱州柳工机械有限公司侵害原告商标权的相关行为并调解赔偿相关损失，而被告继续使用莱州柳工机械有限公司拼音首字母一致的LZLG标识以及“liugongjixie”域名；原告主张年产量100台较为合理；销售人员认可ZL932装载机零售价为35000元。"
+  }
+}

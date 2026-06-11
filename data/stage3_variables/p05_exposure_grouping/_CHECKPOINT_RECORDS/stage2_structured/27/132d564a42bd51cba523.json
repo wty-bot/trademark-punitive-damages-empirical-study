@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:02:46",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "27",
+    "source_json_path": "data\\stage2_structured\\27.json",
+    "record_index": 14,
+    "record_key": "132d564a42bd51cba523",
+    "origin_filename": "潍柴动力股份有限公司与西咸新区恒聚诚汽配有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**民初546号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**民初546号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "查获假冒原告商标标识的的主轴瓦84片，连杆轴瓦48片，活塞6套，水泵1台共计139件，按照原告的市场销售价计算涉案金额达3950.1元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "潍柴动力股份有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告为汽配公司，文书未明确其经营性质是零售或批发；admin_or_criminal=1：文中有针对被告的行政处罚决定书；repeat_or_post_notice=0：文书未提及重复侵权或通知后继续侵权；quantified_data_present=1：有具体数量和金额数据；commercial_scale_signal=0：查扣商品数量少，价值低，不构成规模化经营。",
+    "extraction_evidence": "被告销售的被控侵权产品系从别人处进货；西咸新区市场监督管理局作出西咸市监沣东处字[2019]第017号《行政处罚决定书》；文中未提及；查获假冒原告商标标识的商品共计139件，涉案金额达3950.1元。"
+  }
+}

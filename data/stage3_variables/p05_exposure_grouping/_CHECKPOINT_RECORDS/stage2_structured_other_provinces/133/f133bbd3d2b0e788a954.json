@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:53:41",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "133",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\133.json",
+    "record_index": 19,
+    "record_key": "f133bbd3d2b0e788a954",
+    "origin_filename": "深圳市米朗科技有限公司与深圳市米诺电子有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)粤0306民初5024号"
+  },
+  "extracted": {
+    "case_number": "(2019)粤0306民初5024号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "产品名称为KPZ34-A-25mm的位移传感器商品1件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "深圳市米朗科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告生产销售侵权商品；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：虽有另案判决，但本案侵权行为在判决之前且无证据表明被告在判决后继续侵权；quantified_data_present=1：文中有具体数量数据1件；commercial_scale_signal=0：数量仅为1件，属于小额零售。",
+    "extraction_evidence": "被告未经许可，在其送货单、名片、淘宝网店及宣传彩页上均有‘MINOR’字样；产品名称为KPZ34-A-25mm的位移传感器商品1件；文中未提及行政处罚和重复侵权证据。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:48:23",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "79",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\79.json",
+    "record_index": 8,
+    "record_key": "3c942b924c60a3f18ff9",
+    "origin_filename": "广东坚朗五金制品股份有限公司与邵某、温州奥蓝德门窗五金有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)浙****民初6305号"
+  },
+  "extracted": {
+    "case_number": "(2019)浙****民初6305号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "公安机关在奥蓝德公司内查扣带有“坚朗”、“KINLONG”注册商标的门执手3680个、合页1800个；仓库内查扣窗执手4000个、条形锁630个、合页5520个等。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东坚朗五金制品股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告生产假冒产品；admin_or_criminal=1：有刑事判决认定假冒注册商标罪；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=1：有查扣数量和销售金额数据；commercial_scale_signal=1：查扣数量大显示规模化经营；legal_source_defense=0：未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告邵某安排员工在公司厂房内生产假冒“坚朗”、“KINLONG”注册商标的五金产品。；行政处罚：公安机关查扣假冒产品，刑事判决认定奥蓝德公司构成假冒注册商标罪。；重复侵权：文中未提及；经营规模：查扣假冒产品数量：门执手3680个、合页1800个等，已销售金额2万元。"
+  }
+}

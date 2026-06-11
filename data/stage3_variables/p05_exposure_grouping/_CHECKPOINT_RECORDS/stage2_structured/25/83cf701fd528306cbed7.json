@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:00:15",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "25",
+    "source_json_path": "data\\stage2_structured\\25.json",
+    "record_index": 12,
+    "record_key": "83cf701fd528306cbed7",
+    "origin_filename": "恒安(中国)纸业有限公司与西某美丰源便利店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2274号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2274号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买产品的费用为11元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "恒安(中国)纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为便利店，从事终端零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体购买数据（两包、11元）；commercial_scale_signal=0：数据显示为小额交易，不显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "被告角色：店内悬挂相关证照，显示经营者为闫海峰；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买产品的费用为11元。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:44:37",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "3",
+    "source_json_path": "data\\stage2_structured\\3.json",
+    "record_index": 19,
+    "record_key": "183e39dc9eac5137d6a3",
+    "origin_filename": "某股份有限公司、某餐饮管理有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": ""
+  },
+  "extracted": {
+    "case_number": "文中未提及",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告自认的授权加盟门店为14家；合同约定了品牌使用费30000元、保证金10000元、品牌管理费每年3600元；每家加盟店收取一万元加盟费。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是特许人，授权加盟门店，品牌经营方；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续证据；quantified_data_present=1：有门店数量和加盟费数据；commercial_scale_signal=1：14家加盟门店显示规模化经营。",
+    "extraction_evidence": "被告角色：被告某餐饮公司受让或注册了...商标，作为特许人与多家店铺签订了《特许经营合同》；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告自认的授权加盟门店为14家。"
+  }
+}

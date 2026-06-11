@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:21:20",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "61",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\61.json",
+    "record_index": 21,
+    "record_key": "1421c825201d22d37afe",
+    "origin_filename": "重庆珂蓝健康管理集团有限公司与周某,李某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)渝**民初5490号"
+  },
+  "extracted": {
+    "case_number": "(2021)渝**民初5490号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "品琪防御润颜精华霜青华面霜化妆品官方旗舰店美容院修护正品专柜，淘宝价159元，累计评价265，交易成功90",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "重庆珂蓝健康管理集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 文书显示被告李某经营淘宝店铺，个人经营，无生产证据；admin_or_criminal=0: 文书无行政处罚或刑事关联记载；admin_criminal_same_defendant=99: 不适用；repeat_or_post_notice=0: 文书无重复侵权或通知后继续侵权证据；repeat_notice_same_defendant=99: 不适用；quantified_data_present=1: 文书有商品销售的具体数量数据；commercial_scale_signal=0: 销售数据显示为小额零售，无规模化证据；scale_detail_raw: 摘录原文；legal_source_defense=0: 被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：案涉店铺系个人经营，无相关证据证明其具有批量生产的能力；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：累计评价265，交易成功90"
+  }
+}

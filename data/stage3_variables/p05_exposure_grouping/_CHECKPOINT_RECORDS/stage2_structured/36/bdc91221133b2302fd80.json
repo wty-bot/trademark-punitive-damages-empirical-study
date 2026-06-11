@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:10:06",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "36",
+    "source_json_path": "data\\stage2_structured\\36.json",
+    "record_index": 18,
+    "record_key": "bdc91221133b2302fd80",
+    "origin_filename": "成都市郫都区食品工业协会与西某鹏涛干菜调料批发部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)陕****民初868号"
+  },
+  "extracted": {
+    "case_number": "(2019)陕****民初868号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "成都市郫都区食品工业协会",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告名称为“批发部”，但文书中仅描述为销售者，未明确实际角色；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权证据；quantified_data_present=0：无被告经营数据；commercial_scale_signal=99：无数据无法判断；legal_source_defense=2：被告提出合法来源抗辩，法院采信。",
+    "extraction_evidence": "被告角色：“被告西某XX批发部销售侵犯原告注册商标专用权的被控侵权产品”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及具体数据。"
+  }
+}

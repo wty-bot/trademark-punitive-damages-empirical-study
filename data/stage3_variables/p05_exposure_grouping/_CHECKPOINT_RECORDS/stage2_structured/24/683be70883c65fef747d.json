@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:59:54",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "24",
+    "source_json_path": "data\\stage2_structured\\24.json",
+    "record_index": 18,
+    "record_key": "683be70883c65fef747d",
+    "origin_filename": "柏瑞润兴科技发展有限公司与陕西富扬博建材有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2110号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2110号",
+    "defendant_role": "unknown",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了地漏三个，在用支付宝付款（60元）",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+    "extraction_reason": "defendant_role=unknown：文书中未明确被告在侵权链条中的具体角色，仅表明其为销售者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文书中有关于侵权行为的具体数量（三个地漏）和金额（60元）；commercial_scale_signal=0：数据显示为小额零售，不足以显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "被告角色相关：被告销售的被控侵权商品；行政处罚相关：文中未提及；重复侵权相关：文中未提及；经营规模相关：购买了地漏三个，在用支付宝付款（60元）。"
+  }
+}

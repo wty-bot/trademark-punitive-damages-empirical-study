@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:21:17",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "116",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\116.json",
+    "record_index": 14,
+    "record_key": "0b5cb341c0a8f432c49a",
+    "origin_filename": "某某贸易（上海）有限公司、张某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2024)粤****民初5808号"
+  },
+  "extracted": {
+    "case_number": "(2024)粤****民初5808号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "已销售金额合计2138235.5元；缴获假冒涉案注册商标服装1批，共价值2836974元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某贸易（上海）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中被告加工生产假冒商品；admin_or_criminal=1：有刑事判决针对被告；admin_criminal_same_defendant=1：刑事判决针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=1：有销售金额和库存价值数据；commercial_scale_signal=1：销售金额超过200万元，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：'加工生产假冒上述三个注册商标品牌的衣服'；admin_or_criminal：'中山市第一人民法院作出的（2023）粤2071刑初875号刑事判决认定被告张某、张某龙共同实施侵权行为并处以刑罚。'；repeat_or_post_notice：'文中未提及'；scale：'已销售金额合计2138235.5元'；'缴获假冒涉案注册商标服装1批，共价值2836974元。'"
+  }
+}

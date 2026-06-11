@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:57:03",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "21",
+    "source_json_path": "data\\stage2_structured\\21.json",
+    "record_index": 5,
+    "record_key": "208789b0e0d86c2285f2",
+    "origin_filename": "中粮集团有限公司、西某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初660号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初660号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 99,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是个体零售店铺销售者；admin_or_criminal=0:无行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权记载；quantified_data_present=0:无具体数量或金额数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=99:被告提出合法来源抗辩但法院未回应，无法判断。",
+    "extraction_evidence": "defendant_role: 被告店铺所销售的被控侵权产品系从别处合法购得；admin_or_criminal: 文中未提及；repeat: 文中未提及；scale: 文中未提及"
+  }
+}

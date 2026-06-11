@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:22",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 0,
+      "record_key": "9c8ffbfbfef0a1bbf638",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西咸新区沣东新城京龙建材经销部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2066号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2066号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户从事零售销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体侵权行为经营数据",
+      "extraction_evidence": "被告系个体工商户，经营范围为水管、五金电料、灯饰灯具的销售。文中未提及行政处罚或刑事关联。文中未提及重复侵权或通知后继续侵权。文中未提及经营规模数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:20",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 1,
+      "record_key": "4d3f916e0fdaebf0d802",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西咸新区沣东新城鑫旺盛五金水暖经销部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2048号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2048号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营范围为五金电料销售；admin_or_criminal=0：文中未涉及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未被法院采信。",
+      "extraction_evidence": "被告角色：被告系个体工商户，成立于2014年4月17日，经营范围为五金电料、水暖、厨卫电器的销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:23",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 2,
+      "record_key": "92493378ce1a2bd1be2b",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安中世达商贸有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2049号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2049号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "其只卖出去了两个",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告辩称仅为了零售且销售数量极少；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体数量'两个'和金额'70元'；commercial_scale_signal=0：数据显示小额零售，无规模化经营；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+      "extraction_evidence": "defendant_role: '其主要经营卫浴产品...仅仅是为了零售。其只卖出去了两个'；admin_or_criminal: '文中未提及'；repeat_or_post_notice: '文中未提及'；commercial_scale_signal: '其只卖出去了两个'；legal_source_defense: '被告以合法来源抗辩，不予采信'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:37",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 3,
+      "record_key": "37c0e78556ca830f5d52",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区兄弟同心水暖器材商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2107号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2107号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "“购买了包装盒标有‘’标识的地漏两个，在用支付宝付款（85元）”",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事销售行为，无证据显示其为生产者或供货来源；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文书中提到购买两个地漏、付款85元；commercial_scale_signal=0：数据量小，不足以显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，法院因产品为“三无”产品不予采信。",
+      "extraction_evidence": "被告角色：“被告系个体工商户，经营范围为水暖器材、五金、洁具、二类机电的批发零售。”行政处罚：文中未提及。重复侵权：文中未提及。经营规模：“购买了包装盒标有‘’标识的地漏两个，在用支付宝付款（85元）”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:22",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 4,
+      "record_key": "d1027a89108cf178d685",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区凯盛五金建材商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2045号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2045号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户从事零售销售；admin_or_criminal=0:文中无行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后证据；quantified_data_present=0:无具体数量或金额数据；commercial_scale_signal=0:无规模化经营数据。",
+      "extraction_evidence": "被告角色:‘被告系个体工商户，成立于2019年5月21日，经营范围为卫浴、洁具、五金、建材的销售。’行政处罚:文中未提及。重复侵权:文中未提及。经营规模:文中未提及具体数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:33",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 5,
+      "record_key": "c8c89e35ed6db1a92dfa",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区合记建材批发部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2094号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2094号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户从事零售销售；admin_or_criminal=0：文书中无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；scale=0：无具体经营规模数据。",
+      "extraction_evidence": "defendant_role：'被告系个体工商户，经营范围为陶瓷、洁具、水龙头、五金工具、厨房电器……的批发零售'和'王某在该店铺内购买了包装盒标有...的地漏两个'；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale_detail_raw：文中未提及；legal_source_defense：'被告辩称，涉案产品有正常来源渠道...其是为满足客户需求从市场上别家调货'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:46",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 6,
+      "record_key": "c0eda73f5eaaf39b79b3",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区呼特阀五金水暖建材经销处侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2083号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2083号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了地漏两个，付款100元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告为个体工商户从事零售；admin_or_criminal=0: 无行政处罚或刑事关联记载；repeat_or_post_notice=0: 无重复侵权或通知后继续记载；quantified_data_present=1: 有具体购买数量和金额；commercial_scale_signal=0: 数据显示为小额零售；legal_source_defense=1: 被告提出合法来源抗辩但未被采信",
+      "extraction_evidence": "被告系个体工商户，经营范围为水暖器材、五金、洁具等批发零售；文中未提及行政处罚；文中未提及重复侵权；购买了地漏两个，付款100元；因被控侵权产品属“三无”产品，被告以合法来源抗辩，不予采信。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:29",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 7,
+      "record_key": "7fe06ba004aeedf37d09",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区景富建材经销部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初21**号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初21**号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，从事小规模零售，从别家调货销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无被告侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营，购买两个地漏属小额零售；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告角色：被告系个体工商户，经营范围为五金、水暖器材的批发零售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：王某在该店铺内购买了包装盒标有“”标识的地漏两个，在用支付宝付款（50元）。合法来源抗辩：被告以合法来源抗辩，不予采信。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:37",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 8,
+      "record_key": "9edf4b4ae77382ae3015",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区美德兰建材经销处侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2106号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2106号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，销售侵权产品，从别处调货；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无数据或数据显示小额零售；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告系个体工商户；地漏并非其经营的产品，其是为满足客户需求从市场上别家调货；文中未提及行政处罚或重复侵权；无具体经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 9,
+      "record_key": "e4c57e06d47b5e34092f",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区翔佳五金水暖批发部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2081号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2081号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告为批发部个体工商户，文书中描述为销售行为，未明确是否为生产者或供货源；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体侵权经营数据；commercial_scale_signal=99：无数据支持规模化判断；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：‘被告系个体工商户，成立于2011年7月20日，经营范围为水暖器材、卫生洁具、……防水防腐材料的批发及零售。’；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:37",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 10,
+      "record_key": "47ea238e0a52f20f59a9",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区豪之华装饰材料经销部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2095号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2095号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事小规模零售；admin_or_criminal=0：文书无行政处罚或刑事记载；repeat_or_post_notice=0：文书无重复侵权或通知后继续侵权记载；scale=0：无量化经营数据。",
+      "extraction_evidence": "defendant_role：被告系个体工商户，经营范围为五金及配件、锁具的批发零售。admin_or_criminal：文中未提及。repeat_or_post_notice：文中未提及。scale：文中未提及。legal_source_defense：被告辩称涉案产品有正常来源渠道，从市场上别家调货。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:50",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 11,
+      "record_key": "b0ef6f10cb6bfcaaa8c1",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区进发五金经销部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2082号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2082号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告系个体工商户，经营范围批发零售，文书中未明确主要角色；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：仅有公证购买三个地漏的数据，无整体经营数量或金额；commercial_scale_signal=0：数据不足显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告系个体工商户，成立于2012年5月14日，经营范围为龙头、厨卫、洁具的批发零售；文中未提及行政处罚；文中未提及重复侵权；购买了包装盒标有“submarine潜水艇”字样的地漏三个；被告以合法来源抗辩，不予采信。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:44",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 12,
+      "record_key": "d4a4cbb46f9dfa8affc1",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区鑫乐五金水暖商贸部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2070号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2070号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，经营范围为销售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=0：文中无侵权行为具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：文中提及'被告系个体工商户，成立于2019年10月25日，经营范围为五金、卫浴、水暖器材销售'；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:57",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 13,
+      "record_key": "abdfa083ba7bd9d5f8a9",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安林飞建设有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2111号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2111号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营零售店铺销售产品，无生产行为；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无被告经营的具体数量或金额数据；commercial_scale_signal=0：无数据或仅购买两个产品，不足以显示规模化；legal_source_defense=0：被告未到庭，未提出合法来源抗辩。",
+      "extraction_evidence": "王某在该店铺内购买了包装盒标有“北京潜水艇卫浴科技有限公司（监制）”字样的地漏两个；文中未提及行政处罚或刑事关联；文中未提及重复侵权或通知后继续侵权；文中无规模化经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:57",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 14,
+      "record_key": "f0b37f1bfe88de1b671b",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安欣铭时代商贸有限责任公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2060号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2060号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "仅销售了5个地漏",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告销售侵权地漏，仅销售5个，为小规模终端销售；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat=0：无重复侵权或通知后继续侵权记载；scale=0：销售数量5个，为小额零售；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告辩称仅销售了5个地漏；文中未提及行政处罚；文中未提及重复侵权；仅销售了5个地漏；被告以合法来源抗辩，不予采信。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:52",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 15,
+      "record_key": "1b0e3052f1a05a535c27",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安润福建材有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2044号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2044号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了地漏两个，付款90元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告辩称卖伟星管材，小规模零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续记载；quantified_data_present=1：有购买地漏两个和付款90元的具体数据；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+      "extraction_evidence": "被告角色：被告辩称“其是卖伟星管材的，主营不是地漏”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买了包装盒标有‘’标识的地漏两个，用支付宝付款（90元）。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:39",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 16,
+      "record_key": "b390057c0b70728413fa",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安聚源祥建筑装饰工程有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2076号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2076号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是终端销售店铺，经营范围为销售；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；quantified_data_present=0:无经营数量或金额数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=1:被告提出合法来源抗辩，法院未采信",
+      "extraction_evidence": "defendant_role:被告在其经营的‘名族智能吊顶’店铺内销售地漏；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；scale:文中未提及；legal_source_defense:被告以合法来源抗辩，不予采信"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:59:02",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 17,
+      "record_key": "744be15412aae560d8ec",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西安鑫丰雨建材家居有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2089号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2089号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是销售者，无生产或供货来源证据；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；quantified_data_present=0:无侵权行为本身的经营数据；commercial_scale_signal=99:无数据，无法判断规模化；legal_source_defense=1:被告提出合法来源抗辩，法院未采信",
+      "extraction_evidence": "被告角色：被告在其经营的店铺内销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：被控侵权产品系“三无”产品，被告以合法来源抗辩不予采信"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:43",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 18,
+      "record_key": "8f7156c6c9ab76cac97c",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2073号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2073号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，经营范围为批发零售，从事店铺销售；admin_or_criminal=0：文中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；scale=99：无经营规模数据",
+      "extraction_evidence": "被告角色：被告系个体工商户，成立于2010年11月2日，经营范围为洁具、五金的批发零售。；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：被告以合法来源抗辩，不予采信。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:58:40",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 19,
+      "record_key": "2730bcab486b2578dd86",
+      "origin_filename": "柏瑞润兴科技发展有限公司与西某沣东新城利军五金建材经销部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2075号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2075号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告系个体工商户从事终端销售；admin_or_criminal=0:文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知后继续侵权的记载；quantified_data_present=0:无侵权行为的具体数量或金额数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=1:被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告系个体工商户，成立于2017年4月17日，经营范围为水暖阀门、防水材料、采光瓦的销售。；文中未提及；文中未提及；文中未提及；被告利军五金经销部辩称，其主要经营管材，涉案产品是从别家调货，不知道侵权了。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:59:20",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 20,
+      "record_key": "d30d4d035d41024bf6fd",
+      "origin_filename": "柏瑞润兴科技发展有限公司与陕西丰圣美居装饰工程有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2072号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2072号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了包装盒标有“金装.潜水艇”字样的角阀两个、水龙头一个，在用支付宝付款（68元）",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是销售者，经营店铺进行零售，无生产或供货证据；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；admin_criminal_same_defendant=99:不适用；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99:不适用；quantified_data_present=1:有具体购买数量和金额数据；commercial_scale_signal=0:数据显示小额零售，无规模化经营证据；legal_source_defense=1:被告提出合法来源抗辩，法院未采信",
+      "extraction_evidence": "其是为满足客户需求从市场上别家调货；购买了包装盒标有“金装.潜水艇”字样的角阀两个、水龙头一个，在用支付宝付款（68元）；被告以合法来源抗辩，不予采信"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:59:13",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 21,
+      "record_key": "137eca9d581769ff4712",
+      "origin_filename": "柏瑞润兴科技发展有限公司与陕西利越装饰材料有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2100号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2100号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "王某在该店铺内购买了包装盒标有“”标识的地漏三个，在用支付宝付款（70元）后当场取得该店出具的销售单一张。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear:被告是公司销售者，文书未明确其经营规模或具体角色；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1:有购买三个地漏、付款70元的数据；commercial_scale_signal=0:数据显示小额零售；legal_source_defense=1:被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告辩称：“侵权产品是推销商上门推销留存的几个样品，在客户需要时其才向供货商订购。”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：“王某在该店铺内购买了包装盒标有“”标识的地漏三个，在用支付宝付款（70元）后当场取得该店出具的销售单一张。”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:59:13",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 22,
+      "record_key": "cfa29f3df5515b4bef03",
+      "origin_filename": "柏瑞润兴科技发展有限公司与陕西极青松装饰工程有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2064号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2064号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了地漏两个，付款56元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为销售侵权产品的店铺，未提及生产或供货；admin_or_criminal=0:文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；quantified_data_present=1:有公证购买的具体数量和金额数据；commercial_scale_signal=0:数据仅为两个地漏，不足以显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：王某在该店铺内购买了地漏两个；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买了地漏两个，付款56元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:59:12",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 23,
+      "record_key": "8c2f2c2312ead99f5d86",
+      "origin_filename": "柏瑞润兴科技发展有限公司与陕西莲标水暖机电设备有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2086号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2086号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为销售店铺，从事终端零售；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；scale=0：文书中无显示规模化经营的数据；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告角色：‘在其经营的“海尔卫浴 九牧”店铺内销售标有“subamreo”字样和“”、“”图形的地漏’；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:59:07",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "23",
+      "source_json_path": "data\\stage2_structured\\23.json",
+      "record_index": 24,
+      "record_key": "62a908fe4deb6c6a516f",
+      "origin_filename": "柏瑞润兴科技发展有限公司与陕西金丽东建筑材料有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)陕**知民初2098号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初2098号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了地漏两个，付款120元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是从市场调货后销售，属于终端零售；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1:有公证购买两个地漏和120元的具体数据；commercial_scale_signal=0:数据显示小额零售；legal_source_defense=1:被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告角色：'其是为满足客户需求从市场上别家调货'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：'购买了地漏两个，付款120元'"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:47:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "78",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\78.json",
+    "record_index": 22,
+    "record_key": "217ecbed28710a5f2fe6",
+    "origin_filename": "范斯公司与浙江凯邦鞋业有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)浙****民初11073号"
+  },
+  "extracted": {
+    "case_number": "(2020)浙****民初11073号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "2017年查获1950双；2019年查获930双；2020年查获540双和1200个鞋帮",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "范斯公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确提到被告生产侵权商品；admin_or_criminal=1：文书中提到针对被告的行政处罚决定书；repeat_or_post_notice=1：文书中提到被告在行政处罚后继续侵权；commercial_scale_signal=1：查扣数量显示规模化经营。",
+    "extraction_evidence": "被告角色：现场查获被告生产的带有标识的鞋子，共计1950双；行政处罚：瑞安市市场监督管理局针对被告的行为出具了瑞市监处字【2017】1060号行政处罚决定书；重复侵权：被告于2017年及2019年因侵犯涉案注册商标专用权被责令停止之后并未停止；规模数据：现场查获被告生产的带有标识的鞋子，共计1950双。"
+  }
+}

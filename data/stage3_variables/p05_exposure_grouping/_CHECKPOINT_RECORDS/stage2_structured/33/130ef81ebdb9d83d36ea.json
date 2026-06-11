@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:07:44",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "33",
+    "source_json_path": "data\\stage2_structured\\33.json",
+    "record_index": 19,
+    "record_key": "130ef81ebdb9d83d36ea",
+    "origin_filename": "福州米厂与西安经济技术开发区小榕树超市、西安市兴粮发粮油商贸有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初51号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初51号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告小榕树超市销售‘红宇稻花香米（5KG）’、‘真空装稻花香米’、‘兴粮发稻花香米（5KG）’商品各一袋，单价分别为39元、45元、48元，合计132元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "福州米厂",
+    "extraction_reason": "defendant_role=source_or_controller：法院查明兴粮发公司是生产者并供货，属于货源供应方；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有销售数量和金额数据；commercial_scale_signal=0：数据显示小额零售，三袋大米合计132元；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告兴粮发公司认可被控侵权产品系其公司生产并供货给小榕树超市；被告小榕树超市销售被控侵权产品各一袋，合计132元。"
+  }
+}

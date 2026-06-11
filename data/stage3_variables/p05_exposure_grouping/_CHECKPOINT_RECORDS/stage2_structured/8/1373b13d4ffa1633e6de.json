@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:48:04",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "8",
+    "source_json_path": "data\\stage2_structured\\8.json",
+    "record_index": 12,
+    "record_key": "1373b13d4ffa1633e6de",
+    "origin_filename": "西安市新城区新靓亮百货商行、广州宝洁有限公司侵害商标权纠纷民事一审民事----(2).docx",
+    "case_number": "(2022)陕****知民初153号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初153号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州宝洁有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是零售店铺销售假冒产品；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：'店铺名称为“靓亮日化商店”的商店销售了被控侵权产品'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+  }
+}

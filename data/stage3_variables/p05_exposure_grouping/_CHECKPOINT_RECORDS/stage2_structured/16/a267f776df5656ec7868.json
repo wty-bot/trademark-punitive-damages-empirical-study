@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:53:53",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "16",
+    "source_json_path": "data\\stage2_structured\\16.json",
+    "record_index": 14,
+    "record_key": "a267f776df5656ec7868",
+    "origin_filename": "海南胜杰农业发展有限公司、西某侵害商标权纠纷民事一审民事----(1).docx",
+    "case_number": "(2021)陕**知民初1639号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1639号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "海南胜杰农业发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告经营零售店铺销售蜜瓜；admin_or_criminal=0: 文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；quantified_data_present=0: 文书中无具体侵权经营数据；commercial_scale_signal=0: 无规模化经营数据；legal_source_defense=1: 被告提出合法来源抗辩但未被采信",
+    "extraction_evidence": "defendant_role证据: 收款二维码载明的商户名称为“西某”；admin_or_criminal证据: 文中未提及；repeat_or_post_notice证据: 文中未提及；scale证据: 文中未提及"
+  }
+}

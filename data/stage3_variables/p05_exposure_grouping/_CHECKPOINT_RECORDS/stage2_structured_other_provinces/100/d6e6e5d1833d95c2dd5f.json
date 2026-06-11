@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:04:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "100",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\100.json",
+    "record_index": 1,
+    "record_key": "d6e6e5d1833d95c2dd5f",
+    "origin_filename": "希杰（青岛）食品有限公司与武某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**7)鄂**民初3682号"
+  },
+  "extracted": {
+    "case_number": "(2**7)鄂**民初3682号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "武汉市工商行政管理局洪山分局依法扣押了被告正在销售的标有原告“大喜大”商标、净含量为1KG的牛肉粉8袋",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "希杰（青岛）食品有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体经营户从事小规模销售；admin_or_criminal=1：文中有工商行政处罚；repeat_or_post_notice=0：无重复侵权证据；quantified_data_present=1：有查扣8袋数据；commercial_scale_signal=0：数据为小额零售",
+    "extraction_evidence": "被告角色：文中未提及；行政处罚：武汉市工商行政管理局洪山分局依法扣押了被告正在销售的标有原告“大喜大”商标、净含量为1KG的牛肉粉8袋；重复侵权：文中未提及；经营规模：工商查扣被控侵权产品数量为8袋"
+  }
+}

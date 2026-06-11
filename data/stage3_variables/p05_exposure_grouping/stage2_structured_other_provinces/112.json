@@ -1,0 +1,92 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:21",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "112",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\112.json",
+      "record_index": 0,
+      "record_key": "160c081f63d2ecd07eec",
+      "origin_filename": "北京某有限公司、中卫市某母婴生活馆等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)宁****知民初4号"
+    },
+    "extracted": {
+      "case_number": "(2023)宁****知民初4号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京某有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告为原加盟商，合同终止后继续使用商标；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1：合同终止后继续使用商标；quantified_data_present=0：无侵权经营数据；commercial_scale_signal=99：无法判断；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：「被告曾经是原告的加盟商，2021年4月双方解除合同。之后被告明知...擅自将原告“爱亲”商标标识，用于门店招牌」；重复侵权：「某公司与张某签订《合同解除协议书》，双方约定解除合同，并停止使用某公司商标、商号及标识」；「张某在其店外招牌及店内装饰上，仍使用“aiqin爱亲”...商标」；行政处罚：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:44",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "112",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\112.json",
+      "record_index": 1,
+      "record_key": "aa3ad2f10f01d97af4a3",
+      "origin_filename": "四川绵竹剑南春酒厂有限公司、李某甲等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)宁****知民初40号"
+    },
+    "extracted": {
+      "case_number": "(2024)宁****知民初40号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "2017年没收剑南春52度白酒11瓶；2021年查获剑南春52度白酒90瓶",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "四川绵竹剑南春酒厂有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告李某甲经营商行销售假冒白酒，属终端零售；admin_or_criminal=1：文书记载行政处罚和刑事侦查；admin_criminal_same_defendant=1：针对本案被告李某甲；repeat_or_post_notice=1：同一被告重复侵权；repeat_notice_same_defendant=1：证据针对本案被告；quantified_data_present=1：有具体查扣数量；commercial_scale_signal=0：查扣数量未达规模化标准；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "文中提及'2017年1月24日...没收剑南春52度白酒11瓶'和'2021年9月2日...查获剑南春52度白酒90瓶'。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:33",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "112",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\112.json",
+      "record_index": 2,
+      "record_key": "f246a11a1686ceb6136e",
+      "origin_filename": "广州小糊涂仙酒业有限公司、李某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2**1)宁**民初139号"
+    },
+    "extracted": {
+      "case_number": "(2**1)宁**民初139号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州小糊涂仙酒业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营者，从事零售；admin_or_criminal=1：文中提及针对本案被告的行政处罚；admin_criminal_same_defendant=1：行政处罚针对商行，李某为经营者；repeat_or_post_notice=0：无具体证据证明重复侵权或通知后继续；quantified_data_present=0：无经营数量或金额数据；commercial_scale_signal=0：购买两瓶为小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：\"大武口区创益佳商行系登记注册的个体工商户，经营者为李某，经营范围为烟、酒、茶叶、日用百货的零售等。\"；admin_or_criminal：\"2017年，大武口区创益佳商行因销售以假充真白酒的行为被石嘴山市大武口区市场监督作出行政处罚。\"；repeat_or_post_notice：文中未提及；commercial_scale_signal：\"购买了两瓶‘小糊涂仙’白酒\"。"
+    }
+  }
+]

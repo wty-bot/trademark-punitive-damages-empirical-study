@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:15:10",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "58",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\58.json",
+    "record_index": 22,
+    "record_key": "69ddece6bfe62dd4fc6c",
+    "origin_filename": "范斯公司（VANS,INC.）与温州尹影贸易有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)沪****民初15916号"
+  },
+  "extracted": {
+    "case_number": "(2021)沪****民初15916号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "销售金额共计261,010.5元；天猫店铺销量分别为907件、611件、486件、338件、220件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "范斯公司（VANS,INC.）",
+    "extraction_reason": "defendant_role=source_or_controller：法院查明被告生产并销售侵权商品；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：被告收到律师函后继续侵权；quantified_data_present=1：有具体销售金额和销量数据；commercial_scale_signal=1：销售金额26万多元及多产品销量显示规模化经营；legal_source_defense=0：被告未作答辩。",
+    "extraction_evidence": "被告角色：\"被告生产并销售了被控侵权商品\"；行政处罚：文中未提及；重复侵权：\"被告收到原告就被控侵权行为向其发送的律师函，但截至2021年3月30日，被告仍在天猫商城销售使用了与涉案商标近似标识的鞋子。\"；经营规模：\"销售金额共计261,010.5元\"、\"销量907件、611件、486件、338件、220件\"。"
+  }
+}

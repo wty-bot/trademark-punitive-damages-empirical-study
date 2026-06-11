@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:48:18",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 0,
+      "record_key": "e5e024e8e16d61bc092f",
+      "origin_filename": "乐敦制药株式会社与广州韩伦化妆品有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)粤****民初9405号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初9405号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "乐敦制药株式会社",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是公司，通过淘宝、阿里巴巴等平台销售侵权产品，属电商经营者，但经营规模不明；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为本身的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：法院认定“被控侵权产品是由被告销售的事实”且“销售模式为批发”；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及侵权经营数据；commercial_scale_signal：文中未提及规模化数据；legal_source_defense：法院查明“被告未提交证据证实其销售被控侵权产品拥有合法来源”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:48:23",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 1,
+      "record_key": "f8d155e900b8c4edbcd0",
+      "origin_filename": "合肥荣事达小家电有限公司与佛山市顺德区容桂超宝电器厂、中山市平头哥电器有限公司、荣仕达电器有限公司等侵害商标权纠纷一案民事一审----.docx",
+      "case_number": "(2020)粤****民初10878号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初10878号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "30天内2047台成交；已售77997台",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "合肥荣事达小家电有限公司",
+      "extraction_reason": "defendant_role=source_or_controller:法院认定平头哥公司和荣仕达公司生产侵权产品；admin_or_criminal=1:文中提到针对平头哥公司的行政处罚；repeat_or_post_notice=0:无相关记载；scale=1:销量数据显示规模化经营",
+      "extraction_evidence": "可以认定本案电饭锅为超宝电器厂销售，平头哥公司、荣仕达公司生产；2020年5月18日，中山市工商行政管理局以平头哥公司实施《中华人民共和国反不正当竞争法》第六条规定的混淆行为为由作出行政处罚；30天内2047台成交；已售77997台"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:48:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 2,
+      "record_key": "2b287e8810fac69332e8",
+      "origin_filename": "奥妍（上海）化妆品商贸有限公司、广州市奈馨化妆品有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)粤****民初32205号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初32205号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "商品ID99220875830销售数据共计146974件，销售金额共计1072325.92元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "奥妍（上海）化妆品商贸有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：三被告角色分别为销售商、品牌商和实际经营者，未明确生产角色；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文中提供具体销售数据；commercial_scale_signal=1：销售数据显示规模化经营。",
+      "extraction_evidence": "defendant_role: 被告辩称中“米熙公司是品牌商，奈馨公司是销售商”；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 商品ID99220875830销售数据共计146974件，销售金额共计1072325.92元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:48:35",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 3,
+      "record_key": "73599904b95aee365bc3",
+      "origin_filename": "广东梵蜜琳生物科技有限公司与广州赛美药业有限公司、上海寻梦信息技术有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)粤****民初3371号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初3371号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "销售总价为22631.9元，已拼935件",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东梵蜜琳生物科技有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：赛美公司确认被控侵权商品由其生产；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；commercial_scale_signal=0：销售总价22631.9元、已拼935件不足以显示规模化经营",
+      "extraction_evidence": "被告角色：赛美公司确认被控侵权商品由其生产；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：销售总价为22631.9元，已拼935件"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:48:25",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 4,
+      "record_key": "5459951b9e0d1bf0a159",
+      "origin_filename": "广东龙马新材料科技有限公司与何伯棠、佛山市南海区金沙西岸华鸾装饰材料厂侵害商标权纠纷一案民事一审----.docx",
+      "case_number": "(2020)粤****民初9522号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初9522号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "经统计，上述被查处商户购进的规格为15L的‘澳桦经典龙马白胶’‘精品经典龙马白胶’共552桶，规格为2KG的‘澳桦经典龙马白胶’共69桶。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东龙马新材料科技有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书中明确被告华鸾装饰材料厂是生产者；admin_or_criminal=1：有针对被告的行政处罚决定书；repeat_or_post_notice=1：被告在处罚后继续侵权；quantified_data_present=1：文中有具体生产数量和查获数据；commercial_scale_signal=1：查获超过500桶显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：‘被告华鸾装饰材料厂对上述商品系其生产无异议’；行政处罚：‘佛山市南海区**监督管理局作出南工商处字〔2019〕62号行政处罚决定书’；重复侵权：‘被告华鸾装饰材料厂被处罚后并没有停止侵权行为’；经营规模：‘经统计，上述被查处商户购进的规格为15L的‘澳桦经典龙马白胶’‘精品经典龙马白胶’共552桶，规格为2KG的‘澳桦经典龙马白胶’共69桶。’"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:48:37",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 5,
+      "record_key": "160abbef4968bb9d6f39",
+      "origin_filename": "广州逸仙电子商务有限公司与范某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)粤****民初30594号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初30594号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "交易记录合计1387件，交易金额合计101589.72元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "广州逸仙电子商务有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是淘宝网店个人卖家；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权证据；quantified_data_present=1：有具体销售数量和金额数据；commercial_scale_signal=0：数据不足以显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+      "extraction_evidence": "被告角色：“被告通过在淘宝网平台上开设的网店展示、销售了涉案被控侵权商品。”；经营规模：“交易记录合计1387件，交易金额合计101589.72元。”；其他项文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:48:53",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 6,
+      "record_key": "17af197a892b4b004622",
+      "origin_filename": "广州阿道夫个人护理用品有限公司、广州语芯洁化妆品有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)粤****民初5025号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初5025号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "封存实物包括：滋润修护洗发沐浴液2瓶、精油去屑洗发乳液2瓶、净澈清爽洗发乳液2瓶、轻柔丝滑洗发乳液2瓶、植萃精华护发乳液4瓶、精油沐浴原液4瓶。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "广州阿道夫个人护理用品有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：铭洲公司为生产者，语芯洁公司为电商销售者，角色混合；admin_or_criminal=0：文中无针对本案被告的行政处罚或刑事记载；repeat_or_post_notice=1：有另案生效判决（9908号案）且侵权行为在判决后持续；quantified_data_present=1：文中有公证购买的具体产品数量数据；commercial_scale_signal=0：数据显示为小规模零售，无规模化经营证据；legal_source_defense=1：被告语芯洁公司提出商标注册受理通知书抗辩，但法院未采信。",
+      "extraction_evidence": "被告角色：铭洲公司确认封存实物是其生产的产品，并且销售给了语芯洁公司；重复侵权：被告铭洲公司在另案一审判决后，持续生产和销售涉嫌侵权产品；规模数据：封存实物包括：滋润修护洗发沐浴液2瓶、精油去屑洗发乳液2瓶...；合法来源：铭洲公司也曾经向被告语芯洁公司提供了商标注册申请受理通知书。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 7,
+      "record_key": "611012761902f402b59d",
+      "origin_filename": "广某与山东橙川商贸有限公司、浙江淘宝网络有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)粤****民初8246号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初8246号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "淘宝公司提交的橙川公司在淘宝网络的后台销售数据，内容显示其于2019年7月15日成交金额为49元、16日两笔成交金额均为49元、17日成交金额为490元、18日成交金额为1250元、19日成交金额为3280元、21日成交金额为147元、24日成交金额为2350元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "博视医疗研究所",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告橙川公司是淘宝电商经营者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：有后台销售金额数据；commercial_scale_signal=0：数据显示小额交易；legal_source_defense=1：被告提出合法来源抗辩但法院未采信；plaintiff_name_raw=博视医疗研究所。",
+      "extraction_evidence": "被告角色：橙川公司在淘宝网店销售被诉侵权产品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：淘宝后台销售数据显示成交金额为49元至3280元不等。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:48:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 8,
+      "record_key": "26a26e121653af8738fa",
+      "origin_filename": "晶华宝岛（北京）眼镜有限公司、珠海市高新区唐家宝岛眼镜店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)粤****民初2221号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初2221号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营范围为零售眼镜；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色相关：被告唐家宝岛店系注册成立于2005年8月18日的个体工商户，经营范围为“零售：眼镜、验光配镜”。；行政处罚相关：文中未提及；重复侵权相关：文中未提及；经营规模相关：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 9,
+      "record_key": "c52b9c60e3c7b6dbd7b3",
+      "origin_filename": "李宁体育（上海）有限公司与刘某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)粤****民初17232号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初17232号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "库存125099件；库存139421件",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "李宁体育（上海）有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电商平台经营者，未明确其经营规模性质；admin_or_criminal=0：文书未提及行政处罚或刑事关联；repeat_or_post_notice=0：无另案判决、警告函等记载；quantified_data_present=1：有具体库存数量数据；commercial_scale_signal=1：库存数量巨大，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告为被控侵权商品的销售者及涉案网店的经营者；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：库存125099件；库存139421件。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:48:46",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 10,
+      "record_key": "34f88109c085a18f00a2",
+      "origin_filename": "樱花卫厨（中国）股份有限公司、佛山市顺德区俊德电器有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)粤****民初34685号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初34685号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "樱花卫厨（中国）股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院认定被告为侵权商品生产者；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：法院查明\"案涉被诉侵权产品系被告生产\"；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:48:55",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 11,
+      "record_key": "576f5c70a7ef9179036b",
+      "origin_filename": "欧宝电气（深圳）有限公司、深圳市正时信科技发展有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)粤****民初34009号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初34009号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "V50-B+C/3+NPE防雷器单价为3600元，数量为4个，总价14400元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "欧宝电气（深圳）有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告是侵权商品的供货来源，从上游采购后销售给下游公司；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：被告在2015年曾因同一商标侵权被起诉，构成重复侵权；quantified_data_present=1：文中有具体销售数量和金额；commercial_scale_signal=0：数量仅4个，不足以显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+      "extraction_evidence": "被告角色：涉案侵权防雷器系从被告处采购。；行政处罚：文中未提及。；重复侵权：被告于2015年因侵害第G663678号商标被起诉并判决。；经营规模：V50-B+C/3+NPE防雷器单价为3600元，数量为4个，总价14400元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 12,
+      "record_key": "0f42aee0a51059a30b21",
+      "origin_filename": "欧宝电气（深圳）有限公司、深圳市正时信科技发展有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)粤****民初33534、33539号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初33534、33539号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "汇笙公司与正时信公司签订的《产品购销合同》显示其向正时信公司订购了防雷器“V20-C/3+NPE-385V”型号128套、“V20-C/1+NPE-385V”型号41套，单价分别为960元、600元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "欧宝电气（深圳）有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告正时信公司为销售者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中明确记载正时信公司2015年曾被法院认定销售侵权产品，属重复侵权；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=0：数据未显示规模化经营（数量169套，金额约15万，未达规模化标准）；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "被告角色：正时信公司销售侵权产品；行政处罚：文中未提及；重复侵权：正时信公司在2015年曾因侵害商标权被起诉；经营规模：合同显示订购数量128套和41套"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:30",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 13,
+      "record_key": "e72bea00c782a3eb2ebb",
+      "origin_filename": "河北纳利鑫洗化有限公司、佛山市维美生物科技有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)粤****民初8753号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初8753号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "河北纳利鑫洗化有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院认定被告维美公司生产销售侵权商品；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；commercial_scale_signal=0：无具体数据表明规模化经营。",
+      "extraction_evidence": "被告角色：本院认定被控侵权商品系被告维美公司生产、销售的商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:15",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 14,
+      "record_key": "a8eba16480339788dede",
+      "origin_filename": "济南优再社家具制造有限公司、成都三鑫鼎高家具有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)粤****民初24180号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初24180号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "济南优再社家具制造有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告是家具制造公司，有加工和销售业务；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告投诉后被告继续侵权；quantified_data_present=0：无侵权经营数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role：被告的经营范围为“加工、销售：实木家具、板式家具、沙发、床垫”；repeat_or_post_notice：原告于2020年7月8日向展会主办方及驻展知识产权办公室投诉之后，其仍通过派发相关宣传册等方式大规模使用标识；admin_or_criminal、quantified_data_present、commercial_scale_signal、legal_source_defense文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 15,
+      "record_key": "8da89be8a58035d9da02",
+      "origin_filename": "浙江宜格企业管理集团有限公司与梁某侵害商标权纠纷一案民事一审----.docx",
+      "case_number": "(2020)粤****民初3086号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初3086号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "该网店页面显示该产品“33元，已拼98件”",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "浙江宜格企业管理集团有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是拼多多网店经营者，经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；quantified_data_present=1：有销量数据；commercial_scale_signal=0：销量98件，金额较小，不足以显示规模化经营；legal_source_defense=0：被告辩称代发，但未明确合法来源抗辩",
+      "extraction_evidence": "defendant_role: 文书中提及“被告为被诉侵权商品售卖方拼多多店铺‘小希生活优品’的入驻人”；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文书中未提及；scale: “该网店页面显示该产品‘33元，已拼98件’”；legal_source_defense: 被告辩称“涉案产品不是我发货的，是我叫其他人替我代发的”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:19",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 16,
+      "record_key": "9190386b6bce341dfdbc",
+      "origin_filename": "浙江宜格企业管理集团有限公司与陈某侵害商标权纠纷一案民事一审----.docx",
+      "case_number": "(2020)粤**民初633号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤**民初633号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "该商品售价29元起、已拼485件",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "浙江宜格企业管理集团有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是拼多多店铺个人卖家，经营规模不明；admin_or_criminal=0：文中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有“已拼485件”的具体数据；commercial_scale_signal=0：485件销量未达到规模化经营标准；legal_source_defense=0：被告放弃抗辩，未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告开设拼多多网店“载国护肤品店”销售被控侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：该商品售价29元起、已拼485件。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:21",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 17,
+      "record_key": "d7cfe250d9d54549bc06",
+      "origin_filename": "深圳市三木希色服饰有限公司与段某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)粤****民初35504号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初35504号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "销售金额共计57351.61元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "深圳市三木希色服饰有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为淘宝网店经营者，经营规模不明；admin_or_criminal=0：文书未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有销售金额数据；commercial_scale_signal=0：销售额5万多未达规模化标准；legal_source_defense=1：被告未能提交合法来源证据。",
+      "extraction_evidence": "被告角色：被告确认公证书所载明的淘宝网店系由其经营，被控侵权商品系由其销售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：销售金额共计57351.61元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:33",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 18,
+      "record_key": "291988b0f9b999fafba3",
+      "origin_filename": "深圳罗马仕科技有限公司、深圳市艾思丽广告有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)粤****民初23942号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初23942号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "被告销售数量（154件）",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是阿里巴巴平台电商经营者，规模不明；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；scale=0：销售数量154件不足以显示规模化经营",
+      "extraction_evidence": "被告角色：文中未提及；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告销售数量（154件）"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:35",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 19,
+      "record_key": "74f9301b5956a7e89bcf",
+      "origin_filename": "深圳罗马仕科技有限公司与深圳市尔必达科技有限公司、周某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)粤****民初22693号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初22693号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "订单金额为76元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳罗马仕科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告在电商平台销售侵权商品；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文书中未提及重复侵权或通知后继续；quantified_data_present=1:文书中提及订单金额为76元；commercial_scale_signal=0:数据金额小不足以显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告尔必达公司在其经营的网店中销售了涉案移动电源；订单金额为76元；文中未提及行政处罚；文中未提及重复侵权"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:50",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 20,
+      "record_key": "f394f9bf1b63ba7a9177",
+      "origin_filename": "珠海格力电器股份有限公司与乌某、上海寻梦信息技术有限公司侵害商标权纠纷一案民事一审----.docx",
+      "case_number": "(2020)粤****民初14339号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初14339号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "涉案商品页面显示已拼4249件。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "珠海格力电器股份有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告乌某为拼多多平台电商经营者，经营规模不明；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后侵权记载；quantified_data_present=1：文中有销售数量数据；commercial_scale_signal=1：销售数量4249件显示规模化经营；legal_source_defense=0：被告未提出抗辩。",
+      "extraction_evidence": "被告角色：根据拼多多平台客服反馈，‘群耀电子’店铺的经营者系被告乌某。经营规模：涉案商品页面显示已拼4249件。行政处罚：文中未提及。重复侵权：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:45",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 21,
+      "record_key": "f990ed0d7606d6607505",
+      "origin_filename": "珠海赫基服饰有限公司与唐某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)粤****民初25562号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初25562号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "2019年5月至2020年8月，涉案网店销售的名称带有‘FIVEPLUS’近似标识的全部商品交易成功金额达到2140826元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "珠海赫基服饰有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是淘宝网店经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及针对被告的重复侵权或通知后继续侵权；quantified_data_present=1：文书中提供具体销售金额和销量数据；commercial_scale_signal=1：销售金额2140826元显示规模化经营",
+      "extraction_evidence": "被告角色：店铺会员信息显示该店铺经营者为被告；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：2019年5月至2020年8月，涉案网店销售的名称带有‘FIVEPLUS’近似标识的全部商品交易成功金额达到2140826元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:50:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 22,
+      "record_key": "a0c0bc2b853716b4024a",
+      "origin_filename": "美盛农资（北京）有限公司与美盛（深圳）化肥进出口有限公司、山东美盛农业科技有限公司、桑某、王某、单某、徐州晋鹏塑料制品有限公司、郭某侵害商标权及不正当竞.docx",
+      "case_number": "(2019)粤****民初2135号"
+    },
+    "extracted": {
+      "case_number": "(2019)粤****民初2135号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "在山东美盛公司库房里发现印有“美盛农业科技掺混肥料”字样的包装袋19捆，共5700个。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "美盛农资（北京）有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告山东美盛公司是侵权肥料的生产者；admin_or_criminal=1：文书中提到针对山东美盛公司的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚明确针对本案被告；repeat_or_post_notice=1：法院认定被告在行政处罚后继续销售侵权商品；repeat_notice_same_defendant=1：重复侵权行为针对本案被告；quantified_data_present=1：文中有查扣5700个包装袋等具体数据；commercial_scale_signal=1：查扣大量包装袋显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=美盛农资（北京）有限公司。",
+      "extraction_evidence": "被告角色：被控侵权化肥的外包装袋上印有被告山东美盛公司的企业名称和注册商标，被告山东美盛公司应为侵权标识的使用者；行政处罚：单县市场监督管理局执法人员接投诉后对被告山东美盛公司进行检查，在山东美盛公司库房里发现印有“美盛农业科技掺混肥料”字样的包装袋19捆，共5700个；重复侵权：被告在侵权行为被行政处罚后仍在销售侵权商品，属于重复侵权；经营规模：在山东美盛公司库房里发现印有“美盛农业科技掺混肥料”字样的包装袋19捆，共5700个。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:57",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 23,
+      "record_key": "6d95e4e92828ecfe6e75",
+      "origin_filename": "谢某与胡某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)粤****民初2724号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初2724号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "已售共计10035件",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "谢某",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为淘宝店铺经营者，经营规模不明；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告向被告发出律师函后被告继续侵权；commercial_scale_signal=1：已售10035件显示规模化经营。",
+      "extraction_evidence": "被告确认上述被控侵权商品由其销售；文中未提及；2019年10月18日，原告委托律师向被告发出《律师函》；已售共计10035件。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:49:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "131",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+      "record_index": 24,
+      "record_key": "72f38516e1745ca304ee",
+      "origin_filename": "ＬＥＶＩＳＴＲＡＵＳＳ＆ＣＯ与郑某、雷某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)粤****民初18851号"
+    },
+    "extracted": {
+      "case_number": "(2020)粤****民初18851号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "加工生产包括上述注册商标的服装共计7738件，其中标注有上述商标的T恤共210件；被查获的服装市场价格共计479004.68元，其中T恤市场价格为41790元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "利惠公司",
+      "extraction_reason": "defendant_role=source_or_controller:文书中明确被告委托加工生产；admin_or_criminal=1:文书中提及刑事判决针对本案被告；admin_criminal_same_defendant=1:刑事判决直接针对本案被告；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的证据；repeat_notice_same_defendant=99:不适用；quantified_data_present=1:文中有具体数量和金额数据；commercial_scale_signal=1:查获服装总数7738件显示规模化；scale_detail_raw:摘录相关原文；legal_source_defense=0:文书中未提及合法来源抗辩；plaintiff_name_raw:原文原告名称为利惠公司。",
+      "extraction_evidence": "被告角色：「被告郑某在未经注册商标所有人许可情况下委托被告雷某在其经营的制衣厂内加工生产」；行政处罚/刑事关联：「本院于2018年5月8日作出（2018）粤0105刑初414号刑事判决书，判决郑某犯假冒注册商标罪」；重复侵权：「利惠公司亦未能举证证明两被告存在重复侵权的情形」；经营规模：「加工生产包括上述注册商标的服装共计7738件，其中标注有上述商标的T恤共210件」"
+    }
+  }
+]

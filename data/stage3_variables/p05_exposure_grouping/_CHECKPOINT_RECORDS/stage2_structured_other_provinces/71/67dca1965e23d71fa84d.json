@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:33:35",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "71",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\71.json",
+    "record_index": 8,
+    "record_key": "67dca1965e23d71fa84d",
+    "origin_filename": "宜宾某公司、赵某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)苏****民初7152号"
+  },
+  "extracted": {
+    "case_number": "(2023)苏****民初7152号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "合计1000余箱，销售金额人民币718500余元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "宜宾某公司",
+    "extraction_reason": "defendant_role=terminal_seller：赵某是销售假冒注册商标商品的自然人，属于终端销售者；admin_or_criminal=1：文书中明确提到赵某因犯销售假冒注册商标的商品罪被判处刑罚；admin_criminal_same_defendant=1：刑事判决针对本案被告赵某；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=1：销售数量达1000余箱，金额超过71万元，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=宜宾某公司。",
+    "extraction_evidence": "defendant_role: ‘赵某擅自销售侵犯涉案注册商标专用权的产品’；admin_or_criminal: ‘2020年5月27日，赵某因犯销售假冒注册商标的商品罪被江阴市人民法院判处有期徒刑三年三个月’；repeat: ‘文中未提及’；scale: ‘合计1000余箱，销售金额人民币718500余元’"
+  }
+}

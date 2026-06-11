@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:44:42",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "3",
+    "source_json_path": "data\\stage2_structured\\3.json",
+    "record_index": 24,
+    "record_key": "6589c1f5c4782c66bb20",
+    "origin_filename": "ｘｘｘ有限公司与ｘｘｘ自选超市侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)陕****知民初67号"
+  },
+  "extracted": {
+    "case_number": "(2024)陕****知民初67号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "xxx有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为自选超市，经营范围包括零售，无生产或供货证据；admin_or_criminal=0：文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书无具体侵权经营数据；commercial_scale_signal=99：无数据判断规模化经营；legal_source_defense=1：被告辩称通过供货商发货，但未举证合法来源，法院未采信。",
+    "extraction_evidence": "被告角色：\"被告xxx自选超市，成立于2013年12月26日，登记经营者为xxx，经营范围：卷烟、雪茄烟、预包装食品、散装食品、乳制品（含婴幼儿配方奶粉）、日用百货、零售。\"；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

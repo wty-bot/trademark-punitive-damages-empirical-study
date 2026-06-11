@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:51:59",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "14",
+    "source_json_path": "data\\stage2_structured\\14.json",
+    "record_index": 10,
+    "record_key": "4ce854629f0cf5fe2485",
+    "origin_filename": "西安市高新区新爱尚椒麻鸡店、上海利得利餐饮管理合伙企业(普通合伙)侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1434号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1434号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海利得利餐饮管理合伙企业(普通合伙)",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户餐饮店，从事终端销售；admin_or_criminal=0：文中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为具体数量或金额数据；commercial_scale_signal=99：无法判断规模化经营；legal_source_defense=0：被告未作答辩，未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：\"西安市高新区新爱某某椒麻鸡店成立于2019年11月15日，经营场所为西安市高新区兴隆街办西安电子科技大学南校区XX号，经营者为马海军，经营范围为餐饮服务。\"；\"被告在其经营的实体店铺门头及在外卖平台的店铺信息中未规范使用其工商字号，而是突出使用了与原告被许可使用的‘爱某某’注册商标相同的字样。\"；行政处罚/重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

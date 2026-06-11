@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:54:11",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "16",
+    "source_json_path": "data\\stage2_structured\\16.json",
+    "record_index": 23,
+    "record_key": "899ddb39581ae4f8ccbc",
+    "origin_filename": "西某、海南胜杰农业发展有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初2**9号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初2**9号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "海南胜杰农业发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为郭豆豆便利店，从事零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权；quantified_data_present=0：无侵权行为具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但未获采信。",
+    "extraction_evidence": "defendant_role：\"被告2020年10月26日取得营业执照，经营的7个月期间，被告店里的水果一般固定在一家批发店进货。\"；admin_or_criminal：\"文中未提及\"；repeat_or_post_notice：\"文中未提及\"；scale：\"文中未提及\"。"
+  }
+}

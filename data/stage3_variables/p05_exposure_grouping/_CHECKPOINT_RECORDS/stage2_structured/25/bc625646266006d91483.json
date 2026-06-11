@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:00:48",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "25",
+    "source_json_path": "data\\stage2_structured\\25.json",
+    "record_index": 22,
+    "record_key": "bc625646266006d91483",
+    "origin_filename": "柏瑞润兴科技发展有限公司与西安舒瓷建材工程有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2080号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2080号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了包装盒标有'四防式潜水艇地漏'字样的地漏两个，在用支付宝付款（40元）",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为销售者，在店铺零售；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：公证购买有具体数量（两个）和金额（40元）；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=1：被告提出合法来源抗辩但未获采信",
+    "extraction_evidence": "被告在其经营的'舒阳洁具公司 卫浴大世界'店铺内大量销售；购买了包装盒标有'四防式潜水艇地漏'字样的地漏两个，在用支付宝付款（40元）"
+  }
+}

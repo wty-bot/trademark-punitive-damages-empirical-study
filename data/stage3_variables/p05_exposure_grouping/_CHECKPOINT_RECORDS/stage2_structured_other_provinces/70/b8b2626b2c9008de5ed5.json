@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:32:07",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "70",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+    "record_index": 2,
+    "record_key": "b8b2626b2c9008de5ed5",
+    "origin_filename": "上海家化联合股份有限公司、大某侵害商标权纠纷民事一审民事----(2).docx",
+    "case_number": "(2021)黑**民初2**号"
+  },
+  "extracted": {
+    "case_number": "(2021)黑**民初2**号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "本案被告是从他人处进货仅仅五瓶",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "上海家化联合股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户鑫梦仓买，经营场所为商服，从事终端零售；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=1：被告辩称进货仅五瓶，有具体数量；commercial_scale_signal=0：数量五瓶属小额零售；legal_source_defense=1：法院未采信合法来源抗辩。",
+    "extraction_evidence": "被告角色：鑫梦仓买于2015年8月6日注册成立，经营者郭宝庆，经营场所黑龙江省大庆高新区新阳路联想智慧园B1-29号商服；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：本案被告是从他人处进货仅仅五瓶。"
+  }
+}

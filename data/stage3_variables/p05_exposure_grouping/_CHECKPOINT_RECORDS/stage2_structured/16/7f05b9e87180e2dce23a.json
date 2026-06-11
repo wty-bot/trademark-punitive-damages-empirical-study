@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:53:23",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "16",
+    "source_json_path": "data\\stage2_structured\\16.json",
+    "record_index": 4,
+    "record_key": "7f05b9e87180e2dce23a",
+    "origin_filename": "安徽省富光实业股份有限公司、西某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1380号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1380号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为销售方，无生产或制造行为；admin_or_criminal=0：文书未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体侵权经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未明确提出合法来源抗辩。",
+    "extraction_evidence": "被告辩称：如果是在其店里买的，也是生产商和批发商的责任，被告只是销售方。"
+  }
+}

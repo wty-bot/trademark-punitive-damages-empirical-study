@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:37:44",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "73",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\73.json",
+    "record_index": 21,
+    "record_key": "be3f3974499976ed3a29",
+    "origin_filename": "罗莱生活科技股份有限公司与刘某、浙江淘宝网络有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)苏****民初4458号"
+  },
+  "extracted": {
+    "case_number": "(2020)苏****民初4458号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "库存‘688件’，销售量‘已售出48件’，累计评论23条",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "罗莱生活科技股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为淘宝店铺经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：存在针对本案被告的另案生效判决；quantified_data_present=1：文书中有关于库存和销售量的具体数据；commercial_scale_signal=0：数据未显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：“被告刘某系涉案‘真品罗莱总部直销’店铺的经营者”；行政处罚：文中未提及；重复侵权：“原告曾于2019年5月13日以被告刘某侵害商标权及不正当竞争纠纷向本院提起诉讼”；经营规模：“库存‘688件’，销售量‘已售出48件’，累计评论23条”"
+  }
+}

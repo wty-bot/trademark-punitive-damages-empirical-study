@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:15:44",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "59",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\59.json",
+    "record_index": 1,
+    "record_key": "d34c25be2e6c2f8ee6f5",
+    "origin_filename": "上海利得利餐饮管理合伙企业（普通合伙）与上海市金山区爱尚火锅店侵害商标权纠纷民事一审案件民事----.docx",
+    "case_number": "(2021)沪****民初5328号"
+  },
+  "extracted": {
+    "case_number": "(2021)沪****民初5328号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海利得利餐饮管理合伙企业（普通合伙）",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营小火锅店，面积约40平米，销量低；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中记载律师致函被告要求停止侵权；quantified_data_present=0：文书中无侵权行为具体数量或金额数据；commercial_scale_signal=0：被告经营规模有限，无数据显示规模化经营。",
+    "extraction_evidence": "被告角色：\"经爱尚火锅店提交的租赁合同及实景录制视频显示，其经营的被控侵权实体店铺具体位置处于上海市金山区XX路XX弄XX号底楼1层，面积约40平米左右。\"；重复侵权：\"2020年8月28日，上海方本律师事务所接受大连B有限公司委托...指派律师致函爱尚火锅店，要求其立即停止侵权并赔偿损失，投递记录显示当日该函件被签收。\"；经营规模：\"因爱尚火锅店经营面积小，所处地域为偏僻城郊，销量低、盈利少\"；行政处罚：文中未提及。"
+  }
+}

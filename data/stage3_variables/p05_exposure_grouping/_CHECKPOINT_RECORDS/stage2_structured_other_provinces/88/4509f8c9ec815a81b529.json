@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:44:20",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "88",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\88.json",
+    "record_index": 5,
+    "record_key": "4509f8c9ec815a81b529",
+    "origin_filename": "四川某股份有限公司;郭某月知识产权权属、侵权纠纷一审民事----.docx",
+    "case_number": "(2025)鲁****民初5557号"
+  },
+  "extracted": {
+    "case_number": "(2025)鲁****民初5557号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "现场起获的待售假冒白酒货值金额163382元。假冒“某”注册商标的白酒数量为84瓶。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "四川某甲有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体酒水门市经营者；admin_or_criminal=1：文中有公安查获和不起诉决定；admin_criminal_same_defendant=1：不起诉决定针对本案被告；repeat_or_post_notice=0：无相关记载；quantified_data_present=1：有查获数量和金额；commercial_scale_signal=0：数据不足以显示规模化；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：文中未提及明确角色描述；行政处罚：临清市公安局接举报，在库房内查获假冒白酒；重复侵权：文中未提及；经营规模：现场起获的待售假冒白酒货值金额163382元。"
+  }
+}

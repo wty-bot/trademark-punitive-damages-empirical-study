@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:47:35",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "78",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\78.json",
+    "record_index": 21,
+    "record_key": "c565b52842ab32210ca2",
+    "origin_filename": "浙江晨龙锯床股份有限公司、山东玛勒德精密机械有限公司等山东五机机床有限公司、杭州滨兴科技股份有限公司、王某、孙某、张某侵害商标权及不正当竞争纠纷一审----.docx",
+    "case_number": "(2020)浙**民初307号"
+  },
+  "extracted": {
+    "case_number": "(2020)浙**民初307号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "网优设备网显示供应数量100套；公证购买5台侵权商品，支付53500元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "浙江晨龙锯床股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院认定玛勒德公司实施被控侵权商品的生产和销售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；scale=0：虽有具体数量数据，但100套不足以显示规模化经营（规则标准为500件以上）。",
+    "extraction_evidence": "被告角色：法院认定玛勒德公司实施被控侵权商品的生产和销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：网优设备网显示供应数量100套；公证购买5台侵权商品。"
+  }
+}

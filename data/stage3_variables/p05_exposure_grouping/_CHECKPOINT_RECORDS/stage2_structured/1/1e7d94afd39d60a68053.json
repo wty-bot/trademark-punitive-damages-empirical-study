@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:43:11",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "1",
+    "source_json_path": "data\\stage2_structured\\1.json",
+    "record_index": 21,
+    "record_key": "1e7d94afd39d60a68053",
+    "origin_filename": "泸州某公司;西安某店;汪某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)陕****知民初4号"
+  },
+  "extracted": {
+    "case_number": "(2025)陕****知民初4号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州某有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户经营烟酒店，从事终端销售；admin_or_criminal=0：文书中没有涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告曾因同一事由被判决后仍继续侵权；quantified_data_present=0：文书中没有被告的经营数据；commercial_scale_signal=0：无规模化经营数据",
+    "extraction_evidence": "被告注册成立于2018年7月16日，系个体工商户，实际经营者为汪某乙，经营范围：预包装食品、卷烟零售；被告曾因出售侵犯原告注册商标专用权的‘国窖1573’白酒，被原告诉至陕西省西安市中级人民法院；文中未提及行政处罚或经营规模数据"
+  }
+}

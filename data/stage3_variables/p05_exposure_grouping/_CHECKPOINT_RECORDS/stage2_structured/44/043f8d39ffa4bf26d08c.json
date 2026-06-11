@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:50:37",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "44",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+    "record_index": 18,
+    "record_key": "043f8d39ffa4bf26d08c",
+    "origin_filename": "成都市郫都区食品工业协会与西某侵害商标权纠纷一审民事----(4).docx",
+    "case_number": "(2**9)陕**知民初47号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初47号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "成都市郫都区食品工业协会",
+    "extraction_reason": "defendant_role=terminal_seller：被告辩称为经销商，实际为批发部销售店铺；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断；legal_source_defense=1：被告提出不知情抗辩，但法院未采信。",
+    "extraction_evidence": "被告角色：被告向阳调料批发部辩称，其只是经销商，厂家侵权与否其不知情。；行政处罚：文中未提及。；重复侵权：文中未提及。；经营规模：文中未提及具体数据。；合法来源抗辩：被告辩称，其只是经销商，厂家侵权与否其不知情。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:29:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "68",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\68.json",
+    "record_index": 23,
+    "record_key": "96a84d5072bd528213c9",
+    "origin_filename": "胡某、绿园区家春秋玺悦会餐厅侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)吉**民初5849号"
+  },
+  "extracted": {
+    "case_number": "(2021)吉**民初5849号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "胡某",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事餐饮服务终端销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权证据；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role相关原文：'家春秋玺悦会餐厅注册于2018年11月7日，系个体工商户，经营范围包括餐饮，现场制售等。'；admin_or_criminal相关：文中未提及；repeat_or_post_notice相关：文中未提及；commercial_scale_signal相关：文中未提及"
+  }
+}

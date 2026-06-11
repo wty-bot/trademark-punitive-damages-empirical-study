@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:46:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "78",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\78.json",
+    "record_index": 4,
+    "record_key": "726f20fd9afd02309445",
+    "origin_filename": "北京智者天下科技有限公司、之恒教育科技（杭州）有限公司等不正当竞争纠纷民事一审民事----.docx",
+    "case_number": "(2020)浙**民初1584号"
+  },
+  "extracted": {
+    "case_number": "(2020)浙**民初1584号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "2017年培训班的价格在3000元-16800元不等，2018年培训班的价格为3500-16800元不等，2020年发布的培训班价格为9800-27800元不等。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "北京智者天下科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 被告是教育培训公司，未经授权使用商标提供服务，是侵权行为的直接实施者；admin_or_criminal=0: 文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 文书中未提及重复侵权或通知后继续；quantified_data_present=1: 文书中有培训班价格数据；commercial_scale_signal=0: 价格数据未显示具体销量或销售额，不足以证明规模化经营。",
+    "extraction_evidence": "被告角色: \"二被告共同以'知乎'名义，设立教学点，并在微信公众号、新浪微博等多家互联网平台注册账号，线上、线下同时向消费者有偿提供专升本等培训教育服务。\"；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: \"2017年培训班的价格在3000元-16800元不等，2018年培训班的价格为3500-16800元不等，2020年发布的培训班价格为9800-27800元不等。\""
+  }
+}

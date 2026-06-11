@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:50:20",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "80",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\80.json",
+    "record_index": 5,
+    "record_key": "0a81c0e7ae1828c7ebc6",
+    "origin_filename": "广东坚朗五金制品股份有限公司与徐某、叶某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)浙****民初6292号"
+  },
+  "extracted": {
+    "case_number": "(2019)浙****民初6292号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "销售金额为42万余元，扣除运费后，其销售金额为35万余元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东坚朗五金制品股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告为淘宝店铺经营者；admin_or_criminal=1:文书提到刑事判决；repeat_or_post_notice=1:有针对被告的另案刑事判决；quantified_data_present=1:有销售金额数据；commercial_scale_signal=1:销售金额42万余元显示规模化经营。",
+    "extraction_evidence": "被告角色：“徐某、叶某在其经营的“××家居五金”淘宝店铺销售假冒商品”；行政处罚：“本院作出（2019）浙0381刑初182号刑事判决书，认定徐某、叶某结伙销售明知是假冒注册商标的商品”；经营规模：“销售金额为42万余元，扣除运费后，其销售金额为35万余元。”"
+  }
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:53:55",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 0,
+      "record_key": "8251148b09dae238f7c9",
+      "origin_filename": "上海竞耐服饰有限公司与泉州市鑫喆网络科技有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)闽****民初12023号"
+    },
+    "extracted": {
+      "case_number": "(2020)闽****民初12023号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "其中一款月销量达991件",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海竞耐服饰有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告在天猫网站开设网店，经营规模不明；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中提到的另案判决针对被告法定代表人个人，非本案被告；quantified_data_present=1：文中提到侵权商品月销量达991件；commercial_scale_signal=1：月销量991件显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：鑫喆公司在天猫网站上开设一家“探峰狼旗舰店”的网店；repeat_or_post_notice：判决书认定刘发田在拼多多网站上开设的“探峰狼”网店销售的服装侵犯了竞耐公司涉案商标的专用权；scale_detail_raw：其中一款月销量达991件；其他项文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:53:54",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 1,
+      "record_key": "3f02d016c879d615ec2c",
+      "origin_filename": "北京王后雄教育科技有限公司、方某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)闽****民初9338号"
+    },
+    "extracted": {
+      "case_number": "(2021)闽****民初9338号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "北京王后雄教育科技有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体经营者开设小型培训机构；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体经营数据；legal_source_defense=1：被告提出标识为租赁场地遗留抗辩但未获采信",
+      "extraction_evidence": "被告角色：'被告方某认可该教育培训机构系其开设的'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:53:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 2,
+      "record_key": "92330b969e045f5a2b5b",
+      "origin_filename": "南京盈在盛世网络科技有限公司与石狮市汇强电子商务有限公司、蔡某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)闽**民初1849号"
+    },
+    "extracted": {
+      "case_number": "(2020)闽**民初1849号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "该产品页面体现已拼3.3万件，商品评价1.4万。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "南京盈在盛世网络科技有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告为拼多多平台店铺经营者，未提及生产；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文中未提及重复侵权或通知后继续；quantified_data_present=1:有具体销量数据；commercial_scale_signal=1:销量3.3万件显示规模化；legal_source_defense=1:被告提出合法来源抗辩但未采信。",
+      "extraction_evidence": "被告蔡某是涉案店铺的实际经营者；该产品页面体现已拼3.3万件；文中未提及行政处罚；文中未提及重复侵权。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 3,
+      "record_key": "5f9332c672b3265c9052",
+      "origin_filename": "厦门康竑贸易有限公司、厦门燕多福食品科技有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)闽01民初2756号"
+    },
+    "extracted": {
+      "case_number": "(2021)闽01民初2756号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京市颐和园管理处",
+      "extraction_reason": "defendant_role=source_or_controller：康竑公司生产销售被诉侵权产品；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：康竑公司收到律师函后继续侵权；repeat_notice_same_defendant=1：律师函针对本案被告；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=99：数据不足无法判断；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：康竑公司确认系由其生产；行政处罚：文中未提及；重复侵权：康竑公司收到颐和园管理处的代理律师发出的《律师函》；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:19",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 4,
+      "record_key": "31e76b7ee85de939437b",
+      "origin_filename": "宁波市福达刀片有限公司与傅某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)闽**民初229号"
+    },
+    "extracted": {
+      "case_number": "(2020)闽**民初229号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "交易金额共计10元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营店铺销售产品，为终端零售；admin_or_criminal=0：文中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的证据；quantified_data_present=1：有具体金额数据；commercial_scale_signal=0：金额10元显示小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：到被告经营的店铺购买；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：交易金额共计10元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:17",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 5,
+      "record_key": "0ff73b6a363653166d9c",
+      "origin_filename": "宁波市福达刀片有限公司与宁德市蕉城区蕉北汇隆五金水暖商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)闽**民初219号"
+    },
+    "extracted": {
+      "case_number": "(2020)闽**民初219号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了标有‘啄木鸟’文字图案标识的3盒美工刀片，交易金额共计12元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为五金水暖商行，从事小规模终端销售，交易金额小；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：有具体购买数量和金额数据；commercial_scale_signal=0：数据显示小额零售，无规模化经营迹象；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "购买了标有‘啄木鸟’文字图案标识的3盒美工刀片，交易金额共计12元；文中未提及行政处罚或重复侵权"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:34",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 6,
+      "record_key": "c0864b37ba1e85e4e207",
+      "origin_filename": "宁波市福达刀片有限公司与宁德市蕉城区蕉北鑫诺五金机电经营部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)闽**民初230号"
+    },
+    "extracted": {
+      "case_number": "(2020)闽**民初230号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了标有“啄木乌”文字图案标识的3盒美工刀片，交易金额共计9元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为经营部，从事终端销售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有具体交易数量和金额；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+      "extraction_evidence": "鑫诺五金机电经营部销售假冒福达刀片公司注册商标的产品；文中未提及行政处罚；文中未提及重复侵权；购买了标有“啄木乌”文字图案标识的3盒美工刀片，交易金额共计9元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:33",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 7,
+      "record_key": "941b3f071d0c6ffdbcec",
+      "origin_filename": "宁波市福达刀片有限公司与宁德市蕉城区蕉南东湖五金店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)闽**民初217号"
+    },
+    "extracted": {
+      "case_number": "(2020)闽**民初217号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了标有“啄木鸟”文字图案标识的3盒美工刀片，交易金额共计9元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是五金店，从事小规模终端销售；admin_or_criminal=0：文书中没有行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：无重复侵权或通知后继续侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有具体数量和金额数据；commercial_scale_signal=0：数据为小额零售；scale_detail_raw：摘录了交易数据；legal_source_defense=0：未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：东湖五金店销售了标有“啄木鸟”文字图案标识的3盒美工刀片。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：交易金额共计9元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:23",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 8,
+      "record_key": "3ec9f108516e53a3c7c3",
+      "origin_filename": "宁波市福达刀片有限公司与宁德市蕉城区蕉南豪客五金店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)闽**民初232号"
+    },
+    "extracted": {
+      "case_number": "(2020)闽**民初232号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告为五金店从事终端销售；admin_or_criminal=0: 文中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 文中未提及重复侵权或通知后继续侵权；quantified_data_present=0: 文中未提供被告经营数据；commercial_scale_signal=0: 无数据显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: “被告经营的店铺购买了标有“啄木鸟”文字图案商标的2盒美工刀”；admin_or_criminal: “文中未提及”；repeat_or_post_notice: “文中未提及”；commercial_scale_signal: “文中未提及”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 9,
+      "record_key": "8ebb01d1661f3c09a32a",
+      "origin_filename": "宁波市福达刀片有限公司与福州市长乐区江田镇新宏鑫五金建材商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)闽**民初210号"
+    },
+    "extracted": {
+      "case_number": "(2020)闽**民初210号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，零售五金建材；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：文书中无被告侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色相关：新宏鑫商行类型为个体工商户，注册日期为2018年3月1日，经营范围为零售五金、机电、建材、水性涂料；行政处罚相关：文中未提及；重复侵权相关：文中未提及；经营规模相关：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:26",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 10,
+      "record_key": "442a758b0e56818be059",
+      "origin_filename": "宁波市福达刀片有限公司与霞浦县志顺五金店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)闽**民初208号"
+    },
+    "extracted": {
+      "case_number": "(2020)闽**民初208号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "其共购进“啄木鸟”牌美工刀片中盒26盒、大盒6盒，总进价1003元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是五金店销售终端；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：被告提供了进货数量和金额数据；commercial_scale_signal=0：数据显示为小额零售，非规模化经营；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告在其经营场所内销售假冒原告案涉商标的美工刀片产品；行政处罚或刑事关联未提及；重复侵权未提及；经营规模数据：其共购进“啄木鸟”牌美工刀片中盒26盒、大盒6盒，总进价1003元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:56",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 11,
+      "record_key": "db27c7cae09b30632756",
+      "origin_filename": "宁波某某厨具有限公司与福建某某厨卫有限公司、嘉兴市某某某卫浴店一审民事----.docx",
+      "case_number": "(2021)闽**民初1253号"
+    },
+    "extracted": {
+      "case_number": "(2021)闽**民初1253号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波某某厨具有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：文书中福建公司被指控生产但未证实，卫浴店为个体工商户且法院认为非侵权主体；admin_or_criminal=0：市场监督局检查但未处罚本案被告；repeat_or_post_notice=0：有和解协议但法院认定本案产品不同；scale=0：无侵权产品具体数量数据。",
+      "extraction_evidence": "被告角色："
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:48",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 12,
+      "record_key": "d17f6e76a0f67c5e59dd",
+      "origin_filename": "山西定坤生物工程有限公司、霞浦县琳雀服装经营部侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)闽**民初102号"
+    },
+    "extracted": {
+      "case_number": "(2022)闽**民初102号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山西定坤生物工程有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为淘宝店铺经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：仅有销售单价但无具体销量或金额数据；commercial_scale_signal=0：累计评论和交易成功数为0，不显示规模化经营；legal_source_defense=0：被告未作答辩，未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：‘淘宝店铺系由被告运营’；经营规模：‘累计评论和交易成功数均为0’；行政处罚：文中未提及；重复侵权：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:50",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 13,
+      "record_key": "d5ce6e289f75c92d88b6",
+      "origin_filename": "山西定坤生物工程有限公司、霞浦县糖志日用品经营部侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)闽**民初104号"
+    },
+    "extracted": {
+      "case_number": "(2022)闽**民初104号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "销售单价为87元，累计评论和交易成功数均为0；销售单价为108元，累计评论为1；销售单价为104元，累计评论1",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山西定坤生物工程有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户，从事终端销售；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1:文中有具体销售单价和评论数数据；commercial_scale_signal=0:数据显示销售量很小，评论数0或1；legal_source_defense=0:被告未答辩，未提出合法来源抗辩",
+      "extraction_evidence": "被告角色:糖志日用品经营部于2021年3月8日成立，性质为个体工商户；行政处罚:文中未提及；重复侵权:文中未提及；经营规模:销售单价为87元，累计评论和交易成功数均为0"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 14,
+      "record_key": "4327568ba923ab9254fb",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门征战贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初20860号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初20860号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是1号店平台电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：被告收到电话通知和平台投诉通知后继续侵权；repeat_notice_same_defendant=1：确认通知针对本案被告；quantified_data_present=0：文书中无具体侵权行为数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；scale_detail_raw=\"\"：无数据摘录；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=广州市花亦浓贸易有限公司。",
+      "extraction_evidence": "被告角色：载明“征战运动户外专营店”经营者为征战公司；重复侵权：花亦浓公司已对上述店铺的侵权行为进行网页公正等证据固定措施，并采取电话通知和发起平台投诉等维权措施要求其停止侵权。征战公司置之不理，继续从事侵犯花亦浓公司注册商标专用权的侵权行为；行政处罚：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 15,
+      "record_key": "ca2ca040c91c312950b1",
+      "origin_filename": "新东方教育科技集团有限公司与南平市延平区新东方幼儿园、南平市延平区新东方武夷名仕幼儿园侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽**民初378号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽**民初378号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "新东方教育科技集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是民办幼儿园，从事学前教育服务，属于终端服务提供者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无经营数据，无法判断规模化；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：文中提到“新东方幼儿园、名仕幼儿园均系民办非企业单位，取得民办学校办学许可证，学校类型为幼儿园，办学内容为学前教育。”；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:14",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 16,
+      "record_key": "c9da134f6e40fe28077e",
+      "origin_filename": "新界泵业（浙江）有限公司、郭某2等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)闽**民初437号"
+    },
+    "extracted": {
+      "case_number": "(2020)闽**民初437号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "形式发票上约定订购件数为10400件，金额为224000美元；高登公司将生产好的4862台水泵...金额97730美元；在车间内发现水泵共计5334台，货值114496美元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "新界泵业（浙江）有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书中明确提到被告高登公司、戈德公司生产侵权产品；admin_or_criminal=1：文中有公安搜查和抓获的刑事关联记载；repeat_or_post_notice=0：文中无重复侵权或通知后继续的具体记载；quantified_data_present=1：文中有具体数量和金额数据；commercial_scale_signal=1：数据如查扣5334台显示规模化经营。",
+      "extraction_evidence": "被告角色：高登公司、戈德公司生产涉案产品；行政处罚：浙江省温岭市公安局大溪派出所民警对戈德公司依法搜查；重复侵权：文中未提及；经营规模：在车间内发现水泵共计5334台，货值114496美元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:54:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 17,
+      "record_key": "a25f3f78e286ba0359a3",
+      "origin_filename": "智盾科技（福州）有限公司、南平市延平区芯可可茶庄等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)闽**民初586号"
+    },
+    "extracted": {
+      "case_number": "(2021)闽**民初586号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "智盾科技（福州）有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事小规模终端零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中没有侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role证据：“芯可可茶庄于2011年3月1日注册成立，为个体工商户，经营范围包括零售预包装食品（茶叶）”；“联禾便利店于2013年11月14日注册成立，为个体工商户，经营范围包括预包装食品销售”；其他字段证据：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:19",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 18,
+      "record_key": "90ac73085c27560fa499",
+      "origin_filename": "杭州市西湖区龙井茶产业协会、厦门首茶茶叶有限公司知识产权与竞争纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初11721号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初11721号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "首茶茶叶公司在网络上该产品从上线到三个月前的总销量为1550，近三个月销售量为0；公证书显示成交量为3斤，可售数量为1939斤。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "杭州市西湖区龙井茶产业协会",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是电商经营者在1688平台销售，规模数据有但角色不明；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无另案生效判决或通知后继续侵权证据；quantified_data_present=1：有总销量和成交量数据；commercial_scale_signal=0：数据显示销量较低，非规模化经营；legal_source_defense=0：未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：首茶茶业公司在‘www.1688.com’网站上销售的被控侵权商品为茶叶。经营规模：成交量为3斤，可售数量为1939斤；总销量为1550。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 19,
+      "record_key": "afd6333fc48abc07dba0",
+      "origin_filename": "某某珠宝股份有限公司与莆田市荔城区某某珠宝店一审民事----.docx",
+      "case_number": "(2022)闽**民初16号"
+    },
+    "extracted": {
+      "case_number": "(2022)闽**民初16号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "某某珠宝股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事零售；admin_or_criminal=0：无行政处罚记载；repeat_or_post_notice=0：无重复侵权证据；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=99：无规模化经营数据；legal_source_defense=0：未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: '某某乙珠宝店于2021年6月30日注册成立，系个体工商户，经营范围为珠宝首饰零售'；admin_or_criminal: '文中未提及'；repeat_or_post_notice: '文中未提及'；quantified_data_present: '文中未提及'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:17",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 20,
+      "record_key": "72f7bbf3e43152023b48",
+      "origin_filename": "武汉熠汇饮料科技有限公司、福州市鼓楼区畅饮屋饮品店商标权权属纠纷一审民事----.docx",
+      "case_number": "(2020)闽****民初10298号"
+    },
+    "extracted": {
+      "case_number": "(2020)闽****民初10298号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "武汉熠汇饮料科技有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，从事小规模终端餐饮服务；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：畅饮屋饮品店经营者陈义泉，经营范围为餐饮服务；admin_or_criminal：在原告向工商局提出畅饮屋饮品店侵权后，工商局也向畅饮屋饮品店反映该情况；repeat_or_post_notice：文中未提及；scale：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:20",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 21,
+      "record_key": "31a0a33e248df2cf0f58",
+      "origin_filename": "福州刘福记餐饮管理有限公司、福州市马尾区京福林烤鸭店著作权权属、侵权纠纷民事一审民事----.docx",
+      "case_number": "(2021)闽****民初2279号"
+    },
+    "extracted": {
+      "case_number": "(2021)闽****民初2279号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "福州刘福记餐饮管理有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事终端零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文中无具体侵权经营数量或金额数据；commercial_scale_signal=99：无数据判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：'京福林烤鸭店系个体工商户'；admin_or_criminal：'文中未提及'；repeat_or_post_notice：'文中未提及'；commercial_scale_signal：'文中未提及具体数据'。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:29",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 22,
+      "record_key": "142d47f1bdb8d30598b0",
+      "origin_filename": "长沙市小新星卡通数码科技有限公司、福州市仓山区新星教育培训学校等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)闽**民初2933号"
+    },
+    "extracted": {
+      "case_number": "(2021)闽**民初2933号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "长沙市小新星卡通数码科技有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告是原加盟关系终止后继续使用商标的主体；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：加盟合同终止后继续使用商标且收到律师函确认；quantified_data_present=0：文书中没有具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：加盟合同已于2020年4月28日到期；新星学校仍存在使用涉案商标的行为。重复侵权：小新星公司于2021年9月2日向新星学校和王某发出律师函；新星学校和王某确认收到该律师函。行政处罚：文中未提及。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:35",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 23,
+      "record_key": "21f9c7a626925a74fc3e",
+      "origin_filename": "霞浦县鸿看日用品经营部、山西定坤生物工程有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)闽**民初103号"
+    },
+    "extracted": {
+      "case_number": "(2022)闽**民初103号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山西定坤生物工程有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营范围包括日用品零售和互联网销售，在淘宝店铺销售商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：仅有销售单价和累计评论，无具体数量或金额数据；commercial_scale_signal=0：数据显示销售规模小；legal_source_defense=0：被告未答辩，未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：鸿看日用品经营部于2021年2月24日成立，性质为个体工商户，经营范围包括日用品销售、化妆品零售、互联网销售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：销售单价为107元，累计评论为1。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:55:44",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "83",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+      "record_index": 24,
+      "record_key": "61cb8b6ad38eb51eaaf9",
+      "origin_filename": "ＴＣＬ集团股份有限公司与厦门世纪名流商贸有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**0)闽**民初223号"
+    },
+    "extracted": {
+      "case_number": "(2**0)闽**民初223号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "TCL集团股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告经营生活超市销售侵权电视，无生产或供货证据；admin_or_criminal=0:文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1:文书记载被告曾因同一商标涉诉并签订和解协议；quantified_data_present=0:仅提及购买一台电视，无其他经营数据。",
+      "extraction_evidence": "被告角色：在被告世纪名流公司经营的店铺购买了被诉侵权电视；行政处罚：文中未提及；重复侵权：世纪名流公司曾因侵犯TCL公司第1792882号商标而涉诉；经营规模：文中未提及具体数据。"
+    }
+  }
+]

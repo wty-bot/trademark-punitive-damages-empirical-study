@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:56:17",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "49",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\49.json",
+    "record_index": 5,
+    "record_key": "6b948c90987525c8726f",
+    "origin_filename": "浙江某某机电工业有限公司与游某进侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)黔****民初5782号"
+  },
+  "extracted": {
+    "case_number": "(2024)黔****民初5782号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "浙江某某机电工业有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 被告在拼多多平台经营店铺，规模不明；admin_or_criminal=0: 文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=1: 存在针对被告的另案生效判决；quantified_data_present=0: 文书中无具体侵权数量或金额数据；commercial_scale_signal=99: 无数据无法判断。",
+    "extraction_evidence": "被告角色: ‘被告在拼多多网络交易平台设立‘小游的店铺24’店铺’；行政处罚: 文中未提及；重复侵权: ‘原告就上述侵权行为提起了诉讼，案号为： （2023）黔0304知民初861号。现该判决已发生法律效力。’；经营规模: 文中未提及。"
+  }
+}

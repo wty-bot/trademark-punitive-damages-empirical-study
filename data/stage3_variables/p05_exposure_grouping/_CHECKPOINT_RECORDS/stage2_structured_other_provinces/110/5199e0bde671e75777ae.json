@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:13:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "110",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\110.json",
+    "record_index": 0,
+    "record_key": "5199e0bde671e75777ae",
+    "origin_filename": "万唯某公司等与上海某公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)云****民初903号"
+  },
+  "extracted": {
+    "case_number": "(2025)云****民初903号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "案涉图书在“撒悦心家居生活专营店”销量2821本，卖家实收68564.34元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某（陕西）有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个人独资企业网店销售者，无生产或供货行为；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续记载；quantified_data_present=1：文书中提供销量2821本和销售额68564.34元数据；commercial_scale_signal=1：销量2821本显示规模化经营；legal_source_defense=0：被告未主张合法来源抗辩。",
+    "extraction_evidence": "被告澜沧某店（个人独资）销售侵犯第20780342号及第58651042号图书的行为；文中未提及；文中未提及；案涉图书在“撒悦心家居生活专营店”销量2821本，卖家实收68564.34元。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:45:09",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "77",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\77.json",
+    "record_index": 17,
+    "record_key": "7c5765c5da5655a6724a",
+    "origin_filename": "珠海格力电器股份有限公司、朱某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**1)浙**民初1792号"
+  },
+  "extracted": {
+    "case_number": "(2**1)浙**民初1792号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "淘宝网‘冰雨制冷’店铺交易成功182件；拼多多‘裕恒丰精品店’已拼395件；拼多多‘凯特电子商务’已拼554件。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "珠海格力电器股份有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：中舟公司为生产者，朱某为销售者，角色混合；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后侵权记载；scale=0：销售数据如182件、395件、554件未达到规模化经营标准。",
+    "extraction_evidence": "被告角色：中舟公司生产侵权产品，‘外包装盒内部均有‘格刀电气有限公司’字样’；朱某销售侵权产品，‘2650号产品系从被告朱某经营的淘宝店铺购买’。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：‘交易成功182件’；‘已拼395件’；‘已拼554件’。"
+  }
+}

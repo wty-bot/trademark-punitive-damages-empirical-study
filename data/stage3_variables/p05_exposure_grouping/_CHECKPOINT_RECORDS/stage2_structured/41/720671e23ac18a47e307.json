@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:14:15",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "41",
+    "source_json_path": "data\\stage2_structured\\41.json",
+    "record_index": 5,
+    "record_key": "720671e23ac18a47e307",
+    "origin_filename": "宁波市福达刀片有限公司与西某侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2**9)陕**知民初502号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初502号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了刀片三盒和胶布一卷，并用微信支付20元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "宁波市福达刀片有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事终端销售；admin_or_criminal=0：无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有具体购买数量和金额数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：“乾晨劳保经销部系个体工商户，经营者为项有刚。”行政处罚：“文中未提及”重复侵权：“文中未提及”经营规模：“购买了刀片三盒和胶布一卷，并用微信支付20元”"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:46:03",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "129",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\129.json",
+    "record_index": 16,
+    "record_key": "f5075257a248daa309ab",
+    "origin_filename": "珠海格力电器股份有限公司、北京永昌祥成五金电料经营部等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)粤****民初23129号"
+  },
+  "extracted": {
+    "case_number": "(2020)粤****民初23129号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "至案发止共计生产该种电器开关产品20000只、货值39940元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "珠海格力电器股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 凌丰公司委托三裕电器厂生产侵权产品，黄某为三裕电器厂经营者，角色为生产者；admin_or_criminal=1: 文书中提到温州市市场监督管理局对三裕电器厂作出行政处罚决定书；admin_criminal_same_defendant=1: 行政处罚针对三裕电器厂，黄某为经营者，系本案被告；repeat_or_post_notice=1: 三裕电器厂2017年因变造商标被行政处罚后再次实施侵权，法院认定为重复侵权；repeat_notice_same_defendant=1: 重复侵权行为针对本案被告三裕电器厂/黄某；quantified_data_present=1: 文书中有三裕电器厂生产20000只、货值39940元的具体数据；commercial_scale_signal=1: 生产20000只开关产品，数量超过500件，显示规模化经营；scale_detail_raw: 摘录行政处罚决定书中关于生产数量和货值的原文；legal_source_defense=1: 祥成经营部辩称侵权责任应由生产厂家承担，但未能证明合法来源，法院未采信；plaintiff_name_raw: 原告名称原文为珠海格力电器股份有限公司",
+    "extraction_evidence": "被告角色: 凌丰公司委托三裕电器厂生产案涉侵权开关、插座；行政处罚: 温州市市场监督管理局于2017年8月8日作出温市监处字[2017]141号行政处罚决定书，查明三裕电器厂共计生产该种电器开关产品20000只、货值39940元；重复侵权: 三裕电器厂于2017年8月因侵害原告第6369134号商标而被行政处罚，现因另行实施商标侵权行为而被起诉，其行为属重复侵权、恶意侵权；经营规模: 至案发止共计生产该种电器开关产品20000只、货值39940元"
+  }
+}

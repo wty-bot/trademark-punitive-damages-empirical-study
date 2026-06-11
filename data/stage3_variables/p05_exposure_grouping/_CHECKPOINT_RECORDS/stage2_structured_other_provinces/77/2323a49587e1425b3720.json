@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:44:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "77",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\77.json",
+    "record_index": 10,
+    "record_key": "2323a49587e1425b3720",
+    "origin_filename": "永康市安通工贸有限公司、王某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)浙****民初104号"
+  },
+  "extracted": {
+    "case_number": "(2022)浙****民初104号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "购买链接显示“已拼4888件”；购买链接显示“已拼10万＋件”；购买链接显示“月销600＋”",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "永康市安通工贸有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在拼多多、淘宝平台销售，经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：存在另案生效判决和之前赔偿记录；quantified_data_present=1：有具体销量数据；commercial_scale_signal=1：数据显示销量巨大；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：被告黄某系涉案物品的销售者；行政处罚：文中未提及；重复侵权：另查明，2021年2月5日，本院（2021）浙0784民初82号民事判决判令，被告申某停止侵害...；经营规模：购买链接显示“已拼10万＋件”；购买链接显示“月销600＋”"
+  }
+}

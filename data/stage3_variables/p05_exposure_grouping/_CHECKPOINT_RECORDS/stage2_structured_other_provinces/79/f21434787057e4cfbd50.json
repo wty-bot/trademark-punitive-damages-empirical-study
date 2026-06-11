@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:48:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "79",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\79.json",
+    "record_index": 9,
+    "record_key": "f21434787057e4cfbd50",
+    "origin_filename": "广州市花亦浓贸易有限公司与青岛永旭商贸有限公司、浙江天猫网络有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)浙****民初8379号"
+  },
+  "extracted": {
+    "case_number": "(2019)浙****民初8379号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "公证书显示月销售总件数达338件，侵权金额达70432元人民币。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中提到被告有另案调解书并承诺不再侵权，且收到律师函和平台投诉后继续侵权；scale=0：数据显示月销量338件，金额7万多，未达到规模化经营标准。",
+    "extraction_evidence": "被告角色：被告永旭公司确认“秀洛旗舰店”由其注册并经营。；行政处罚：文中未提及；重复侵权：再查明一，广州市南沙区人民法院于2016年3月1日出具（2015）穗南法知民初字第559号民事调解书，永旭公司赔偿花亦浓公司经济损失并承诺不再侵权。；经营规模：公证书显示月销售总件数达338件，侵权金额达70432元人民币。"
+  }
+}

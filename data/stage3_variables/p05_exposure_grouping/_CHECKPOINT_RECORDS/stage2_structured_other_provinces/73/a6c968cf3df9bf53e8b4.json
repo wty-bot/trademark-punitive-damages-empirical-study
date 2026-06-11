@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:37:58",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "73",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\73.json",
+    "record_index": 22,
+    "record_key": "a6c968cf3df9bf53e8b4",
+    "origin_filename": "罗莱生活科技股份有限公司与王某、浙江淘宝网络有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)苏****民初4456号"
+  },
+  "extracted": {
+    "case_number": "(2020)苏****民初4456号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "销售76件，获利5600元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "罗莱生活科技股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是淘宝网店经营者，从事终端零售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：存在针对本案被告的另案生效判决；quantified_data_present=1：被告陈述销售76件获利5600元；commercial_scale_signal=0：数据显示销售76件，不构成规模化经营。",
+    "extraction_evidence": "被告角色：王某在淘宝网开设网店，掌柜ID：“wtnwtn5”,店名：“罗莱商城折扣店”。；重复侵权：罗莱公司曾于2019年3月20日以王某侵害商标权向本院提起诉讼，受理案号为（2019）苏0612民初2400号。；规模数据：销售76件，获利5600元。；行政处罚：文中未提及。"
+  }
+}

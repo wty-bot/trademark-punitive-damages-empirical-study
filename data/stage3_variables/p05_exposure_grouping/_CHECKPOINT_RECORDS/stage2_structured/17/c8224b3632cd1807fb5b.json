@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:54:17",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "17",
+    "source_json_path": "data\\stage2_structured\\17.json",
+    "record_index": 6,
+    "record_key": "c8224b3632cd1807fb5b",
+    "origin_filename": "周某、上海家化联合股份有限公司侵害商标权纠纷民事一审民事----(1).docx",
+    "case_number": "(2021)陕**知民初1699号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1699号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "使用手机支付人民币8元整购买了六神花露水1瓶",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "上海家化公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户经营烟酒副食超市；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有具体购买数据；commercial_scale_signal=0：数据为小额零售；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+    "extraction_evidence": "被告角色：四季红烟酒副食超市；经营规模：购买金额8元购买1瓶；合法来源抗辩：被告辩称侵权产品系合法进货购得，法院认为未能提供充足证据"
+  }
+}

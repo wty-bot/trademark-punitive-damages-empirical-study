@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:36:56",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "73",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\73.json",
+    "record_index": 5,
+    "record_key": "f51aa9924fa942887da0",
+    "origin_filename": "572株式会社普利司通与梁山水浒轮胎有限公司、武进区湖塘丰民汽摩配件总汇侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)苏**民初572号"
+  },
+  "extracted": {
+    "case_number": "(2018)苏**民初572号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "具有年生产30万套两大类别、三大系列近百个规格型号的农用轮胎和100万套摩托车轮胎的生产能力。仅该部分合同显示的“福力思通”产品三年间的经销总额就达到6570万元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "株式会社普利司通",
+    "extraction_reason": "defendant_role=mixed_or_unclear：两个被告分别为生产者和销售者，角色混合；admin_or_criminal=0：文书中无针对本案被告的商标侵权行政处罚或刑事关联；repeat_or_post_notice=1：水浒公司收到律师函后继续使用侵权标识；quantified_data_present=1：文中有具体数量金额数据如生产能力、经销总额；commercial_scale_signal=1：数据显示规模化经营如年生产能力、经销总额巨大。",
+    "extraction_evidence": "被告角色：水浒公司经营范围为轮胎的生产、销售；丰民汽配为个体工商户从事销售。行政处罚：文中未提及。重复侵权：水浒公司收到律师函后未予回复。经营规模：具有年生产30万套农用轮胎和100万套摩托车轮胎的生产能力；福力思通产品三年经销总额6570万元。"
+  }
+}

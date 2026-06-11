@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:12:31",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "39",
+    "source_json_path": "data\\stage2_structured\\39.json",
+    "record_index": 12,
+    "record_key": "84e0096ca501ae62be9c",
+    "origin_filename": "泸州老窖股份有限公司与西安经济技术开发区泰丰烟酒店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初1292号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初1292号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "从个人处回收国窖1573酒5瓶，现场扣押5瓶。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为烟酒店从事终端零售销售；admin_or_criminal=1：有行政处罚决定书；admin_criminal_same_defendant=1：处罚针对本案被告；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=1：有查扣5瓶数量；commercial_scale_signal=0：查扣5瓶属小额零售；legal_source_defense=1：被告提合法来源抗辩未被采信",
+    "extraction_evidence": "被告角色：\"在对朱玉贤经营的西安经济开发区泰丰烟酒店检查时发现，该店涉嫌假冒国窖1573五瓶\"；行政处罚：\"西安市工商行政管理局经济技术开发区分局向被告泰丰烟酒店送达《行政处罚听证告知书》...处以没收违法（非法）财物和罚款30000元\"；经营规模：\"从个人处回收国窖1573酒（52%vol、500ml）5瓶\"；合法来源：\"被告称涉案产品系其收购而来，但未提交相关证据，不能证明涉案产品具有合法来源\""
+  }
+}

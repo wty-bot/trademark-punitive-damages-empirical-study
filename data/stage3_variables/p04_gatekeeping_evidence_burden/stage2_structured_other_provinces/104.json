@@ -1,0 +1,60 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:51:22",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "104",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\104.json",
+      "record_index": 0,
+      "record_key": "b7b2608e9663e9661ce8",
+      "origin_filename": "屯昌县某吉安伟才幼儿园;广东某有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)琼****民初3355号"
+    },
+    "extracted": {
+      "case_number": "(2025)琼****民初3355号",
+      "malice_found": 0,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "法院基于证据不认定被告故意侵权，理由包括：生效判决时间、法定代表人变更、被告仅在园区内部使用案涉商标、门头标识模糊褪色、对外宣传使用不同标识。",
+      "serious_circumstances_reason": "原告未提交证据证明被告因侵权获益巨大、侵权规模巨大等侵权情节严重的事实。",
+      "base_reason": "法院未认定存在可用于惩罚性赔偿的计算基数，因为原告未举证证明实际损失或侵权获利。",
+      "gatekeeping_reason": "恶意=0+法院不认定被告故意侵权；情节严重=0+原告未提交证据证明情节严重；基数=0+法院未认定存在计算基数；主要理由=no_malice；举证门槛=0+驳回理由不涉及基数证明困难；法定赔偿替代=0+法院未因基数难以确定转向法定赔偿用于惩罚性赔偿。",
+      "gatekeeping_evidence": "故不认定被告属于故意侵权。原告未提交证据证明被告因侵权获益巨大、侵权规模巨大等侵权情节严重的事实。原告所举证据不足以证明被告攀附原告知名度、利用原告的知名度扩大自身影响获取非法利益等事实，被告的侵权行为尚不足以构成适用惩罚性赔偿的要件，故原告关于被告构成不正当竞争、应对被告适用惩罚性赔偿的诉讼请求缺乏事实依据，依法不予支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:51:15",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "104",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\104.json",
+      "record_index": 1,
+      "record_key": "295e407614169f949ef5",
+      "origin_filename": "深圳某公司;海口某店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)琼****民初12277号"
+    },
+    "extracted": {
+      "case_number": "(2025)琼****民初12277号",
+      "malice_found": 0,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认为原告未举证证明其向被告或利害关系人通知或警告，且被告侵权行为在诉讼过程中已经停止，因此未认定存在恶意。",
+      "serious_circumstances_reason": "法院认为惩罚性赔偿制度适用于故意且侵权情节严重的行为，但未具体认定情节严重，因侵权行为在诉讼过程中停止。",
+      "base_reason": "在惩罚性赔偿部分未讨论基数；在赔偿部分，法院认定原告未能举证证明实际损失和侵权获利，因此未认定存在可用于惩罚性赔偿的计算基数。",
+      "gatekeeping_reason": "恶意=0+原告未证明通知或警告；情节严重=0+未认定情节严重，因侵权行为在诉讼中停止；基数=0+原告未能举证损失或获利；主要理由=no_malice；举证门槛=0+驳回理由与基数证明困难无关；法定赔偿替代=1+法院因难以确定损失/获利而适用法定赔偿",
+      "gatekeeping_evidence": "关于恶意和情节严重：“原告未举证证明其向被告或利害关系人通知或警告，且被告侵权行为在诉讼过程中已经停止，而惩罚性赔偿制度适用于故意且侵权情节严重的行为，故对于原告要求适用惩罚性赔偿的主张，本院不予支持。” 关于计算基数和法定赔偿：“鉴于原告未能举证证明因被告的侵权行为所受到的实际损失及被告因侵权行为所获得的利益，且主张法定赔偿，故本院综合考虑涉案商标的知名度、被告侵权的性质、期间、后果、原告为制止侵权行为必然产生合理开支以及原告就相同商标针对不同主体提起多起诉讼等因素，酌定被告娅怡然百货店赔偿原告经济损失及维权合理支出共计10000元。”"
+    }
+  }
+]

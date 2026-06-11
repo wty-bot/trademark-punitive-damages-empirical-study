@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:44:11",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "128",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\128.json",
+    "record_index": 22,
+    "record_key": "18a34f73eca4e92b3ebe",
+    "origin_filename": "路易威登马利蒂、柯某1等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初12985号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初12985号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "我方售卖被诉侵权产品仅有9笔交易，实际销量为13件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "路易威登马利蒂（LOUISVUITTONMALLETIER）",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：两被告通过微信销售侵权商品，属于电商经营者，但经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文书中提到被告销售数量为9笔13件；commercial_scale_signal=0：数量很小，未显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：柯某1自认上述三个微信号是由其操控、被控侵权商品由其销售，本院认定两被告分工合作，共同销售被控侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：我方售卖被诉侵权产品仅有9笔交易，实际销量为13件。"
+  }
+}

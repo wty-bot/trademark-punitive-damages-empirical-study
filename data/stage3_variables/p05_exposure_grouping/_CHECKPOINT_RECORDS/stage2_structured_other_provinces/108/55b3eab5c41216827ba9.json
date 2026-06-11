@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:11:31",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "108",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\108.json",
+    "record_index": 2,
+    "record_key": "55b3eab5c41216827ba9",
+    "origin_filename": "怀化好省钱电子商务有限公司、文某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)黔**民初602号"
+  },
+  "extracted": {
+    "case_number": "(2021)黔**民初602号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "印刷数量总计是500件，金额20000元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "怀化好省钱电子商务有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear:法院认定被告销售行为，但角色介于介绍和销售之间，未明确为小规模零售终端；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文书中未提及重复侵权或通知后继续侵权；quantified_data_present=1:文中有具体数量500件和金额20000元；commercial_scale_signal=1:数据500件达到规模化阈值；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role:“文某认可在2018年从贵州汉台酒业有限公司处获得被诉侵权酒类包装材料的设计图片后，委托印刷厂商印制了被诉侵权酒类包装材料，再交付给贵州汉台酒业有限公司”；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；quantified_data_present:“印刷数量总计是500件，金额20000元”"
+  }
+}

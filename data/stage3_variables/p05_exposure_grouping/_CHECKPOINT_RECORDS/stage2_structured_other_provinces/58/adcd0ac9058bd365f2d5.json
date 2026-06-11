@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:15:19",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "58",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\58.json",
+    "record_index": 21,
+    "record_key": "adcd0ac9058bd365f2d5",
+    "origin_filename": "皇家飞利浦有限公司（Koninklijke Philips N.V.）与陈某等侵害商标权纠纷民事一审案件民事----.docx",
+    "case_number": "(2021)沪****民初12279号"
+  },
+  "extracted": {
+    "case_number": "(2021)沪****民初12279号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "销售侵权产品金额2,801,997.55元，待销售货值190,106.67元，购入成本429,780元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "皇家飞利浦有限公司（Koninklijke Philips N.V.）",
+    "extraction_reason": "defendant_role=source_or_controller:吴某从他人处购进假冒商品并通过淘宝店铺销售，是侵权商品的供货来源和经营控制者；admin_or_criminal=1:文中明确提到针对四被告的刑事判决；repeat_or_post_notice=0:文中未提及重复侵权或通知；commercial_scale_signal=1:数据显示销售额超过280万元。",
+    "extraction_evidence": "被告角色：涉案淘宝网店铺均由被告吴某经营；行政处罚：上海市杨浦区人民法院已就四被告的上述行为作出刑事判决；重复侵权：文中未提及；经营规模：成交订单33,860笔，交易金额为2,881,258.02元。"
+  }
+}

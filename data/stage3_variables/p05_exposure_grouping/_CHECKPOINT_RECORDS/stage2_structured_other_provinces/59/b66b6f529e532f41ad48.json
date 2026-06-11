@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:16:46",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "59",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\59.json",
+    "record_index": 15,
+    "record_key": "b66b6f529e532f41ad48",
+    "origin_filename": "恒源祥（集团）有限公司与李某等侵害商标权纠纷民事一审案件民事----.docx",
+    "case_number": "(2021)沪****民初10810号"
+  },
+  "extracted": {
+    "case_number": "(2021)沪****民初10810号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "销售数量为1，765件，销售金额共计111，910.10元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "恒源祥（集团）有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是个人卖家在电商平台零售商品；admin_or_criminal=0:文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；scale=1:文中有具体销售数量和金额数据。",
+    "extraction_evidence": "defendant_role:被告李某在拼多多网络交易平台开设了名为“建辉服饰”的店铺；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；scale:销售数量为1，765件，销售金额共计111，910.10元。"
+  }
+}

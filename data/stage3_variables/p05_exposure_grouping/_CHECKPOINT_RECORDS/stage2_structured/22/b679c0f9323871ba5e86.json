@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:58:26",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "22",
+    "source_json_path": "data\\stage2_structured\\22.json",
+    "record_index": 21,
+    "record_key": "b679c0f9323871ba5e86",
+    "origin_filename": "西安鼎客御龙商贸有限公司、西安经济技术开发区华晨烟酒商行等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初598号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初598号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "西安市工商行政管理局经开分局在华晨烟酒行查获剑南春浓香型白酒20瓶。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "四川绵竹剑南春酒厂有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告华晨烟酒行是零售烟酒商行，从事小规模终端销售；admin_or_criminal=1：文书记载被告华晨烟酒行被市场监督管理局查获假冒白酒；admin_criminal_same_defendant=1：行政处罚明确针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的证据；quantified_data_present=1：文书记载查获20瓶假冒白酒，公证购买2瓶花费760元；commercial_scale_signal=0：查获数量20瓶，属于小额零售，无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但未提供证据，法院未采信",
+    "extraction_evidence": "被告角色：所附收款收据加盖印章为“西安经济技术开发区华晨烟酒商行”；行政处罚：西安市工商行政管理局经开分局在华晨烟酒行查获剑南春浓香型白酒20瓶；重复侵权：文中未提及；经营规模：查获假冒白酒20瓶。"
+  }
+}

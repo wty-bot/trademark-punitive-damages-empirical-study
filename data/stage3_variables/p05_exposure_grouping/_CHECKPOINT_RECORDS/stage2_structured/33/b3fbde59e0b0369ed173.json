@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:07:00",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "33",
+    "source_json_path": "data\\stage2_structured\\33.json",
+    "record_index": 12,
+    "record_key": "b3fbde59e0b0369ed173",
+    "origin_filename": "泸州老窖股份有限公司与西某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初1262号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初1262号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "2019年8月16日购买两瓶支付1700元；2020年1月12日购买两瓶支付1640元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，经营烟酒商行，从事零售业务；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无证据显示被告收到通知后继续侵权或存在另案判决；quantified_data_present=1：文中有具体购买数量和金额数据；commercial_scale_signal=0：数据仅显示小额零售，未达规模化；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+    "extraction_evidence": "被告角色依据：被告鼎鑫商店辩称，被告确实销售了被控侵权产品；行政处罚依据：文中未提及；重复侵权依据：文中未提及；经营规模依据：购买了两瓶“国窖1573”，共支付人民币壹仟柒佰元整；购买了外包装标识为“国窖1573”的白酒两瓶，收款金额为1640元。"
+  }
+}

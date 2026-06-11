@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:48:03",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "8",
+    "source_json_path": "data\\stage2_structured\\8.json",
+    "record_index": 13,
+    "record_key": "fa8d010464977861cc1a",
+    "origin_filename": "西安市新城区新靓亮百货商行、广州宝洁有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)陕****知民初151号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初151号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州宝洁有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为百货商行，从事终端零售；admin_or_criminal=0：文中无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续证据；quantified_data_present=0：无具体侵权经营数据；commercial_scale_signal=99：数据不足无法判断规模化；legal_source_defense=0：被告未提出抗辩。",
+    "extraction_evidence": "被告角色：‘被告在其位于轻工市场1楼3排37号（1A-D017）名为“靓亮日化”的店铺内，公开销售假冒“潘婷（400ML）”注册商标专用权的产品。’；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

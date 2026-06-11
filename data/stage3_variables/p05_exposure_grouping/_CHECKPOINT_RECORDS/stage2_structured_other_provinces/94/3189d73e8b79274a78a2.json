@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:55:56",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "94",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\94.json",
+    "record_index": 4,
+    "record_key": "3189d73e8b79274a78a2",
+    "origin_filename": "九牧厨卫股份有限公司与蔡某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)豫**知民初35号"
+  },
+  "extracted": {
+    "case_number": "(2021)豫**知民初35号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "销量分别为76件、36件，0件，累计评论分别为200条、82条、4条。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "九牧厨卫股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：蔡某是淘宝网店经营者，未明确生产角色；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有销量和评论数据；commercial_scale_signal=0：销量数据较小，不足以显示规模化经营。",
+    "extraction_evidence": "defendant_role：淘宝网“九牧健康之家”的实际经营人为蔡某。admin_or_criminal：文中未提及。repeat_or_post_notice：文中未提及。quantified_data_present和commercial_scale_signal：公证书所附图片显示被告所售出的含有九牧字样的产品共计三个链接，销量分别为76件、36件，0件，累计评论分别为200条、82条、4条。"
+  }
+}

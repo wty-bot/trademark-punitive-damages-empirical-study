@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:56:46",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "85",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+    "record_index": 3,
+    "record_key": "843b52905dc4e365980f",
+    "origin_filename": "华某公司与鹰潭市某甲百货店、鹰潭市某乙百货店等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)赣**知民初7号"
+  },
+  "extracted": {
+    "case_number": "(2024)赣**知民初7号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告一销售总金额为273907.51元，被告二销售总金额为447801.41元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "华某公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告为个体工商户在拼多多平台销售侵权商品；admin_or_criminal=0: 文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书未提及针对本案被告的重复侵权或通知后继续侵权；scale=1: 文书有被告销售总金额和销量数据，显示规模化经营。",
+    "extraction_evidence": "被告一销售总金额为273907.51元，被告二销售总金额为447801.41元；被告一鹰潭市某甲百货店系个人经营的个体工商户；文书未提及针对本案被告的行政处罚或重复侵权证据。"
+  }
+}

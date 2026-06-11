@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:09:51",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "36",
+    "source_json_path": "data\\stage2_structured\\36.json",
+    "record_index": 7,
+    "record_key": "31487a937d886da9b0d8",
+    "origin_filename": "山西盛世飘香餐饮管理有限公司与咸某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**民初82号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**民初82号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "美团外卖销售数据显示套餐一销量为104943份，套餐二销量为352份。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "山西盛世飘香餐饮管理有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是原加盟商，合同期满后继续使用商标；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：加盟合同终止后继续使用商标；quantified_data_present=1：公证书保全的销售数据有具体销量；commercial_scale_signal=1：销量104943份显示规模化经营；admin_criminal_same_defendant=99：不适用；repeat_notice_same_defendant=1：确认针对本案被告；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：\"经营者丁维曾系原告的区域加盟商，在合同期满后继续使用商标\"；行政处罚：文中未提及；重复侵权：\"合同期满，乙方无违约，本合同在原区域免费续签\"；经营规模：\"套餐一销量为104943份\"。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:51:21",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "45",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\45.json",
+    "record_index": 2,
+    "record_key": "3ce8b75821193f59c185",
+    "origin_filename": "利惠公司与西某、深圳市诚品行贸易有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**8)陕**民初1781号"
+  },
+  "extracted": {
+    "case_number": "(2**8)陕**民初1781号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买牛仔裤一条，支付价款79元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "利惠公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告乐涛服饰店为零售店铺销售者；admin_or_criminal=0: 文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 无重复侵权或通知后证据；quantified_data_present=1: 文书提及购买一条牛仔裤支付79元；commercial_scale_signal=0: 数据仅为单件销售，不显示规模化经营；legal_source_defense=1: 被告提出合法来源抗辩但未被采信。",
+    "extraction_evidence": "被告角色：被控侵权产品的店铺系被告乐涛服饰店；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买牛仔裤一条，支付价款79元；合法来源：被告称其进货时卖方说是从工厂拿的尾货正品，但其未提交商品来源的依据。"
+  }
+}

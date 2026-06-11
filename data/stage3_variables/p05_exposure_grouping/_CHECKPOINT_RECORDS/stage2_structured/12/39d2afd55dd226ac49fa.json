@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:50:53",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "12",
+    "source_json_path": "data\\stage2_structured\\12.json",
+    "record_index": 16,
+    "record_key": "39d2afd55dd226ac49fa",
+    "origin_filename": "西安市长安区动物园咖啡店、上海太映餐饮管理有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)陕**知民初359号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕**知民初359号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海太映餐饮管理有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:被告是原加盟商，授权终止后继续使用商标；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1:授权终止后继续使用商标；quantified_data_present=0:无具体数量或金额数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=0:被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：因商标权利人广州太映公司解除西安鑫彤公司的地区代理授权，史某某、张某某提起诉讼。重复侵权：案外人史某某与西安鑫彤餐饮管理有限公司签订合作协议，后解除授权。经营规模：文中未提及。"
+  }
+}

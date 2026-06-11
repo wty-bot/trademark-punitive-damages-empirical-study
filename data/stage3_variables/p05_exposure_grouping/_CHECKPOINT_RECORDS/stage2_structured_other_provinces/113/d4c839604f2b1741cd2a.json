@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:16:00",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "113",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+    "record_index": 4,
+    "record_key": "d4c839604f2b1741cd2a",
+    "origin_filename": "新疆伊力特实业股份有限公司与库尔勒孙鹏玖嘉隆商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)新**知民初18号"
+  },
+  "extracted": {
+    "case_number": "(2019)新**知民初18号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "发现在其经营场所摆放有待销售的伊力老窖浓香型白酒30瓶",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "新疆伊力特实业股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为零售个体工商户，销售查获侵权商品；admin_or_criminal=1：文书中提到针对被告的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：查获30瓶侵权商品；commercial_scale_signal=0：查获30瓶为小额零售；scale_detail_raw=发现在其经营场所摆放有待销售的伊力老窖浓香型白酒30瓶；legal_source_defense=1：被告陈述不知侵权，但法院未采信合法来源抗辩；plaintiff_name_raw=新疆伊力特实业股份有限公司。",
+    "extraction_evidence": "行政处罚：巴音郭楞蒙古自治州工商行政管理局作出巴工商检处（2017）7号《行政处罚决定书》；经营规模：发现在其经营场所摆放有待销售的伊力老窖浓香型白酒30瓶；重复侵权：文中未提及。"
+  }
+}

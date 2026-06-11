@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:50:28",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "44",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+    "record_index": 15,
+    "record_key": "7962c9faf6afdb8e0c37",
+    "origin_filename": "成都市郫都区食品工业协会与西某侵害商标权纠纷一审民事----(1).docx",
+    "case_number": "(2**9)陕**知民初568号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初568号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "成都市郫都区食品工业协会",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告名称为“批发部”，未明确生产或终端零售角色；admin_or_criminal=0：无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续证据；quantified_data_present=0：无具体数量或金额数据；legal_source_defense=1：被告提出合法来源抗辩但未被采信",
+    "extraction_evidence": "被告角色：中标有“兴平旭阳调味辣面批发部”的店铺；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：厂家提供了合格证明，才进行销售"
+  }
+}

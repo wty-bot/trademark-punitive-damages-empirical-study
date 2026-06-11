@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:45:37",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "4",
+    "source_json_path": "data\\stage2_structured\\4.json",
+    "record_index": 23,
+    "record_key": "427df4a9b7ee8a6756c8",
+    "origin_filename": "ｘｘ家居集团股份有限公司与任ｘｘ侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)陕****知民初10号"
+  },
+  "extracted": {
+    "case_number": "(2024)陕****知民初10号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "仍向张龙购进价值人民币350000元的假冒xx卫浴产品",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "xx家居集团股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告在店铺销售假冒产品，为终端销售者；admin_or_criminal=1：文中有针对本案被告的刑事判决；admin_criminal_same_defendant=1：刑事判决明确针对任xx；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：有具体购进金额数据；commercial_scale_signal=1：购进金额35万元显示规模化经营",
+    "extraction_evidence": "被告角色：\"2018年，被告人任xx明知张龙销售的是假冒xx卫浴产品，仍向张龙购进价值人民币350000元的假冒xx卫浴产品，并在其经营的陕西省西安市的店铺内销售。\"；行政处罚/刑事关联：\"（2019）渝03刑终155号判决书显示：... 判决任xx等犯销售假冒注册商标的商品罪\"；重复侵权：文中未提及；经营规模：\"仍向张龙购进价值人民币350000元的假冒xx卫浴产品\""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:56:31",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "94",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\94.json",
+    "record_index": 13,
+    "record_key": "96bb00a89e2ff03813b6",
+    "origin_filename": "河南天健五金电器制造有限公司、王某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)豫**知民初52号"
+  },
+  "extracted": {
+    "case_number": "(2021)豫**知民初52号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "宁波德峰精工科技有限公司销售给王某1000支电焊钳，金额为14000元",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "河南天健五金电器制造有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 文书明确德峰公司系案涉侵权产品生产商；admin_or_criminal=1: 文书提及虞城县市场监督管理局对王某作出行政处罚决定书；admin_criminal_same_defendant=1: 行政处罚针对本案被告王某；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；quantified_data_present=1: 文书有具体数量和金额数据；commercial_scale_signal=0: 数据显示销售1000支电焊钳，金额14000元，不足以显示规模化经营；legal_source_defense=2: 被告王某提出合法来源抗辩，法院采信",
+    "extraction_evidence": "被告角色：'德峰公司系案涉侵权产品生产商'；行政处罚：'虞城县市场监督管理局...作出虞市监处字(2021)196号行政处罚决定书'；重复侵权：文中未提及；经营规模：'宁波德峰精工科技有限公司销售给王某1000支电焊钳，金额为14000元'"
+  }
+}

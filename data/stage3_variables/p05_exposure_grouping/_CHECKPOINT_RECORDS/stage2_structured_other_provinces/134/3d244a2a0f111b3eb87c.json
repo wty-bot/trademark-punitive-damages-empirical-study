@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:54:28",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "134",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+    "record_index": 2,
+    "record_key": "3d244a2a0f111b3eb87c",
+    "origin_filename": "广州市红日燃具有限公司诉被告广东睿尚电器股份有限公司（以下简称睿尚公司）、被告江西省红日家电有限公司一审民事----.docx",
+    "case_number": ""
+  },
+  "extracted": {
+    "case_number": "文中未提及",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告睿尚公司2017年被诉产品收入25765391.03元；被告河北广诺2017年购进被诉产品2734837.63元；被告陕西爱博2017年购进被诉产品2170944.4元；被告郑州凯圣瑞2017年购进被诉产品770841.9元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州市红日燃具有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 被告睿尚公司委托喜玛拉雅公司、千代公司定牌生产，是侵权商品的生产者和品牌经营方；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 被告在经销合同终止后继续使用商标销售被诉产品；quantified_data_present=1: 文中有被告销售被诉产品的具体收入数据；commercial_scale_signal=1: 数据显示被告销售额达数百万元，显示规模化经营；legal_source_defense=0: 文书中未提及合法来源抗辩。",
+    "extraction_evidence": "defendant_role: 被告喜玛拉雅公司、千代公司接受被告睿尚公司委托定牌生产上述相关产品；admin_or_criminal: 文中未提及；repeat_or_post_notice: 2017年4月，原告与被告江西红日、河北广诺、郑州凯圣瑞的经销协议停止履行；scale: 被告睿尚公司2017年被诉产品收入25765391.03元；legal_source_defense: 文中未提及。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:41:00",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "75",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\75.json",
+    "record_index": 11,
+    "record_key": "10394f338628d5dd4049",
+    "origin_filename": "彪马欧洲公司（PUMA SE）、义乌市迪能进出口有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)浙****民初2464号"
+  },
+  "extracted": {
+    "case_number": "(2024)浙****民初2464号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "化纤帽1080个，价值5400元；袜子120双，价值480元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "彪马欧洲公司（PUMA SE）",
+    "extraction_reason": "defendant_role=source_or_controller：被告为出口侵权商品的进出口公司，海关查扣并处罚；admin_or_criminal=1：文书记载海关行政处罚决定书；admin_criminal_same_defendant=1：处罚针对本案被告；repeat_or_post_notice=1：被告被处罚后再次出口侵权商品；repeat_notice_same_defendant=1：重复侵权针对同一被告；quantified_data_present=1：有具体数量和金额数据；commercial_scale_signal=1：查扣化纤帽1080个显示规模化经营；legal_source_defense=0：被告未到庭，未提出抗辩。",
+    "extraction_evidence": "被告向海关申报出口一批货物，其中有化纤帽1080个；海关作出行政处罚，没收侵权货物；被告被处罚后时隔两年又出口侵权袜子；查扣袜子120双。"
+  }
+}

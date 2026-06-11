@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:36:00",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "124",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\124.json",
+    "record_index": 16,
+    "record_key": "5987b89bb8ffc78448fc",
+    "origin_filename": "湖南彭厨餐饮管理有限公司、东莞市彭厨餐饮管理有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初14300号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初14300号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "湖南彭厨餐饮管理有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:被告是原加盟店铺授权终止后继续使用商标；admin_or_criminal=0:文书中无行政处罚或刑事记载；repeat_or_post_notice=1:被告收到通知后继续侵权且合同到期后仍使用商标；quantified_data_present=0:无侵权经营数据；commercial_scale_signal=0:无规模化经营数据。",
+    "extraction_evidence": "被告角色：'被告于2017年6月26日至2020年6月26日期间是原告的加盟店'；重复侵权：'原告曾通知被告办理与\"彭厨\"品牌相关的注销手续，但被告并未履行该项义务。'；行政处罚：文中未提及；经营规模：文中未提及。"
+  }
+}

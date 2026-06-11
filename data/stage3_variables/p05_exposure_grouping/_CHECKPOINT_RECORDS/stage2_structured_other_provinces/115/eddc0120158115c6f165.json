@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:19:40",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "115",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\115.json",
+    "record_index": 18,
+    "record_key": "eddc0120158115c6f165",
+    "origin_filename": "盟某某、李某某侵害商标权纠纷一审----.docx",
+    "case_number": "(2024)粤****民初28885号"
+  },
+  "extracted": {
+    "case_number": "(2024)粤****民初28885号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告销售被诉侵权商品648件，销售额共计9719.54元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "某公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告是拼多多网店经营者，商品为他处购入，经营规模不明；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文中未提及重复侵权或通知后继续侵权；scale=0:销售额数据不足以显示规模化经营。",
+    "extraction_evidence": "被告角色：被告李某为案涉拼多多网店的开设者、经营者。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：被告销售被诉侵权商品648件，销售额共计9719.54元。"
+  }
+}

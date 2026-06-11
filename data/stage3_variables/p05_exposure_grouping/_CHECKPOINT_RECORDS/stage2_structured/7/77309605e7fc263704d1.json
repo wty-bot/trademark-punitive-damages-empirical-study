@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:46:55",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "7",
+    "source_json_path": "data\\stage2_structured\\7.json",
+    "record_index": 0,
+    "record_key": "77309605e7fc263704d1",
+    "origin_filename": "华为技术有限公司与西安市鄠邑区瑛瑛优品通讯器材店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)陕****知民初114号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初114号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "华为技术有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事通讯设备销售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：调解生效后被告继续侵权，原告沟通后仍继续；scale=0：文中无侵权行为的具体数量或金额数据",
+    "extraction_evidence": "defendant_role:被告瑛瑛优品店，于2020年6月3日登记设立，系由刘瑛作为经营者，个体工商户；repeat_or_post_notice:在调解书生效后，被告瑛瑛优品店向华为公司履行了调解书所约定5000元给付内容。2022年11月15日，原告华为公司委托代理人发现，被告在其所经营店铺外电子显示屏上再次使用了“HUAWEI”标志；admin_or_criminal:文中未提及；scale:文中未提及"
+  }
+}

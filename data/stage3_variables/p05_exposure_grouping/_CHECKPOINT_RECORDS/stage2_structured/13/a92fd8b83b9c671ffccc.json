@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:51:05",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "13",
+    "source_json_path": "data\\stage2_structured\\13.json",
+    "record_index": 0,
+    "record_key": "a92fd8b83b9c671ffccc",
+    "origin_filename": "李某、纳爱斯集团有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)陕**知民初244号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕**知民初244号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "纳爱斯集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事零售业务；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；quantified_data_present=0：只有单次购买记录，无具体经营数据；commercial_scale_signal=0：单次购买一箱，金额小，无规模化经营迹象；legal_source_defense=1：被告提出合法来源抗辩，但未提供证据，法院未采纳。",
+    "extraction_evidence": "defendant_role: '李某系个体工商户，成立于2017年1月24日，经营者为李某，经营范围为：百货的批发及零售。'；admin_or_criminal: '文中未提及'；repeat_or_post_notice: '文中未提及'；commercial_scale_signal: '购买了一箱显示有“雕牌透明皂”字样的肥皂，并使用微信支付人民币85元整。'"
+  }
+}

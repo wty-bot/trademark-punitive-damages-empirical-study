@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:15:40",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "113",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+    "record_index": 1,
+    "record_key": "acda115cf8191d1ab391",
+    "origin_filename": "四川绵竹某某酒厂有限公司、李某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2025)新****民初1881号"
+  },
+  "extracted": {
+    "case_number": "(2025)新****民初1881号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "扣押假冒某某白酒120瓶及原材料包材；查获12瓶；证人花费1,200元购买12瓶",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "四川绵竹某某酒厂有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 李某自行灌装假冒白酒并销售，是制造者和销售者；admin_or_criminal=1: 文书中有刑事判决书针对被告；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；scale=0: 查扣142瓶，数据未显示规模化经营。",
+    "extraction_evidence": "defendant_role: 李某灌装假冒白酒并销售；admin_or_criminal: 判决李某犯假冒注册商标罪；repeat: 文中未提及；scale: 扣押假冒某某白酒120瓶及12瓶。"
+  }
+}

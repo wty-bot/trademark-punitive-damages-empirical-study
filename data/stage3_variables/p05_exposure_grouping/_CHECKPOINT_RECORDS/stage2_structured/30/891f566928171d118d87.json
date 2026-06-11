@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:04:43",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "30",
+    "source_json_path": "data\\stage2_structured\\30.json",
+    "record_index": 11,
+    "record_key": "891f566928171d118d87",
+    "origin_filename": "泸州老窖股份有限公司与泸州泸川酒业有限公司、西安市莲湖区正盛酒水商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初925号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初925号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买“瀘酒老窖状元红”“百年老窖鉴藏60”“百年老窖8”“百年老窖珍藏”“泸州经典鉴藏”“百年老窖品鉴60”“瀘酒陶坛”各一箱，每箱均为六瓶。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告正盛商行是销售酒水的商行，属于终端零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有公证购买的具体数量数据；commercial_scale_signal=0：购买数量为42瓶，显示为小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告正盛商行销售被控侵权产品；文中未提及；文中未提及；购买“瀘酒老窖状元红”“百年老窖鉴藏60”“百年老窖8”“百年老窖珍藏”“泸州经典鉴藏”“百年老窖品鉴60”“瀘酒陶坛”各一箱，每箱均为六瓶。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:39:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "74",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\74.json",
+    "record_index": 11,
+    "record_key": "068684cc28d84a9b7f29",
+    "origin_filename": "某乙有限公司;山东某甲有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)浙**民初578号"
+  },
+  "extracted": {
+    "case_number": "(2024)浙**民初578号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "拼多多店铺显示已拼45.6万+罐；已拼18.6万+罐；已拼11.3万+罐；已拼14.2万+罐；已拼20万+罐；已抢40万+罐。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "甲某",
+    "extraction_reason": "defendant_role=mixed_or_unclear：文书中涉及多个被告，田某、乙某、山东丙公司、丁某为生产者或组织者，义乌市戊商行为终端销售者；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知；quantified_data_present=1：文中有具体销量数据；commercial_scale_signal=1：销量数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：\"田某组织生产和销售了全部被诉侵权啤酒\"、\"由山东丙公司生产\"；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：\"拼多多店铺显示已拼45.6万+罐\"、\"已拼20万+罐\"、\"已抢40万+罐\"。"
+  }
+}

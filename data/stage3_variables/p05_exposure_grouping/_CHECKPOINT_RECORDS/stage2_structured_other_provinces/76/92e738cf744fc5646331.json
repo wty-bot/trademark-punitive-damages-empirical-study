@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:42:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "76",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\76.json",
+    "record_index": 11,
+    "record_key": "92e738cf744fc5646331",
+    "origin_filename": "欧派家居集团股份有限公司、魏红琼等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)浙****民初7477号"
+  },
+  "extracted": {
+    "case_number": "(2022)浙****民初7477号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "含“欧派金牌”文字的商品名称、商品图片销售为3款浴霸产品、累计销量超过2万件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "欧派家居集团股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中标注被告为制造商且法院认定其生产行为；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中提到被告曾因同类侵权行为被另案判决；quantified_data_present=1：文书中提供了侵权产品的累计销量数据；commercial_scale_signal=1：累计销量超过2万件显示规模化经营。",
+    "extraction_evidence": "被告角色：被诉侵权产品的外包装盒侧面、产品资料袋及使用说明书的背面标注有“制造商：海盐银晶智能全屋电器厂”；行政处罚：文中未提及；重复侵权：海盐银晶智能全屋电器厂曾因生产标注“深圳欧派金牌厨卫有限公司”“欧派金牌”文字的浴霸产品被原告诉至深圳市罗湖区人民法院；经营规模：含“欧派金牌”文字的商品名称、商品图片销售为3款浴霸产品、累计销量超过2万件。"
+  }
+}

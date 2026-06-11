@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:16:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "113",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+    "record_index": 10,
+    "record_key": "6e74add5e345ebef06b3",
+    "origin_filename": "新疆伊力特实业股份有限公司与郑某、付某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)新**知民初4号"
+  },
+  "extracted": {
+    "case_number": "(2020)新**知民初4号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查获假冒的“伊力老窖（46%vol250ml）”389件（一件10瓶）、“伊力老窖（52%vol500ml）”34件（一件6瓶）、散酒62桶（每桶50kg）",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "新疆伊力特实业股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中描述被告购买包装和散酒，自行封装制造假酒；admin_or_criminal=1：文中有乌苏市公安机关查获和检察院不起诉决定书；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体查获和销售的数量、金额；commercial_scale_signal=1：数据如查获3890瓶假酒，显示规模化经营。",
+    "extraction_evidence": "被告角色相关：郑某从案外人处购买包装标识和散酒并封装；行政处罚相关：乌苏市公安机关查获，检察院不起诉决定书载明制造销售；重复侵权相关：文中未提及；经营规模相关：查获假冒的“伊力老窖（46%vol250ml）”389件、34件、散酒62桶。"
+  }
+}

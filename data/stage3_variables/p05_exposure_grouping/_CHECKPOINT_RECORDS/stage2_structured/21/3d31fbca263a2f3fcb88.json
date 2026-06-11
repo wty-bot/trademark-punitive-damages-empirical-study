@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:57:29",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "21",
+    "source_json_path": "data\\stage2_structured\\21.json",
+    "record_index": 21,
+    "record_key": "3d31fbca263a2f3fcb88",
+    "origin_filename": "西某、中粮集团有限公司侵害商标权纠纷民事一审民事----(2).docx",
+    "case_number": "(2021)陕**知民初668号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初668号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营便利店，为小规模零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续；quantified_data_present=0：文书中无侵权经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：'被告永仁便利店于2018年6月11日，经营者为陈应元，经营范围为烟草零售；预包装食品、散装食品、保健食品零售等。'；其他未提及。"
+  }
+}

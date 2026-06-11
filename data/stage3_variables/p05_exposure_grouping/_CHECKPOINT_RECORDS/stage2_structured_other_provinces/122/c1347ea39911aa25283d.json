@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:32:01",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "122",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\122.json",
+    "record_index": 9,
+    "record_key": "c1347ea39911aa25283d",
+    "origin_filename": "杭州＊＊达体育用品有限公司、李某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初488号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初488号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 99,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "杭州**达体育用品有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在闲鱼平台经营店铺，属于电商经营者，但经营规模不明；admin_or_criminal=99：文书中未明确提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中记载有另案生效判决针对本案被告；quantified_data_present=0：文书中无侵权商品具体数量或金额数据；legal_source_defense=0：被告辩称从拼多多购买产品，但未正式提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：\"被告是涉案闲鱼店铺‘骑迹骑行服定制’的经营者\"；admin_or_criminal：文中未提及；repeat_or_post_notice：\"于2022年11月16日作出生效判决，判决被告李某立即停止销售侵犯原告...注册商标专用权的商品\"；scale_detail_raw：文中未提及；legal_source_defense：\"被告称其从拼多多平台购买了几件涉案产品，在闲鱼二手平台上销售。\""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:50:05",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "11",
+    "source_json_path": "data\\stage2_structured\\11.json",
+    "record_index": 17,
+    "record_key": "f060bd0dadeb5a310360",
+    "origin_filename": "恒安（中国）纸业有限公司、西安市碑林区ＸＸ店侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)陕****知民初421号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初421号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买产品的费用为12元",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事小规模终端销售；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体销售金额数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=2：被告提出合法来源抗辩，法院采信。",
+    "extraction_evidence": "被告角色：经营者为线育芝；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买产品的费用为12元；合法来源抗辩：通过上述证据可以认定其合法来源抗辩成立。"
+  }
+}

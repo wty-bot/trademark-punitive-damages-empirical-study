@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:44:46",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "4",
+    "source_json_path": "data\\stage2_structured\\4.json",
+    "record_index": 5,
+    "record_key": "7c99222093b696d2185d",
+    "origin_filename": "宁波方太厨具有限公司与齐某1、齐某2等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)陕****知民初350号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初350号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "累计评论1649条，交易成功6651件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "宁波方太厨具有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告涉及电商运营，具体角色不明确；admin_or_criminal=1：文书提到李某2侵犯公民个人信息罪刑事判决；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=1：有交易成功6651件等数据；commercial_scale_signal=1：数据6651件显示规模化；legal_source_defense=0：无合法来源抗辩主张。",
+    "extraction_evidence": "被告角色：淘宝网店销售侵权产品；行政处罚：李某2被甘肃省天水市麦积区人民法院刑事判决；经营规模：累计评论1649条，交易成功6651件；重复侵权：文中未提及。"
+  }
+}

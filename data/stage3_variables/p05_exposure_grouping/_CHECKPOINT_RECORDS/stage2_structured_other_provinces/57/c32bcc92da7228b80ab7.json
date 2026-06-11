@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:12:16",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "57",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\57.json",
+    "record_index": 8,
+    "record_key": "c32bcc92da7228b80ab7",
+    "origin_filename": "山东星火教育科技集团股份有限公司与义乌市咯焕电子商务商行等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)沪****民初9067号"
+  },
+  "extracted": {
+    "case_number": "(2022)沪****民初9067号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "第一个商品链接共计销售78,536件、销售金额1,323,461.78元，第二个商品链接共计销售1,295件、销售金额21,542.57元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "山东星火教育科技集团股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告咯焕商行为拼多多平台电商经营者，未明确生产或供货角色；admin_or_criminal=0：文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：第二个链接上架时间在平台通知之前，无证据显示通知后继续侵权；scale=1：销售数据具体且显示规模化经营。",
+    "extraction_evidence": "defendant_role：咯焕商行在寻梦公司经营的拼多多平台开设涉案店铺；admin_or_criminal：文中未提及；repeat_or_post_notice：第二个链接上架时间（2021年8月31日）在星火公司对第一个链接取证过程中...、寻梦公司对第一个链接采取禁售措施之前；scale：第一个商品链接共计销售78,536件、销售金额1,323,461.78元，第二个商品链接共计销售1,295件、销售金额21,542.57元。"
+  }
+}

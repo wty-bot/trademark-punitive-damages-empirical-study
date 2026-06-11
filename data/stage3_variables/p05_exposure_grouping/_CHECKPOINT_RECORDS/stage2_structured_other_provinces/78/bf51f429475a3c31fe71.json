@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:46:43",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "78",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\78.json",
+    "record_index": 11,
+    "record_key": "bf51f429475a3c31fe71",
+    "origin_filename": "广东联塑科技实业有限公司、广东联塑化工有限公司等与江某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)浙**民初1**号"
+  },
+  "extracted": {
+    "case_number": "(2020)浙**民初1**号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "其中标注原告联塑化工公司“LESSO联塑”牌商标胶水的分装、销售额为584208.80元。毛某生产罐体印有“ＬＥＳＳＯ联塑”商标的Ｕ-ＰＶＣ胶合剂共计12480罐，价值63166元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东联塑科技实业有限公司、广东联塑化工有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告毛某以个人名义生产销售侵权产品，是制造者；admin_or_criminal=1：文书记载行政处罚和刑事起诉；admin_criminal_same_defendant=1：行政处罚和刑事针对本案被告；repeat_or_post_notice=1：行政处罚后被告继续侵权；repeat_notice_same_defendant=1：证据针对本案被告；quantified_data_present=1：有销售额和生产数量数据；commercial_scale_signal=1：销售额58万元，生产12480罐，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告毛某在庭审中自认涉案侵权产品的生产、销售均以其个人名义进行；2020年1月13日，江山市市场监督管理局对被告塑固经营部作出责令立即停止侵权行为，并处罚款35万元上缴国库的行政处罚；2020年11月6日，衢州市人民检察院以被告人毛某犯假冒注册商标罪向本院提起公诉；被告毛某在因涉案侵权产品被江山市市场监督管理局行政处罚后，时隔数月又重新租赁厂房、购买设备、雇佣工人继续实施侵权行为；其中标注原告联塑化工公司“LESSO联塑”牌商标胶水的分装、销售额为584208.80元；毛某未经“ＬＥＳＳＯ联塑”商标所有人许可，雇佣他人生产罐体印有“ＬＥＳＳＯ联塑”商标的Ｕ-ＰＶＣ胶合剂共计12480罐，价值63166元。"
+  }
+}

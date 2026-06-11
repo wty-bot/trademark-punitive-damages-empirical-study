@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:56:01",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "84",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+    "record_index": 0,
+    "record_key": "2869fc0088c296e542cb",
+    "origin_filename": "七波辉（中国）有限公司与晋江市蓝豚鞋服商贸有限公司、许某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)闽**民初11**号"
+  },
+  "extracted": {
+    "case_number": "(2019)闽**民初11**号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "在“拼多多”平台上的“尚品童鞋店”购买旅游鞋一双（价格49.9元，已拼13068件）",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "七波辉（中国）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：蓝豚公司为制造商，文书中载明其生产被控侵权产品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文书中有关于销售数量的数据如“已拼13068件”；commercial_scale_signal=99：数据为销售端数量，未直接显示被告规模化经营，无法判断；legal_source_defense=2：林晨公司提出合法来源抗辩，法院采信其不承担赔偿责任。",
+    "extraction_evidence": "被告角色：“吊牌、合格证及鞋盒均载明制造商为蓝豚公司”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：“价格49.9元，已拼13068件”"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:05:22",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 0,
+    "record_key": "205c65913c3f7f94593c",
+    "origin_filename": "安徽某公司;广州某公司;上海某公司;吴某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)沪****民初1761号"
+  },
+  "extracted": {
+    "case_number": "(2024)沪****民初1761号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被诉商品销售数量共计70件、销售金额共计1,391.62元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "广州某公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告是电商销售者且销售数据小，属终端零售；admin_or_criminal=0: 文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1: 被告收到警告函和承诺函后再次侵权；scale=0: 销售70件金额1,391.62元，属小额零售。",
+    "extraction_evidence": "被告角色：某甲公司销售的商品属未经许可在同种商品上使用与涉案商标相同商标的侵权商品；重复侵权：2020年4月广州某公司发函要求停止侵权，某甲公司出具《承诺函》；规模数据：被诉商品销售数量共计70件、销售金额共计1,391.62元；行政处罚：文中未提及；合法来源：两被告未能证明合法来源。"
+  }
+}

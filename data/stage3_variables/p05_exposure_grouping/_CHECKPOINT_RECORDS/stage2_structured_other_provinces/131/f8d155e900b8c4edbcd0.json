@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:48:23",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "131",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+    "record_index": 1,
+    "record_key": "f8d155e900b8c4edbcd0",
+    "origin_filename": "合肥荣事达小家电有限公司与佛山市顺德区容桂超宝电器厂、中山市平头哥电器有限公司、荣仕达电器有限公司等侵害商标权纠纷一案民事一审----.docx",
+    "case_number": "(2020)粤****民初10878号"
+  },
+  "extracted": {
+    "case_number": "(2020)粤****民初10878号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "30天内2047台成交；已售77997台",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "合肥荣事达小家电有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:法院认定平头哥公司和荣仕达公司生产侵权产品；admin_or_criminal=1:文中提到针对平头哥公司的行政处罚；repeat_or_post_notice=0:无相关记载；scale=1:销量数据显示规模化经营",
+    "extraction_evidence": "可以认定本案电饭锅为超宝电器厂销售，平头哥公司、荣仕达公司生产；2020年5月18日，中山市工商行政管理局以平头哥公司实施《中华人民共和国反不正当竞争法》第六条规定的混淆行为为由作出行政处罚；30天内2047台成交；已售77997台"
+  }
+}

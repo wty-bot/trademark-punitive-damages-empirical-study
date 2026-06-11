@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:46:08",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "5",
+    "source_json_path": "data\\stage2_structured\\5.json",
+    "record_index": 19,
+    "record_key": "3942947a71af4a8f516c",
+    "origin_filename": "ｘ公司与ｘ公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)陕****知民初203号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初203号",
+    "defendant_role": "unknown",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "x公司",
+    "extraction_reason": "defendant_role=unknown: 文书中未明确被告在侵权链条中的角色；admin_or_criminal=0: 文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0: 文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0: 无数据显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "另查明，x公司经营范围包括对外承包工程、建筑装饰材料销售、住宅室内装饰装修、建设工程施工等；文中未提及行政处罚或刑事关联；文中未提及重复侵权；文中未提及侵权行为的数量或金额数据。"
+  }
+}

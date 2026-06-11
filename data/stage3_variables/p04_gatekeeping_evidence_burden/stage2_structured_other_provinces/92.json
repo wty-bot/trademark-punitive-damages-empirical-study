@@ -1,0 +1,89 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:40:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 11,
+      "record_key": "8642ba3f9208fe2676e8",
+      "origin_filename": "样样好餐饮管理（深圳）有限公司与东营区尚茶饮品店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)鲁**民初624号"
+    },
+    "extracted": {
+      "case_number": "(2018)鲁**民初624号",
+      "malice_found": 1,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定尚茶饮品店在法院判决解除合同后未停止使用商标，继续侵权，侵权恶意明显。",
+      "serious_circumstances_reason": "文中未提及。",
+      "base_reason": "法院认定原告的实际损失和被告的侵权获利均难以确定，无法确定惩罚性赔偿的计算基数。",
+      "gatekeeping_reason": "恶意=1+法院认定侵权恶意明显；情节严重=99+文中未提及情节严重认定；基数=0+实际损失和侵权获利均难以确定；主要理由=no_calculation_base；举证门槛=1+法院明确因损失和获利难以确定；法定赔偿替代=1+法院因基数难以确定而酌定赔偿。",
+      "gatekeeping_evidence": "恶意：'尚茶饮品店在法院判决解除特许经营合同后的半年时间内，未按照法院判决内容和特许合同的约定立即停止使用涉案商标，依然在其店铺外墙墙面、店内门帘、宣传图片、墙纸、形象墙、员工工作服等处大量使用涉案商标，侵权恶意明显。'；计算基数：'鉴于原告的实际损失和被告的侵权获利均难以确定，本院在法律规定的幅度范围内，根据尚茶饮品店侵权行为的性质、地域范围、侵权持续时间、参考商标许可使用费等因素，酌定赔偿数额为4万元，包含因本案维权产生的合理开支。'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 13,
+      "record_key": "a0e227a70f31795e22bb",
+      "origin_filename": "美盛农资（北京）有限公司与新美盛化工（青岛）有限公司、青岛中天化工科技有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)鲁**民初973号"
+    },
+    "extracted": {
+      "case_number": "(2017)鲁**民初973号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 14,
+      "record_key": "428651e185f46a3f27cc",
+      "origin_filename": "苏酒集团贸易股份有限公司与泰某1、泰某2侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)鲁**民初191号"
+    },
+    "extracted": {
+      "case_number": "(2017)鲁**民初191号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:59:48",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "24",
+    "source_json_path": "data\\stage2_structured\\24.json",
+    "record_index": 16,
+    "record_key": "1c13169c732989dd8c2e",
+    "origin_filename": "柏瑞润兴科技发展有限公司与西某沣东新城辉煌时代五金机电经销部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2057号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2057号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "柏瑞润兴（北京）科技发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是五金机电经销部，销售侵权产品，无生产描述；admin_or_criminal=0:文中无行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知证据；quantified_data_present=0:仅有单次购买数据，无具体经营数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=0:被告未提出抗辩",
+    "extraction_evidence": "被告角色：‘被告在其经营的“西安蓝灵商贸有限公司 卫浴水暖”店铺内大量销售标有“”、“”图形及“六防式潜艇地漏”、“六防式潜水艇地漏”字样的地漏。’；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：‘王某在该店铺内购买了包装盒标有“六防式潜艇地漏”、“六防式潜水艇地漏”字样的地漏各一个，在用支付宝付款（60元）后当场取得该店出具的销售单一张。’"
+  }
+}

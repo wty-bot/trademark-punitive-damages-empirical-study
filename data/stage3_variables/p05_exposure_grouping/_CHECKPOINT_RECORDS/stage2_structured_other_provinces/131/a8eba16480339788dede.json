@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:49:15",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "131",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+    "record_index": 14,
+    "record_key": "a8eba16480339788dede",
+    "origin_filename": "济南优再社家具制造有限公司、成都三鑫鼎高家具有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)粤****民初24180号"
+  },
+  "extracted": {
+    "case_number": "(2020)粤****民初24180号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "济南优再社家具制造有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是家具制造公司，有加工和销售业务；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告投诉后被告继续侵权；quantified_data_present=0：无侵权经营数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role：被告的经营范围为“加工、销售：实木家具、板式家具、沙发、床垫”；repeat_or_post_notice：原告于2020年7月8日向展会主办方及驻展知识产权办公室投诉之后，其仍通过派发相关宣传册等方式大规模使用标识；admin_or_criminal、quantified_data_present、commercial_scale_signal、legal_source_defense文中未提及"
+  }
+}

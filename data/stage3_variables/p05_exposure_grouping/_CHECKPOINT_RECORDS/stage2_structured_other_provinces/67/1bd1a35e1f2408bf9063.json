@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:27:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "67",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+    "record_index": 1,
+    "record_key": "1bd1a35e1f2408bf9063",
+    "origin_filename": "原告路易威登马利蒂诉被告沈阳时尚商业有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**6)辽**民初130号"
+  },
+  "extracted": {
+    "case_number": "(2**6)辽**民初130号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "路易威登马利蒂",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告是市场运营公司，有批发零售经营范围，但实际角色为市场管理者，法院视其为销售者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：2013年调解后2015年再次发现侵权，属于重复侵权；quantified_data_present=0：文书中没有被告侵权经营数量或金额数据",
+    "extraction_evidence": "defendant_role：由于无法确定有其他经营主体的存在，在被告的经营场所内原告购买到的被诉侵权商品，应视为被告的销售行为；repeat_or_post_notice：被告时尚公司在原告起诉且由法院组织双方调解后，在其经营的市场内再次出现售假行为；admin_or_criminal：文中未提及；commercial_scale_signal：文中未提及"
+  }
+}

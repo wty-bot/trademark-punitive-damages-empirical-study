@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:41:58",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "76",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\76.json",
+    "record_index": 1,
+    "record_key": "a25981909657eb44aa3f",
+    "origin_filename": "仁和（集团）发展有限公司、银川佰氏中方医药有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)浙**民初976号"
+  },
+  "extracted": {
+    "case_number": "(2022)浙**民初976号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "月销量300＋，已售出340；月销量2，总销量5；月销量100＋，累计评价44",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "仁和（集团）发展有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:被告佰氏中方公司是生产者，仁瑞公司和广粤堂公司是委托生产方和品牌经营方；admin_or_criminal=0:文书中仅提到针对公司名称的责令整改，无针对商标侵权的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无另案判决、警告函或通知后继续侵权的记载；quantified_data_present=1:公证书中记载了具体销售数量如月销量300+；commercial_scale_signal=0:销售数据显示月销量300+等，未达到规模化经营标准；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色:佰氏中方公司受广粤堂公司、仁瑞公司委托生产侵权产品；行政处罚:仁和公司向广州市白云区市场监管局投诉，发出责令整改通知书；重复侵权:文中未提及；经营规模:月销量300＋，已售出340"
+  }
+}

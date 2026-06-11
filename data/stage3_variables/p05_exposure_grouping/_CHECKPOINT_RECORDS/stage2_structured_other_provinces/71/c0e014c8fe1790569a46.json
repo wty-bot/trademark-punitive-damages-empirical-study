@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:32:46",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "71",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\71.json",
+    "record_index": 0,
+    "record_key": "c0e014c8fe1790569a46",
+    "origin_filename": "上某司、显某司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)苏****民初8631号"
+  },
+  "extracted": {
+    "case_number": "(2023)苏****民初8631号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "合同含税总价665559.74元；被告显某司供货一批价值55017元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "上某司",
+    "extraction_reason": "defendant_role=source_or_controller：被告显某司及分公司生产侵权产品；admin_or_criminal=0：文中未涉及行政处罚；repeat_or_post_notice=1：存在调解协议后继续侵权；quantified_data_present=1：有合同总价和供货金额数据；commercial_scale_signal=0：数据显示单次供货，未达到规模化；legal_source_defense=1：被告提出合法来源抗辩但未被采信。",
+    "extraction_evidence": "被告角色：案涉产品上明确标注生产企业名称为其曾用名；行政处罚：文中未提及；重复侵权：约定‘被告显XX司、上XX分公司、夏某某自2023年4月15日起停止在经营活动中使用...’；经营规模：合同含税总价665559.74元。"
+  }
+}

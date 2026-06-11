@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:50:40",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "12",
+    "source_json_path": "data\\stage2_structured\\12.json",
+    "record_index": 10,
+    "record_key": "51b502cfea82b61012de",
+    "origin_filename": "烟台张裕葡萄酿酒股份有限公司与西安市雁塔区金铭仁烟酒店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)陕****知民初75号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初75号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "烟台张裕葡萄酿酒股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为烟酒店零售个体户；admin_or_criminal=0：文中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续记载；quantified_data_present=0：文中无具体经营数量或金额数据；commercial_scale_signal=99：无法判断规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未获采信。",
+    "extraction_evidence": "被告角色：‘被告注册日期为2016年7月4日，经营范围包括食品经营；卷烟、雪茄烟的零售。’；行政处罚或刑事关联：文中未提及；重复侵权：文中未提及；经营规模：文中未提及具体数据。"
+  }
+}

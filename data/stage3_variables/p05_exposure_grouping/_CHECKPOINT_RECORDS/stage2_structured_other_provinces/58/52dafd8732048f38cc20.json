@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:13:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "58",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\58.json",
+    "record_index": 1,
+    "record_key": "52dafd8732048f38cc20",
+    "origin_filename": "上海新型建材岩棉有限公司与上海翼堃新型建材有限公司等侵害商标权、不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2020)沪****民初18871号"
+  },
+  "extracted": {
+    "case_number": "(2020)沪****民初18871号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查获侵权产品1275包；查获耐火材料1210包，库存货值27005元，销售667包金额10899.5元；发货清单1877包总价35137.44元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海新型建材岩棉有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 被告生产、销售侵权产品，是生产者或控制者；admin_or_criminal=1: 文书明确提到针对被告的行政处罚；repeat=1: 被告行政查处后继续侵权，且有之前侵权记录；scale=1: 查获数量达千余包，销售额数万元，显示规模化。",
+    "extraction_evidence": "被告角色：委托案外人常州市E有限公司帮助其生产岩棉耐火材料；行政处罚：上海市青浦区市场监督管理局以假冒注册商标为由,对被告翼堃作出行政处罚。；重复侵权：被告翼堃公司在2020年4月26日因侵犯原告商标权被行政查处后,时隔不足3月,又于2020年7月15日再次被发现生产、销售侵权产品。；经营规模：查获上述侵权“樱花岩棉”产品1275包。"
+  }
+}

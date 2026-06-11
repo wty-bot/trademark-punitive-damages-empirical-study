@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:58:19",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "22",
+    "source_json_path": "data\\stage2_structured\\22.json",
+    "record_index": 19,
+    "record_key": "5eab3de0c06800f567c6",
+    "origin_filename": "西安市阎良区融金商行、泸州老窖股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初611号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初611号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "扣押‘泸州老窖’特曲酒500ml一瓶",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为小规模零售个体户；admin_or_criminal=0:文书仅提及行政指导告诫，无行政处罚决定书；repeat_or_post_notice=0:无重复侵权或通知后继续记载；quantified_data_present=1:有扣押1瓶的数据；commercial_scale_signal=0:扣押量小，显示小额零售；legal_source_defense=1:被告提出合法来源抗辩但未采信。",
+    "extraction_evidence": "被告角色：'该商行用于销售的1瓶‘泸州老窖特曲’白酒'；行政处罚：'西安市阎良区市场监督管理局向被告出具《行政指导告诫书》'；重复侵权：文中未提及；经营规模：'扣押‘泸州老窖’特曲酒500ml一瓶'"
+  }
+}

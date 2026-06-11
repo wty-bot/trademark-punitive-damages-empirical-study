@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:23:29",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "63",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+    "record_index": 1,
+    "record_key": "07acb8ecc5c760a98bf8",
+    "origin_filename": "山西某甲厂股份有限公司;山西某乙厂股份有限公司;中方县某有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2026)晋****知民初5号"
+  },
+  "extracted": {
+    "case_number": "(2026)晋****知民初5号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "行政处罚生产600箱（42%vol/475mlx6盒）；抖音销售已售360瓶、42瓶、717瓶，销售额32,036.3元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "山西某甲厂股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文中有‘某乙厂公司生产’表述；admin_or_criminal=1：有针对某乙厂公司的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚明确针对本案被告；repeat_or_post_notice=1：行政处罚后再次实施相同侵权行为；repeat_notice_same_defendant=1：重复侵权证据针对本案被告；quantified_data_present=1：有具体销售数量和金额数据；commercial_scale_signal=1：生产600箱、销售上千瓶显示规模化经营；scale_detail_raw=摘录规模数据；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=山西某甲厂股份有限公司",
+    "extraction_evidence": "被告角色：‘某乙厂公司生产’、‘生产时间为2025年5月6日’；行政处罚：‘2025年7月21日，汾阳市市场监督管理局对某乙厂公司作出文号为汾阳市监处罚〔2025〕**号的行政处罚决定书’；重复侵权：‘某乙厂公司于2025年7月21日便因其生产的‘**青花’白酒的酒瓶与某甲厂公司第19506648号商标相近似而被施以行政处罚，但时至2025年10月27日，某甲厂公司代理人仍可在面向不特定公众的网络电商平台‘抖音商城’上购买到由其生产的、侵犯了某甲厂公司第19506648号商标专用权的‘青花**酒’’；经营规模：‘‘**青花’白酒是当事人于2024年12月8日生产，共计生产了600箱’、‘已售360瓶’、‘销售额共计32,036.3元’"
+  }
+}

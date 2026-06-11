@@ -1,0 +1,452 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:52:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 0,
+      "record_key": "9efde55fac4941e54312",
+      "origin_filename": "卡尔文·克雷恩商与深圳市凯文克莱电子商务有限公司、厦门塞瑞达电子商务有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2015)青知民初字第6号"
+    },
+    "extracted": {
+      "case_number": "(2015)青知民初字第6号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "总销售数量为3193件，总销售额在107万元以上",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "卡尔文·克雷恩商标托管（CALVINKLEINTRADEMARKTRUST）",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告为电商公司及个人股东，角色为销售者但未明确生产；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知记录；scale=1：有具体数量数据",
+      "extraction_evidence": "被告凯文克莱公司开办的网店系专门销售“CalvinKleinJeans”、“CK”、“CalvinKlein”系列产品的天猫店铺；总销售数量为3193件，总销售额在107万元以上"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:52:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 1,
+      "record_key": "b3d7b8e2554c2493599c",
+      "origin_filename": "卡某·克雷恩商与厦门塞瑞达电子商务有限公司、陈某侵害商标权纠纷一审民事----(4).docx",
+      "case_number": "(2015)青知民初字第12号"
+    },
+    "extracted": {
+      "case_number": "(2015)青知民初字第12号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "总销售数量为17723件，总销售额在590万元以上",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "卡某·克雷恩商标托管",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为天猫网店经营者，电商平台销售，但未明确其是否控制货源；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的证据；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=1：数据显示总销售数量17723件、总销售额590万元以上，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：‘厦门塞瑞达电子商务有限公司在天猫网络平台的“塞瑞达服饰专营店”大量销售侵犯卡某·克雷恩商标托管注册商标专用权的服装’；规模数据：‘总销售数量为17723件，总销售额在590万元以上’"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:52:57",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 2,
+      "record_key": "682bcbc536055835e6a2",
+      "origin_filename": "卡某·克雷恩商与厦门塞瑞达电子商务有限公司、陈某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2015)青知民初字第13号"
+    },
+    "extracted": {
+      "case_number": "(2015)青知民初字第13号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "总销售数量为17723件，总销售额在590万元以上",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "卡某·克雷恩商标托管",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是天猫网店电商经营者，经营规模在角色描述中未明确；admin_or_criminal=0：文书中没有提到针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中没有记载重复侵权或通知后继续侵权；commercial_scale_signal=1：数据显示销售额590万元以上，销量17723件，足以显示规模化经营。",
+      "extraction_evidence": "被告角色：侵权产品系被告塞瑞达公司所销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：总销售数量为17723件，总销售额在590万元以上。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:10",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 3,
+      "record_key": "656c50a461d7eb44e630",
+      "origin_filename": "卡某·克雷恩商与厦门立帆商贸有限公司、厦门塞瑞达电子商务有限公司等侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2015)青知民初字第10号"
+    },
+    "extracted": {
+      "case_number": "(2015)青知民初字第10号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "总销售数量为16434件，总销售额在467万以上",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "卡某·克雷恩商标托管",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告立帆公司经营范围包括网上批发、零售，实际从事天猫网店销售侵权商品，但文书中未明确其生产或供货角色；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；scale=1：文书中提供了具体销售数据，如销量和销售额，显示规模化经营。",
+      "extraction_evidence": "被告角色：\"立帆服饰专营店\"大量销售侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：\"总销售数量为16434件，总销售额在467万以上\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 4,
+      "record_key": "21d4eaa03ce1fbcdde82",
+      "origin_filename": "卡某·克雷恩商与厦门立帆商贸有限公司、厦门塞瑞达电子商务有限公司等侵害商标权纠纷一审民事----(2).docx",
+      "case_number": "(2015)青知民初字第9号"
+    },
+    "extracted": {
+      "case_number": "(2015)青知民初字第9号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "立帆服饰专营店在2014年9月3日显示销售的侵权商品包括T恤、牛仔裤、卫衣等44种商品，总销售数量为15356件，总销售额在436万元以上；在2014年9月15日显示销售的侵权商品包括T恤、牛仔裤等57种商品，总销售数量为16434件，总销售额在467万以上。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "卡某·克雷恩商标托管",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是天猫网店经营者，经营规模明确但角色为销售者，非生产者或终端零售个体户；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=1：数据显示总销售额数百万元，显示规模化经营。",
+      "extraction_evidence": "被告角色：天猫网店经营者营业执照信息显示该网店的公司名称为“立帆服饰专营店”，其经营主体为厦门立帆商贸有限公司。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：立帆服饰专营店在2014年9月3日显示销售的侵权商品包括T恤、牛仔裤、卫衣等44种商品，总销售数量为15356件，总销售额在436万元以上；在2014年9月15日显示销售的侵权商品包括T恤、牛仔裤等57种商品，总销售数量为16434件，总销售额在467万以上。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:31",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 5,
+      "record_key": "34faf4db4b667cc78bc2",
+      "origin_filename": "卡某·克雷恩商与厦门立帆商贸有限公司、厦门塞瑞达电子商务有限公司等侵害商标权纠纷一审民事----(3).docx",
+      "case_number": "(2015)青知民初字第8号"
+    },
+    "extracted": {
+      "case_number": "(2015)青知民初字第8号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "总销售数量为16434件，总销售额在467万以上",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "卡某·克雷恩商标托管",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电商经营者销售侵权商品；admin_or_criminal=0：无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=1：有具体销售数量和金额数据；commercial_scale_signal=1：数据显示规模化经营",
+      "extraction_evidence": "被告角色：侵权产品系被告立帆公司所销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：总销售数量为16434件，总销售额在467万以上"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:41",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 6,
+      "record_key": "91ce402f93dd82627bc4",
+      "origin_filename": "卡某·克雷恩商与厦门立帆商贸有限公司、厦门塞瑞达电子商务有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2015)青知民初字第11号"
+    },
+    "extracted": {
+      "case_number": "(2015)青知民初字第11号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "总销售数量为16434件，总销售额在467万以上",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "卡某·克雷恩商标托管",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是天猫网店经营者，销售侵权产品；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续证据；scale=1：数据显示规模化经营",
+      "extraction_evidence": "被告立帆公司经营天猫网店销售侵权商品；总销售数量为16434件，总销售额在467万以上；文中未提及行政处罚和重复侵权"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 7,
+      "record_key": "c13ec9facc59397002f5",
+      "origin_filename": "卡某·克雷恩商与深圳市凯文克莱电子商务有限公司、厦门塞瑞达电子商务有限公司等侵害商标权纠纷一审民事----(5).docx",
+      "case_number": "(2015)青知民初字第7号"
+    },
+    "extracted": {
+      "case_number": "(2015)青知民初字第7号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "总销售数量为3193件，总销售额在107万元以上",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "卡某·克雷恩商标托管",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为天猫网店经营者，从事电商销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=1：销售3193件、107万元以上显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "经营规模：总销售数量为3193件，总销售额在107万元以上；被告角色：被告凯文克莱公司开办的网店系专门销售系列产品的天猫店铺；行政处罚：文中未提及；重复侵权：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:38",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 8,
+      "record_key": "75f602e2714655319626",
+      "origin_filename": "卡某·克雷恩商与深圳市凯文克莱电子商务有限公司、厦门塞瑞达电子商务有限公司等侵害商标权纠纷一审民事----(6).docx",
+      "case_number": "(2015)青知民初字第5号"
+    },
+    "extracted": {
+      "case_number": "(2015)青知民初字第5号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "总销售数量为3193件，总销售额在107万元以上",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "卡某·克雷恩商标托管",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是天猫网店经营者，销售侵权商品；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=1：销售数据3193件和107万元以上显示规模化经营。",
+      "extraction_evidence": "被告角色：天猫网店经营者营业执照信息显示该网店的公司名称为“凯文克莱服饰专营店”，其经营主体为深圳市凯文克莱电子商务有限公司。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：总销售数量为3193件，总销售额在107万元以上。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 9,
+      "record_key": "a2dc806daa50deecc32c",
+      "origin_filename": "卡某·克雷恩商与深圳市凯文克莱电子商务有限公司、厦门塞瑞达电子商务有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2015)青知民初字第22号"
+    },
+    "extracted": {
+      "case_number": "(2015)青知民初字第22号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "总销售数量为3193件，总销售额在107万元以上",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "卡某·克雷恩商标托管",
+      "extraction_reason": "defendant_role=ecommerce_uncertain: 被告为天猫网店经营者，销售侵权商品；admin_or_criminal=0: 文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；quantified_data_present=1: 文中有具体销售数量和金额数据；commercial_scale_signal=1: 数据显示规模化经营",
+      "extraction_evidence": "被告角色：被告凯文克莱公司经营天猫网店“凯文克莱服饰专营店”销售侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：总销售数量为3193件，总销售额在107万元以上"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:51",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 10,
+      "record_key": "9dc5604680a182ba8656",
+      "origin_filename": "山东福胶集团东阿镇阿胶有限公司与吴某商标权侵权纠纷一审民事----.docx",
+      "case_number": "(2015)济民三初字第666号"
+    },
+    "extracted": {
+      "case_number": "(2015)济民三初字第666号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "共计480盒，货值75600元。被告人吴某收取了销售假冒福胶东阿镇阿胶公司生产的“福牌”阿胶货款共55200元，还有价值20400元的“福牌”阿胶被扣押。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山东福胶集团东阿镇阿胶有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是自然人销售假冒阿胶，从事销售行为；admin_or_criminal=1：文书中提到针对被告的刑事判决；repeat_or_post_notice=1：有针对本案被告的另案刑事判决涉及同一商标；quantified_data_present=1：文中有具体数量和金额数据；commercial_scale_signal=0：数据未显示规模化经营。",
+      "extraction_evidence": "被告角色：销售假冒福胶东阿镇阿胶公司生产的“福牌”阿胶；行政处罚：被告吴某因涉嫌犯销售假药罪被刑事拘留并判处有期徒刑；重复侵权：刑事案件中涉及假冒“福牌”阿胶产品使用与涉案商标相同的标识；经营规模：共计480盒，货值75600元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 11,
+      "record_key": "e7e0be9a44463c78e667",
+      "origin_filename": "样样好餐饮管理（深圳）有限公司与东营区尚茶饮品店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)鲁**民初624号"
+    },
+    "extracted": {
+      "case_number": "(2018)鲁**民初624号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "样样好餐饮管理（深圳）有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是终端零售饮品店，营业执照显示经营范围为饮品销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：合同终止后法院判决停止使用商标后继续侵权；quantified_data_present=0：文中无侵权行为具体数量或金额数据；commercial_scale_signal=99：无数据可判断规模化。",
+      "extraction_evidence": "被告角色：\"尚茶饮品店成立于2015年6月23日，经营范围为饮品销售\"；行政处罚：文中未提及；重复侵权：\"尚茶饮品店在法院判决解除特许经营合同后的半年时间内，未按照法院判决内容和特许合同的约定立即停止使用涉案商标\"；经营规模：文中未提及具体数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:42",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 12,
+      "record_key": "d4ecd27675d3c1fb506f",
+      "origin_filename": "河北养元智汇饮品股份有限公司与山东牛太太乳业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2016)鲁**民初112号"
+    },
+    "extracted": {
+      "case_number": "(2016)鲁**民初112号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "河北养元智汇饮品股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书中明确被告生产侵权产品；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中提到被告在之前的判决后继续侵权，有另案生效判决；quantified_data_present=0：文中无具体侵权数量或金额数据；commercial_scale_signal=99：无数据，无法判断",
+      "extraction_evidence": "被告角色：文中写明“被告牛太太公司生产、销售的被诉侵权产品”；行政处罚：文中未提及；重复侵权：文中写明“原告养元公司因与被告牛太太公司、周焕博不正当竞争纠纷一案...判令被告牛太太公司自判决生效之日起十日内赔偿养元公司经济损失18万元”；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:54:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 13,
+      "record_key": "735be72e9790773d1fc6",
+      "origin_filename": "美盛农资（北京）有限公司与新美盛化工（青岛）有限公司、青岛中天化工科技有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)鲁**民初973号"
+    },
+    "extracted": {
+      "case_number": "(2017)鲁**民初973号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "美盛农资（北京）有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书中明确被告新美盛公司是侵权产品的生产者；admin_or_criminal=1：文书中提到新美盛公司受到质监部门处罚；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；scale=0：文书中无具体数量或金额数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色证据：'新美盛公司直接实施了生产侵权产品的行为，是侵权产品的制造者'；行政处罚证据：'新美盛公司生产的部分复合肥产品经检验不合格，受到质监部门处罚并在相关网站公示。'；重复侵权证据：文中未提及；经营规模证据：文中未提及；合法来源抗辩证据：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:54:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "92",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+      "record_index": 14,
+      "record_key": "cb614f1c1989a6be4f52",
+      "origin_filename": "苏酒集团贸易股份有限公司与泰某1、泰某2侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)鲁**民初191号"
+    },
+    "extracted": {
+      "case_number": "(2017)鲁**民初191号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "苏酒集团贸易股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书认定御缘酒厂为生产者；admin_or_criminal=0：无行政处罚或刑事关联记载；repeat_or_post_notice=1：有另案起诉记录；quantified_data_present=0：无侵权行为经营数据；commercial_scale_signal=0：无数据支持规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：本院认定御缘酒厂系被诉侵权商品的生产者；行政处罚：文中未提及；重复侵权：被告御缘酒厂曾因商标侵权被原告苏酒集团公司起诉；经营规模：文中未提及"
+    }
+  }
+]

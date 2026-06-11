@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:24:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "65",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\65.json",
+    "record_index": 6,
+    "record_key": "e32646f362657e8e9571",
+    "origin_filename": "孙伟杰与李佳琪侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)辽****民初482号"
+  },
+  "extracted": {
+    "case_number": "(2023)辽****民初482号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "孙某某",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在拼多多平台经营店铺，但经营规模不明；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无具体数量或金额数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：‘被告李某某在‘拼多多’上销售’；admin_or_criminal：‘文中未提及’；repeat_or_post_notice：‘文中未提及’；quantified_data_present：‘原告主张...本院不予采信’；legal_source_defense：‘文中未提及’。"
+  }
+}

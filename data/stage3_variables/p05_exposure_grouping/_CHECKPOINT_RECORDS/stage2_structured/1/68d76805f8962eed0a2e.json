@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:42:54",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "1",
+    "source_json_path": "data\\stage2_structured\\1.json",
+    "record_index": 1,
+    "record_key": "68d76805f8962eed0a2e",
+    "origin_filename": "上海某有限公司等与万唯原创文化传播(陕西)有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)陕****知民初364号"
+  },
+  "extracted": {
+    "case_number": "(2025)陕****知民初364号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "万唯原创文化传播(陕西)有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告某某百货店为个体工商户，从事零售业务，销售侵权商品；admin_or_criminal=0:文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0:文书中无侵权行为的具体数量或金额数据",
+    "extraction_evidence": "defendant_role:某某网店经营者证照信息显示，某某店铺企业名称为某某百货店（个体工商户）；其他:文中未提及"
+  }
+}

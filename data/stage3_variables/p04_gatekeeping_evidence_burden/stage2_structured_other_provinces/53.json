@@ -1,0 +1,466 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 0,
+      "record_key": "fa1eb3c73ed38acc96fd",
+      "origin_filename": "中国某某汽车集团有限公司与天津某某石油化工有限公司、河北某某润滑油科技有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)津****民初5918号"
+    },
+    "extracted": {
+      "case_number": "(2024)津****民初5918号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:51:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 5,
+      "record_key": "2164f064b25d4223b4d6",
+      "origin_filename": "北京某某科技股份有限公司与包某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)津****民初11858号"
+    },
+    "extracted": {
+      "case_number": "(2024)津****民初11858号",
+      "malice_found": 1,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_serious_circumstances",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "被告在加盟合同解除后仍使用原告商标，具有侵权故意",
+      "serious_circumstances_reason": "结合在案证据尚不足以认定被告的行为构成情节严重",
+      "base_reason": "原告未举证证明其因侵权所受损失、被告因侵权所获利益，计算基数无法确定",
+      "gatekeeping_reason": "恶意=1+理由：被告在加盟合同解除后仍使用原告商标，具有侵权故意；情节严重=0+理由：证据不足以认定情节严重；基数=0+理由：原告未举证证明损失或获利，基数无法确定；主要理由=no_serious_circumstances；举证门槛=0+理由：驳回惩罚性赔偿的理由是情节严重不足，而非基数证据不足；法定赔偿替代=1+理由：因损失或获利难以确定，法院适用酌定赔偿",
+      "gatekeeping_evidence": "恶意：'被告妻子曾与原告签订加盟合同使用涉案商标，在合同解除后被告仍使用原告的商标，具有侵权的故意'；情节严重：'结合在案证据尚不足以认定被告的行为构成情节严重'；不支持惩罚性赔偿：'故对于原告要求适用惩罚性赔偿的主张本院不予支持'；计算基数：'某某公司未举证证明其因侵权所受损失、被告因侵权所获利益'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:51:37",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 6,
+      "record_key": "b67b42031e6881c7cede",
+      "origin_filename": "北京某某科技股份有限公司与天津市宁河区某某用品店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)津****民初11639号"
+    },
+    "extracted": {
+      "case_number": "(2024)津****民初11639号",
+      "malice_found": 1,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_serious_circumstances",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定被告的前夫曾与原告签订加盟合同使用涉案商标，在合同解除后仍使用原告的商标被诉和解后，被告经营仍未全部清除使用痕迹，具有侵权的故意",
+      "serious_circumstances_reason": "法院认为结合在案证据尚不足以认定被告的行为构成情节严重",
+      "base_reason": "法院未认定存在可用于惩罚性赔偿的计算基数，因原告未举证证明因侵权所受损失、被告因侵权所获利益",
+      "gatekeeping_reason": "恶意=1，法院认定了侵权故意；情节严重=0，法院认为证据不足以认定情节严重；基数=0，法院未认定存在计算基数；主要理由=no_serious_circumstances；举证门槛=0，驳回理由与基数证明困难无关；法定赔偿替代=1，法院因损失和获利难以确定而酌定赔偿",
+      "gatekeeping_evidence": "恶意：'本院认为被告的前夫曾与原告签订加盟合同使用涉案商标，在合同解除后仍使用原告的商标被诉和解后，被告经营仍未全部清除使用痕迹，具有侵权的故意'；情节严重：'不过，本院认为，结合在案证据尚不足以认定被告的行为构成情节严重'；基数：'本案中，某某公司未举证证明其因侵权所受损失、某丁店因侵权所获利益'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:51:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 7,
+      "record_key": "b0fe97c9e679cc676037",
+      "origin_filename": "北京某某食品有限公司、天津市宁河区某某调味品厂侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)津****民初24316号"
+    },
+    "extracted": {
+      "case_number": "(2023)津****民初24316号",
+      "malice_found": 1,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定被告具有侵权故意，理由包括：被告法定代表人曾为原告前员工，明知原告商标在先权利；被告在知道商标权利不稳定时仍获取授权，未合理避让，抱以放任混淆结果的态度。",
+      "serious_circumstances_reason": "法院认为原告未能提交证据证明侵权情节严重。",
+      "base_reason": "法院认为在案证据难以证明原告实际损失和被告侵权获利，无法确定惩罚性赔偿计算基数。",
+      "gatekeeping_reason": "恶意=1，法院认定被告具有侵权故意；情节严重=0，法院认为原告未证明情节严重；基数=0，法院认为损失和获利证据不足；主要理由=no_calculation_base；举证门槛=1，法院因损失和获利证据不足而不支持惩罚性赔偿；法定赔偿替代=1，法院因基数难以确定适用法定赔偿。",
+      "gatekeeping_evidence": "法院认定'被告具有侵权的故意'；'原告未能提交其他证据证明被告存在侵权情节严重的情形'；'因在案证据难以证明原告因侵权所受实际损失及被告因侵权所获利益'；'故本案不适用惩罚性赔偿'。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 8,
+      "record_key": "c64323ae0b42731710f8",
+      "origin_filename": "四川某公司;张某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2026)津****民初834号"
+    },
+    "extracted": {
+      "case_number": "(2026)津****民初834号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:51:50",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 9,
+      "record_key": "df160f4b9ee4794d10e8",
+      "origin_filename": "天津甘泉集团有限公司与天津市潜成思源供水设备有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**0)津**民初1203号"
+    },
+    "extracted": {
+      "case_number": "(2**0)津**民初1203号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及法院对恶意或故意的审查。",
+      "serious_circumstances_reason": "文中未提及法院对情节严重的审查。",
+      "base_reason": "法院认定原告未能举证证明其因侵权所受损失和被告因侵权所获利益，计算基数无法确定。",
+      "gatekeeping_reason": "恶意=99，文中未提及；情节严重=99，文中未提及；基数=0，原告未能举证损失和获利；主要理由=uncertain；举证门槛=99，无法判断是否因举证困难不支持惩罚性赔偿；法定赔偿替代=1，法院因基数难以确定而酌情赔偿。",
+      "gatekeeping_evidence": "本院认为：“关于赔偿数额的确定，因原告未能举证证明其因侵权所受损失和被告因侵权所获利益，本院考虑原告商标的声誉、被告侵权行为的性质、情节、过错程度，以及原告为制止侵权所支付的合理费用等因素，酌情确定本案的赔偿数额。”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:51:54",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 10,
+      "record_key": "bd66e83b195af6db7fe7",
+      "origin_filename": "株式会社纳益其尔与天津市津南区春蕾美之源化妆品店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**0)津**民初963号"
+    },
+    "extracted": {
+      "case_number": "(2**0)津**民初963号",
+      "malice_found": 1,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定被告自认存在真假混卖情形，构成侵权故意",
+      "serious_circumstances_reason": "法院未明确审查情节严重",
+      "base_reason": "法院认定原告未举证实际损失，被告侵权获利无法查清，无许可使用费参考，故计算基数无法确定",
+      "gatekeeping_reason": "恶意=1+理由：被告自认真假混卖；情节严重=99+理由：文中未提及；基数=0+理由：实际损失、侵权获利、许可费均无法确定；主要理由=no_calculation_base；举证门槛=1+理由：法院因赔偿基数无法确定而未支持惩罚性赔偿；法定赔偿替代=1+理由：法院因基数难以确定而酌定赔偿",
+      "gatekeeping_evidence": "“原告庭审中请求适用惩罚性赔偿，综合本案被告自认存在真假混卖情形，可以认定被告存在侵权故意”；“株式会社纳益其尔未举证证明其因被侵权所受到的实际损失，被告因侵权所获得的利益亦无法查清，本案也没有商标许可使用费可供参考。”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:51:48",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 11,
+      "record_key": "a3b1d0c4f3c128ec2f6a",
+      "origin_filename": "湖南省某甲有限公司;天津某有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)津****民初14145号"
+    },
+    "extracted": {
+      "case_number": "(2025)津****民初14145号",
+      "malice_found": 99,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_serious_circumstances",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "法院认为原告取证内容不足以证实侵权情节严重",
+      "base_reason": "法院认定在案证据不能证明实际损失或获利数额",
+      "gatekeeping_reason": "恶意=99+文中未提及；情节严重=0+法院认为原告取证内容不足以证实侵权情节严重；基数=0+法院认定在案证据不能证明实际损失或获利数额；主要理由=no_serious_circumstances；举证门槛=0+法院驳回惩罚性赔偿理由仅涉及情节严重不足，与基数证明困难无关；法定赔偿替代=1+法院因实际损失或获利无法确定而酌定赔偿",
+      "gatekeeping_evidence": "对于原告请求适用惩罚性赔偿的意见，本院认为原告取证内容尚不足以证实本案存在被告侵权获利或者权利人受损巨大等侵权情节严重之情形，本院对其主张不予采纳。结合在案证据及双方诉辩主张，本院认定在案证据不能证明案涉侵权行为所造成的实际损失或被告因侵权行为的获利数额。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:52:17",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 15,
+      "record_key": "723c90e3df68eb941b7e",
+      "origin_filename": "迈可寇斯（瑞士）国际股份有限公司与史晓丹、天津市麦购商业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初458号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初458号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定在案证据不能证明实际损失或侵权获利，无法确定计算基数。",
+      "gatekeeping_reason": "恶意=99+未审查或无法判断；情节严重=99+未审查或无法判断；基数=0+法院认定在案证据不能证明实际损失或侵权获利；主要理由=no_calculation_base；举证门槛=1+法院明确因证据不足无法确定基数；法定赔偿替代=1+法院因基数无法确定转而适用法定赔偿",
+      "gatekeeping_evidence": "由于原告主张法定赔偿，且在案证据不能证明原告因侵权所受到的实际损失以及被告因侵权所获得的利益"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:52:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 16,
+      "record_key": "1b8a70584b3d2733e647",
+      "origin_filename": "迈可寇斯（瑞士）国际股份有限公司与李妹、天津市麦购商业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初459号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初459号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "在案证据不能证明实际损失和侵权获利",
+      "gatekeeping_reason": "恶意=99，文中未提及；情节严重=99，文中未提及；基数=0，在案证据不能证明实际损失和侵权获利；主要理由=uncertain；举证门槛=1，法院明确因损失、获利等证据不足；法定赔偿替代=1，法院因基数难以确定转向法定赔偿",
+      "gatekeeping_evidence": "关于赔偿数额，由于原告主张法定赔偿，且在案证据不能证明原告因侵权所受到的实际损失以及被告因侵权所获得的利益，本院综合考虑原告注册商标的声誉和知名度、被诉侵权行为的性质、情节以及原告必要的维权成本等因素，确定李妹、麦购公司连带赔偿原告经济损失以及为制止侵权所支出的合理开支共计30000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:52:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 17,
+      "record_key": "78cdf06f012ffbd1da96",
+      "origin_filename": "长春若石中医养生有限公司与程某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**0)津**民初1300号之二"
+    },
+    "extracted": {
+      "case_number": "(2**0)津**民初1300号之二",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认为实际损失及侵权获利均难以确定，无明确计算基数",
+      "gatekeeping_reason": "恶意=99+文中未提及；情节严重=99+文中未提及；基数=0+实际损失及侵权获利均难以确定；主要理由=uncertain；举证门槛=99+无法判断；法定赔偿替代=1+因损失获利难以确定而酌定赔偿",
+      "gatekeeping_evidence": "本院认为部分原文：'因原告被侵权所受到的实际损失及被告的侵权获利均难以确定，本院参考原告商标的声誉、原告提交的与案外人李云某及他人的特许加盟费用、被告经营情况、主观过错、侵权情节，以及原告为制止侵权所支付的合理费用等情况，酌情确定本案的赔偿数额。'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:52:31",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 18,
+      "record_key": "16900a84cb172b889362",
+      "origin_filename": "香奈儿股份有限公司与史晓丹、天津市麦购商业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初461号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初461号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定在案证据不能证明原告因侵权所受到的实际损失以及被告因侵权所获得的利益。",
+      "gatekeeping_reason": "恶意=99，法院未审查；情节严重=99，法院未审查；基数=0，法院认定证据不足无法确定损失或获利；主要理由=uncertain；举证门槛=1，法院因损失或获利证据不足而适用法定赔偿，表明基数无法确定；法定赔偿替代=1，法院因原告主张法定赔偿且证据不足而适用酌定赔偿。",
+      "gatekeeping_evidence": "关于赔偿数额，由于原告主张法定赔偿，且在案证据不能证明原告因侵权所受到的实际损失以及被告因侵权所获得的利益，本院综合考虑原告注册商标的声誉和知名度、被诉侵权行为的性质、情节以及原告必要的维权成本等因素，确定史晓丹、麦购公司连带赔偿原告经济损失以及为制止侵权所支出的合理开支共计20000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:52:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 19,
+      "record_key": "37e7d6dbf34b73075c7d",
+      "origin_filename": "香奈儿股份有限公司与天津市和平区姿玛箱包店、宫魁侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初460号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初460号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定在案证据不能证明原告因侵权所受到的实际损失以及被告因侵权所获得的利益，无法确定惩罚性赔偿计算基数",
+      "gatekeeping_reason": "恶意=99，文中未提及；情节严重=99，文中未提及；基数=0，法院认定证据不能证明实际损失和侵权获利；主要理由=no_calculation_base；举证门槛=1，因证据不足无法计算基数；法定赔偿替代=1，法院转向法定赔偿",
+      "gatekeeping_evidence": "由于原告主张法定赔偿，且在案证据不能证明原告因侵权所受到的实际损失以及被告因侵权所获得的利益"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:52:31",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 20,
+      "record_key": "b6807242df8d91c3410f",
+      "origin_filename": "香奈儿股份有限公司与孙辉、天津市麦购商业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初456号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初456号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定在案证据不能证明实际损失和侵权获利",
+      "gatekeeping_reason": "恶意=99+文中未提及；情节严重=99+文中未提及；基数=0+法院认定在案证据不能证明实际损失和侵权获利；主要理由=no_calculation_base；举证门槛=1+法院明确因损失和获利证据不足而不支持惩罚性赔偿；法定赔偿替代=1+法院因基数无法确定而适用法定赔偿",
+      "gatekeeping_evidence": "由于原告主张法定赔偿，且在案证据不能证明原告因侵权所受到的实际损失以及被告因侵权所获得的利益，本院综合考虑原告注册商标的声誉和知名度、被诉侵权行为的性质、情节以及原告必要的维权成本等因素，确定孙辉、麦购公司连带赔偿原告经济损失以及为制止侵权所支出的合理开支共计20000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:52:17",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 21,
+      "record_key": "b01ca89d401b16d1cf56",
+      "origin_filename": "香奈儿股份有限公司与李妹、天津市麦购商业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初457号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初457号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定在案证据不能证明原告因侵权所受到的实际损失以及被告因侵权所获得的利益，无计算基数",
+      "gatekeeping_reason": "恶意=99+文中未提及恶意审查；情节严重=99+文中未提及情节严重审查；基数=0+法院认定证据不能证明实际损失或侵权获利，无计算基数；主要理由=no_calculation_base；举证门槛=1+法院因赔偿基数证据不足而不支持惩罚性赔偿；法定赔偿替代=1+法院因基数无法确定而酌定赔偿",
+      "gatekeeping_evidence": "关于赔偿数额，由于原告主张法定赔偿，且在案证据不能证明原告因侵权所受到的实际损失以及被告因侵权所获得的利益，本院综合考虑原告注册商标的声誉和知名度、被诉侵权行为的性质、情节以及原告必要的维权成本等因素，确定李妹、麦购公司连带赔偿原告经济损失以及为制止侵权所支出的合理开支共计30000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 05:52:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 22,
+      "record_key": "0e6e787c8aaf6d8d0cb8",
+      "origin_filename": "香奈儿股份有限公司与王涌、李剑侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初455号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初455号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定在案证据不能证明原告因侵权所受到的实际损失以及被告因侵权所获得的利益，不存在明确计算基数。",
+      "gatekeeping_reason": "恶意=99，文中未提及；情节严重=99，文中未明确认定；基数=0，法院认定在案证据不能证明实际损失和侵权获利，不存在明确计算基数；主要理由=no_calculation_base；举证门槛=1，因证据不足导致基数无法确定；法定赔偿替代=1，法院因基数难以确定转而适用法定赔偿",
+      "gatekeeping_evidence": "“由于原告主张法定赔偿，且在案证据不能证明原告因侵权所受到的实际损失以及被告因侵权所获得的利益，本院综合考虑原告注册商标的声誉和知名度、被诉侵权行为的性质、情节以及原告必要的维权成本等因素，确定李剑、麦购公司连带赔偿原告经济损失以及为制止侵权所支出的合理开支共计20000元。”"
+    }
+  }
+]

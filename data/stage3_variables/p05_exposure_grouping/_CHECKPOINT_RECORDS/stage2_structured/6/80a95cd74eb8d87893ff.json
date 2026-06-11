@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:46:33",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "6",
+    "source_json_path": "data\\stage2_structured\\6.json",
+    "record_index": 15,
+    "record_key": "80a95cd74eb8d87893ff",
+    "origin_filename": "皇家飞利浦有限公司与渭某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)陕****知民初73号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初73号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "皇家飞利浦有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事零售业务，无生产或供货证据；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：授权终止后继续使用商标，法院认定侵权；quantified_data_present=0：无具体经营数据；commercial_scale_signal=99：无数据无法判断规模化；legal_source_defense=1：被告提出合法来源抗辩但未提交证据，法院未采信。",
+    "extraction_evidence": "被告角色：'被告渭某注册成立于2018年6月22日，注册类型为个体工商，经营范围：五金、水暖、热水器、净水器零售等。'；行政处罚：'文中未提及'；重复侵权：'被告在授权终止后继续在经营中使用“PHILIPS”商标的行为，侵犯了原告的注册商标专用权。'；经营规模：'文中未提及'。"
+  }
+}

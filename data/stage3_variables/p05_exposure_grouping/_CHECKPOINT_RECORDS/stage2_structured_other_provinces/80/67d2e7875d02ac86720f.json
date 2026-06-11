@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:49:51",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "80",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\80.json",
+    "record_index": 3,
+    "record_key": "67d2e7875d02ac86720f",
+    "origin_filename": "广东凤铝铝业有限公司与宁波方河贸易有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)浙****民初5540号"
+  },
+  "extracted": {
+    "case_number": "(2018)浙****民初5540号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "查扣标有‘凤铝铝材’标识的铝合金型材47.60米，违法经营额952元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东凤铝铝业有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告从事批发、零售及加工，角色不明确；admin_or_criminal=1：文中有行政处罚决定书；repeat=0：无重复侵权记载；scale=0：数据仅952元，属小额零售。",
+    "extraction_evidence": "被告从2015年1月12日开始从事铝合金型材的批发、零售及加工；宁波市鄞州区市场监督管理局出具甬鄞市监处（2018）47号《行政处罚决定书》；查扣标有‘凤铝铝材’标识的铝合金型材47.60米，违法经营额952元；文中未提及重复侵权或合法来源抗辩。"
+  }
+}

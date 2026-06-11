@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:36:47",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "125",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\125.json",
+    "record_index": 0,
+    "record_key": "f246d7239615ea4082c2",
+    "origin_filename": "加拿大露露乐檬运动用品有限公司、孙某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初19059号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初19059号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "案涉网店近三年商品名称中含有‘lululemon’的交易记录共58558条，其中交易成功的交易记录40538条，成交总额3972788.37元，退款记录11950条，退款总额1291739.81元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "加拿大露露乐檬运动用品有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是淘宝网店经营者，经营规模不明；admin_or_criminal=0：文书中没有涉及本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文书中无相关记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文书中有关于侵权行为的具体数量和金额数据；commercial_scale_signal=1：数据显示成交总额397万元，足以显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告在淘宝网上开设名为‘lululemon露露柠檬折扣店’店铺；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：案涉网店近三年交易成功金额3972788.37元。"
+  }
+}

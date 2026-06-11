@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:54:03",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "17",
+    "source_json_path": "data\\stage2_structured\\17.json",
+    "record_index": 0,
+    "record_key": "888f0d166a2087cb2bd3",
+    "origin_filename": "上海家化联合股份有限公司、周某侵害商标权纠纷民事一审民事----(2).docx",
+    "case_number": "(2021)陕**知民初1696号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1696号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "使用手机支付人民币8元整购买了六神花露水1瓶",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "上海家化联合股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是终端零售个体户；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文中未提及重复侵权或通知；quantified_data_present=1:文中有销售数量和金额数据；commercial_scale_signal=0:数据显示小额零售；legal_source_defense=2:被告提出合法来源抗辩并成立",
+    "extraction_evidence": "被告公开销售假冒‘六神’注册商标专用权的产品；文中未提及行政处罚或刑事关联；文中未提及重复侵权或通知；使用手机支付人民币8元整购买了六神花露水1瓶"
+  }
+}

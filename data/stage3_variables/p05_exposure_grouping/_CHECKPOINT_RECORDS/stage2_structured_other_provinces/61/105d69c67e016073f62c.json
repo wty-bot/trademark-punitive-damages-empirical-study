@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:21:38",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "61",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\61.json",
+    "record_index": 24,
+    "record_key": "105d69c67e016073f62c",
+    "origin_filename": "阿迪达斯有限公司（adidasAG）与贺某李某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)渝****民初787号"
+  },
+  "extracted": {
+    "case_number": "(2019)渝****民初787号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "现场查扣尚未销售的假冒“adidas”牌服装9721件、鞋子3348双，假冒“NIKE”牌鞋子300双。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "阿迪达斯有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear:被告销售假冒商品但经营规模较大，非典型终端零售；admin_or_criminal=1:文书提及针对被告的刑事判决；admin_criminal_same_defendant=1:刑事判决针对本案被告；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99:不适用；quantified_data_present=1:有具体查扣数量和金额数据；commercial_scale_signal=1:查扣假货数量巨大，显示规模化经营；scale_detail_raw:摘录查扣数据原文；legal_source_defense=0:被告未提出合法来源抗辩；plaintiff_name_raw:原告名称为阿迪达斯有限公司。",
+    "extraction_evidence": "对于被告角色：文中描述李某购进假冒商品并组织销售；对于行政处罚/刑事关联：'重庆市沙坪坝区人民法院作出（2016）渝0106刑初1286号刑事判决书，判决李某犯销售假冒注册商标的商品罪'；对于经营规模：'现场查扣尚未销售的假冒“adidas”牌服装9721件、鞋子3348双'；对于重复侵权：文中未提及。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:20:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "61",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\61.json",
+    "record_index": 11,
+    "record_key": "30799fbb7ba4aa00c8a9",
+    "origin_filename": "珠海横琴好唱文化投资管理有限公司与重某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)渝**民初826号"
+  },
+  "extracted": {
+    "case_number": "(2021)渝**民初826号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "珠海横琴好唱文化投资管理有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营KTV店铺，是终端服务提供者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：存在2018年和解协议及本案再次侵权；quantified_data_present=0：无侵权行为具体数量或金额数据。",
+    "extraction_evidence": "被告角色：\"被告经营场所外墙上使用了...标识\"；行政处罚：文中未提及；重复侵权：\"原、被告双方曾于2018年就被告在经营活动中侵犯原告...商标发生纠纷，并在诉讼中达成和解协议\"；经营规模：文中未提及。"
+  }
+}

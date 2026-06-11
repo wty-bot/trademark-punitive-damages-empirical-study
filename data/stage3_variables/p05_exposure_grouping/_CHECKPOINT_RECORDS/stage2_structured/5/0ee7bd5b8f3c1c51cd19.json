@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:45:17",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "5",
+    "source_json_path": "data\\stage2_structured\\5.json",
+    "record_index": 0,
+    "record_key": "0ee7bd5b8f3c1c51cd19",
+    "origin_filename": "广州某某有限公司与西安市莲湖区某某烟酒便利店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)陕****民初11836号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****民初11836号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买“海飞丝”商品，支付价款27元整；海飞丝海洋活力型去屑洗发露（数量1瓶，规格200ml）",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "广州某某有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为烟酒便利店，从事零售业务；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有购买数量1瓶和金额27元的具体数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=1：法院认定被告合法来源抗辩不能成立。",
+    "extraction_evidence": "被告角色：被告某某烟酒店成立于2008年3月10日，经营范围为零售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买“海飞丝”商品，支付价款27元整；海飞丝海洋活力型去屑洗发露（数量1瓶，规格200ml）。"
+  }
+}

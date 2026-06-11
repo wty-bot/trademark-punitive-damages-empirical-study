@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:59:13",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "23",
+    "source_json_path": "data\\stage2_structured\\23.json",
+    "record_index": 21,
+    "record_key": "137eca9d581769ff4712",
+    "origin_filename": "柏瑞润兴科技发展有限公司与陕西利越装饰材料有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2100号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2100号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "王某在该店铺内购买了包装盒标有“”标识的地漏三个，在用支付宝付款（70元）后当场取得该店出具的销售单一张。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear:被告是公司销售者，文书未明确其经营规模或具体角色；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1:有购买三个地漏、付款70元的数据；commercial_scale_signal=0:数据显示小额零售；legal_source_defense=1:被告提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "被告辩称：“侵权产品是推销商上门推销留存的几个样品，在客户需要时其才向供货商订购。”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：“王某在该店铺内购买了包装盒标有“”标识的地漏三个，在用支付宝付款（70元）后当场取得该店出具的销售单一张。”"
+  }
+}

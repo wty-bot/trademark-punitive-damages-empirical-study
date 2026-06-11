@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:55:56",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "94",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\94.json",
+    "record_index": 6,
+    "record_key": "0dd4611954f6b8c3110b",
+    "origin_filename": "华联超市股份有限公司、封某侵害商标权纠纷民事一审民事----(1).docx",
+    "case_number": "(2022)豫**知民初28号"
+  },
+  "extracted": {
+    "case_number": "(2022)豫**知民初28号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "华联超市股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，从事终端零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=0：仅有单次交易金额，无经营数据；commercial_scale_signal=99：无具体数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：盛世华联广场类型为个体工商户；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：刘某现场购买了一条毛巾，微信支付10.8元。"
+  }
+}

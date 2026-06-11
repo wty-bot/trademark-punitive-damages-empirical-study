@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:10:49",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "37",
+    "source_json_path": "data\\stage2_structured\\37.json",
+    "record_index": 11,
+    "record_key": "ab6d9b5561c236157f0f",
+    "origin_filename": "江苏雪豹日化有限公司与西安市新城区启运百货商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初150号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初150号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "江苏雪豹日化有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为商行，销售侵权产品，无生产迹象；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=0：被告经营规模小，为小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：被告的店面只有几平米，店铺全部的货都不到30000元；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；commercial_scale_signal：张亚冰进店购买了外包装标识为“雪豹-手榴弹”的清洁剂一套。"
+  }
+}

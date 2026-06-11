@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:22:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "62",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\62.json",
+    "record_index": 12,
+    "record_key": "c9ec15fea2e4d271cc6b",
+    "origin_filename": "泸州某某股份有限公司与河北某甲酒业有限公司、凌源市某某商贸中心等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)冀****民初5022号"
+  },
+  "extracted": {
+    "case_number": "(2024)冀****民初5022号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州某某股份有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear: 文书中包括生产商河北某甲酒业有限公司和销售商凌源市某某商贸中心、绥中县某某烟酒商店，角色混合；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 文书中提及本案被告某甲公司有另案生效判决认定侵权，属于重复侵权；quantified_data_present=0: 文书中未提供被告侵权行为的具体数量或金额数据。",
+    "extraction_evidence": "“被告某甲公司作为被诉侵权产品的加工者”；文中未提及针对本案被告的行政处罚或刑事关联；“被告某甲公司在某某企业××台公司被判决认定构成商标侵权后，仍生产销售带有‘××窖’标识的被诉侵权商品”；文中未提及被告经营规模数据。"
+  }
+}

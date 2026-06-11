@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:18:45",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "60",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\60.json",
+    "record_index": 12,
+    "record_key": "9c333bb80ab8232cb9f9",
+    "origin_filename": "广东凤铝铝业有限公司与上海宇马铝制品有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)沪****民初20192号"
+  },
+  "extracted": {
+    "case_number": "(2017)沪****民初20192号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "“凤铝亚”铝材计103吨，平均价格15,000元/吨",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "广东凤铝铝业有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告宇马公司是生产者；admin_or_criminal=1：针对本案被告有行政处罚决定书和立案通知书；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有具体数量如103吨铝材；commercial_scale_signal=1：查扣103吨显示规模化经营；legal_source_defense=1：被告绍贵经营部提出合法来源抗辩未被采信",
+    "extraction_evidence": "被告角色：“被告宇马公司系被告绍贵经营部的供应商，在宇马公司位于上海市奉贤区金汇镇光泰路XXX号XXX幢厂房内发现大量侵权贴膜、半成品、成品及生产流水线”；行政处罚：“该局作出奉市监案处字[2017]第XXXXXXXXXXXX号行政处罚决定书”；重复侵权：文中未提及；经营规模：““凤铝亚”铝材计103吨”"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:57:52",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "22",
+    "source_json_path": "data\\stage2_structured\\22.json",
+    "record_index": 11,
+    "record_key": "092d8dffb326e816a824",
+    "origin_filename": "江苏雪豹日化有限公司、西安市新城区酷莱特体育用品商行等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初181号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初181号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "江苏雪豹日化有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是终端零售个体户，从事小规模销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权证据；quantified_data_present=0：无具体经营数据；commercial_scale_signal=99：无法判断；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：'被告杜某亦对该事实予以认可'；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及；commercial_scale_signal：文中未提及；legal_source_defense：文中未提及。"
+  }
+}

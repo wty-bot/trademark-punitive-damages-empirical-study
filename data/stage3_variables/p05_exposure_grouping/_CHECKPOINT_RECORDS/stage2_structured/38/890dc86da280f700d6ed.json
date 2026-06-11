@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:44:59",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "38",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\38.json",
+    "record_index": 4,
+    "record_key": "890dc86da280f700d6ed",
+    "origin_filename": "兰州蓝星清洗有限公司与西安国际港务区华成装载机配件商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初969号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初969号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "兰州蓝星清洗有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为配件商行，从事零售销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告店铺门头有“华成工程机械配件”字样，销货清单上盖有“华成装载机配件商行”印章；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

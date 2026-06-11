@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:09:42",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "56",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\56.json",
+    "record_index": 3,
+    "record_key": "db22bbef73a74b4f73d3",
+    "origin_filename": "上海识装信息科技有限公司与福建美露实业有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)沪****民初4857号"
+  },
+  "extracted": {
+    "case_number": "(2022)沪****民初4857号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "拼多多平台证明显示，商品链接实际成交销量合计102,186件，销售金额合计405,419.88元；另一链接销量49,185件，金额35,465.9元；第三链接销量100,333件，金额63,813.08元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海识装信息科技有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为拼多多平台电商经营者，未明确生产角色；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有销量和销售额数据；commercial_scale_signal=1：数据显示规模化经营。",
+    "extraction_evidence": "被告角色：美露公司在拼多多平台开设网络店铺销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：拼多多平台证明显示商品链接实际成交销量合计102,186件，销售金额合计405,419.88元。"
+  }
+}

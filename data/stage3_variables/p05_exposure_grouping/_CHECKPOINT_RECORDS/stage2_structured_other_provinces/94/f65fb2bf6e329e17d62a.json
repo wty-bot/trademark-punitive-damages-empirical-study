@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:56:22",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "94",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\94.json",
+    "record_index": 10,
+    "record_key": "f65fb2bf6e329e17d62a",
+    "origin_filename": "广东凤铝铝业有限公司与平某装饰装修合同纠纷一审民事----.docx",
+    "case_number": "(2020)豫**知民初252号"
+  },
+  "extracted": {
+    "case_number": "(2020)豫**知民初252号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "查扣铝材350公斤，进价22元/公斤，售价26元/公斤，共计50米未加工销售",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东凤铝铝业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告为个体工商户，经营范围铝合金门窗加工，属于小规模终端；admin_or_criminal=1: 文书中明确记载行政处罚决定书；admin_criminal_same_defendant=1: 行政处罚针对本案被告；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1: 文书中有具体数量和金额数据；commercial_scale_signal=0: 数据显示查扣量350公斤，不足以显示规模化经营；legal_source_defense=0: 被告辩称不知情但未明确提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "defendant_role: '被告平某，类型为个体工商户，经营范围为铝合金门窗加工'；admin_or_criminal: '平舆县市场监督管理局...作出平市监罚决字[2020]0103号行政处罚决定书'；repeat_or_post_notice: 文中未提及；quantified_data_present: '查扣被告处存放的...铝材350公斤...进价22元，销售价每公斤26元'；commercial_scale_signal: 数据不足；legal_source_defense: 被告辩称'直到工商部门对其进行行政处罚时才知道是假的'。"
+  }
+}

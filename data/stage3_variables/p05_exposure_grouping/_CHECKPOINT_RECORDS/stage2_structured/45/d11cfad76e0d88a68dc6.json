@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:51:45",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "45",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\45.json",
+    "record_index": 11,
+    "record_key": "d11cfad76e0d88a68dc6",
+    "origin_filename": "成都市郫都区食品工业协会与西安市灞桥区新家家乐超市侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初55号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初55号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "成都市郫都区食品工业协会",
+    "extraction_reason": "defendant_role=terminal_seller：被告为超市终端销售商；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=0：文中无具体侵权数量或金额数据；commercial_scale_signal=99：数据不足无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role: '位于陕西省××××区标有“家家乐超市”的店铺'；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及"
+  }
+}

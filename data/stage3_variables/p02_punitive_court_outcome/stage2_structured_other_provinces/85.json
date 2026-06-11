@@ -1,0 +1,702 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:47:45",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 0,
+      "record_key": "63d2925ac7b5c9cfddb8",
+      "origin_filename": "上新坞（杭州）科技有限公司与萍乡市奇彩商贸有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)赣****知民初72号"
+    },
+    "extracted": {
+      "case_number": "(2022)赣****知民初72号",
+      "punitive_supported": 1,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "supported_explicit",
+      "supported_punitive_amount_raw": "惩罚性赔偿5000元",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "10000元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=1 (Condition 2.2，法院认定被告主观恶意明显、情节严重，符合适用惩罚性赔偿条件，并支持惩罚性赔偿)；是否驳回=0 (未驳回)；类型=supported_explicit；金额=有；基数=无；倍数=无",
+      "court_outcome_evidence": "故原告要求被告赔偿经济损失5000元，惩罚性赔偿5000元的诉讼请求，本院予以支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:47:53",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 1,
+      "record_key": "c492dc0d8c89f0338660",
+      "origin_filename": "中山玛尔日用品有限公司与萍乡市梵珩商贸有限公司、黄某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)赣****知民初71号"
+    },
+    "extracted": {
+      "case_number": "(2022)赣****知民初71号",
+      "punitive_supported": 1,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "supported_explicit",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "赔偿经济损失及合理费用共计30000元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=1(Condition 2.1，法院明确支持惩罚性赔偿请求)；是否驳回=0(法院未驳回惩罚性赔偿请求)；类型=supported_explicit；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "故原告玛尔公司要求被告梵珩公司赔偿经济损失及惩罚性赔偿的诉讼请求，本院予以支持。因原告玛尔公司提供的证据可充分证明其支付公证费800元及损失9980元，故本院根据案件事实酌情核定赔偿经济损失及惩罚性赔偿30000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:19",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 2,
+      "record_key": "ac66ea101675eddc628b",
+      "origin_filename": "佛山东＊洁具股份有限公司与浙江某某网络有限公司、程某春等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)赣**知民初42号"
+    },
+    "extracted": {
+      "case_number": "(2024)赣**知民初42号",
+      "punitive_supported": 1,
+      "punitive_rejected": 1,
+      "punitive_outcome_type": "supported_explicit",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "被告程某春因侵权所获得的利益120000元",
+      "supported_punitive_multiplier_raw": "二倍",
+      "total_awarded_amount_raw": "被告程某春赔偿原告经济损失360000元；被告抚州市某某电子商务有限公司赔偿原告经济损失91000元；被告程某春、抚州市某某电子商务有限公司赔偿原告合理开支费用15000元",
+      "reasonable_expenses_awarded_raw": "被告程某春、抚州市某某电子商务有限公司赔偿原告合理开支费用15000元",
+      "court_outcome_reason": "是否支持=1（Condition 2.1和2.2，法院明确支持惩罚性赔偿并按照基数乘以倍数计算）；是否驳回=1（Condition 2.4，法院明确驳回对某甲公司的惩罚性赔偿请求）；类型=supported_explicit；金额=无；基数=有；倍数=有",
+      "court_outcome_evidence": "本院对原告东*公司要求被告程某春承担惩罚性赔偿责任的主张予以支持，以上述认定的被告程某春因侵权所获得的利益120000元作为计算基数，增加二倍的惩罚性赔偿金额；对原告东*公司要求被告某甲公司承担惩罚性赔偿责任的主张，本院不予支持"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 3,
+      "record_key": "843b52905dc4e365980f",
+      "origin_filename": "华某公司与鹰潭市某甲百货店、鹰潭市某乙百货店等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)赣**知民初7号"
+    },
+    "extracted": {
+      "case_number": "(2024)赣**知民初7号",
+      "punitive_supported": 1,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "supported_explicit",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "侵权所获得的利益为：273907.51×21.14%=57904.04元",
+      "supported_punitive_multiplier_raw": "一倍",
+      "total_awarded_amount_raw": "被告一鹰潭市某甲百货店在本判决生效之日起十日内赔偿原告华某公司经济损失及合理维权费用合计128260.98元；被告二鹰潭市某乙百货店在本判决生效之日起十日内赔偿原告华某公司经济损失及合理维权费用合计201783.32元",
+      "reasonable_expenses_awarded_raw": "原告在本案维权过程中，为固定侵权证据支付时间戳费用及购买侵权产品费用119.8元，两位代理律师到庭参加诉讼支出差旅费4786元。原告还主张律师费5万元，但没有提供证据材料，本院根据案件情况，酌定律师费20000元，以上共计24905.8元",
+      "court_outcome_reason": "是否支持=1（Condition 2.2，法院以侵权获利为基数，适用一倍惩罚性赔偿）；是否驳回=0（法院未驳回惩罚性赔偿请求）；类型=supported_explicit；金额=无（无单独列出惩罚性赔偿金额）；基数=有（侵权获利作为基数）；倍数=有（一倍）",
+      "court_outcome_evidence": "本院综合案件情况，决定对被告的侵权行为适用一倍的惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:47:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 4,
+      "record_key": "2f8601388f837cdede30",
+      "origin_filename": "吉安某甲有限公司;某（上海）有限公司;安福某有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)赣****知民初117号"
+    },
+    "extracted": {
+      "case_number": "(2025)赣****知民初117号",
+      "punitive_supported": 0,
+      "punitive_rejected": 1,
+      "punitive_outcome_type": "rejected_explicit",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "15,000元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0(Condition 2.4: 法院明确写明'不予支持惩罚性赔偿')；是否驳回=1(Condition 2.4)；类型=rejected_explicit；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "关于原告主张被告支付惩罚性赔偿的诉讼请求，因未举证证明被告存在主观恶意，且被告销售金额不大，未达到严重程度，故对原告要求惩罚性赔偿的诉请，本院不予支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 5,
+      "record_key": "936fa475ad06b18cd0e2",
+      "origin_filename": "广州爱帛服饰有限公司、王某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**民初574号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初574号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "not_addressed",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "人民币20,000元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0:Condition 2.5；是否驳回=0:未明确驳回；类型=not_addressed；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:26",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 6,
+      "record_key": "8104741f37c9833c8b35",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(3).docx",
+      "case_number": "(2021)赣**民初628号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初628号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "not_addressed",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "赔偿包含制止侵权行为合理开支在内的经济损失人民币4,000元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0(规则2.6：原告未主张惩罚性赔偿，法院未处理)；是否驳回=0(未明确驳回)；类型=not_addressed；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:04",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 7,
+      "record_key": "8c1735e7f8e5410913a0",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(4).docx",
+      "case_number": "(2021)赣**民初643号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初643号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "statutory_only",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "人民币3,600元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0 Condition 2.5；是否驳回=0；类型=statutory_only；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:09",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 8,
+      "record_key": "888bcb3cf257ae36bc37",
+      "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**民初641号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初641号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "not_addressed",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0（Condition 2.6：原告未主张惩罚性赔偿，法院未审查）；是否驳回=0（未明确驳回惩罚性赔偿）；类型=not_addressed；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:14",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 9,
+      "record_key": "081626b8fed6e44606e6",
+      "origin_filename": "恒安（中国）纸业有限公司、广信区应家乡利民烟花爆竹经营部侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**民初627号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初627号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "not_addressed",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "人民币3,600元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0；依据Condition 2.5，法院仅判决法定赔偿，未明确支持惩罚性赔偿；是否驳回=0；法院未明确驳回惩罚性赔偿；类型=not_addressed；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:19",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 10,
+      "record_key": "8a67ef77860fe02c308d",
+      "origin_filename": "恒安（中国）纸业有限公司、广某侵害商标权纠纷民事一审民事----(1).docx",
+      "case_number": "(2021)赣**民初634号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初634号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "not_addressed",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "人民币4,000元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0（规则Condition 2.6：原告未主张惩罚性赔偿，法院也未审查惩罚性赔偿）；是否驳回=0（未明确驳回）；类型=not_addressed；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:26",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 11,
+      "record_key": "2837d0d32dec54d028fe",
+      "origin_filename": "恒安（中国）纸业有限公司、广某侵害商标权纠纷民事一审民事----(2).docx",
+      "case_number": "(2021)赣**民初692号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初692号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "not_addressed",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "人民币4,000元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0（Condition 2.6：原告未主张惩罚性赔偿，法院也未审查惩罚性赔偿）；是否驳回=0（未明确驳回）；类型=not_addressed；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 12,
+      "record_key": "db18536798e9b9757ea5",
+      "origin_filename": "恒安（中国）纸业有限公司、广某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**民初513号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初513号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "not_addressed",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "人民币4,000元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0（规则Condition 2.6：原告未主张惩罚性赔偿，法院也未审查惩罚性赔偿）；是否驳回=0（未涉及惩罚性赔偿审查）；类型=not_addressed；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 13,
+      "record_key": "f4b30836289b0522354b",
+      "origin_filename": "恒安（中国）纸业有限公司、玉某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**民初701号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初701号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "not_addressed",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "人民币3,500元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0 (Condition 2.6，原告未主张惩罚性赔偿，法院未审查惩罚性赔偿)；是否驳回=0；类型=not_addressed；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:32",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 14,
+      "record_key": "cd86e74f8230a2dcacb9",
+      "origin_filename": "杭州创绿家环保科技有限公司、胡某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**民初532号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初532号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "statutory_only",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "赔偿包含制止侵权行为合理开支在内的经济损失人民币20,000元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0, Condition 2.5：法院仅判决法定赔偿、酌定赔偿、合理费用，未明确支持惩罚性赔偿；是否驳回=0，法院未明确驳回惩罚性赔偿请求；类型=statutory_only；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 15,
+      "record_key": "3329d534c6e9a8623961",
+      "origin_filename": "某司;王某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)赣****知民初44号"
+    },
+    "extracted": {
+      "case_number": "(2025)赣****知民初44号",
+      "punitive_supported": 0,
+      "punitive_rejected": 1,
+      "punitive_outcome_type": "rejected_explicit",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "10000元",
+      "reasonable_expenses_awarded_raw": "合理维权费用",
+      "court_outcome_reason": "是否支持=0，基于《商标法》第六十三条，原告未提交证据；是否驳回=1，明确不予支持；类型=rejected_explicit；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "原告要求适用惩罚性赔偿，未能提交相应证据，本院不予支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 16,
+      "record_key": "81d86e55d9cba174fe7e",
+      "origin_filename": "某司与某店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)赣****知民初28号"
+    },
+    "extracted": {
+      "case_number": "(2025)赣****知民初28号",
+      "punitive_supported": 1,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "supported_explicit",
+      "supported_punitive_amount_raw": "4800元",
+      "supported_punitive_base_raw": "本案赔偿基数",
+      "supported_punitive_multiplier_raw": "1倍",
+      "total_awarded_amount_raw": "9600元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=1:Condition 2.2,法院明确支持惩罚性赔偿并计算倍数；是否驳回=0,未明确驳回；类型=supported_explicit；金额=有；基数=有；倍数=有",
+      "court_outcome_evidence": "原告主张惩罚性赔偿符合法律规定，本院予以支持。本院酌定惩罚性赔偿的倍数按照本案赔偿基数的1倍计算（4800元×1=4800元）。被告某店应于本判决生效之日起十日内赔偿原告某司经济损失及合理开支共计4800元，并承担上述损失一倍的惩罚性赔偿款4800元，合计9600元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:35",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 17,
+      "record_key": "835c7b0e04e0bf7a2d6a",
+      "origin_filename": "某集团股份有限公司;宜丰县某店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)赣****知民初170号"
+    },
+    "extracted": {
+      "case_number": "(2025)赣****知民初170号",
+      "punitive_supported": 0,
+      "punitive_rejected": 1,
+      "punitive_outcome_type": "rejected_explicit",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "共计5500元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0:Condition 2.4；是否驳回=1:Condition 2.4；类型=rejected_explicit；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "关于原告要求适用惩罚性赔偿的主张，没有事实和法律依据，本院不予支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:49:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 18,
+      "record_key": "1b25ae55053d7843804c",
+      "origin_filename": "江西某某厂与江西省某甲公司、景德镇某某金属制品公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**4)赣**民初77号"
+    },
+    "extracted": {
+      "case_number": "(2**4)赣**民初77号",
+      "punitive_supported": 1,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "supported_explicit",
+      "supported_punitive_amount_raw": "122661元",
+      "supported_punitive_base_raw": "侵权获利为24532.2元",
+      "supported_punitive_multiplier_raw": "5倍",
+      "total_awarded_amount_raw": "一、江西省某甲公司与张某端在本判决生效之日起十五日内共同赔偿江西某某厂经济损失24532.2元，并承担5倍惩罚性赔偿122661元，共计147193.2元；二、景德镇昌某某丙公司在本判决生效之日起十五日内赔偿江西某某厂经济损失5000元；三、江西省某甲公司与张某端在本判决生效之日起十五日内支付江西某某厂合理维权支出8000元，景德镇昌某某丙公司对其中的1000元承担连带责任",
+      "reasonable_expenses_awarded_raw": "8000元",
+      "court_outcome_reason": "是否支持=1（Condition 2.2：法院明确按照侵权获利为基数乘以5倍计算惩罚性赔偿）；是否驳回=0（未明确驳回）；类型=supported_explicit；金额=有；基数=有；倍数=有",
+      "court_outcome_evidence": "故本院认为，某甲公司及张某端的行为符合适用惩罚性赔偿的情形，本院对江西某某厂的5倍惩罚性赔偿诉讼请求予以支持，即某甲公司及张某端应共同承担5倍惩罚性赔偿共计122661元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 19,
+      "record_key": "b3948826525d81e3fb22",
+      "origin_filename": "深圳市三木＊＊色服饰有限公司与张某妹、段某弟等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)赣**知民初95号"
+    },
+    "extracted": {
+      "case_number": "(2024)赣**知民初95号",
+      "punitive_supported": 1,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "supported_explicit",
+      "supported_punitive_amount_raw": "135860.6元",
+      "supported_punitive_base_raw": "135860.6元",
+      "supported_punitive_multiplier_raw": "一倍",
+      "total_awarded_amount_raw": "301721.2元",
+      "reasonable_expenses_awarded_raw": "30000元",
+      "court_outcome_reason": "是否支持=1（Condition 2.2）；是否驳回=0（未明确驳回）；类型=supported_explicit；金额=有；基数=有；倍数=有",
+      "court_outcome_evidence": "文中提及'应适用惩罚性赔偿'，并'确定对被告适用一倍的惩罚性赔偿，即被告应当承担的赔偿数额为271721.2元（135860.6元＋135860.6元）'。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:57",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 20,
+      "record_key": "2ddbde2e082ad7db730b",
+      "origin_filename": "湖南彭厨餐饮管理有限公司、罗某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**知民初245号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**知民初245号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "statutory_only",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "40000元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0(Condition 2.5,法院仅判决酌定赔偿未明确支持惩罚性赔偿)；是否驳回=0(法院未明确驳回惩罚性赔偿)；类型=statutory_only；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:49:09",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 21,
+      "record_key": "e796ce88c104d5fa88a3",
+      "origin_filename": "湖南彭厨餐饮管理有限公司、黎川县伟尚饮食文化发展有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)赣**民初495号"
+    },
+    "extracted": {
+      "case_number": "(2021)赣**民初495号",
+      "punitive_supported": 0,
+      "punitive_rejected": 1,
+      "punitive_outcome_type": "rejected_explicit",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "赔偿原告湖南彭厨餐饮管理有限公司经济损失4.2万元；赔偿原告湖南彭厨餐饮管理有限公司为制止侵权支付的合理开支10000元",
+      "reasonable_expenses_awarded_raw": "10000元",
+      "court_outcome_reason": "是否支持=0:Condition 2.4;是否驳回=1:Condition 2.4;类型=rejected_explicit;金额=无;基数=无;倍数=无",
+      "court_outcome_evidence": "但由于原告并未举证被告侵权行为具有《最高人民法院关于审理侵害知识产权民事案件适用惩罚性赔偿的解释》中的第四条的“情节严重”情形，故本案依法不适用惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:49:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 22,
+      "record_key": "9f6acbead427c6b86663",
+      "origin_filename": "潍某有限公司与陈某文侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)赣****民初402号"
+    },
+    "extracted": {
+      "case_number": "(2024)赣****民初402号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "not_addressed",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0；是否驳回=0；类型=not_addressed；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:48:58",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 23,
+      "record_key": "d81ddb290348d503e910",
+      "origin_filename": "瑞金市某店;某甲有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2023)赣****民初13669号"
+    },
+    "extracted": {
+      "case_number": "(2023)赣****民初13669号",
+      "punitive_supported": 0,
+      "punitive_rejected": 0,
+      "punitive_outcome_type": "statutory_only",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "20000元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0:Condition 2.5法院仅判决法定赔偿，未明确支持'惩罚性赔偿'；是否驳回=0:法院未明确驳回'惩罚性赔偿'；类型=statutory_only；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p02_punitive_court_outcome",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 03:49:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "85",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+      "record_index": 24,
+      "record_key": "c330da8fbe050cd5160b",
+      "origin_filename": "赵某;德安县某有限公司;北京某乙有限公司著作权权属、侵权纠纷一审民事----.docx",
+      "case_number": "(2025)赣****知民初1348号"
+    },
+    "extracted": {
+      "case_number": "(2025)赣****知民初1348号",
+      "punitive_supported": 0,
+      "punitive_rejected": 1,
+      "punitive_outcome_type": "rejected_explicit",
+      "supported_punitive_amount_raw": "",
+      "supported_punitive_base_raw": "",
+      "supported_punitive_multiplier_raw": "",
+      "total_awarded_amount_raw": "人民币2800元",
+      "reasonable_expenses_awarded_raw": "",
+      "court_outcome_reason": "是否支持=0:Condition 2.4（法院明确驳回惩罚性赔偿）；是否驳回=1:Condition 2.4；类型=rejected_explicit；金额=无；基数=无；倍数=无",
+      "court_outcome_evidence": "原告主张惩罚性赔偿，缺乏事实及法律依据，故对该诉请不予支持。"
+    }
+  }
+]

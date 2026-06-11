@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:58:09",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "22",
+    "source_json_path": "data\\stage2_structured\\22.json",
+    "record_index": 20,
+    "record_key": "f598ad52f8d3e95d15d6",
+    "origin_filename": "西安经济技术开发区呈祥烟酒商行、烟台张裕葡萄酿酒股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)陕**知民初2293号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2293号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "烟台张裕葡萄酿酒股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是零售烟酒商行，经营范围为零售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续的证据；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出商品系朋友所赠，法院未采信。",
+    "extraction_evidence": "被告呈祥烟酒商行销售的被控侵权产品；经营范围包括卷烟、雪茄烟零售、保健品、预包装食品销售；文中未提及；文中未提及；文中未提及；被告辩称涉案的商品系朋友所赠。"
+  }
+}

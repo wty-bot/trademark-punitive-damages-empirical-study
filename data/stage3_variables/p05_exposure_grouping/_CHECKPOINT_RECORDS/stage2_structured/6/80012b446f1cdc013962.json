@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:46:01",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "6",
+    "source_json_path": "data\\stage2_structured\\6.json",
+    "record_index": 0,
+    "record_key": "80012b446f1cdc013962",
+    "origin_filename": "上海家化联合股份有限公司与赵某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)陕****知民初213号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初213号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海家化联合股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为淘宝店铺实际经营者，经营规模不明；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；scale=0：无具体数量或金额数据。",
+    "extraction_evidence": "被告角色：根据淘宝网披露的店铺注册信息，被告为该店铺的实际经营者。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+  }
+}

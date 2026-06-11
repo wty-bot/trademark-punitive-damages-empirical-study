@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:09:21",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "35",
+    "source_json_path": "data\\stage2_structured\\35.json",
+    "record_index": 24,
+    "record_key": "f1f0b7269c252f0c146b",
+    "origin_filename": "西某龙彭商店、泸州老窖股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)陕**知民初661号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初661号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "现场发现国窖1573白酒一瓶",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告是个体工商户从事零售；admin_or_criminal=1: 文书有行政处罚决定；admin_criminal_same_defendant=1: 行政处罚针对本案被告；repeat_or_post_notice=0: 无重复侵权记载；scale=0: 查扣仅1瓶；legal_source_defense=1: 被告提出抗辩但法院未采信",
+    "extraction_evidence": "被告角色: 被告XX店经西安市工商行政管理局浐灞生态区分局核准登记为个体工商户；行政处罚: 西安市工商行政管理局浐灞分局作出西市监工浐罚字[2019]第28号行政处罚决定书，没收侵权白酒并罚款15000元；重复侵权: 文中未提及；经营规模: 现场发现国窖1573白酒一瓶"
+  }
+}

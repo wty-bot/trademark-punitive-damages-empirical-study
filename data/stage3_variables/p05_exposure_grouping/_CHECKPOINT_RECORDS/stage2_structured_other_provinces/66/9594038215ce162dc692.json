@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:26:49",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "66",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+    "record_index": 17,
+    "record_key": "9594038215ce162dc692",
+    "origin_filename": "烟台三环锁业集团股份有限公司与盘某侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2022)辽****民初2256号"
+  },
+  "extracted": {
+    "case_number": "(2022)辽****民初2256号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "以30元的价格购买外观标有“三环”及其图形注册商标标识的364型号的六把铁锁",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "烟台三环锁业集团股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营个体零售商店；admin_or_criminal=0：文书中未提及行政处罚或刑事；repeat_or_post_notice=0：文书中无重复侵权或通知记载；quantified_data_present=1：有具体购买数量和金额；commercial_scale_signal=0：数量小，属于零售；legal_source_defense=0：被告未答辩，无抗辩。",
+    "extraction_evidence": "被告角色：庆亮商店于2001年9月12日注册成立，系个体工商户，经营范围：五金、日杂（不含烟花爆竹），零售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：以30元的价格购买外观标有“三环”及其图形注册商标标识的364型号的六把铁锁。"
+  }
+}

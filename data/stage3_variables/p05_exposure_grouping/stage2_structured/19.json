@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:35",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 0,
+      "record_key": "6aaf5486c66474d30f51",
+      "origin_filename": "中粮集团有限公司、刘某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初675号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初675号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "原告委托代理人以普通消费者身份购买了“长城葡萄酒”二瓶，使用其微信支付货款150元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营便利店，属于终端零售；admin_or_criminal=0：文书未提及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文书未提及重复侵权或通知后继续侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有购买数量和金额数据；commercial_scale_signal=0：数据显示小额零售，不足以显示规模化；legal_source_defense=0：被告未答辩，未提出合法来源抗辩；plaintiff_name_raw=中粮集团有限公司。",
+      "extraction_evidence": "被告角色：被告在其店铺内销售的葡萄酒；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：原告委托代理人以普通消费者身份购买了“长城葡萄酒”二瓶，使用其微信支付货款150元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:30",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 1,
+      "record_key": "3b2935c6496c2e422824",
+      "origin_filename": "中粮集团有限公司、西某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初584号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初584号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告开设商店销售葡萄酒，为小规模零售；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；quantified_data_present=0：无具体经营数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告认可公证书所载的店铺系其所开设店铺；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:30",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 2,
+      "record_key": "b25886f96ab1a80030da",
+      "origin_filename": "九牧厨卫股份有限公司、王某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**民初578号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**民初578号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "九牧厨卫股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营卫浴店铺；admin_or_criminal=0：文中无行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：店铺经西安市工商行政管理局阎良分局核准登记为个体工商户，经营者为王某；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:37",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 3,
+      "record_key": "872d4fa02da61fb29684",
+      "origin_filename": "九牧厨卫股份有限公司、西某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初824号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初824号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "九牧厨卫股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是批发市场零售店铺；admin_or_criminal=0：文中无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知记载；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化数据；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role相关：被告辩称“被告销售的是九牧王产品”，经营场所“西安市未央区北三环大明宫建材家居批发市场五金A区7排11号”；其他字段：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:44",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 4,
+      "record_key": "bc1590ed211385f8976c",
+      "origin_filename": "咸阳鑫浩盛装饰工程有限公司、九牧厨卫股份有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初119号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初119号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "九牧厨卫股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营店铺使用商标标识，从事销售，无生产或源头描述；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中未提供侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断规模化经营；legal_source_defense=0：被告未答辩，未提出抗辩。",
+      "extraction_evidence": "defendant_role依据：咸阳鑫浩盛装饰工程有限公司在其经营的店铺门头使用了“JOMOO九牧”标识；admin_or_criminal依据：文中未提及；repeat_or_post_notice依据：文中未提及；quantified_data_present依据：文中未提及具体数量或金额数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:46",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 5,
+      "record_key": "5c85917f24bd02ebd21a",
+      "origin_filename": "山东金号家纺集团有限公司、西某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1038号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1038号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山东金号家纺集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为个体商店从事终端销售；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文中无重复侵权或通知后继续侵权；quantified_data_present=0:文中无具体数量或金额数据；commercial_scale_signal=99:无数据显示规模化经营；legal_source_defense=0:被告未答辩未提出抗辩",
+      "extraction_evidence": "被告麦小乐商店成立于2018年4月19日，经营场所为西安市新城区咸宁东路东城桃园小区2号楼1层03号；文中未提及行政处罚；文中未提及重复侵权；文中未提及规模化数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:41",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 6,
+      "record_key": "07fe1079afb446cee764",
+      "origin_filename": "广州众爱健康工程集团有限公司、陕西佳美健康科技有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初575号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初575号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州众爱健康工程集团有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：陕西佳美公司委托生产、中恩医药公司受托生产；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无具体数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：陕西佳美公司认可案涉被控侵权商品由其生产，中恩医药公司认可案涉被控侵权商品由其接受陕西佳美公司委托生产；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:34",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 7,
+      "record_key": "ae9ab689d4d29fa19d24",
+      "origin_filename": "广州尚艺投资管理有限公司、西某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1427号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1427号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州尚艺投资管理有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营理发店，属于终端零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；scale=99：无量化数据，无法判断规模化经营。",
+      "extraction_evidence": "defendant_role：店铺名为“尚艺造型”的店铺的注册个体工商户名称为西安市××××区尚艺理发店，经营范围为理发、烫发、染发、美容服务；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:44",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 8,
+      "record_key": "cb6b596367718ca7c48c",
+      "origin_filename": "张某、TCL实业控股股份有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1319号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1319号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "TCL实业控股股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营批发部销售侵权产品，未显示生产或供货来源；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体经营数据；commercial_scale_signal=99：无数据判断规模化。",
+      "extraction_evidence": "被告角色证据：‘被告认可涉案店铺系其经营，涉案款项由其收取’；行政处罚证据：文中未提及；重复侵权证据：文中未提及；经营规模证据：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:45",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 9,
+      "record_key": "b8d00bedc01f43828e87",
+      "origin_filename": "纳爱斯集团有限公司、西安市新城区佳隆日用品商行侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1067号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1067号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "纳爱斯集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为义乌商城内零售店铺，销售假冒产品；admin_or_criminal=0：文中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无具体侵权经营数据；legal_source_defense=0：被告未作答辩，未提出抗辩。",
+      "extraction_evidence": "被告角色：原告委托代理人进店购买了外包装标识为‘雕’牌的透明皂五块；经营规模：文中未提及；行政处罚：文中未提及；重复侵权：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:47",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 10,
+      "record_key": "3c2ee1e6be086573b013",
+      "origin_filename": "纳爱斯集团有限公司、西安市新城区天幸日用品商行侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初914号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初914号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "纳爱斯集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为日用品商行，从事小规模零售；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；quantified_data_present=0:无侵权行为具体数量或金额数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色:天幸商行成立于2017年3月3日，经营场所为西安市新城区义乌商城B区1116、1117号。行政处罚:文中未提及。重复侵权:文中未提及。经营规模:文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:56",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 11,
+      "record_key": "79f10f666775b4f74838",
+      "origin_filename": "纳爱斯集团有限公司、西安市新城区恒诚日用品商行侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1075号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1075号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了标有“雕”牌标识的透明皂五块，共消费15元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "纳爱斯集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，从事小规模零售销售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文中有公证购买的具体数量和金额数据；commercial_scale_signal=0：数据显示为小额零售，无规模化经营证据；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+      "extraction_evidence": "恒诚商行系个体工商户，经营范围为洗涤用品等批发及零售；文中未提及行政处罚；文中未提及重复侵权；购买了标有“雕”牌标识的透明皂五块，共消费15元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:48",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 12,
+      "record_key": "cb02c363ece83ccb3731",
+      "origin_filename": "纳爱斯集团有限公司、西安市新城区获艺百货商行侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1072号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1072号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "纳爱斯集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户从事销售；admin_or_criminal=0：文中未提及行政处罚；repeat_or_post_notice=0：无重复侵权记载；scale=0：无规模化数据。",
+      "extraction_evidence": "被告角色依据：“获艺商行系个体工商户，成立于2018年1月31日，经营者为牛获卉，经营范围为：清洁用品、日用百货的销售。”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:59",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 13,
+      "record_key": "4171e484ad3865dead72",
+      "origin_filename": "纳爱斯集团有限公司、西安市新城区金磊清洁用品商行侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1069号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1069号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "原告委托代理人进店购买了标有“雕”牌标识的透明皂五块，共消费12.5元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "纳爱斯集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，实际销售侵权产品，未显示为生产者或供货来源；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=1：有公证购买的具体数量和金额数据；commercial_scale_signal=0：数据显示为小额零售，五块透明皂消费12.5元；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：金磊商行系个体工商户，经营范围为：清洁用品、日用百货的批发及零售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：原告委托代理人进店购买了标有“雕”牌标识的透明皂五块，共消费12.5元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:46",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 14,
+      "record_key": "a02e0c299cefacf718ef",
+      "origin_filename": "纳爱斯集团有限公司、西安市新城区鸿泰日用品商行侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1079号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1079号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "纳爱斯集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是日用品商行，从事终端零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=99：无法判断规模化经营；legal_source_defense=0：被告未作答辩，无合法来源抗辩。",
+      "extraction_evidence": "被告角色：原告委托代理人进店购买了外包装标识为‘雕’牌的透明皂四块；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及具体数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:58",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 15,
+      "record_key": "ae9fc2c7899635ea8b68",
+      "origin_filename": "纳爱斯集团有限公司、西某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初911号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初911号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了外包装标识为“雕”牌的透明皂五块",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "纳爱斯集团有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear:被告为批发部但具体角色不明；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文中未提及重复侵权或通知；quantified_data_present=1:文中有购买五块透明皂的数据；commercial_scale_signal=0:购买五块为小额零售；legal_source_defense=0:被告未答辩。",
+      "extraction_evidence": "被告角色：荣皓批发部；经营规模：购买了外包装标识为“雕”牌的透明皂五块。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:56:00",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 16,
+      "record_key": "b128c6abf666cdcc1456",
+      "origin_filename": "蓝某、山东金号家纺集团有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)陕**知民初1141号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初1141号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山东金号家纺集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营小超市；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色证据：“被告所经营店铺”；行政处罚证据：文中未提及；重复侵权证据：文中未提及；经营规模证据：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:47",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 17,
+      "record_key": "42f6356f963f04aabe37",
+      "origin_filename": "西安市碑林区兴军过桥米线店、上海利得利餐饮管理合伙企业(普通合伙)侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1438号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1438号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海利得利餐饮管理合伙企业(普通合伙)",
+      "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户从事餐饮服务终端销售；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文书中未提及重复侵权或通知后继续侵权；scale=0:文书中无量化数据。",
+      "extraction_evidence": "defendant_role:被告经营地址为陕西省西安市碑林区XX路XX号；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；scale:文中未提及具体数量或金额。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:55:59",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 18,
+      "record_key": "0d02f965acb73f7890e4",
+      "origin_filename": "西安市碑林区爱尚锅盔凉粉店、上海利得利餐饮管理合伙企业(普通合伙)侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1433号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1433号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海利得利餐饮管理合伙企业（普通合伙）",
+      "extraction_reason": "defendant_role=terminal_seller：被告是注册个体工商户经营者，从事餐饮服务零售；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无侵权行为具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：经营场所为西安市碑林区XX巷XX号，其经营范围为餐饮服务，经营者为赵某。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:56:00",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 19,
+      "record_key": "fd19a67a0fe590a1181a",
+      "origin_filename": "西安市莲湖区尚艺美发店、广州尚艺投资管理有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1407号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1407号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广州尚艺投资管理有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户，从事理发服务，为终端零售；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0:文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0:无数据显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色相关：被告莲湖美发店辩称；店铺名为‘尚艺美发’的店铺的注册个体工商户名称为西安市莲湖区XX店；行政处罚相关：文中未提及；重复侵权相关：文中未提及；经营规模相关：文中未提及；合法来源抗辩相关：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:56:07",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 20,
+      "record_key": "c50b2054b00b5590a2c0",
+      "origin_filename": "西安市雁塔区曾弟餐厅、上海利得利餐饮管理合伙企业(普通合伙)侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1435号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1435号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海利得利餐饮管理合伙企业(普通合伙)",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事餐饮服务终端销售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=0：经营规模较小；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：店铺名为“爱某某黄焖鸡米饭”的店铺的注册个体工商户名称为西安市雁塔区XX餐厅，经营范围为餐饮服务；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告经营规模较小。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:56:10",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 21,
+      "record_key": "9a58d52c19bad4b94158",
+      "origin_filename": "西安泉茜宇商贸有限公司、彼摩商贸有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初167号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初167号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "交易成功数量为207件，单价为1130元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "彼摩（上海）商贸有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是淘宝网店经营者，经营规模不明；admin_or_criminal=0：文中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体数量和金额数据；commercial_scale_signal=1：销售额超过20万显示规模化经营。",
+      "extraction_evidence": "店铺名为“时代酷儿官方店”的淘宝网店的注册公司名称为西安泉茜宇商贸有限公司；显示交易成功数量为207件，单价为1130元；文中未提及行政处罚；文中未提及重复侵权。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:56:07",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 22,
+      "record_key": "1514f9facaf7521585aa",
+      "origin_filename": "西安经济技术开发区发芹便利店、山东金号家纺集团有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初1145号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初1145号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山东金号家纺集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为便利店，从事小规模终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告为'西安经济技术开发区发芹便利店'；文中未提及行政处罚、重复侵权或经营规模数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:56:06",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 23,
+      "record_key": "fb8d69a6d009be1e3c16",
+      "origin_filename": "西某、九牧厨卫股份有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)陕**知民初822号"
+    },
+    "extracted": {
+      "case_number": "(2021)陕**知民初822号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "九牧厨卫股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为销售卫浴产品的终端店铺；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: 被告立国经销部辩称案涉侵权产品并非其生产，其只是销售方；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 18:56:12",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "19",
+      "source_json_path": "data\\stage2_structured\\19.json",
+      "record_index": 24,
+      "record_key": "2526935a02acdf04752d",
+      "origin_filename": "西某、山东金号家纺集团有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)陕**知民初1143号"
+    },
+    "extracted": {
+      "case_number": "(2020)陕**知民初1143号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "山东金号家纺集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为明尔品超市，从事终端销售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=2：被告提出合法来源抗辩，法院采信。",
+      "extraction_evidence": "被告角色：被告辩称“我超市所有商品都是从西安客满商贸公司购进”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：法院认为“被告提供的《证明》可以证明其销售的侵权产品系西安市客满商贸有限公司销售给被告”。"
+    }
+  }
+]

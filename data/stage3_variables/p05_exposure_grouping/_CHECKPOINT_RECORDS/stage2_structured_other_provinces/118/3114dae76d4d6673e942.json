@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:25:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 12,
+    "record_key": "3114dae76d4d6673e942",
+    "origin_filename": "某司、吴某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初21996号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初21996号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "公安机关查获假冒麦丽素产品1663件；2020年10月至2021年11月生产假冒产品超过1817万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某司",
+    "extraction_reason": "defendant_role=source_or_controller：被告吴某、王某生产假冒商品；admin_or_criminal=1：有刑事判决针对本案被告；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=1：文中有具体数量金额数据；commercial_scale_signal=1：查扣1663件、销售超1817万元；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告吴某、王某通过采购原料、假冒商标标识、外包装等，招聘工人自行灌装、贴标生产大量假冒‘麦提莎’‘maltesers’品牌的食品。行政处罚：某院分别作出（2022）苏0214刑初190号、299号、579号刑事判决书，判决被告吴某、王某、王某坤、陈某有期徒刑三年至六年不等。重复侵权：文中未提及。经营规模：公安机关查获假冒麦丽素产品1663件；生产假冒产品超过1817万元。"
+  }
+}

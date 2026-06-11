@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:52:49",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "46",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+    "record_index": 3,
+    "record_key": "c2ec69230015de8f6a93",
+    "origin_filename": "上海家化联合股份有限公司与宋某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**8)陕**民初1999号"
+  },
+  "extracted": {
+    "case_number": "(2**8)陕**民初1999号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "上海家化联合股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营零售小药店；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续的证据；scale=0：无具体经营数据；legal_source_defense=1：被告提出合法来源抗辩但未获法院采信。",
+    "extraction_evidence": "defendant_role：被告经营店铺为零售小药店；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及；legal_source_defense：宋某无法证明所销售涉案产品具有合法来源。"
+  }
+}

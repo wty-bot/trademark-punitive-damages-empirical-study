@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:54:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "134",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+    "record_index": 5,
+    "record_key": "0ab732c1faa2f72d3778",
+    "origin_filename": "康成投资（中国）有限公司与东莞市横沥旭昇百货商场侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)粤****民初12542号"
+  },
+  "extracted": {
+    "case_number": "(2018)粤****民初12542号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "康成投资（中国）有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营零售超市；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但未采信",
+    "extraction_evidence": "defendant_role: 被告东莞市横沥旭昇百货商场为个体工商户；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及"
+  }
+}

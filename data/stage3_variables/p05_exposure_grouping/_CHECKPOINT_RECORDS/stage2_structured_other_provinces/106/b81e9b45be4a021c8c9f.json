@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:10:20",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "106",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+    "record_index": 12,
+    "record_key": "b81e9b45be4a021c8c9f",
+    "origin_filename": "泸州老窖股份有限公司与四川省泸州宏窖酒业有限公司侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2**9)川**民初2448号"
+  },
+  "extracted": {
+    "case_number": "(2**9)川**民初2448号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是白酒生产销售公司，在糖酒会上展销侵权商品，被认定为侵权商品的生产者和销售者；admin_or_criminal=1：文书中明确提到被告多次受到行政处罚；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=1：被告多次因相同侵权被判决和处罚，仍继续侵权；repeat_notice_same_defendant=1：重复侵权证据针对本案被告；quantified_data_present=0：文书中没有本案侵权行为的具体数量或金额数据；commercial_scale_signal=99：无具体数据，无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩，而是否认侵权。",
+    "extraction_evidence": "被告角色：经营范围：白酒生产、销售。行政处罚：宏窖公司曾因侵犯原告注册商标专用权于2005年、2011年、2012年、2013年先后5次受到行政处罚。重复侵权：泸州宏窖公司自2011年起就多次因侵犯泸州老窖公司的注册商标专用权而被工商处罚，但其仍屡罚屡犯；2015年该判决作出后，泸州宏窖公司显然已经知道其在企业名称中以改变字形、字体的方式使用“瀘州宏窖”字样的行为就是侵犯泸州老窖公司第915681号“瀘州老窖”注册商标的行为。经营规模：文中未提及。"
+  }
+}

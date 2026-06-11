@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:58:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "50",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\50.json",
+    "record_index": 6,
+    "record_key": "28302cc68bb7829803d0",
+    "origin_filename": "北京比格餐饮管理有限责任公司与北京利其器技术有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)京****民初37051号"
+  },
+  "extracted": {
+    "case_number": "(2021)京****民初37051号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "北京比格餐饮管理有限责任公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告运营网站进行网络推广，文书中未明确生产或零售角色；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告提交证据证明被告曾因类似案件被诉现又再犯；scale=99：无侵权行为的具体数量或金额数据，无法判断规模化经营",
+    "extraction_evidence": "被告角色：利其器公司认可涉案链接是其主办的网站；行政处罚：文中未提及；重复侵权：比格公司提交爱企查上查询的利其器公司的信息截图打印件，欲证明利其器公司曾因类似案件被诉现又再犯；经营规模：文中未提及"
+  }
+}

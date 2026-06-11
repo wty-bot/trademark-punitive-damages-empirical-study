@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:31:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "69",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+    "record_index": 18,
+    "record_key": "b2055784087f84a816fe",
+    "origin_filename": "王某、清泉文化传媒（吉林）有限公司等民事一审民事----(9).docx",
+    "case_number": "(2021)吉**民初5189号"
+  },
+  "extracted": {
+    "case_number": "(2021)吉**民初5189号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "王某",
+    "extraction_reason": "defendant_role=mixed_or_unclear: 清泉公司是销售者但未明确为个体户或小规模零售；admin_or_criminal=0: 文书中无行政处罚或刑事关联；repeat_or_post_notice=0: 无针对本案被告的另案判决或警告；quantified_data_present=0: 无侵权行为具体经营数据；commercial_scale_signal=0: 无规模化经营数据；legal_source_defense=1: 被告提出合法来源抗辩但法院未采信",
+    "extraction_evidence": "defendant_role: 被告清泉公司销售侵犯原告注册商标专用权的图书；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 文中未提及；legal_source_defense: 被告清泉公司辩称，其虽现在无法提供涉案图书的合法来源"
+  }
+}

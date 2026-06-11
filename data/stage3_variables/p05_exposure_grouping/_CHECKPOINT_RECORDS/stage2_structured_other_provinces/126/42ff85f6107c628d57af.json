@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:39:26",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "126",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\126.json",
+    "record_index": 5,
+    "record_key": "42ff85f6107c628d57af",
+    "origin_filename": "广东康宝电器股份有限公司、陈某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初16000号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初16000号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "送货单显示大昌电器商场进货M06全钢康宝威博消毒柜共5台，一心电器店进货C款全钢康宝威博消毒柜3台。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "广东康宝电器股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：陈某是侵权商品的生产者和控制者；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：授权终止后继续使用商标；quantified_data_present=1：送货单显示具体数量；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=1：被告提出合法来源抗辩但未采信",
+    "extraction_evidence": "被告角色：陈某作为福名子电器厂的投资人和实际控制人，主导并实施了被控侵权行为；行政处罚：文中未提及；重复侵权：福名子电器厂获得授权期限至2019年2月28日止，而被控侵权产品生产日期为2020年3月24日和4月20日；经营规模：送货单显示M06全钢康宝威博消毒柜108L产品2台、138L产品2台、168L产品1台"
+  }
+}

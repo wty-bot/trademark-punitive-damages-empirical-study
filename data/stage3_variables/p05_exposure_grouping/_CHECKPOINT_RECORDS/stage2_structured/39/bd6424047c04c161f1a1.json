@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:12:47",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "39",
+    "source_json_path": "data\\stage2_structured\\39.json",
+    "record_index": 19,
+    "record_key": "bd6424047c04c161f1a1",
+    "origin_filename": "维沃移动通信有限公司与陈某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**民初489号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**民初489号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "查扣侵权产品：充电头5个、数据线149条、手机耳机254条，共计408个/条，案值14652元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "维沃移动通信有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告陈某是店铺经营者，从事销售；admin_or_criminal=1:文书中明确提到针对陈某的行政处罚决定书；admin_criminal_same_defendant=1:行政处罚决定书针对陈某；repeat_or_post_notice=0:文中无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99:不适用；quantified_data_present=1:有具体数量408个/条和案值14652元；commercial_scale_signal=0:数量和金额较小，属小额零售；legal_source_defense=0:被告未提出抗辩；plaintiff_name_raw:维沃移动通信有限公司",
+    "extraction_evidence": "被告角色：陈某大量进货销售假冒维沃公司“vivo”商标的手机配件；行政处罚：西安市工商行政管理局新城分局出具行政处罚决定书，作出责令停止侵权、没收侵权商品并处以罚款4000元的处罚决定；重复侵权：文中未提及；经营规模：查扣侵权产品包括充电头5个、数据线149条、手机耳机254条，共计408个/条，案值14652元。"
+  }
+}

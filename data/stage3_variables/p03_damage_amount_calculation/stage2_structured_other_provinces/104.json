@@ -1,0 +1,66 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 02:08:42",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "104",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\104.json",
+      "record_index": 0,
+      "record_key": "b7b2608e9663e9661ce8",
+      "origin_filename": "屯昌县某吉安伟才幼儿园;广东某有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)琼****民初3355号"
+    },
+    "extracted": {
+      "case_number": "(2025)琼****民初3355号",
+      "claimed_economic_loss_raw": "234000元",
+      "claimed_reasonable_expenses_raw": "20000元",
+      "claimed_total_raw": "",
+      "awarded_total_raw": "55000元",
+      "awarded_economic_loss_raw": "",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "discretionary",
+      "actual_loss_evidence": 1,
+      "infringer_profit_evidence": 1,
+      "license_fee_evidence": 1,
+      "sales_volume_or_revenue_evidence": 0,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有（经济损失234000元，合理费用20000元）；判赔金额=有（合计55000元）；计算方法=discretionary: Condition 3.6，法院未明确适用法定赔偿，但综合侵权情节等因素酌定金额；证据=实际损失证据出现，侵权获利证据出现，许可费证据出现，销售数据证据未出现；基数=不存在，法院未认定可用于计算的明确基数",
+      "damage_amount_evidence": "因原告未举证证明其因侵权行为所受到的实际损失或被告因侵权行为所获得的利益，本院综合考量案涉商标知名度、被告的被诉侵权行为具体情节、侵权持续时间、主观过错程度、幼儿园的经营性质、经营场所、当地社会经济发展水平等因素，并结合原告为制止侵权行为必然发生律师费、公证费等合理开支等情况,酌定被告赔偿原告经济损失及合理维权费用（含律师费）共计55000元。被告屯昌县某幼儿园于本判决生效之日起十日内赔偿原告广东某有限公司经济损失及合理开支合计55000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 02:08:35",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "104",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\104.json",
+      "record_index": 1,
+      "record_key": "295e407614169f949ef5",
+      "origin_filename": "深圳某公司;海口某店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)琼****民初12277号"
+    },
+    "extracted": {
+      "case_number": "(2025)琼****民初12277号",
+      "claimed_economic_loss_raw": "",
+      "claimed_reasonable_expenses_raw": "",
+      "claimed_total_raw": "经济损失及合理开支共200000元",
+      "awarded_total_raw": "共计10000元",
+      "awarded_economic_loss_raw": "",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "statutory",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 0,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 1,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有，但经济损失和合理开支未分开，请求总额为'经济损失及合理开支共200000元'；判赔金额=有，判赔总额为'共计10000元'，但未分开；计算方法=statutory，规则3.5，法院因原告未能举证实际损失和侵权获利，且主张法定赔偿，综合因素酌定赔偿额；证据=实际损失证据0、侵权获利证据0、许可费证据0、销售数据证据1；基数=0，理由：法院未认定存在可用于计算的明确基数，仅酌定。",
+      "damage_amount_evidence": "鉴于原告未能举证证明因被告的侵权行为所受到的实际损失及被告因侵权行为所获得的利益，且主张法定赔偿，故本院综合考虑涉案商标的知名度、被告侵权的性质、期间、后果、原告为制止侵权行为必然产生合理开支以及原告就相同商标针对不同主体提起多起诉讼等因素，酌定被告娅怡然百货店赔偿原告经济损失及维权合理支出共计10000元，原告请求赔偿的过高部分，本院不予支持。"
+    }
+  }
+]

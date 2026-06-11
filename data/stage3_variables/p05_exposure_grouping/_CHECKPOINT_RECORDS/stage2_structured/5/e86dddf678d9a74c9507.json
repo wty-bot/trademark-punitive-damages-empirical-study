@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:45:29",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "5",
+    "source_json_path": "data\\stage2_structured\\5.json",
+    "record_index": 7,
+    "record_key": "e86dddf678d9a74c9507",
+    "origin_filename": "民音乐出版社有限公司与渭某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)陕****知民初154号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初154号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了两本图书（分别为《哈农钢琴练指法》、《车尔尼钢琴初步教程作品599》），使用支付宝付款54元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "人民音乐出版社有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为终端零售店铺；admin_or_criminal=0:无行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后继续；quantified_data_present=1:有具体购买数量和金额；commercial_scale_signal=0:数据显示小额零售；legal_source_defense=1:被告提出抗辩但未采信",
+    "extraction_evidence": "被告角色：店铺名称为‘珠江钢琴专卖渭南爱之音琴行’的商店销售了被控侵权图书；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买了两本图书（分别为《哈农钢琴练指法》、《车尔尼钢琴初步教程作品599》），使用支付宝付款54元；合法来源抗辩：被告辩称‘涉案书籍系其从西安音乐学院购买，且每次购入一两本用于顾客学习使用，其并未出售该书籍’"
+  }
+}

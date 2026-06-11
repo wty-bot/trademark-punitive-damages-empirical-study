@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:00:40",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "51",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\51.json",
+    "record_index": 9,
+    "record_key": "c76b65e9b79ac657670d",
+    "origin_filename": "拉科斯特股份有限公司与北京秀水街市场有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)京****民初68550号"
+  },
+  "extracted": {
+    "case_number": "(2018)京****民初68550号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "拉科斯特股份有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告为秀水街市场经营者，提供经营场所，但规则中无直接对应选项；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告多次发送律师函通知被告，被告收到后未制止侵权；quantified_data_present=0：文书中未提供被告侵权行为的具体数量或金额数据",
+    "extraction_evidence": "被告角色：\"被告系位于北京市朝阳区秀水东街8号的“秀水街市场”的经营者。\"；重复侵权：\"2017年8月11日，...原告向被告发送《律师函》...被告收函后...双方未能达成一致。\"；规模数据：文中未提及"
+  }
+}

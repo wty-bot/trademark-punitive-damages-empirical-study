@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:47:29",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "88",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\88.json",
+    "record_index": 21,
+    "record_key": "9d1dd465f9eedb5b7db9",
+    "origin_filename": "＊＊佗国药股份有限公司与江西某某药业有限公司、江西九颗某某药业有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)鲁****民初5416号"
+  },
+  "extracted": {
+    "case_number": "(2024)鲁****民初5416号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "佗国药股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文中明确“被告江西某某药业有限公司系被诉侵权商品的生产商”；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文中提及“被告江西某某药业有限公司曾因侵害案涉注册商标，先后被...认定侵权”，存在另案生效判决；quantified_data_present=0：文中仅有单次购买记录23元，无经营规模数据；legal_source_defense=0：文中提及“被告杜某明...未提交证据证明被诉商品有合法来源”，且未提出抗辩。",
+    "extraction_evidence": "被告角色：“被告江西某某药业有限公司系被诉侵权商品的生产商”；行政处罚：文中未提及；重复侵权：“被告江西某某药业有限公司曾因侵害案涉注册商标，先后被山东省泰安市高新技术产业开发区人民法院、福建省仙游县人民法院认定侵权”；经营规模：文中未提及规模化数据。"
+  }
+}

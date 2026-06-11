@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:17:18",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "59",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\59.json",
+    "record_index": 18,
+    "record_key": "efe3a4dfff1d8943ef9d",
+    "origin_filename": "欧普照明股份有限公司与乐清市亮居电气有限公司等侵害商标权纠纷民事一审案件民事----.docx",
+    "case_number": "(2020)沪****民初12739号"
+  },
+  "extracted": {
+    "case_number": "(2020)沪****民初12739号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "欧普照明股份有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告包括销售商亮居公司、共同侵权人张某和平台运营商京东才奥公司，角色不单一；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无另案生效判决、警告函或授权终止后继续侵权的明确记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；legal_source_defense=1：被告辩称产品来自案外人，提出了合法来源抗辩，但法院未采信。",
+    "extraction_evidence": "被告角色：亮居公司辩称其产品来自案外人欧科公司；京东才奥公司系平台经营者。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+  }
+}

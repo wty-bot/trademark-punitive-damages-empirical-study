@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:00:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "51",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\51.json",
+    "record_index": 10,
+    "record_key": "771837cc9aec9f2b1f5f",
+    "origin_filename": "施耐德电气（中国）有限公司与杭州东恒电器有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)京****民初2912号"
+  },
+  "extracted": {
+    "case_number": "(2020)京****民初2912号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "东恒公司年经营额5001万元/年至1亿元/年，年出口额701万元/年至1000万元/年；产品链接201条。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "施耐德电气（中国）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确东恒公司生产侵权商品；admin_or_criminal=1：文中提及2012年工商行政强制措施针对东恒公司；admin_criminal_same_defendant=1：行政处罚针对东恒公司前身，即本案被告；repeat_or_post_notice=1：东恒公司在2013年调解后再次侵权；repeat_notice_same_defendant=1：重复侵权针对东恒公司；quantified_data_present=1：文中有年经营额、产品链接数量等数据；commercial_scale_signal=1：数据显示年经营额超千万，产品链接201条；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw：直接提取。",
+    "extraction_evidence": "被告角色：发现杭州施耐德公司正在生产标注有“”“”的低压电器；行政处罚：杭州市工商行政管理局余杭分局对东恒公司前身杭州施耐德公司经营场所进行检查...采取了扣押的行政强制措施；重复侵权：东恒公司因商标侵权被实施行政强制措施、曾被施耐德中国公司起诉商标侵权及不正当竞争行为后，再次在产品宣传中实施类似的侵权行为；经营规模：东恒公司网页中简介显示其入驻中国供应商网5年，年经营额5001万元/年至1亿元/年"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:07:56",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 23,
+    "record_key": "2922efb5ba95ec94973d",
+    "origin_filename": "某某公司与陈某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)沪****民初24896号"
+  },
+  "extracted": {
+    "case_number": "(2024)沪****民初24896号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "实际成交销售数量分别为84198件、25352件、14542件，销售金额分别为2,697,705.07元、973,629.26元、475,960.51元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司2",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 被告陈某是拼多多平台电商经营者；admin_or_criminal=0: 文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权的证据；quantified_data_present=1: 有具体销售数量和金额数据；commercial_scale_signal=1: 销售数据巨大显示规模化经营。",
+    "extraction_evidence": "被告角色：陈某作为涉案店铺的经营者，其销售侵权商品的行为；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：实际成交销售数量分别为84198件、25352件、14542件，销售金额分别为2,697,705.07元、973,629.26元、475,960.51元。"
+  }
+}

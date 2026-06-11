@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:53:07",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "133",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\133.json",
+    "record_index": 16,
+    "record_key": "7e94608598675cd8f048",
+    "origin_filename": "波罗／劳伦有限公司与吴某、喻某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)粤****民初11085号"
+  },
+  "extracted": {
+    "case_number": "(2018)粤****民初11085号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "公安人员在广州市白云区同德街岭南花园岭南西街32号地下停车场一仓库内依法查获假冒原告“POLORALPHLAUREN”等注册商标的上衣6120件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "波罗／劳伦有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告吴某雇佣他人销售假冒商品，控制货源和销售链条；admin_or_criminal=1：文书中明确提到刑事判决书追究三被告刑事责任；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；scale=1：数据显示查扣6120件商品，价值数百万元，月销量巨大，显示规模化经营。",
+    "extraction_evidence": "被告角色：被告吴某雇佣被告二喻某、被告三金某，且进行明确的分工与配合；行政处罚：广州市白云区人民法院先后作出（2017）粤0111刑初2073号、（2018）粤0111刑初840号《刑事判决书》；重复侵权：文中未提及；经营规模：公安人员查获假冒上衣6120件；被告金某供述两个月大概卖了12000件。"
+  }
+}

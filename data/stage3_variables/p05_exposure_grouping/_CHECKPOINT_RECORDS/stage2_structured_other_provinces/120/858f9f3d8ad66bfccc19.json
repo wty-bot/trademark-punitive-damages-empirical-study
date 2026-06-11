@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:29:10",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "120",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\120.json",
+    "record_index": 20,
+    "record_key": "858f9f3d8ad66bfccc19",
+    "origin_filename": "王某、惠州市＊＊居房地产经纪有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初5977号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初5977号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "王某、惠州市＊＊居房地产经纪有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：广州**居公司是授权方，尚某公司是终端销售者；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：广州**居公司有生效判决认定侵权后继续使用；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=99：数据不足。",
+    "extraction_evidence": "广州**居公司授权尚某公司使用商标；尚某公司为终端销售中介。文中未提及行政处罚。生效判决认定广州**居公司侵权。文中未提及具体经营规模数据。"
+  }
+}

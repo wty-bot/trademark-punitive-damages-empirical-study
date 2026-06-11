@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:10:45",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "37",
+    "source_json_path": "data\\stage2_structured\\37.json",
+    "record_index": 9,
+    "record_key": "da79c74998646c62e52d",
+    "origin_filename": "四川绵竹剑南春酒厂有限公司与西安市高陵区百汇商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初55号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初55号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "查获剑南春3瓶，茅台酒6瓶，西凤6年36瓶、西凤15年6瓶等",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "四川绵竹剑南春酒厂有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户，从事终端销售；admin_or_criminal=1:文中有针对被告的行政处罚；admin_criminal_same_defendant=1:行政处罚针对本案被告；repeat_or_post_notice=0:文书中无相关记载；repeat_notice_same_defendant=99:不适用；quantified_data_present=1:有具体数量数据；commercial_scale_signal=0:查扣数量小，属小额零售；scale_detail_raw:查获剑南春3瓶等；legal_source_defense=1:被告提出合法来源抗辩但未采信；plaintiff_name_raw:四川绵竹剑南春酒厂有限公司",
+    "extraction_evidence": "行政处罚：西安市高陵区市场监督管理局作出高市监处字[2019]第046号行政处罚决定书；经营规模：查获剑南春3瓶，茅台酒6瓶，西凤6年36瓶、西凤15年6瓶等；合法来源抗辩：被控侵权产品系从他人处购得；被告角色：文中未直接描述"
+  }
+}

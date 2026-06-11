@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:50:43",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "12",
+    "source_json_path": "data\\stage2_structured\\12.json",
+    "record_index": 9,
+    "record_key": "e984051f63f99e54bfda",
+    "origin_filename": "烟台张裕葡萄酿酒股份有限公司与西安市雁塔区明威酒业商店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)陕****知民初76号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初76号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "烟台张裕葡萄酿酒股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告为零售商店，从事小规模终端销售；admin_or_criminal=0: 文中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 文中未提及重复侵权或通知后继续；quantified_data_present=0: 无具体经营数据；commercial_scale_signal=0: 无规模化经营证据",
+    "extraction_evidence": "被告为“西安市雁塔区明威酒业商店”，经营“明威烟酒便利店”；文中未提及行政处罚；文中未提及重复侵权；文中未提及规模化经营数据"
+  }
+}

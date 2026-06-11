@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:37:52",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "73",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\73.json",
+    "record_index": 17,
+    "record_key": "5908c418854c623f6119",
+    "origin_filename": "杭州致荣网络技术有限公司与宗某、上海寻梦信息技术有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)苏****民初1356号"
+  },
+  "extracted": {
+    "case_number": "(2020)苏****民初1356号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "拼多多平台显示案涉侵权商品单价为25.9元，且宗某已通过该平台销售28000件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "杭州致荣网络技术有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：宗某经营拼多多店铺销售商品，为终端零售；admin_or_criminal=0：文中未涉及针对被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：因admin_or_criminal=0，不适用；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99：因repeat_or_post_notice=0，不适用；quantified_data_present=1：文中有具体销售数量和单价数据；commercial_scale_signal=1：销售28000件，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=杭州致荣网络技术有限公司",
+    "extraction_evidence": "被告角色：该店系宗某经营；规模数据：拼多多平台显示案涉侵权商品单价为25.9元，且宗某已通过该平台销售28000件；行政处罚：文中未提及；重复侵权：文中未提及"
+  }
+}

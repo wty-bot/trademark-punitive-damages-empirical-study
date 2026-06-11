@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:53:28",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "133",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\133.json",
+    "record_index": 20,
+    "record_key": "1bc7a95152dcc1bf52b8",
+    "origin_filename": "深圳市米朗科技有限公司与深圳市米诺电子有限公司侵害商标权纠纷民事----.docx",
+    "case_number": "(2019)粤****民初5225、5598、8000、8001号"
+  },
+  "extracted": {
+    "case_number": "(2019)粤****民初5225、5598、8000、8001号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "数量分别为1件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "深圳市米朗科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中提到被告生产销售侵权商品；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：文中提到2017年另案判决针对本案被告；scale=0：公证购买数量为1件，无规模化数据",
+    "extraction_evidence": "被告角色：被告未经许可，在其送货单、名片、淘宝网店及宣传彩页上均有‘MINOR’字样；重复侵权：2017年11月14日，深圳市宝安区人民法院（2017）粤0306民初14771号、第14772号判决书，判决被告...停止生产、销售侵害原告...；经营规模：数量分别为1件；行政处罚：文中未提及"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:40:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "126",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\126.json",
+    "record_index": 23,
+    "record_key": "4ec7a91155e95b6113dd",
+    "origin_filename": "金士顿科技有限公司、钟某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初55217号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初55217号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "选择容量“8GB”数量“5”进行购买，支付金额75.50元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "金士顿科技有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告钟某是1688平台网店经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：钟某曾与权利人签订和解协议承诺不再侵权，但之后继续销售侵权产品；quantified_data_present=1：文书记载公证购买侵权产品数量5个、金额75.50元；commercial_scale_signal=0：购买数量小，无规模化经营数据。",
+    "extraction_evidence": "被告角色：钟某在1688网络平台上网店销售侵权商品；行政处罚：文中未提及；重复侵权：存在2017年和解协议；经营规模：公证购买5个U盘，金额75.50元。"
+  }
+}

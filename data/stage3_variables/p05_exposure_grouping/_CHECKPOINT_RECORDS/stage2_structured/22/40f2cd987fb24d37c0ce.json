@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:57:50",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "22",
+    "source_json_path": "data\\stage2_structured\\22.json",
+    "record_index": 5,
+    "record_key": "40f2cd987fb24d37c0ce",
+    "origin_filename": "柏瑞润兴(北京)科技发展有限公司与咸某侵害商标权纠纷一审民事----(1).docx",
+    "case_number": "(2021)陕**知民初55号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初55号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "柏瑞润兴(北京)科技发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告是个体工商户，经营范围为卫生洁具零售，从事小规模终端销售；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；commercial_scale_signal=0: 无规模化经营数据。",
+    "extraction_evidence": "被告角色: \"被告成立于2019年9月2日，经营范围为卫生洁具零售，类型为个体工商户。\"；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: 文中未提及具体经营规模数据。"
+  }
+}

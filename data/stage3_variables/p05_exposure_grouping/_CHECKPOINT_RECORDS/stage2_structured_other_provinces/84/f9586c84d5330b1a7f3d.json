@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:56:31",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "84",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+    "record_index": 12,
+    "record_key": "f9586c84d5330b1a7f3d",
+    "origin_filename": "广州市花亦浓贸易有限公司与莆田市杨杨得意贸易有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)闽**民初6号"
+  },
+  "extracted": {
+    "case_number": "(2019)闽**民初6号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在京东平台开设专营店，为电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告电话通知和平台投诉后被告继续侵权；quantified_data_present=0：无侵权行为具体数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出抗辩",
+    "extraction_evidence": "被告角色：'杨杨得意公司开设在京东平台的“杨杨得意户外专营店”店铺'；行政处罚：文中未提及；重复侵权：'花亦浓公司采取电话通知和平台投诉，杨杨得意公司置之不理继续侵权'；经营规模：文中未提及"
+  }
+}

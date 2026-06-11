@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:00:18",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "51",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\51.json",
+    "record_index": 4,
+    "record_key": "0eea3851a2df15249e47",
+    "origin_filename": "北京佳诚医药有限公司与成都倍特药业股份有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)京****民初24716号"
+  },
+  "extracted": {
+    "case_number": "(2020)京****民初24716号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "公证实物为药品一箱，共计100盒。",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "北京佳诚医药有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：倍特药业公司为药品生产者；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：公证实物显示侵权药品数量100盒；commercial_scale_signal=0：数量100盒未达到规模化经营标准；legal_source_defense=2：丰瑞龙翔公司合法来源抗辩被法院采信；plaintiff_name_raw=北京佳诚医药有限公司",
+    "extraction_evidence": "被告角色：倍特药业公司经营范围为生产医药产品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：公证实物为药品一箱，共计100盒。"
+  }
+}

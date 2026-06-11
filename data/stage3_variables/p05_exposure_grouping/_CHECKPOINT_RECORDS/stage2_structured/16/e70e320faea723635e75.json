@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:53:25",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "16",
+    "source_json_path": "data\\stage2_structured\\16.json",
+    "record_index": 2,
+    "record_key": "e70e320faea723635e75",
+    "origin_filename": "北京小罐茶业有限公司、张某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1431号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1431号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "销售金额共计236304元，其中杨某涉及的销售金额为184854元，何某涉及的销售金额为99201元，孙某涉及的销售金额为53070元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "北京小罐茶业有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 文书载明张某生产假冒产品，安排他人销售；admin_or_criminal=1: 文书提及针对本案被告的刑事判决；repeat_or_post_notice=0: 文书无重复侵权或通知后继续的记载；commercial_scale_signal=1: 销售金额236304元，显示规模化经营。",
+    "extraction_evidence": "defendant_role: 张某生产假冒产品，安排杨某、何某、孙某销售；admin_or_criminal: 刑事判决书针对本案被告；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 销售金额共计236304元。"
+  }
+}

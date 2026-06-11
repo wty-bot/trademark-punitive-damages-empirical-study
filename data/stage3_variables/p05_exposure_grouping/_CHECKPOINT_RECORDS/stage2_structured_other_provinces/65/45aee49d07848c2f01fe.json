@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:24:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "65",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\65.json",
+    "record_index": 5,
+    "record_key": "45aee49d07848c2f01fe",
+    "origin_filename": "博洛尼智能科技（青岛）有限公司与辽宁博洛尼家具有限公司、大连宝龙装饰工程有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**3)辽**民初1239号"
+  },
+  "extracted": {
+    "case_number": "(2**3)辽**民初1239号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "博洛尼智能科技（青岛）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告辽宁某某公司设有自己的工厂，生产侵权产品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告曾另案起诉并获得胜诉判决，被告转而成立新公司继续侵权；quantified_data_present=0：文书中没有提供侵权行为的具体数量或金额数据；commercial_scale_signal=0：没有具体数据支持规模化经营。",
+    "extraction_evidence": "被告角色：辽宁某某公司设有自己的工厂；行政处罚：文中未提及；重复侵权：原告曾于2022年起诉广东某某公司、沈阳艺林达家具厂停止侵害商标权并获得胜诉判决，二人转而成立辽宁某某公司继续实施侵权行为；经营规模：文中未提及具体数据。"
+  }
+}

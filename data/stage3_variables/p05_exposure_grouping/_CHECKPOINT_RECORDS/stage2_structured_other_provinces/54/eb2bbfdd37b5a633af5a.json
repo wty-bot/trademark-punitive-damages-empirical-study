@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:07:06",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 19,
+    "record_key": "eb2bbfdd37b5a633af5a",
+    "origin_filename": "某某公司与某某经营部等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)沪****民初21420号"
+  },
+  "extracted": {
+    "case_number": "(2024)沪****民初21420号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "剔除退货及退款后的实际成交销量111,109件，销售金额583,086.96元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "某某公司12",
+    "extraction_reason": "defendant_role=terminal_seller: 被告是个体工商户，在平台开设网络店铺销售商品；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 文书中记载被告在达成和解协议后继续侵权，构成重复侵权；quantified_data_present=1: 文书中有具体销售金额和数量数据；commercial_scale_signal=1: 销量11万多件，销售额58万多元，显示规模化经营；legal_source_defense=1: 被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "被告角色: 某某经营部于某某平台开设名称为“某某”的网络店铺。; 行政处罚: 文中未提及; 重复侵权: 黄某1经营的个体工商户某某经营部2与某某公司12于2020年8月在诉讼中达成和解协议后，又于2020年12月以其经营的某某经营部在某某平台开设涉案店铺，继续实施侵害...; 经营规模: 剔除退货及退款后的实际成交销量111,109件，销售金额583,086.96元。"
+  }
+}

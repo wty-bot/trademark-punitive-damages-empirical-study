@@ -1,0 +1,302 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:22:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 0,
+      "record_key": "1a5accd949e125779e18",
+      "origin_filename": "和某、长某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)晋**民初126号"
+    },
+    "extracted": {
+      "case_number": "(2021)晋**民初126号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "和某",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营旅馆，属于终端零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：被告收到律师函后继续侵权；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=99：数据不足，无法判断规模化经营",
+      "extraction_evidence": "被告角色：“该组照片显示被告的旅馆招牌为“如家旅馆”，内部为家庭式自主经营的旅馆。”；行政处罚：文中未提及；重复侵权：“原告还委托律师向其发送律师函要求其限期改正，但被告在收到律师函后既未联系原告也未停止侵权”；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:23:29",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 1,
+      "record_key": "07acb8ecc5c760a98bf8",
+      "origin_filename": "山西某甲厂股份有限公司;山西某乙厂股份有限公司;中方县某有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2026)晋****知民初5号"
+    },
+    "extracted": {
+      "case_number": "(2026)晋****知民初5号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "行政处罚生产600箱（42%vol/475mlx6盒）；抖音销售已售360瓶、42瓶、717瓶，销售额32,036.3元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山西某甲厂股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文中有‘某乙厂公司生产’表述；admin_or_criminal=1：有针对某乙厂公司的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚明确针对本案被告；repeat_or_post_notice=1：行政处罚后再次实施相同侵权行为；repeat_notice_same_defendant=1：重复侵权证据针对本案被告；quantified_data_present=1：有具体销售数量和金额数据；commercial_scale_signal=1：生产600箱、销售上千瓶显示规模化经营；scale_detail_raw=摘录规模数据；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=山西某甲厂股份有限公司",
+      "extraction_evidence": "被告角色：‘某乙厂公司生产’、‘生产时间为2025年5月6日’；行政处罚：‘2025年7月21日，汾阳市市场监督管理局对某乙厂公司作出文号为汾阳市监处罚〔2025〕**号的行政处罚决定书’；重复侵权：‘某乙厂公司于2025年7月21日便因其生产的‘**青花’白酒的酒瓶与某甲厂公司第19506648号商标相近似而被施以行政处罚，但时至2025年10月27日，某甲厂公司代理人仍可在面向不特定公众的网络电商平台‘抖音商城’上购买到由其生产的、侵犯了某甲厂公司第19506648号商标专用权的‘青花**酒’’；经营规模：‘‘**青花’白酒是当事人于2024年12月8日生产，共计生产了600箱’、‘已售360瓶’、‘销售额共计32,036.3元’"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:23:00",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 2,
+      "record_key": "cfc8ca09faf7b8c88886",
+      "origin_filename": "烟台张裕葡萄酿酒股份有限公司与长某侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2020)晋**民初60号"
+    },
+    "extracted": {
+      "case_number": "(2020)晋**民初60号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "烟台张裕葡萄酿酒股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是“如意超市”的经营者，从事终端零售销售；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：在程志红经营的位于山西省长治市××区，门头名称为“如意超市”的店铺内；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及；commercial_scale_signal：文中未提及；legal_source_defense：文中未提及被告提出合法来源抗辩。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:23:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 3,
+      "record_key": "76fdbb514d5da5826842",
+      "origin_filename": "烟台张裕葡萄酿酒股份有限公司与长某侵害商标权纠纷一审民事----(2).docx",
+      "case_number": "(2020)晋**民初71号"
+    },
+    "extracted": {
+      "case_number": "(2020)晋**民初71号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "胡袁峰以40元的价格现场购买标有“解百纳张裕干红葡萄酒”等字样的葡萄酒一瓶",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "烟台张裕葡萄酿酒股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告长某经营小超市，从事小规模零售销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文书中提到销售价格40元，为具体金额数据；commercial_scale_signal=0：仅涉及一瓶葡萄酒销售，金额40元，属小额零售；legal_source_defense=0：被告未提出书面答辩意见，且法院认定没有证据证明合法来源；plaintiff_name_raw=烟台张裕葡萄酿酒股份有限公司",
+      "extraction_evidence": "被告角色：胡袁峰以40元的价格现场购买标有“解百纳张裕干红葡萄酒”等字样的葡萄酒一瓶；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：胡袁峰以40元的价格现场购买标有“解百纳张裕干红葡萄酒”等字样的葡萄酒一瓶"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:23:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 4,
+      "record_key": "dff8088cad6922525740",
+      "origin_filename": "烟台张裕葡萄酿酒股份有限公司与长某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)晋**民初78号"
+    },
+    "extracted": {
+      "case_number": "(2020)晋**民初78号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "涉案葡萄酒在被告店内的销售价格为40元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "烟台张裕葡萄酿酒股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营烟酒超市进行终端销售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；scale=0：数据显示为小额零售。",
+      "extraction_evidence": "被告角色：赵浩杰经营的位于山西省长治市××街，门头名称为‘百家烟酒转卖超市’的店铺内；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：涉案葡萄酒在被告店内的销售价格为40元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:23:20",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 5,
+      "record_key": "59606febb22aa1407c96",
+      "origin_filename": "香奈儿股份有限公司与太原市下元商贸城有限公司侵害商标权纠纷一审民事----(3).docx",
+      "case_number": "(2**8)晋**民初1090号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1090号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear:被告为市场经营管理者，提供经营场所，无直接生产或销售行为；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1:被告收到律师函后继续侵权；quantified_data_present=0:无侵权行为具体数量或金额数据；commercial_scale_signal=99:无法判断规模化经营",
+      "extraction_evidence": "defendant_role:'被告作为涉案市场的经营管理者'；repeat_or_post_notice:'2017年11月1日...原告委托代理人向被告发送律师函...2018年6月13日...再次公证购买'；admin_or_criminal:'文中未提及'；commercial_scale_signal:'文中未提及'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:23:34",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 6,
+      "record_key": "d45716294d0871bde8e9",
+      "origin_filename": "香奈儿股份有限公司与太原市下元商贸城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1089号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1089号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告为市场经营管理者，提供经营场所，角色涉及管理和帮助侵权；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告收到律师函后仍继续侵权；quantified_data_present=0：文书中无被告经营的具体数量或金额数据。",
+      "extraction_evidence": "被告角色：'被告经营管理的太原市下元商贸城'；重复侵权：'2017年11月1日，北京罗杰律师事务所代表香奈儿股份有限公司致函太原市下元商贸城有限公司，告知其市场内存在销售侵犯香奈儿股份有限公司注册商标专用权商品的行为'和'2018年6月13日，...购买到单肩包一个'；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:23:23",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 7,
+      "record_key": "c64eba5b53bf11306556",
+      "origin_filename": "香奈儿股份有限公司与太原市小店区刘燕芳皮具经销部、太原市新康隆商城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1087号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1087号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：第一被告是个体工商户，从事箱包销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发送律师函告知侵权后，被告继续销售侵权商品；quantified_data_present=0：文中仅有单次购买价格，无销量、销售额等经营数据；commercial_scale_signal=0：无数据显示规模化经营。",
+      "extraction_evidence": "defendant_role证据：\"太原市小店区刘燕芳皮具经销部系个体工商户，经营者为刘燕芳，注册日期为2009年3月7日，经营场所为太原市小店区新康隆商城2-5-5号，经营范围：箱包、皮具销售。\"；repeat_or_post_notice证据：\"2017年11月21日，北京罗杰律师事务所代表香奈儿股份有限公司致函太原市新康隆商城有限公司...2018年6月13日，申请人...再次来到...购买钱包一个。\"；其他证据：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:23:20",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 8,
+      "record_key": "cd7ef1a8a3f15b314fd5",
+      "origin_filename": "香奈儿股份有限公司与太原市新康隆商城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1088号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1088号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear:被告是商城经营管理者，提供经营场所，未直接生产或销售；admin_or_criminal=0:文书中无针对本案被告的行政处罚或刑事记载；repeat_or_post_notice=1:原告发送律师函后被告市场内仍有售假行为；quantified_data_present=0:文书未提供侵权商品的数量或金额数据；commercial_scale_signal=99:无具体数据判断规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: \"可以认定太原市新康隆商城有限公司为涉案侵权行为提供了便利条件\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"原告在第一次购买到被控侵权产品后，即函告了太原市新康隆商城有限公司\" \"而太原市新康隆商城有限公司虽然采取了一定措施，但未尽到合理的监督管理责任，致侵权行为持续\"；quantified_data_present: \"文中未提及\"；commercial_scale_signal: \"文中未提及\"；legal_source_defense: \"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:23:30",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 9,
+      "record_key": "e6eea13194864433e027",
+      "origin_filename": "香奈儿股份有限公司与太某、太原市下元商贸城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1086号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1086号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：太某经营名品世家店铺，为终端零售个体户；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=1：原告于2017年11月发送律师函，被告太某于2018年6月仍继续销售侵权商品；quantified_data_present=0：文书中无被告侵权行为的经营数量或金额数据；commercial_scale_signal=99：无数据显示经营规模；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：\"原告在该商铺公证购买了假冒原告涉案注册商标的包一个\"；重复侵权：\"2017年11月1日，原告...发送律师函\"、\"2018年6月13日，原告再次...公证购买了假冒原告涉案注册商标的包一个\"；行政处罚：文中未提及；经营规模：文中未提及。"
+    }
+  }
+]

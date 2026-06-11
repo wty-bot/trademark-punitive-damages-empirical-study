@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:18:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "114",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\114.json",
+    "record_index": 24,
+    "record_key": "e84f8234adf735d70978",
+    "origin_filename": "重庆某公司;佛山某商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)粤****民初14886号"
+  },
+  "extracted": {
+    "case_number": "(2025)粤****民初14886号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "该商品显示已售129件，涉案侵权链接的实际销售额为32927.94元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "重庆某甲有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在抖音平台开设店铺销售侵权商品，属于电商经营者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；scale=0：销售额32927.94元，销量129件，不足以显示规模化经营。",
+    "extraction_evidence": "被告角色：被告在抖音平台名为“后街潮服”的店铺销售印有“”标识的服装商品；经营规模：该商品显示已售129件，涉案侵权链接的实际销售额为32927.94元；行政处罚：文中未提及；重复侵权：文中未提及。"
+  }
+}

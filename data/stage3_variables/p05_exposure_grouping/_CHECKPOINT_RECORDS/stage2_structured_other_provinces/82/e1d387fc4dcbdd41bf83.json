@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:52:40",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "82",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\82.json",
+    "record_index": 7,
+    "record_key": "e1d387fc4dcbdd41bf83",
+    "origin_filename": "广东某某电器股份有限公司、廉江市某某有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2024)闽****民初8448号"
+  },
+  "extracted": {
+    "case_number": "(2024)闽****民初8448号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东某某电器股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确写明廉江市某某公司作为被诉侵权产品的生产商、销售商；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中记载被告在授权到期后仍销售被诉侵权产品；scale=0：文书中无侵权行为的具体数量或金额数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role: 廉江市某某公司作为被诉侵权产品的生产商、销售商；admin_or_criminal: 文中未提及；repeat_or_post_notice: 在第1189**67号商标被宣告无效、商标授权已到期后，仍销售被诉侵权产品；scale_detail_raw: 文中未提及；legal_source_defense: 文中未提及"
+  }
+}

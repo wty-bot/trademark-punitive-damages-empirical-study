@@ -1,0 +1,379 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 0,
+      "record_key": "2869fc0088c296e542cb",
+      "origin_filename": "七波辉（中国）有限公司与晋江市蓝豚鞋服商贸有限公司、许某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽**民初11**号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽**民初11**号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:29:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 2,
+      "record_key": "339829d2740bf53f8ef4",
+      "origin_filename": "安格洛联营公司与石狮市唯爆贸易有限公司、浙江天猫网络有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽**民初168号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽**民初168号",
+      "malice_found": 0,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认为现有证据无法证明唯爆公司主观恶意明显",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院未审查惩罚性赔偿的计算基数",
+      "gatekeeping_reason": "恶意=0-法院认为证据不足以证明主观恶意明显；情节严重=99-文中未提及；基数=99-法院未审查惩罚性赔偿的计算基数；主要理由=no_malice；举证门槛=0-驳回理由与基数证明困难无关；法定赔偿替代=1-法院因基数难以确定转而适用酌定赔偿",
+      "gatekeeping_evidence": "现有证据无法证明唯爆公司存在生产行为，亦无法证明唯爆公司主观恶意明显，故安格洛公司惩罚性赔偿的请求不予支持。因唯爆公司因侵权获得利益及安格洛公司因被侵权受到损失均难以确定，本案亦无明确的商标许可使用费可供参考"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:30:08",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 3,
+      "record_key": "84134112b8031b778751",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门映博贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初4034号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初4034号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认为原告未举证证明损失或获利数额，基数无法确定",
+      "gatekeeping_reason": "恶意=99（文中未提及恶意认定）；情节严重=99（文中未提及情节严重认定）；基数=0（法院认为原告未举证证明损失或获利数额，基数无法确定）；主要理由=no_calculation_base；举证门槛=1（法院因原告未证明损失、获利等基数证据不足，存在举证困难门槛）；法定赔偿替代=1（法院因基数难以确定，转而适用酌定赔偿）",
+      "gatekeeping_evidence": "花亦浓公司未举证证明其损失的具体数额或映博公司的获利数额；花亦浓公司超出该数额的部分请求（含经济损失、维权合理费用即惩罚性赔偿），本院不予支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:30:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 4,
+      "record_key": "cc57269db94b0ab2cec1",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门牛禾贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初3071号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初3071号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定花亦浓公司未举证证明其损失的具体数额或牛禾公司的获利数额，计算基数不存在。",
+      "gatekeeping_reason": "恶意=99（文中未提及）；情节严重=99（文中未提及）；基数=0（法院认定花亦浓公司未举证证明其损失的具体数额或牛禾公司的获利数额）；主要理由=no_calculation_base；举证门槛=1（法院明确因损失、获利等证据不足而不支持惩罚性赔偿）；法定赔偿替代=1（法院因基数难以确定，酌情判决赔偿）。",
+      "gatekeeping_evidence": "花亦浓公司未举证证明其损失的具体数额或牛禾公司的获利数额，也未能提供相应律师费、差旅费和人员工资的相关证据，本院综合考虑花亦浓公司商标的知名度，牛禾公司的侵权行为的性质、期间、后果，以及花亦浓公司为制止侵权行为的合理开支（含公证费）等因素，酌情判决牛禾公司赔偿花亦浓公司经济损失及维权合理费用共计30000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:30:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 5,
+      "record_key": "70b58a6f8b29f73881b0",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门舒探贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初5628号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初5628号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定未举证证明损失或获利数额",
+      "gatekeeping_reason": "恶意=99，文中未提及恶意审查；情节严重=99，文中未提及情节严重审查；基数=0，理由：法院认定未举证证明损失或获利数额；主要理由=no_calculation_base；举证门槛=1，理由：法院因损失或获利证据不足而不支持惩罚性赔偿；法定赔偿替代=1，理由：法院因损失或获利无法确定而酌情判决赔偿",
+      "gatekeeping_evidence": "花亦浓公司未举证证明其损失的具体数额或舒探公司的获利数额，也未能提供相应律师费、差旅费和人员工资的相关证据，本院综合考虑花亦浓公司商标的知名度，舒探公司的侵权行为的性质、期间、后果，以及花亦浓公司为制止侵权行为的合理开支（含公证费）等因素，酌情判决舒探公司赔偿花亦浓公司经济损失及维权合理费用共计15000元。花亦浓公司超出该数额的部分请求（含经济损失、维权合理费用即惩罚性赔偿），本院不予支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:30:04",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 6,
+      "record_key": "8174ac3c5e1c569d5124",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门豫雅贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初4033号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初4033号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院未认定计算基数，因原告未举证证明损失或获利具体数额",
+      "gatekeeping_reason": "恶意=99+未审查；情节严重=99+未审查；基数=0+未举证损失或获利；主要理由=no_calculation_base；举证门槛=1+法院因计算基数证据不足而不支持；法定赔偿替代=1+法院因基数难以确定而酌定赔偿",
+      "gatekeeping_evidence": "花亦浓公司未举证证明其损失的具体数额或豫雅公司的获利数额，也未能提供相应律师费、差旅费和人员工资的相关证据，本院综合考虑...酌情判决豫雅公司赔偿花亦浓公司经济损失及维权合理费用共计30000元。花亦浓公司超出该数额的部分请求（含经济损失、维权合理费用即惩罚性赔偿），本院不予支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:30:10",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 7,
+      "record_key": "5ca95f157c4c0d5220ed",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门赛狐贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初5629号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初5629号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "原告未举证其损失的具体数额或赛狐公司的获利数额，无法确定计算基数。",
+      "gatekeeping_reason": "恶意=99（法院未审查）；情节严重=99（法院未审查）；基数=0（原告未举证损失或获利）；主要理由=no_calculation_base；举证门槛=1（法院因基数无法确定而不支持惩罚性赔偿）；法定赔偿替代=1（法院因基数难以确定转而酌定赔偿）",
+      "gatekeeping_evidence": "花亦浓公司未举证证明其损失的具体数额或赛狐公司的获利数额，也未能提供相应律师费、差旅费和人员工资的相关证据，本院综合考虑花亦浓公司商标的知名度，赛狐公司的侵权行为的性质、期间、后果，以及花亦浓公司为制止侵权行为的合理开支（含公证费）等因素，酌情判决赛狐公司赔偿花亦浓公司经济损失及维权合理费用15000元。花亦浓公司超出该数额的部分请求（含经济损失、维权合理费用及惩罚性赔偿），本院不予支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:30:15",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 8,
+      "record_key": "9d04ebb06cbc64f49652",
+      "origin_filename": "广州市花亦浓贸易有限公司与厦门迈儿郎贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽****民初5627号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽****民初5627号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定原告未举证证明损失或获利数额，计算基数不存在。",
+      "gatekeeping_reason": "恶意=99+未审查；情节严重=99+未审查；基数=0+未举证损失或获利；主要理由=no_calculation_base；举证门槛=1+法院因基数证据不足而不支持惩罚性赔偿；法定赔偿替代=1+法院因基数难以确定而酌定赔偿。",
+      "gatekeeping_evidence": "花亦浓公司未举证证明其损失的具体数额或迈儿郎公司的获利数额，也未能提供相应律师费、差旅费和人员工资的相关证据，故本院综合考虑花亦浓公司商标的知名度，迈儿郎公司的侵权行为的性质、期间、后果，以及花亦浓公司为制止侵权行为的合理开支（含公证费）等因素，酌情判决迈儿郎公司赔偿花亦浓公司经济损失及维权合理费用共计15000元；花亦浓公司超出该数额的部分请求（含经济损失、维权合理费用及惩罚性赔偿），本院不予支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:30:22",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 9,
+      "record_key": "da15c69e082da4a07d2e",
+      "origin_filename": "广州市花亦浓贸易有限公司与福州市宇飞凡电子商务有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)闽**民初611号"
+    },
+    "extracted": {
+      "case_number": "(2**9)闽**民初611号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定在案证据不足以证明原告因被侵权所受到的实际损失或被告因侵权所获得的利益，亦无实际履行的注册商标许可使用费可供参照",
+      "gatekeeping_reason": "恶意=99+未审查；情节严重=99+未审查；基数=0+证据不足以证明实际损失、侵权获利或许可费；主要理由=no_calculation_base；举证门槛=1+法院因赔偿基数证据不足而不支持惩罚性赔偿；法定赔偿替代=1+法院因基数难以确定适用法定赔偿",
+      "gatekeeping_evidence": "关于赔偿数额，因在案证据不足以证明原告因被侵权所受到的实际损失或被告因侵权所获得的利益，亦无实际履行的注册商标许可使用费可供参照，故根据《中华人民共和国商标法》第六十三条第三款关于'权利人因被侵权所受到的实际损失、侵权人因侵权所获得的利益、注册商标许可使用费难以确定的，由人民法院根据侵权行为的情节判决给予三百万元以下的赔偿。'的规定，综合考虑涉案注册商标的知名度、被告侵权行为的性质、销售价格，并酌情考量原告为制止侵权行为所支出的合理费用等因素，本院确定本案的赔偿数额为20000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:30:25",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 10,
+      "record_key": "683d6d6122f7d5a7c288",
+      "origin_filename": "广州市花亦浓贸易有限公司与福州诚尚佳贸易有限公司侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2**9)闽**民初609号"
+    },
+    "extracted": {
+      "case_number": "(2**9)闽**民初609号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定在案证据不足以证明实际损失、侵权获利或许可费，计算基数不存在。",
+      "gatekeeping_reason": "恶意=99（文中未提及）；情节严重=99（文中未提及）；基数=0（法院认定损失、获利、许可费证据不足，基数无法确定）；主要理由=uncertain；举证门槛=1（法院因基数证据不足而适用法定赔偿）；法定赔偿替代=1（法院因基数难以确定而酌定赔偿）",
+      "gatekeeping_evidence": "因在案证据不足以证明原告因被侵权所受到的实际损失或被告因侵权所获得的利益，亦无实际履行的注册商标许可使用费可供参照"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:30:33",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 11,
+      "record_key": "76594d1d299fcfb08793",
+      "origin_filename": "广州市花亦浓贸易有限公司与福州诚尚佳贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)闽**民初610号"
+    },
+    "extracted": {
+      "case_number": "(2**9)闽**民初610号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定实际损失、侵权获利、许可费证据不足，无法确定计算基数。",
+      "gatekeeping_reason": "恶意=99+文中未提及恶意认定；情节严重=99+文中未提及情节严重认定；基数=0+法院认定实际损失、侵权获利、许可费证据不足，无法确定计算基数；主要理由=no_calculation_base；举证门槛=1+法院明确因赔偿基数证据不足而不支持惩罚性赔偿；法定赔偿替代=1+法院因基数难以确定而适用法定赔偿。",
+      "gatekeeping_evidence": "关于赔偿数额，因在案证据不足以证明原告因被侵权所受到的实际损失或被告因侵权所获得的利益，亦无实际履行的注册商标许可使用费可供参照，故根据《中华人民共和国商标法》第六十三条第三款关于‘权利人因被侵权所受到的实际损失、侵权人因侵权所获得的利益、注册商标许可使用费难以确定的，由人民法院根据侵权行为的情节判决给予三百万元以下的赔偿。’的规定，综合考虑涉案注册商标的知名度、被告侵权行为的性质、销售价格，并酌情考量原告为制止侵权行为所支出的合理费用等因素，本院酌定本案的赔偿数额为15000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:30:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 12,
+      "record_key": "ad398f209d79c915d54c",
+      "origin_filename": "广州市花亦浓贸易有限公司与莆田市杨杨得意贸易有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)闽**民初6号"
+    },
+    "extracted": {
+      "case_number": "(2019)闽**民初6号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定原告未举证证明实际损失或侵权获利的具体数额",
+      "gatekeeping_reason": "恶意=99，文中未提及；情节严重=99，文中未提及；基数=0，法院认定原告未举证证明实际损失或侵权获利的具体数额；主要理由=uncertain；举证门槛=1，法院明确因损失或获利证据不足而不支持计算基数；法定赔偿替代=1，法院因基数难以确定而酌定赔偿",
+      "gatekeeping_evidence": "花亦浓公司未举证证明其因杨杨得意公司的侵权行为而遭受实际损失的具体数额或杨杨得意公司因侵权行为所获利益的具体数额"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "84",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+      "record_index": 13,
+      "record_key": "c88ea657e7f67673b0ba",
+      "origin_filename": "特步（中国）有限公司与李进侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)闽****民初14301号"
+    },
+    "extracted": {
+      "case_number": "(2018)闽****民初14301号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  }
+]

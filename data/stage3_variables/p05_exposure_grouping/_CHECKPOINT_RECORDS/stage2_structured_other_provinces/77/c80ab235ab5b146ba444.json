@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:44:42",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "77",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\77.json",
+    "record_index": 12,
+    "record_key": "c80ab235ab5b146ba444",
+    "origin_filename": "浙江康瑞器械科技股份有限公司、余姚市双佳兽用器械厂侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)浙****民初3535号"
+  },
+  "extracted": {
+    "case_number": "(2022)浙****民初3535号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "标有报春鸟商标及“®”标识的兽用金属注射器1082支、包装盒1300只和外包装纸箱120只，违法经营额合计17017元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "浙江康瑞器械科技股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告从事兽用器械制造、加工；admin_or_criminal=1：有行政处罚决定书；repeat_or_post_notice=0：未发现重复违法行为；quantified_data_present=1：有具体数量数据；commercial_scale_signal=0：违法经营额小，未大规模销售。",
+    "extraction_evidence": "defendant_role: 被告系一家多年从事兽用器械制造、加工的个体工商户；admin_or_criminal: 余姚市市场监督管理局作出余市监处罚（2022）30号行政处罚决定书；repeat_or_post_notice: 未发现被告曾发生过相同违法行为；commercial_scale_signal: 违法经营额合计17017元。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:23:58",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 2,
+    "record_key": "d0accdc3c09e84127536",
+    "origin_filename": "佛山某某电器厂、佛山市珠江某某电器厂等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初10943号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初10943号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "吴东梅在该店铺购买了12个空气开关及1个漏电开关，支付货款102元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "佛山某某电器厂",
+    "extraction_reason": "defendant_role=source_or_controller：被告是侵权产品生产者，文书确认其生产行为；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1：存在前案生效判决且被告继续侵权；quantified_data_present=1：有公证购买的具体数量和金额数据；commercial_scale_signal=0：数据为小额购买，无规模化经营证据",
+    "extraction_evidence": "被告角色：被告某某电器厂确认原告上述公证购买及自行购买产品均是其生产；行政处罚：文中未提及；重复侵权：2022年6月17日，佛山市中级人民法院作出（2022）粤06民终6839号民事判决书，判决驳回上诉，维持原判；经营规模：文中未提及"
+  }
+}

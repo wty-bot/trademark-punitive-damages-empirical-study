@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:54:09",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "93",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\93.json",
+    "record_index": 1,
+    "record_key": "a466a6041d542d3d89d5",
+    "origin_filename": "上海浅深投资管理集团有限公司、信阳深浅健康管理有限公司等民事一审民事----.docx",
+    "case_number": "(2022)豫****知民初211号"
+  },
+  "extracted": {
+    "case_number": "(2022)豫****知民初211号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海浅深投资管理集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是服务提供者，经营足浴按摩店铺，属于终端服务销售；admin_or_criminal=1：文书中提到原告向市场监管局投诉，被告收到回函责令整改；repeat_or_post_notice=1：被告收到行政投诉后继续使用侵权标识；quantified_data_present=0：文书中未提供被告侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营。",
+    "extraction_evidence": "被告角色：被告信阳深浅健康管理有限公司经营范围包括足浴服务、餐饮服务、按摩服务；行政处罚：信阳市市场监督管理局羊山新区分局于2022年1月17日出具了一份回函，确认被告一在其经营场所及网络平台使用“浅深”对外进行宣传的侵权事实，并责令被告一变更名称登记并停止违法宣传行为；重复侵权：被告一收到行政投诉后，仅将其企业名称由“信阳浅深健康管理有限公司”变更为了“信阳深浅健康管理有限公司”，其他侵权行为仍照旧实施；经营规模：文中未提及具体数据。"
+  }
+}

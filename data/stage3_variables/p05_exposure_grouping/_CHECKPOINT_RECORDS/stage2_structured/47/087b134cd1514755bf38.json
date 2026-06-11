@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:55:37",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "47",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\47.json",
+    "record_index": 22,
+    "record_key": "087b134cd1514755bf38",
+    "origin_filename": "西咸新区沣西新城文海印刷厂与高某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**8)陕**民初754号"
+  },
+  "extracted": {
+    "case_number": "(2**8)陕**民初754号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了生字本（2包）、低算本（2包）、拼���本（2包）、写话本（2包），以上商品销售价格共计68元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "西咸新区沣西新城文海印刷厂",
+    "extraction_reason": "defendant_role=terminal_seller: 被告是终端店铺销售者，未提及生产或供货来源；admin_or_criminal=0: 文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权的证据；quantified_data_present=1: 文中有具体购买数量和金额数据；commercial_scale_signal=0: 数量小（2包），金额低，不显示规模化经营；legal_source_defense=1: 被告提出合法来源抗辩但未被法院采信。",
+    "extraction_evidence": "从高某经营的位于丹尼尔文体城，门头为“新联纸品”的店铺内购买了涉案被控侵权产品。; 文中未提及; 文中未提及; 购买了生字本（2包）、低算本（2包）、拼���本（2包）、写话本（2包），以上商品销售价格共计68元。"
+  }
+}

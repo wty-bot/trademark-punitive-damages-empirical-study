@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:02:22",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "51",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\51.json",
+    "record_index": 23,
+    "record_key": "4ffc0cad3c12a439d57f",
+    "origin_filename": "雀巢产品有限公司与山东京特食品有限公司不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2019)京****民初34525号"
+  },
+  "extracted": {
+    "case_number": "(2019)京****民初34525号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "库存141 294件，月销量59，两年总共销售29 507斤，销售区域遍布全国各省市",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "雀巢产品有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:京特公司是生产者；admin_or_criminal=0:无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1:商标被无效后继续侵权且被投诉后继续生产；scale=1:数据显示高库存和销售量",
+    "extraction_evidence": "被告角色：京特公司生产、销售的一款薄荷糖商品；重复侵权：京特公司商标无效后仍继续生产销售；经营规模：库存141 294件，两年总共销售29 507斤"
+  }
+}

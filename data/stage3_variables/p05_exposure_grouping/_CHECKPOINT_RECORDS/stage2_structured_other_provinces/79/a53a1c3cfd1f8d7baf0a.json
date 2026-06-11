@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:49:23",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "79",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\79.json",
+    "record_index": 19,
+    "record_key": "a53a1c3cfd1f8d7baf0a",
+    "origin_filename": "范斯公司与瑞安市××鞋业有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)浙****民初12125号"
+  },
+  "extracted": {
+    "case_number": "(2019)浙****民初12125号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "现场查获被告生产的标有“”标识的运动鞋1200双，计经营额13200元；拼多多店铺“已拼3.8万件”。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "范斯公司",
+    "extraction_reason": "defendant_role=source_or_controller：文中明确'现场查获被告生产的标有“”标识的运动鞋1200双'，法院认定被告生产侵权商品；admin_or_criminal=1：文中记载'瑞安市市场监督管理局作出瑞市监处字[2017]815号行政处罚决定书，认定被告构成商标侵权'及2016年行政处罚；repeat_or_post_notice=0：文中未提及警告函、律师函、平台投诉通知或另案生效判决等证据；quantified_data_present=1：文中有查扣数量1200双、经营额13200元及销售数据；commercial_scale_signal=1：查扣1200双且拼多多店铺销量达3.8万件，显示规模化经营。",
+    "extraction_evidence": "被告角色：'现场查获被告生产的标有“”标识的运动鞋1200双'；行政处罚：'瑞安市市场监督管理局作出瑞市监处字[2017]815号行政处罚决定书，认定被告构成商标侵权'；重复侵权：文中未提及；经营规模：'现场查获被告生产的标有“”标识的运动鞋1200双'、'已拼3.8万件'。"
+  }
+}

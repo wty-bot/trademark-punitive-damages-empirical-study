@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:50:12",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "90",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+    "record_index": 12,
+    "record_key": "7dabf8ba12535b7a239b",
+    "origin_filename": "汉庭星空（上海）酒店管理有限公司、诸城汉庭酒店有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)鲁**民初211号"
+  },
+  "extracted": {
+    "case_number": "(2021)鲁**民初211号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "汉庭星空（上海）酒店管理有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear:被告是公司经营酒店，使用商标在宣传中，角色非生产者或典型零售；admin_or_criminal=0:文中无行政处罚或刑事记载；repeat_or_post_notice=1:通知后继续侵权；quantified_data_present=0:无侵权经营数据；commercial_scale_signal=99:无数据无法判断；legal_source_defense=0:被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role: 被告经营场所的门店招牌有“诸城汉庭”、门店外墙上有“诸城汉庭酒店”字样；admin_or_criminal: 原告曾于2019年就被告侵权事宜向当地工商部门进行举报，工商口头答复认定被告侵权并构成不正当竞争；repeat_or_post_notice: 被告经原告和工商部门通知后，仍继续实施侵权行为；quantified_data_present: 文中未提及侵权行为具体数量或金额数据。"
+  }
+}

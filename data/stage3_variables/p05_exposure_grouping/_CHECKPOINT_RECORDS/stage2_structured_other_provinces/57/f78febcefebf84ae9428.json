@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:11:59",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "57",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\57.json",
+    "record_index": 5,
+    "record_key": "f78febcefebf84ae9428",
+    "origin_filename": "加拿大露露乐檬运动用品有限公司（LULULEMONATHLETICACANADAINC.）与陈某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)沪****民初23728号"
+  },
+  "extracted": {
+    "case_number": "(2022)沪****民初23728号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "交易记录8,434条，合计997,980.96元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "加拿大露露乐檬运动用品有限公司（LULULEMONATHLETICACANADAINC.）",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是淘宝电商经营者；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=1：文中有交易记录数据；commercial_scale_signal=1：销售额近100万元显示规模化经营；legal_source_defense=1：被告提出从1688平台进货，但法院未采信。",
+    "extraction_evidence": "被告角色：被告上海裴衫服饰有限公司在淘宝网开设了店铺“lululemon线上奥莱仓”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：交易记录8,434条，合计997,980.96元。"
+  }
+}

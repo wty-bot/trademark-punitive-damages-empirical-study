@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:26:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "119",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\119.json",
+    "record_index": 9,
+    "record_key": "6d78f0c99265aa3b904a",
+    "origin_filename": "广州宝洁有限公司、曾某1等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初17634号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初17634号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "经鉴定，被查获的假冒“汰渍”等注册商标洗衣粉及包装袋等价值人民币69753.94元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州宝洁有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告生产假冒洗衣粉，是生产者；admin_or_criminal=1：有刑事判决针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有价值69753.94元数据；commercial_scale_signal=1：数据显示规模化生产。",
+    "extraction_evidence": "被告角色：被告人曾某1雇佣被告人邓某、曾某2、曾某3、曾某5、曾某4在广州市增城市××镇××路××号××号××，生产假冒“汰渍”等注册商标洗衣粉；刑事关联：2020年7月28日，东莞市第一人民法院作出的（2020）粤1971行初2221号刑事判决书判决被告曾某1、邓某、曾某2、曾某3、曾某5、曾某4犯假冒注册商标罪；重复侵权：文中未提及；经营规模：经鉴定，被查获的假冒“汰渍”等注册商标洗衣粉及包装袋等价值人民币69753.94元。"
+  }
+}

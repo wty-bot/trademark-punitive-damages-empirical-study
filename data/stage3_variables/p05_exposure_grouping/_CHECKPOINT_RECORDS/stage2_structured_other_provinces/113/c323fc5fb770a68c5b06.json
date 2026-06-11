@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:17:02",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "113",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+    "record_index": 12,
+    "record_key": "c323fc5fb770a68c5b06",
+    "origin_filename": "新疆某某实业股份有限公司、张某某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2024)新**民初18号"
+  },
+  "extracted": {
+    "case_number": "(2024)新**民初18号",
+    "defendant_role": "unknown",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "购买假冒原告注册商标的侵权‘某某老窖’白酒490箱；销售给上述4人某某老窖酒款共计171,345元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "新疆某某实业股份有限公司",
+    "extraction_reason": "defendant_role=unknown：文书描述被告为销售者但未明确经营实体或角色；admin_or_criminal=1：文中有针对被告的刑事判决；repeat_or_post_notice=1：刑事判决针对本案被告且涉及同一商标；quantified_data_present=1：文中有具体数量和金额；commercial_scale_signal=1：数据显示490箱和17万余元销售额，显示规模化。",
+    "extraction_evidence": "刑事关联：2023年10月，乌鲁木齐市中级人民法院作出（2023）新01刑初17号刑事判决认定张某某构成销售假冒注册商标的商品罪；经营规模：购买假冒原告注册商标的侵权‘某某老窖’白酒490箱；销售给上述4人某某老窖酒款共计171,345元。"
+  }
+}

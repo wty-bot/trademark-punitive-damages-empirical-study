@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:47:56",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "130",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\130.json",
+    "record_index": 23,
+    "record_key": "1df49da77047bab1e18d",
+    "origin_filename": "邱某、欧某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初4333号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初4333号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "网店显示公证购买产品已拼75件",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "邱某",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告经营拼多多电商店铺，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中提到2018年另案判决，被告继续侵权；quantified_data_present=1：文中有“已拼75件”的具体数量；commercial_scale_signal=0：75件数量未达到规模化标准",
+    "extraction_evidence": "被告角色：被告未经原告许可授权，擅自在其经营的拼多多“毓蝴蝶身材管理”店铺，大量销售假冒第15016422号“”注册商标的产品。行政处罚：文中未提及。重复侵权：在2018年4月4日贵院受理的广州煜清贸易有限公司与被告侵害商标权纠纷【案号：（2018）粤0604民初6613号】一案中，被告已承认销售仿冒涉案商标生产的内衣产品，但被告至今仍在继续侵权行为。经营规模：网店显示公证购买产品已拼75件"
+  }
+}

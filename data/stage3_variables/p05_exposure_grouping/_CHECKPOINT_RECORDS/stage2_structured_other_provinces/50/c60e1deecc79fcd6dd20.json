@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:58:36",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "50",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\50.json",
+    "record_index": 10,
+    "record_key": "c60e1deecc79fcd6dd20",
+    "origin_filename": "原告中国国际旅行社总社有限公司（以下简称原告）与被告国旅环球（北京）国际旅行社有限公司民事----.docx",
+    "case_number": "(2022)京****民初9786号"
+  },
+  "extracted": {
+    "case_number": "(2022)京****民初9786号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告开设了426家分公司或营业部",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中国国际旅行社总社有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告为旅游服务提供者，有多个营业部，使用原告商标经营服务；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：原告多次提醒后仍不停止侵权；quantified_data_present=1：文中有具体数量数据426家分公司或营业部；commercial_scale_signal=1：426家营业部显示规模化经营",
+    "extraction_evidence": "被告角色：\"被告在服务场所上（公司门店、分公司、营业部等400余个）使用三权利商标\"；行政处罚：\"文中未提及\"；重复侵权：\"经原告多次提醒后仍不停止\"；经营规模：\"被告开设了426家分公司或营业部\""
+  }
+}

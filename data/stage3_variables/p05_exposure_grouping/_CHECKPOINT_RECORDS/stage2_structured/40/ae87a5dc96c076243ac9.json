@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:13:07",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "40",
+    "source_json_path": "data\\stage2_structured\\40.json",
+    "record_index": 11,
+    "record_key": "ae87a5dc96c076243ac9",
+    "origin_filename": "厦门爱亦锐光学有限公司与西某佢委百货店不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初5号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初5号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "厦门爱亦锐光学有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告经营淘宝店铺，规模不明；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无被告经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告经营淘宝店铺：“原告自掌柜名为“佢味全球购”的淘宝店铺购买涉案产品，该店铺网店经营者营业执照信息中载明：公司名称：西某XX委XX店”"
+  }
+}

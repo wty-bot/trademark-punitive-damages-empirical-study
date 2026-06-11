@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:30:47",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "121",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\121.json",
+    "record_index": 15,
+    "record_key": "c043574d3f93bfd10929",
+    "origin_filename": "荣耀终端有限公司、东莞市斑小将贸易有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初22375号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初22375号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "截至取证时，案涉产品被告斑小将公司全店可查销售量（已拼数）超过10万件；另，店铺内还有一款侵权产品，销量超过10万件，按显示的价格为564元计算，销售额为5640000元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "荣耀终端有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是拼多多网店经营者，经营规模不明；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；commercial_scale_signal=1：文书中的销量和销售额数据显示规模化经营",
+    "extraction_evidence": "被告斑小将公司在拼多多平台上所开设的“斑小将网络设备专营店”；案涉网店系被告斑小将公司经营；文中未提及；文中未提及；截至取证时，案涉产品被告斑小将公司全店可查销售量（已拼数）超过10万件"
+  }
+}

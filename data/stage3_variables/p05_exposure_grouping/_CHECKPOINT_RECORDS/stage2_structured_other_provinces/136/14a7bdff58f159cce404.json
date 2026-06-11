@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:57:47",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "136",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+    "record_index": 6,
+    "record_key": "14a7bdff58f159cce404",
+    "origin_filename": "东莞市糖酒集团美宜佳便利店有限公司与李志斌侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2014)东二法知民初字第356号"
+  },
+  "extracted": {
+    "case_number": "(2014)东二法知民初字第356号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "东莞市糖酒集团美宜佳便利店有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是零售个体户；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=1：被告收到律师函后继续侵权；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化数据；legal_source_defense=0：被告未提出抗辩",
+    "extraction_evidence": "被告角色：红雨日用品店主要从事零售业务；重复侵权：律师函已于2014年5月31日显示投递并签收。由于被告并未停止侵权；经营规模：文中未提及；行政处罚：文中未提及"
+  }
+}

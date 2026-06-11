@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:09:35",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "36",
+    "source_json_path": "data\\stage2_structured\\36.json",
+    "record_index": 2,
+    "record_key": "061dbe9b04a4271f64c3",
+    "origin_filename": "小米科技有限责任公司与蓝田县匠心侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初163号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初163号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "小米科技有限责任公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为实体店铺销售者，无生产或供货证据；admin_or_criminal=0：无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体经营数量或金额数据；commercial_scale_signal=99：无数据，无法判断；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+    "extraction_evidence": "被告角色：被告匠心快修部辩称，被控侵权产品确系被告销售；位于名为“匠心手机快修”的商店。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及具体数据。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:44:30",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "3",
+    "source_json_path": "data\\stage2_structured\\3.json",
+    "record_index": 21,
+    "record_key": "c91ad0c3353b8bbbd062",
+    "origin_filename": "深圳某公司与王某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)陕****知民初117号"
+  },
+  "extracted": {
+    "case_number": "(2024)陕****知民初117号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "深圳某公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是微店个体经营者，从事小规模终端销售；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文中无重复侵权或通知后继续侵权记载；scale=0:无具体经营数据，且被告为小规模零售；legal_source_defense=1:被告提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "defendant_role:被告王某经营微店平台店铺“王嘉亿雯”，销售商品；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；commercial_scale_signal:被告称微店粉丝较少，影响力小；legal_source_defense:被告称通过网页上留的微信加卖货方购买案涉侵权商品，已支付对价。"
+  }
+}

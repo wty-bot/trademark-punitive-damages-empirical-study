@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:07:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "55",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\55.json",
+    "record_index": 3,
+    "record_key": "9457fd3ad434f0bfcb78",
+    "origin_filename": "某某公司1与某某公司2等侵害商标权及不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2022)沪**民初1922号"
+  },
+  "extracted": {
+    "case_number": "(2022)沪**民初1922号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "拼多多简爱JANECRYRE食品官方旗舰店已拼574件",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "某某公司15",
+    "extraction_reason": "defendant_role=source_or_controller: 被告某某厂1是实际生产商，其他被告负责销售推广；admin_or_criminal=0: 文书无行政处罚或刑事记录；repeat_or_post_notice=0: 无重复侵权或通知后继续记载；quantified_data_present=1: 有审计报告收入和销售数据；commercial_scale_signal=0: 数据未显示规模化经营；legal_source_defense=1: 被告提出抗辩但未提供证据；plaintiff_name_raw: 某某公司15",
+    "extraction_evidence": "被告角色: 被告某某厂1系被诉侵权产品的实际生产商; 经营规模: 拼多多简爱JANECRYRE食品官方旗舰店已拼574件"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:49:23",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "90",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+    "record_index": 4,
+    "record_key": "1931488175ed65fa6ae9",
+    "origin_filename": "山东茂施生态肥料有限公司、青岛茂施肥业有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2**1)鲁**民初351号"
+  },
+  "extracted": {
+    "case_number": "(2**1)鲁**民初351号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "仅生产和销售了20吨",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "山东茂施生态肥料有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:被告辩称从事生产和销售化肥；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1:被告陈述生产和销售20吨；commercial_scale_signal=99:数据模糊，无法判断是否规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role:被告辩称仅生产和销售了20吨；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；quantified_data_present:被告辩称仅生产和销售了20吨"
+  }
+}

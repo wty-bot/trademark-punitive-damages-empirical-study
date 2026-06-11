@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:35:32",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "72",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\72.json",
+    "record_index": 12,
+    "record_key": "3be77397d5458dda52f9",
+    "origin_filename": "新百伦贸易（中国）有限公司与淮安区淮城镇润东鞋店、淮安区淮城镇翔盛鞋店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)苏**民初266号"
+  },
+  "extracted": {
+    "case_number": "(2018)苏**民初266号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "张润东经营的翔盛鞋店、润东鞋店从福建莆田某不知名的商家购进带有“N”字母图形运动鞋1265双",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "新百伦贸易（中国）有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营小规模鞋店；admin_or_criminal=1：文中有行政处罚决定书；admin_criminal_same_defendant=1：处罚明确针对本案被告；repeat_or_post_notice=1：消费者投诉后被告继续销售；repeat_notice_same_defendant=1：投诉针对本案被告；quantified_data_present=1：文中有购进和销售的具体数量；commercial_scale_signal=1：查扣1265双超过500件显示规模化；legal_source_defense=1：被告提出合法来源抗辩但法院未采信；plaintiff_name_raw=新百伦贸易（中国）有限公司",
+    "extraction_evidence": "被告角色：张润东经营的翔盛鞋店、润东鞋店；行政处罚：2018年1月18日，淮安市××区市场监督管理局作出淮市监案字〔2018〕GK002号《行政处罚决定书》；重复侵权：特别是在消费者已经投诉被告销售的运动鞋属于侵权商品的情况下，其继续销售行为具有侵权的主观故意；经营规模：张润东经营的翔盛鞋店、润东鞋店从福建莆田某不知名的商家购进带有“N”字母图形运动鞋1265双"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:08:12",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "105",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\105.json",
+    "record_index": 4,
+    "record_key": "d791c10f4fdc6a4a66d3",
+    "origin_filename": "四川某某金食品有限公司与某拓网络科技有限公司、陈某某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)川****知民初22号"
+  },
+  "extracted": {
+    "case_number": "(2024)川****知民初22号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 99,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "四川某某金食品有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：文书中未明确被告具体角色，仅描述其运营加盟网站发布信息；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=99：文书中提到其他案件开庭信息，但不确定是否针对本案被告；commercial_scale_signal=99：无数据显示经营规模。",
+    "extraction_evidence": "defendant_role依据：某拓科技公司在其运营的‘火爆餐饮网’‘51加盟网’突出使用‘某某’‘某金小炒’吸引餐饮加盟；admin_or_criminal依据：文中未提及；repeat_or_post_notice依据：某拓科技公司工商信息显示2022年10月至2023年8月期间，有10件涉侵害商标权纠纷案件的开庭信息；scale依据：文中未提及。"
+  }
+}

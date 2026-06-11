@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:57:50",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "21",
+    "source_json_path": "data\\stage2_structured\\21.json",
+    "record_index": 23,
+    "record_key": "03123f1caf5549a568d4",
+    "origin_filename": "鞍山众益通盈医药投资有限公司、西某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初600号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初600号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "所购订单销售页面名称为“张瘸子膏药远红外消痛贴颈椎膝盖关节风湿腰腹部黑膏贴官网正品”，售价89元，交易成功242件，库存9587件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "鞍山众益通盈医药投资有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告浩林春百货店是淘宝电商经营者；admin_or_criminal=0：文书中无行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有具体数量数据；commercial_scale_signal=1：库存9587件显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：被告浩林春百货店于2018年11月14日在淘宝网注册涉案店铺；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：交易成功242件，库存9587件。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:12:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "108",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\108.json",
+    "record_index": 17,
+    "record_key": "cacf474f6060222a6107",
+    "origin_filename": "美宜佳控股有限公司、遵义市新蒲新区新舟镇美宜佳超市侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)黔**民初1267号"
+  },
+  "extracted": {
+    "case_number": "(2021)黔**民初1267号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "美宜佳控股有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户，经营便利店零售；admin_or_criminal=0:文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；scale=0:文书中无侵权行为的具体数量或金额数据。",
+    "extraction_evidence": "defendant_role:被告遵义市新蒲新区新舟镇美宜佳超市系于2014年11月4注册成立的个体工商户，经营范围：食品、乳制品、日用品、服装、小家电、首饰、文教用品、零售等。；admin_or_criminal:文中未提及；repeat:文中未提及；scale:文中未提及规模化经营数据。"
+  }
+}

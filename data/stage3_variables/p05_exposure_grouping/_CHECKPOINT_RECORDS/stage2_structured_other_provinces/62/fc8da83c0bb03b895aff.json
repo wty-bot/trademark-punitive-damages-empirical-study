@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:21:55",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "62",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\62.json",
+    "record_index": 6,
+    "record_key": "fc8da83c0bb03b895aff",
+    "origin_filename": "唐山市某某餐饮有限公司、王某龙等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2025)冀****民初955号"
+  },
+  "extracted": {
+    "case_number": "(2025)冀****民初955号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "唐山市某某餐饮有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告王某龙是个体工商户，从事餐饮服务，属于终端零售/服务提供者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中没有具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色相关：唐山市路北区在某某饭店于2020年12月24日核准成立，类型为个体工商户，经营者为王某龙；行政处罚相关：文中未提及；重复侵权相关：文中未提及；经营规模相关：文中未提及。"
+  }
+}

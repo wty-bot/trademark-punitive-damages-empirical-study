@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:58:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "136",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+    "record_index": 17,
+    "record_key": "fb9366a6b100d86e9e2e",
+    "origin_filename": "迈可寇斯（瑞士）国际股份有限公司与宋某侵害商标权纠纷2015知民初330一审民事----.docx",
+    "case_number": "(2015)穗南法知民初字第330号"
+  },
+  "extracted": {
+    "case_number": "(2015)穗南法知民初字第330号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "缴获假冒MICHAELKORS注册商标标识的手袋3023个，非法经营数额约20万元，获利200370元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "迈可寇斯（瑞士）国际股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书明确宋某在手袋厂生产假冒手袋；admin_or_criminal=1：有刑事判决书针对宋某；repeat_or_post_notice=0：无重复侵权或通知记载；quantified_data_present=1：有查获3023个手袋和金额20万元；commercial_scale_signal=1：数据显示规模化经营如3023个手袋；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告人宋某未经授权在...经营的无名手袋厂内，雇佣...生产假冒MICHAELKORS注册商标标识的手袋；行政处罚：广州市番禺区人民法院作出的（2015）穗番法知刑初字第6号刑事判决书；重复侵权：文中未提及；经营规模：缴获假冒MICHAELKORS注册商标标识的手袋3023个及吊牌、配件、送货单、登记表等。经查，涉案的非法经营数额约20万元。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:58:33",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "23",
+    "source_json_path": "data\\stage2_structured\\23.json",
+    "record_index": 5,
+    "record_key": "c8c89e35ed6db1a92dfa",
+    "origin_filename": "柏瑞润兴科技发展有限公司与西安市未央区合记建材批发部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2094号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2094号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "柏瑞润兴科技发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户从事零售销售；admin_or_criminal=0：文书中无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；scale=0：无具体经营规模数据。",
+    "extraction_evidence": "defendant_role：'被告系个体工商户，经营范围为陶瓷、洁具、水龙头、五金工具、厨房电器……的批发零售'和'王某在该店铺内购买了包装盒标有...的地漏两个'；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale_detail_raw：文中未提及；legal_source_defense：'被告辩称，涉案产品有正常来源渠道...其是为满足客户需求从市场上别家调货'"
+  }
+}

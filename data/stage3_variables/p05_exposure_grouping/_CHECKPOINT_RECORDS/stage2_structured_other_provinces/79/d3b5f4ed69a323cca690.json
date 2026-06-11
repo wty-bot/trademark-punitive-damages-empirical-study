@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:47:48",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "79",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\79.json",
+    "record_index": 1,
+    "record_key": "d3b5f4ed69a323cca690",
+    "origin_filename": "东莞市慕思寝室用品有限公司与单某、浙江淘宝网络有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)浙****民初15129号"
+  },
+  "extracted": {
+    "case_number": "(2019)浙****民初15129号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "累计评论及交易成功均为0、月销为0",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "东莞市慕思寝室用品有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电商经营者，未提及生产，规模不明；admin_or_criminal=0：文中未涉及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：存在平台投诉通知后继续侵权；repeat_notice_same_defendant=1：投诉针对本案被告店铺；quantified_data_present=1：有具体销量数据；commercial_scale_signal=0：销量为0，无规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：单某注册并经营淘宝店铺，未提及生产；行政处罚：文中未提及；重复侵权：慕思公司针对该店铺27个商品链接发起投诉，淘宝公司判定投诉成立；经营规模：累计评论及交易成功均为0，月销为0"
+  }
+}

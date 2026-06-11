@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:08:07",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "34",
+    "source_json_path": "data\\stage2_structured\\34.json",
+    "record_index": 16,
+    "record_key": "f7dcd50cb8a52d02be35",
+    "origin_filename": "晶华宝岛（北京）眼镜有限公司与西安市新城区艾伦宝岛眼镜商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初990号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初990号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为眼镜商行，从事眼镜销售，无生产或供货描述；admin_or_criminal=1：被告辩称提及经工商处罚；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的明确记载；quantified_data_present=0：无侵权行为具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：被告销售的眼镜并非宝岛眼镜；admin_or_criminal：店铺门头之前是宝岛眼镜，经工商处罚后；repeat：文中未提及；scale：文中未提及。"
+  }
+}

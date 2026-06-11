@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:14:04",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "41",
+    "source_json_path": "data\\stage2_structured\\41.json",
+    "record_index": 16,
+    "record_key": "a5584a555a04fdd3ca23",
+    "origin_filename": "成都市郫都区食品工业协会与河北红日天然色素有限公司、西某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初577号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初577号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "成都市郫都区食品工业协会",
+    "extraction_reason": "defendant_role=source_or_controller：文书中红日公司被明确为生产者；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化经营；legal_source_defense=2：被告兴旺干菜店提出合法来源抗辩，法院支持其不承担赔偿责任。",
+    "extraction_evidence": "defendant_role: '被告红日公司生产、销售侵权产品'；legal_source_defense: '被告兴旺干菜店辩称，被告红日公司给其带了几桶豆瓣，委托其代销，其也未支付货款，并不知道该豆瓣侵权了'；其他未提及。"
+  }
+}

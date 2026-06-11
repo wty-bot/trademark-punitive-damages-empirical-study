@@ -1,0 +1,466 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:05",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 0,
+      "record_key": "b27c250e68937e6ecf4c",
+      "origin_filename": "北京某某股份有限公司、高新区（新市区）某某育婴店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)新****民初9734号"
+    },
+    "extracted": {
+      "case_number": "(2024)新****民初9734号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "暂计100,000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0（根据Condition 1.4，原告只请求赔偿经济损失及合理开支，未见惩罚性赔偿或倍数赔偿请求）；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 1,
+      "record_key": "acda115cf8191d1ab391",
+      "origin_filename": "四川绵竹某某酒厂有限公司、李某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2025)新****民初1881号"
+    },
+    "extracted": {
+      "case_number": "(2025)新****民初1881号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "请求对被告适用惩罚性赔偿，判令被告赔偿原告损失及合理支出523,673元",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿原告损失及合理支出523,673元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1(Condition 1.1:原告诉讼请求明确出现'惩罚性赔偿')；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "请求对被告适用惩罚性赔偿，判令被告赔偿原告损失及合理支出523,673元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:30",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 2,
+      "record_key": "20b04d00c51c42c1c412",
+      "origin_filename": "四川绵竹某某酒厂有限公司、杨某某等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2025)新****民初1120号"
+    },
+    "extracted": {
+      "case_number": "(2025)新****民初1120号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "判令五被告适用惩罚性赔偿原告损失及合理支出384,916元",
+      "claimed_punitive_amount_raw": "384,916元",
+      "claimed_punitive_base_raw": "120瓶白酒×市场指导价598元",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "384,916元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1; 来源=plaintiff_claims; 清晰度=explicit; 金额=有; 基数=有; 倍数=无",
+      "claim_evidence": "判令五被告适用惩罚性赔偿原告损失及合理支出384,916元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:00",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 3,
+      "record_key": "73407b62ec62f6f567a0",
+      "origin_filename": "成都市某某食品工业协会、呼图壁县某某食品有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)新****民初9726号"
+    },
+    "extracted": {
+      "case_number": "(2024)新****民初9726号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "考虑到侵权持续时间长、侵权规模大以及被告侵权的主观恶意严重程度，在计算赔偿金额时，应适用惩罚性赔偿。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "50万元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1(Condition 1.1, 原告在诉请中明确要求适用惩罚性赔偿)；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "考虑到侵权持续时间长、侵权规模大以及被告侵权的主观恶意严重程度，在计算赔偿金额时，应适用惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 4,
+      "record_key": "d4c839604f2b1741cd2a",
+      "origin_filename": "新疆伊力特实业股份有限公司与库尔勒孙鹏玖嘉隆商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)新**知民初18号"
+    },
+    "extracted": {
+      "case_number": "(2019)新**知民初18号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿原告经济损失以及为制止侵权行为而支付的合理费用共计80000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0（规则1.4：原告只请求停止侵权、赔偿经济损失、合理费用等，未见惩罚性赔偿或倍数赔偿请求）；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:16",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 5,
+      "record_key": "9d38f0cba7408b6c2577",
+      "origin_filename": "新疆伊力特实业股份有限公司与新某、单某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)新**民初435号"
+    },
+    "extracted": {
+      "case_number": "(2020)新**民初435号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿原告经济损失以及为制止侵权行为而支付的合理费用共计200000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0（Condition 1.4，原告未主张惩罚性赔偿，只请求停止侵权、赔偿经济损失和合理费用等）；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:29",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 6,
+      "record_key": "05190095c9d65d0084a4",
+      "origin_filename": "新疆伊力特实业股份有限公司与新疆伊犁双喜酒业有限责任公司、汪某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)新**知民初7号"
+    },
+    "extracted": {
+      "case_number": "(2020)新**知民初7号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "判令被告明美商行、许有龙、李桃共同赔偿原告经济损失以及为制止侵权行为所支付的合理费用30,000元；判令被告双喜酒业公司赔偿原告经济损失以及为制止侵权行为所支付的合理费用500,000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0(Condition 1.4: 原告只请求赔偿经济损失和合理费用，未见惩罚性赔偿或倍数赔偿请求)；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 7,
+      "record_key": "e1cefe65cf65ce43160f",
+      "origin_filename": "新疆伊力特实业股份有限公司与昌吉市乐盈自选商店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)新**民初**号"
+    },
+    "extracted": {
+      "case_number": "(2019)新**民初**号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "经济损失以及为制止侵权行为而支付的合理费用共计80000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0:Condition 1.4; 来源=none; 清晰度=none; 金额=无; 基数=无; 倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:25",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 8,
+      "record_key": "f6a6061b08871d6e87ec",
+      "origin_filename": "新疆伊力特实业股份有限公司与昌吉市恒定商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)新**民初27号"
+    },
+    "extracted": {
+      "case_number": "(2019)新**民初27号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿原告经济损失以及为制止侵权行为而支付的合理费用共计80000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0(未主张惩罚性赔偿)；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:23",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 9,
+      "record_key": "2f832ebd71d1aead9bae",
+      "origin_filename": "新疆伊力特实业股份有限公司与精河县城镇渝新商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)新**民初18号"
+    },
+    "extracted": {
+      "case_number": "(2019)新**民初18号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿原告经济损失以及为制止侵权行为而支付的合理费用共计60000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0（原告诉讼请求中未提及惩罚性赔偿或倍数赔偿，只请求停止侵权、赔偿经济损失及合理费用、赔礼道歉）；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:41",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 10,
+      "record_key": "6e74add5e345ebef06b3",
+      "origin_filename": "新疆伊力特实业股份有限公司与郑某、付某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)新**知民初4号"
+    },
+    "extracted": {
+      "case_number": "(2020)新**知民初4号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿原告经济损失90万元；赔偿原告为制止侵权行为而支付的合理费用9万元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0（Condition 1.4）；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:44",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 11,
+      "record_key": "5ed99d636914458d39b0",
+      "origin_filename": "新疆某某实业股份有限公司、天山区建国路某某商行等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)新****民初6399号"
+    },
+    "extracted": {
+      "case_number": "(2024)新****民初6399号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "请求判令某某商行、闫某、董某赔偿原告经济损失721,920元，适用惩罚性赔偿，（3000-1249）×60＋（9000-60）×69=721,920元",
+      "claimed_punitive_amount_raw": "721,920元",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=Condition 1.1 原告诉讼请求中明确写明“适用惩罚性赔偿”；来源=plaintiff_claims；清晰度=explicit；金额=有；基数=无；倍数=无",
+      "claim_evidence": "请求判令某某商行、闫某、董某赔偿原告经济损失721,920元，适用惩罚性赔偿，（3000-1249）×60＋（9000-60）×69=721,920元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:42",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 12,
+      "record_key": "c323fc5fb770a68c5b06",
+      "origin_filename": "新疆某某实业股份有限公司、张某某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)新**民初18号"
+    },
+    "extracted": {
+      "case_number": "(2024)新**民初18号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "二、判令被告赔偿原告经济损失288,750元（适用惩罚性赔偿）：96,250元＋96,250元＊2倍=288,750元）",
+      "claimed_punitive_amount_raw": "288,750元",
+      "claimed_punitive_base_raw": "96,250元",
+      "claimed_punitive_multiplier_raw": "2倍",
+      "claimed_total_compensation_raw": "",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1，基于Condition 1.1，原告诉讼请求中明确出现“惩罚性赔偿”字样；来源=plaintiff_claims；清晰度=explicit；金额=有；基数=有；倍数=有",
+      "claim_evidence": "二、判令被告赔偿原告经济损失288,750元（适用惩罚性赔偿）：96,250元＋96,250元＊2倍=288,750元）"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:31:00",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 13,
+      "record_key": "56b8359bedf92642ee25",
+      "origin_filename": "江苏某某有限公司、沙依巴克区某某百货商行等不正当竞争纠纷民事一审民事----.docx",
+      "case_number": "(2025)新****民初10869号"
+    },
+    "extracted": {
+      "case_number": "(2025)新****民初10869号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "对保定某某有限公司适用惩罚性赔偿",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "判令沙依巴克区某某百货商行赔偿原告经济损失和制止侵权的合理费用10,000元，对保定某某有限公司适用惩罚性赔偿，判令保定某某有限公司赔偿原告经济损失和制止侵权的合理开支230,000万元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1 (Condition 1.1，原告诉讼请求中明确出现“惩罚性赔偿”)；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "对保定某某有限公司适用惩罚性赔偿"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:44",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 14,
+      "record_key": "c44c2b4cf164c338227f",
+      "origin_filename": "泸州老窖股份有限公司与焉某侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2020)新**知民初11号"
+    },
+    "extracted": {
+      "case_number": "(2020)新**知民初11号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "50000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0（Condition 1.4）；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:30:45",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 15,
+      "record_key": "46d17be5862ec3206d01",
+      "origin_filename": "泸州老窖股份有限公司与焉某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)新**知民初12号"
+    },
+    "extracted": {
+      "case_number": "(2020)新**知民初12号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿其经济损失及为制止侵权行为支付的合理费用50000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0:原告诉讼请求中未提及惩罚性赔偿或倍数赔偿；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  }
+]

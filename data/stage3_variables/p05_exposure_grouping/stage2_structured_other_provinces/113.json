@@ -1,0 +1,482 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 0,
+      "record_key": "b27c250e68937e6ecf4c",
+      "origin_filename": "北京某某股份有限公司、高新区（新市区）某某育婴店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)新****民初9734号"
+    },
+    "extracted": {
+      "case_number": "(2024)新****民初9734号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京某某股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller:被告曾是原告加盟商，授权终止后继续使用商标；admin_or_criminal=0:文书中仅提及工商所检查要求整顿，未明确行政处罚决定；repeat_or_post_notice=1:合同终止后继续使用商标；quantified_data_present=0:无具体侵权经营数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role:被告辩称“答辩人与原告签订了特许经营合同”及法院查明“合同解除后仍在招牌上使用与‘某某’近似字样”；admin_or_criminal:被告辩称“原告向高新区工商所进行了举报。工商所进行了检查后并要求答辩人进行整顿”；repeat_or_post_notice:法院查明“合同解除后仍在招牌上使用与‘某某’近似字样”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:40",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 1,
+      "record_key": "acda115cf8191d1ab391",
+      "origin_filename": "四川绵竹某某酒厂有限公司、李某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2025)新****民初1881号"
+    },
+    "extracted": {
+      "case_number": "(2025)新****民初1881号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "扣押假冒某某白酒120瓶及原材料包材；查获12瓶；证人花费1,200元购买12瓶",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "四川绵竹某某酒厂有限公司",
+      "extraction_reason": "defendant_role=source_or_controller: 李某自行灌装假冒白酒并销售，是制造者和销售者；admin_or_criminal=1: 文书中有刑事判决书针对被告；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；scale=0: 查扣142瓶，数据未显示规模化经营。",
+      "extraction_evidence": "defendant_role: 李某灌装假冒白酒并销售；admin_or_criminal: 判决李某犯假冒注册商标罪；repeat: 文中未提及；scale: 扣押假冒某某白酒120瓶及12瓶。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 2,
+      "record_key": "20b04d00c51c42c1c412",
+      "origin_filename": "四川绵竹某某酒厂有限公司、杨某某等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2025)新****民初1120号"
+    },
+    "extracted": {
+      "case_number": "(2025)新****民初1120号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "查获假冒成品白酒611瓶；胡某某销售假冒白酒共计781,880元；徐某某销售50,604元并查扣货值123,480元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "四川绵竹某某酒厂有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear: 被告包括生产者杨某某和销售者胡某某、阮某某、徐某某，角色混合；admin_or_criminal=1: 文书中有刑事判决针对本案被告；admin_criminal_same_defendant=1: 刑事判决明确针对杨某某等人；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99: 不适用；quantified_data_present=1: 有具体销售金额和查扣数量数据；commercial_scale_signal=1: 查扣611瓶白酒、销售额超78万元显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩；",
+      "extraction_evidence": "被告角色：\"杨某某自2020年4月起通过购买茅台、五粮液、剑南春等品牌白酒包装盒，收购白酒，购买便宜白酒进行灌装的方式，制作假冒上述品牌白酒\"；\"胡某某明知杨某某等人制作的是假冒注册商标的品牌白酒，仍购买并销售\"；行政处罚/刑事关联：\"2024年哈密市中级人民法院（2024）新22刑初2号刑事判决杨某某、沈某某犯假冒注册商标罪，判决胡某某、阮某某、徐某某犯销售假冒注册商标的商品罪\"；重复侵权：文中未提及；经营规模：\"公安机关共查获杨某某、沈某某生产未销售的假冒成品白酒611瓶\"；\"胡某某销售假冒品牌白酒共计781,880元\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:06",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 3,
+      "record_key": "73407b62ec62f6f567a0",
+      "origin_filename": "成都市某某食品工业协会、呼图壁县某某食品有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)新****民初9726号"
+    },
+    "extracted": {
+      "case_number": "(2024)新****民初9726号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "2024年7月18日乌鲁木齐市沙依巴克区市场监督管理局在某某副食品店查货各种规格“郫见豆瓣”11752瓶（箱、桶）。同日呼图壁县市场监督管理局在某某食品公司查货“一东红油豆瓣”62桶、“喜盛源红油郫见豆瓣”463瓶、“郫见红油郫见豆瓣”93桶、未粘贴标签的豆瓣266桶。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "成都市某某食品工业协会",
+      "extraction_reason": "defendant_role=source_or_controller：文书查明被控侵权豆瓣商品由某某食品公司生产；admin_or_criminal=1：文书记载市场监督管理局对五被告经营场所进行查处；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有查扣侵权产品的具体数量数据；commercial_scale_signal=1：查扣数量显示规模化经营。",
+      "extraction_evidence": "被告角色：‘被控侵权豆瓣商品由某某食品公司生产’；行政处罚：‘乌鲁木齐市市场监督管理局、呼图壁县市场监督管理局于2024年7月18日对五被告的经营场所进行查处’；重复侵权：文中未提及；经营规模：‘仅在当天现场就查扣了侵权产品多达15,271公斤’。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:00",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 4,
+      "record_key": "d4c839604f2b1741cd2a",
+      "origin_filename": "新疆伊力特实业股份有限公司与库尔勒孙鹏玖嘉隆商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)新**知民初18号"
+    },
+    "extracted": {
+      "case_number": "(2019)新**知民初18号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "发现在其经营场所摆放有待销售的伊力老窖浓香型白酒30瓶",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "新疆伊力特实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为零售个体工商户，销售查获侵权商品；admin_or_criminal=1：文书中提到针对被告的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：查获30瓶侵权商品；commercial_scale_signal=0：查获30瓶为小额零售；scale_detail_raw=发现在其经营场所摆放有待销售的伊力老窖浓香型白酒30瓶；legal_source_defense=1：被告陈述不知侵权，但法院未采信合法来源抗辩；plaintiff_name_raw=新疆伊力特实业股份有限公司。",
+      "extraction_evidence": "行政处罚：巴音郭楞蒙古自治州工商行政管理局作出巴工商检处（2017）7号《行政处罚决定书》；经营规模：发现在其经营场所摆放有待销售的伊力老窖浓香型白酒30瓶；重复侵权：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:23",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 5,
+      "record_key": "9d38f0cba7408b6c2577",
+      "origin_filename": "新疆伊力特实业股份有限公司与新某、单某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)新**民初435号"
+    },
+    "extracted": {
+      "case_number": "(2020)新**民初435号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "单某自述，其从2018年8月初至2019年9月期间，从案外人处进购假冒原告“伊力牌”、“伊力柔雅”注册商标的“伊力老窖”（500ml）126瓶、“伊力老窖”（250ml）280瓶、“伊力柔雅”（元青花）18瓶、“伊力柔雅”（蓝花瓷）78瓶，合计502瓶在其与李连成共同经营的新某进行销售。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "新疆伊力特实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为零售店铺经营者，销售侵权商品；admin_or_criminal=1：文书中提及针对金鑫商店的行政处罚决定书，且金鑫商店与本案被告关联；repeat_or_post_notice=1：存在先前行政处罚和调解书，表明重复侵权；quantified_data_present=1：文书中列明侵权白酒合计502瓶；commercial_scale_signal=1：销售数量502瓶显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告新悦购物经营范围：销售食品、日用品。行政处罚决定书针对金鑫商店。单某自认金鑫商店实际系其经营。单某进购假冒白酒合计502瓶。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:15:56",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 6,
+      "record_key": "05190095c9d65d0084a4",
+      "origin_filename": "新疆伊力特实业股份有限公司与新疆伊犁双喜酒业有限责任公司、汪某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)新**知民初7号"
+    },
+    "extracted": {
+      "case_number": "(2020)新**知民初7号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "新疆伊力特实业股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院认定被告双喜酒业公司生产、销售侵权产品；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：被诉侵权商品标注的制造商为新疆伊犁双喜酒业有限责任公司；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 7,
+      "record_key": "e1cefe65cf65ce43160f",
+      "origin_filename": "新疆伊力特实业股份有限公司与昌吉市乐盈自选商店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)新**民初**号"
+    },
+    "extracted": {
+      "case_number": "(2019)新**民初**号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "没收侵权商品250ml/瓶的伊力老窖20瓶、伊力柔雅蓝花瓷瓶500ml/瓶的10瓶，涉案侵权产品共30瓶",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "新疆伊力特实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体零售商店；admin_or_criminal=1：有行政处罚决定书针对被告；repeat_or_post_notice=0：无相关记载；quantified_data_present=1：有侵权产品具体数量；commercial_scale_signal=0：30瓶为小额零售；legal_source_defense=1：被告提出合法来源但法院未采信",
+      "extraction_evidence": "被告角色：文中提及“被告作为个体零售商店”；行政处罚：文中提及“2016年7月13日昌吉市工商行政管理局出具行政处罚决定书”；重复侵权：文中未提及；经营规模：文中提及“涉案侵权产品共30瓶”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 8,
+      "record_key": "f6a6061b08871d6e87ec",
+      "origin_filename": "新疆伊力特实业股份有限公司与昌吉市恒定商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)新**民初27号"
+    },
+    "extracted": {
+      "case_number": "(2019)新**民初27号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "被告销售剩余26瓶“伊力”系列白酒",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "新疆伊力特实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体零售商店；admin_or_criminal=1：有行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：无相关记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有具体查扣数量和进售价数据；commercial_scale_signal=0：查扣数量小，属小额零售；scale_detail_raw：摘录规模数据原文；legal_source_defense=1：被告提出合法来源抗辩但未采信；plaintiff_name_raw：新疆伊力特实业股份有限公司",
+      "extraction_evidence": "被告作为个体零售商店；行政处罚决定书；文中未提及；被告销售剩余26瓶“伊力”系列白酒"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:16",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 9,
+      "record_key": "2f832ebd71d1aead9bae",
+      "origin_filename": "新疆伊力特实业股份有限公司与精河县城镇渝新商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)新**民初18号"
+    },
+    "extracted": {
+      "case_number": "(2019)新**民初18号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查获13瓶‘伊力老窖’（46%vol250ml）白酒，22瓶‘伊力老窖’（52%vol500ml）白酒",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "新疆伊力特实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为商行，从事终端销售，无生产证据；admin_or_criminal=1：文中有行政处罚决定书针对被告；repeat_or_post_notice=0：无重复侵权或通知证据；scale=0：查扣35瓶，数量小，非规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未被采信。",
+      "extraction_evidence": "被告角色：文中提及“被告销售行为构成对原告注册商标专用权的侵害”；行政处罚：“精河县市场监督管理局对被告作出博精市监工处［2017］19号《行政处罚决定书》”；重复侵权：文中未提及；经营规模：“查获了13瓶‘伊力老窖’（46%vol250ml）白酒，22瓶‘伊力老窖’（52%vol500ml）白酒”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:37",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 10,
+      "record_key": "6e74add5e345ebef06b3",
+      "origin_filename": "新疆伊力特实业股份有限公司与郑某、付某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)新**知民初4号"
+    },
+    "extracted": {
+      "case_number": "(2020)新**知民初4号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "查获假冒的“伊力老窖（46%vol250ml）”389件（一件10瓶）、“伊力老窖（52%vol500ml）”34件（一件6瓶）、散酒62桶（每桶50kg）",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "新疆伊力特实业股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书中描述被告购买包装和散酒，自行封装制造假酒；admin_or_criminal=1：文中有乌苏市公安机关查获和检察院不起诉决定书；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体查获和销售的数量、金额；commercial_scale_signal=1：数据如查获3890瓶假酒，显示规模化经营。",
+      "extraction_evidence": "被告角色相关：郑某从案外人处购买包装标识和散酒并封装；行政处罚相关：乌苏市公安机关查获，检察院不起诉决定书载明制造销售；重复侵权相关：文中未提及；经营规模相关：查获假冒的“伊力老窖（46%vol250ml）”389件、34件、散酒62桶。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 11,
+      "record_key": "5ed99d636914458d39b0",
+      "origin_filename": "新疆某某实业股份有限公司、天山区建国路某某商行等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)新****民初6399号"
+    },
+    "extracted": {
+      "case_number": "(2024)新****民初6399号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "董某供述从曹某处购买1,200余件假酒，共计购买16.2万元假酒，对外销售金额24.4万元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "新疆某某实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为零售个体户销售假冒商品；admin_or_criminal=1：有针对董某的刑事判决；repeat_or_post_notice=1：刑事判决认定重复侵权；commercial_scale_signal=1：数据显示规模化经营",
+      "extraction_evidence": "被告角色：董某从2018年将假冒酒品卖给他人；行政处罚：董某犯销售假冒注册商标的商品罪，被判处有期徒刑二年零六个月；经营规模：董某供述从曹某处购买1,200余件假酒，对外销售金额24.4万元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:17:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 12,
+      "record_key": "c323fc5fb770a68c5b06",
+      "origin_filename": "新疆某某实业股份有限公司、张某某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)新**民初18号"
+    },
+    "extracted": {
+      "case_number": "(2024)新**民初18号",
+      "defendant_role": "unknown",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "购买假冒原告注册商标的侵权‘某某老窖’白酒490箱；销售给上述4人某某老窖酒款共计171,345元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "新疆某某实业股份有限公司",
+      "extraction_reason": "defendant_role=unknown：文书描述被告为销售者但未明确经营实体或角色；admin_or_criminal=1：文中有针对被告的刑事判决；repeat_or_post_notice=1：刑事判决针对本案被告且涉及同一商标；quantified_data_present=1：文中有具体数量和金额；commercial_scale_signal=1：数据显示490箱和17万余元销售额，显示规模化。",
+      "extraction_evidence": "刑事关联：2023年10月，乌鲁木齐市中级人民法院作出（2023）新01刑初17号刑事判决认定张某某构成销售假冒注册商标的商品罪；经营规模：购买假冒原告注册商标的侵权‘某某老窖’白酒490箱；销售给上述4人某某老窖酒款共计171,345元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:48",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 13,
+      "record_key": "56b8359bedf92642ee25",
+      "origin_filename": "江苏某某有限公司、沙依巴克区某某百货商行等不正当竞争纠纷民事一审民事----.docx",
+      "case_number": "(2025)新****民初10869号"
+    },
+    "extracted": {
+      "case_number": "(2025)新****民初10869号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "江苏某某有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：保定某某有限公司被查明为被诉侵权产品的生产者；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：存在针对保定某某有限公司的另案生效判决，其后继续侵权；quantified_data_present=0：文书中未提及侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据无法判断；legal_source_defense=1：沙依巴克区某某百货商行提出合法来源抗辩但未被法院采信。",
+      "extraction_evidence": "被告角色：被诉侵权产品是保定某某有限公司生产销售的。；行政处罚：文中未提及。；重复侵权：2021年江苏某某有限公司曾就保定某某有限公司生产...起诉...判令保定某某有限公司立即停止生产、销售...；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:40",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 14,
+      "record_key": "c44c2b4cf164c338227f",
+      "origin_filename": "泸州老窖股份有限公司与焉某侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2020)新**知民初11号"
+    },
+    "extracted": {
+      "case_number": "(2020)新**知民初11号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "泸州老窖股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户零售店，无生产或供货行为；admin_or_criminal=1:文中有针对被告的行政处罚决定书；repeat_or_post_notice=1:被告连续两次被行政处罚销售假酒；scale=0:仅查获1瓶假酒，无规模化经营数据；legal_source_defense=1:被告辩称商品系朋友赠送但未提供证据。",
+      "extraction_evidence": "被告角色：萌萌商店系个体工商户，经营范围零售；行政处罚：2018年和2019年分别被行政处罚；重复侵权：被告接连销售假酒；经营规模：查获1瓶假酒。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:16:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "113",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\113.json",
+      "record_index": 15,
+      "record_key": "46d17be5862ec3206d01",
+      "origin_filename": "泸州老窖股份有限公司与焉某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)新**知民初12号"
+    },
+    "extracted": {
+      "case_number": "(2020)新**知民初12号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查获“國窖1573（52%vol500ml）”白酒4瓶",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "泸州老窖股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系经营零售的个体工商户；admin_or_criminal=1：文中有两次针对被告的行政处罚；repeat_or_post_notice=1：被告在2018年被罚后2019年再次侵权；quantified_data_present=1：查获4瓶白酒；commercial_scale_signal=0：查获数量小，为零售；legal_source_defense=1：被告提出合法来源抗辩但未被采信。",
+      "extraction_evidence": "被告角色：“豪情超市系个体工商户”；行政处罚：“2018年5月20日被告因销售假酒，被焉耆县质量技术监督管理局查处”；重复侵权：“2018年5月20日被告因销售假酒...2019年4月25日...又发现被告销售”；经营规模：“查获“國窖1573（52%vol500ml）”白酒4瓶”。"
+    }
+  }
+]

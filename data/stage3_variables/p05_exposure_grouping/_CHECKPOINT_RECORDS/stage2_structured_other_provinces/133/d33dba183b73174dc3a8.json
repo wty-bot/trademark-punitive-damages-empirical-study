@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:53:11",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "133",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\133.json",
+    "record_index": 14,
+    "record_key": "d33dba183b73174dc3a8",
+    "origin_filename": "椰树集团有限公司、湛江湛新饮料有限公司侵害商标权纠纷民事一审民事----(1).docx",
+    "case_number": "(2018)粤**民初968号"
+  },
+  "extracted": {
+    "case_number": "(2018)粤**民初968号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "“枊树”饮用纯净水共1200件（每件24瓶）",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "椰树集团有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告受他人委托生产侵权商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚决定书；repeat_or_post_notice=1：存在针对本案被告的另案生效判决；quantified_data_present=1：文中有具体数量数据；commercial_scale_signal=1：数据显示大量库存。",
+    "extraction_evidence": "被告角色：'受他人委托生产的“棷树”纯净水'；行政处罚：文中未提及；重复侵权：'湛江湛新饮料有限公司受他人委托生产的“棷树”纯净水使用了近似包装装潢，构成不正当竞争，故判令其停止侵权'；经营规模：'“枊树”饮用纯净水共1200件（每件24瓶）'。"
+  }
+}

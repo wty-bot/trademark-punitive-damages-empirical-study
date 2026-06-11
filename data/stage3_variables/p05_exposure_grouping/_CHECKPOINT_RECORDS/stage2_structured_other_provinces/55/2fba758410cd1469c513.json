@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:08:48",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "55",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\55.json",
+    "record_index": 15,
+    "record_key": "2fba758410cd1469c513",
+    "origin_filename": "某某公司与周某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)沪****民初38039号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初38039号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "店铺实际已销售“斐乐（FILA）”侵权服装11,724件，涉案金额835,336.29元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "斐乐体育有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告通过网店直播销售侵权商品，经营规模数据明确，但文书未明确经营实体类型；admin_or_criminal=1：文书中提及针对本案被告的刑事判决；admin_criminal_same_defendant=1：刑事判决明确针对本案被告；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=1：销售额835,336.29元显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role: 被告人温某伙同周某1从他人处进购假冒品牌服饰通过网店直播销售；admin_or_criminal: 上海市普陀区人民法院出具刑事判决书，判决三被告人销售假冒注册商标的商品罪；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 店铺实际已销售“斐乐（FILA）”侵权服装11,724件，涉案金额835,336.29元"
+  }
+}

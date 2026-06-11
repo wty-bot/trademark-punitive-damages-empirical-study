@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:56:26",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "20",
+    "source_json_path": "data\\stage2_structured\\20.json",
+    "record_index": 12,
+    "record_key": "208f726c16a8de94fa15",
+    "origin_filename": "西安市未央区维雄建材经销部、九牧厨卫股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初834号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初834号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "九牧厨卫股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告为建材经销部，从事零售；admin_or_criminal=0: 文中未提及行政处罚或刑事关联；repeat_or_post_notice=1: 被告授权终止后继续使用商标；quantified_data_present=0: 无具体经营数据；legal_source_defense=1: 被告提出合法来源抗辩但未被采信",
+    "extraction_evidence": "defendant_role: 被告工商登记名称为：西安市未央区维雄建材经销部；repeat_or_post_notice: 被告提供的授权书并未载明可使用授权方公司名称，且授权期限已届满；legal_source_defense: 被告辩称是南安市九牧王电子设备有限公司的区域代理商，对九牧王电子设备的使用是有合法授权的；admin_or_criminal: 文中未提及；quantified_data_present: 文中未提及"
+  }
+}

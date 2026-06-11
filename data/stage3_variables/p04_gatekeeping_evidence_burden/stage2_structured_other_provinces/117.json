@@ -1,0 +1,727 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:18",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 0,
+      "record_key": "d2b0c1c944635e4091e1",
+      "origin_filename": "上海某某管理有限公司、佛山市＊＊登酒店物业管理有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤****民初28532号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初28532号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "none",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认为原告未提交实际损失、侵权获利或许可费的证据，无法确定计算基数。",
+      "gatekeeping_reason": "恶意=99：法院未审查恶意认定；情节严重=99：法院未审查情节严重认定；基数=0：法院认为证据不足，无法确定计算基数；主要理由=none：法院未涉及惩罚性赔偿；举证门槛=99：无法判断是否因举证困难而不支持；法定赔偿替代=0：法院酌定赔偿但未明确转向法定赔偿。",
+      "gatekeeping_evidence": "由于原告未提交其因被告侵权所受到的实际损失、被告因侵权所获利益或涉案注册商标许可使用费的证据，故本院综合考虑涉案商标的知名度、侵权行为人的主观过错、侵权范围、侵权后果、原告为制止侵权所支付的合理开支等因素，酌情确定被告赔偿原告经济损失及维权合理费用共计80000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 1,
+      "record_key": "dbc49a211899d827c89c",
+      "origin_filename": "佛山某有限公司、广州某店等侵害商标权纠纷一审----(1).docx",
+      "case_number": "(2024)粤****民初6147号"
+    },
+    "extracted": {
+      "case_number": "(2024)粤****民初6147号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定原告未能提交证据证明因侵权所受损失或被告获利，实际损失和侵权获利无法查明",
+      "gatekeeping_reason": "恶意=99，法院未明确审查恶意；情节严重=99，法院未明确审查情节严重；基数=0，法院认定实际损失和侵权获利无法查明；主要理由=uncertain；举证门槛=99，无法判断；法定赔偿替代=1，法院因损失和获利无法查明而酌定赔偿",
+      "gatekeeping_evidence": "原告未能提交证据证明其因侵权所遭受的损失或者被告所获得的利益，本院综合考虑原告涉案商标的知名度、被诉侵权情节、主观过错、销售价格、销售数量等因素，酌情确定本案赔偿数额为2000元（包含合理开支）。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:26",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 2,
+      "record_key": "147f1d028dfeeb211171",
+      "origin_filename": "佛山某有限公司、广州某店等侵害商标权纠纷一审----(2).docx",
+      "case_number": "(2024)粤****民初6143号"
+    },
+    "extracted": {
+      "case_number": "(2024)粤****民初6143号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "none",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "原告未能提交证据证明实际损失或侵权获利，基数无法确定",
+      "gatekeeping_reason": "恶意=99，法院未审查；情节严重=99，法院未审查；基数=0，原告未能提交证据证明损失或获利；主要理由=none；举证门槛=0，法院没有因基数不足而不支持惩罚性赔偿，但因基数不足而酌定赔偿；法定赔偿替代=1，法院因损失和获利无法查明而酌定赔偿",
+      "gatekeeping_evidence": "关于赔偿数额，原告未能提交证据证明其因侵权所遭受的损失或者被告所获得的利益，本院综合考虑原告涉案商标的知名度、被诉侵权情节、主观过错、销售价格、销售数量等因素，酌情确定本案赔偿数额为1000元（包含合理开支）。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:26",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 3,
+      "record_key": "306d189bb493bad31523",
+      "origin_filename": "佛山某有限公司、广州某店等侵害商标权纠纷一审----.docx",
+      "case_number": "(2024)粤****民初6146号"
+    },
+    "extracted": {
+      "case_number": "(2024)粤****民初6146号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认为原告未能提交证据证明其因侵权所遭受的损失或者被告所获得的利益，无法查明计算基数",
+      "gatekeeping_reason": "恶意=99未审查；情节严重=99未审查；基数=0原告未能提交证据证明损失或获利；主要理由=no_calculation_base；举证门槛=1原告未能提交证据证明损失或获利；法定赔偿替代=1无法查明损失或获利，酌定赔偿",
+      "gatekeeping_evidence": "原告未能提交证据证明其因侵权所遭受的损失或者被告所获得的利益"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:29",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 4,
+      "record_key": "27b55d5496380a299e24",
+      "origin_filename": "加拿某公司、陈某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤****民初19322号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初19322号",
+      "malice_found": 99,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_serious_circumstances",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院未审查或无法判断恶意或故意",
+      "serious_circumstances_reason": "法院认为现有证据不足以证明被告存在生产行为或其他情节严重的侵权情形",
+      "base_reason": "法院认为原告因侵权所受损失及被告因侵权所获利益无法查明，原告亦未提交案涉商标的许可使用费标准供参考",
+      "gatekeeping_reason": "恶意=99 法院未审查或无法判断；情节严重=0 法院明确认定证据不足以证明；基数=0 法院明确认定无法确定；主要理由=no_serious_circumstances；举证门槛=0 惩罚性赔偿不支持与基数证明困难无关；法定赔偿替代=1 法院因损失、获利无法查明转而酌定赔偿",
+      "gatekeeping_evidence": "由于现有证据不足以证明被告存在生产行为或其他情节严重的侵权情形，故本院对原告主张适用惩罚性赔偿，不予支持。由于原告因侵权所受损失及被告因侵权所获利益无法查明，原告亦未提交案涉商标的许可使用费标准供参考，本院依照《中华人民共和国商标法》第六十三条、《最高人民法院关于审理商标民事纠纷案件适用法律若干问题的解释》第十六条，综合考虑案涉商标的知名度、被告的侵权行为性质、持续时间、后果，被告的主观过错程度以及原告为制止侵权行为的合理开支等因素，酌定被告向原告赔偿经济损失及维权合理开支合计300000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 5,
+      "record_key": "7741d61dd3b725d790a1",
+      "origin_filename": "北京某股份有限公司、张某侵害商标权纠纷一审----.docx",
+      "case_number": "(2024)粤****民初1128号"
+    },
+    "extracted": {
+      "case_number": "(2024)粤****民初1128号",
+      "malice_found": 1,
+      "serious_circumstances_found": 1,
+      "calculation_base_found": 1,
+      "punitive_denial_reason_main": "supported",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "法院认定被告符合惩罚性赔偿解释中关于主观恶意的两种情形：一是经通知后仍继续侵权；二是因裁判承担责任后再次侵权。",
+      "serious_circumstances_reason": "法院在确定惩罚性赔偿倍数时，综合考虑了侵权行为的情节严重程度。",
+      "base_reason": "法院认定存在计算基数，基于原告提交的《门市专卖店合同》约定的品牌权益金，酌定按一半标准计算许可使用费作为基数。",
+      "gatekeeping_reason": "恶意=1（法院认定符合惩罚性赔偿解释中主观恶意情形）；情节严重=1（法院在综合考量中认定情节严重）；基数=1（法院认定许可使用费作为基数）；主要理由=supported；举证门槛=0（法院支持惩罚性赔偿，不存在举证困难）；法定赔偿替代=0（法院未转向法定赔偿）",
+      "gatekeeping_evidence": "原告主张进行惩罚性赔偿，符合《最高人民法院关于审理侵害知识产权民事案件适用惩罚性赔偿的解释》第三条第二款第(一)项“被告经原告或者利害关系人通知、警告后，仍继续实施侵权行为的”的情形，以及第四条第二款第（一）项“因侵权被行政处罚或者法院裁判承担责任后，再次实施相同或者类似侵权行为”规定的情形；本院综合考虑被告主观过错程度、侵权行为的情节严重程度等因素，确定本案惩罚性赔偿的倍数为1倍；本院酌定按照品牌权益金一半的标准认定许可使用费，即79800元÷3年÷2÷360天=37元/天；故本案惩罚性赔偿的基数计算为37元/天×665天=24605元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:43",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 6,
+      "record_key": "37b62254e70d4a3ffd3b",
+      "origin_filename": "博某有限公司、李某华等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤****民初30549号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初30549号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 1,
+      "punitive_denial_reason_main": "supported",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "未审查或无法判断",
+      "serious_circumstances_reason": "未审查或无法判断",
+      "base_reason": "法院采纳了原告请求的计算基数，即刑事案件中的审计报告销售金额455115元，并调整利润率和倍数。",
+      "gatekeeping_reason": "恶意=99+未审查；情节严重=99+未审查；基数=1+法院采纳审计报告销售金额作为计算基数；主要理由=supported；举证门槛=0+法院支持惩罚性赔偿，无举证困难；法定赔偿替代=0+法院未转向法定赔偿",
+      "gatekeeping_evidence": "原告请求以刑事案件中的审计报告销售金额455115元作为确定赔偿数额的计算基数，理由充分，本院予以采纳。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:44",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 7,
+      "record_key": "9fd060a42bbb0fd490a4",
+      "origin_filename": "广东某某设备有限公司、天津某某科技有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤****民初23553号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初23553号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99未审查；情节严重=99未审查；基数=0法院未认定任何赔偿基数；主要理由=uncertain；举证门槛=0驳回理由涉及侵权不成立，与基数证明困难无关；法定赔偿替代=0法院未判赔，未转向法定赔偿",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:40",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 8,
+      "record_key": "e8aae23176ad4f05c4f0",
+      "origin_filename": "广东＊＊乐燃气具有限公司、上海某某信息技术有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)粤****民初524号"
+    },
+    "extracted": {
+      "case_number": "(2024)粤****民初524号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认为双方均未能举证证明实际损失及获利情况，基数无法确定",
+      "gatekeeping_reason": "恶意=99+文中未提及恶意认定；情节严重=99+文中未提及情节严重认定；基数=0+法院认为双方均未能举证证明实际损失及获利情况，基数无法确定；主要理由=uncertain；举证门槛=1+法院因基数证据不足而未支持惩罚性赔偿；法定赔偿替代=1+法院因基数难以确定转而酌定赔偿",
+      "gatekeeping_evidence": "因双方均未能举证证明**乐公司所受的实际损失及李某繁的获利情况，故本院综合考虑涉案商标的知名度、李某繁实施侵权行为的性质、期间、后果以及主观过错程度等因素，并考虑**乐公司为本案维权所支出的费用等因素，酌定应赔偿经济损失为95000元（含为制止侵权行为而支出的合理费用）。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:45",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 9,
+      "record_key": "e4c1b48ccc16ad83c10c",
+      "origin_filename": "广州宝洁有限公司、广州市隆琪儿化妆品有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤0111民初15092号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤0111民初15092号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 99,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "文中未提及",
+      "gatekeeping_reason": "恶意=99，法院未审查或未明确认定；情节严重=99，法院未审查或未明确认定；基数=0，法院未认定存在计算基数，证据不足；主要理由=uncertain；举证门槛=1，法院可能因基数证据不足而不支持惩罚性赔偿；法定赔偿替代=99，文本未明确说明是否转向法定赔偿",
+      "gatekeeping_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:42",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 10,
+      "record_key": "a280c0b4e64d38ea0062",
+      "origin_filename": "广州霆戎服装有限公司、东莞市马尔贸易有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)粤****民初847号"
+    },
+    "extracted": {
+      "case_number": "(2024)粤****民初847号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定原告未能提供相关计算依据",
+      "gatekeeping_reason": "恶意=99，未提及；情节严重=99，未提及；基数=0，法院认定原告未能提供相关计算依据；主要理由=no_calculation_base；举证门槛=1，法院因计算依据不足而不支持惩罚性赔偿；法定赔偿替代=0，法院未因基数难以确定转向法定赔偿",
+      "gatekeeping_evidence": "“原告主张在本案中对被告适用惩罚性赔偿，但未能提供相关计算依据，本院不予支持。”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:48",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 11,
+      "record_key": "1270925869445a6d76cf",
+      "origin_filename": "惠州市某某科技股份有限公司、袁某璋等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤****民初25422号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初25422号",
+      "malice_found": 1,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_serious_circumstances",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定袁某璋具有侵权的主观故意",
+      "serious_circumstances_reason": "法院认为原告提交的证据不足以证明袁某璋的行为达到情节严重的认定",
+      "base_reason": "法院认为原告未能举证证明实际损失或侵权获利，计算基数无法确定",
+      "gatekeeping_reason": "恶意=1+法院认定袁某璋具有侵权的主观故意；情节严重=0+法院认为原告证据不足以证明情节严重；基数=0+法院认为原告未能举证证明实际损失或侵权获利；主要理由=no_serious_circumstances；举证门槛=1+法院因无法确定损失或获利而不支持惩罚性赔偿；法定赔偿替代=1+法院因无法确定基数而酌定赔偿",
+      "gatekeeping_evidence": "本院认为，惩罚性赔偿适用于故意侵权且情节严重的侵害知识产权案件，从本案查明的事实可知，袁某璋虽具有侵权的主观故意，但某甲公司提交的证据还不足以证明袁某璋的行为达到《最高人民法院关于审理侵害知识产权民事案件适用惩罚性赔偿的解释》第四条情节严重的认定，故对某甲公司的该项主张本院不予支持。因某甲公司未能举证证明其因被告的商标侵权行为所受到的实际损失的情况，也无证据证明被告因商标侵权行为而获利的具体情况，本院综合考虑涉案商标的知名度，侵权人的侵权行为性质、情节、主观过错程度以及某甲公司为制止侵权支出的相关费用等因素,酌定袁某璋、区某明共同向某甲公司赔偿经济损失（含制止侵权的合理费用）30000元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:02:54",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 12,
+      "record_key": "a8c30a3f4b71da7f5865",
+      "origin_filename": "杨某某、萨普某有限公司侵害商标权纠纷一审----.docx",
+      "case_number": "(2023)粤****民初5578号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初5578号",
+      "malice_found": 0,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_malice",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定在案证据不能证明被告属恶意严重侵权，因此未认定存在恶意。",
+      "serious_circumstances_reason": "法院认定在案证据不能证明被告属恶意严重侵权，因此未认定情节严重。",
+      "base_reason": "法院认定原告未提交证据证明实际损失、违法所得或许可费，基数难以确定。",
+      "gatekeeping_reason": "恶意=0(证据不足)；情节严重=0(证据不足)；基数=0(证据不足)；主要理由=no_malice；举证门槛=0(驳回理由未涉及基数证明困难)；法定赔偿替代=1(法院因基数难以确定转而适用酌定赔偿)",
+      "gatekeeping_evidence": "“在案证据不能证明被告属恶意严重侵权，原告主张适用惩罚性赔偿的请求缺乏证据，本院不予支持。”；“鉴于原告未提交证据证明其实际损失或被告的违法所得。案某虽认为应根据其损失确定赔偿金额，但其所述计算获利的利润率等缺乏证据佐证，故本院不予采纳。鉴于原告因被告侵权行为所受到的实际损失或被告因侵权行为所获利益等均难以确定，亦未有商标许可使用费可以参照的情况下...”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:03:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 13,
+      "record_key": "d66a646aada06023953e",
+      "origin_filename": "某某化妆品股份有限公司、某百货店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤****民初25991号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初25991号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院未审查恶意要件",
+      "serious_circumstances_reason": "法院未审查情节严重要件",
+      "base_reason": "法院认为经销商保证金不等同于商标许可使用费，原告主张以保证金作为计算基数缺乏事实和法律依据",
+      "gatekeeping_reason": "恶意=99，法院未审查恶意要件；情节严重=99，法院未审查情节严重要件；基数=0，法院认定保证金不等同于许可使用费，基数主张缺乏依据；主要理由=no_calculation_base；举证门槛=1，法院指出原告未提供有效证据证明损失或获利，基数难以确定；法定赔偿替代=1，法院因损失和获利难以确定而适用酌定赔偿",
+      "gatekeeping_evidence": "原告主张本案适用惩罚性赔偿，以原告经销商的保证金10万元为基数，请求适用4倍惩罚性赔偿。本院认为，经销商保证金不等同于商标许可使用费，原告该主张以经销商保证金作为计算的基数，缺乏事实和法律依据，本院不予采纳。原告未向法院提供有效证据证明其因被侵权所受到的具体损失或侵权人因侵权所获得的具体利益，被告也未提供证据证明因侵权所获得利润的具体数额。鉴于侵权人的获利和被侵权人的损失难以确定，故本院综合考虑各种因素酌情确定赔偿数额。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:03:05",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 14,
+      "record_key": "8f40a3aa4537099ae88d",
+      "origin_filename": "某某有限公司、张某财等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)粤****民初233号"
+    },
+    "extracted": {
+      "case_number": "(2024)粤****民初233号",
+      "malice_found": 1,
+      "serious_circumstances_found": 1,
+      "calculation_base_found": 1,
+      "punitive_denial_reason_main": "supported",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "法院基于生效刑事裁判认定五被告结伙销售明知假冒商品",
+      "serious_circumstances_reason": "法院认定侵权时间长、销售网点多、产品销往全国，符合情节严重标准",
+      "base_reason": "法院通过销售金额4395253元和行业利润率54.04%计算侵权获利作为基数",
+      "gatekeeping_reason": "恶意=1+基于生效刑事裁判认定结伙销售明知假冒商品；情节严重=1+侵权时间长、销售网点多、产品销往全国；基数=1+通过销售金额和行业利润率确定侵权获利；主要理由=supported；举证门槛=0+法院支持惩罚性赔偿，无举证困难；法定赔偿替代=0+未转向法定赔偿",
+      "gatekeeping_evidence": "生效裁判认定张某财、吴某来、黄某云、江某烈、黄某五被告系结伙销售明知假冒的手表且存在分工合作；五被告销售假冒手表时间长、且开设的销售网店多，假冒产品销往全国各地，其侵权行为符合《最高人民法院关于审理侵害知识产权民事案件适用惩罚性赔偿的解释》第一条、第三条和第四条规定给予惩罚性赔偿的认定标准；目前已确定‘某乙店’销售假冒天梭品牌手表的数额为4395253元，按照钟表行业公允的利润率54.04%可以确定五被告获利不少于237万元，某某有限公司基于每家企业的销售、经营模式不一，据此主张经济损失赔偿数额为74万元，该数额较为合理，本院予以支持。同时，某某有限公司主张以该经济损失赔偿数额为基数请求一倍的惩罚性赔偿，数额为74万元，根据《最高人民法院关于审理侵害知识产权民事案件适用惩罚性赔偿的解》第五条第一款规定，该请求于法有据，本院亦予以支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 15,
+      "record_key": "bc53bd62334927902bfd",
+      "origin_filename": "某某科技（中国）有限公司、佛山市某某轴承机电有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤****民初29771号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初29771号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:03:29",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 16,
+      "record_key": "e6eb010d729861ddb157",
+      "origin_filename": "某某精密工具股份有限公司、中山市某某五金商行等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤****民初7775号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初7775号",
+      "malice_found": 1,
+      "serious_circumstances_found": 0,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定被告在前案被判决后仍继续侵权，主观恶意较大",
+      "serious_circumstances_reason": "法院未认定侵权情节严重",
+      "base_reason": "当事人未提供证据证明损失或获利，计算基数无法确定",
+      "gatekeeping_reason": "恶意=1+法院认定被告在前案被判决后仍继续侵权，主观恶意较大；情节严重=0+法院未认定侵权情节严重；基数=0+当事人未提供损失或获利证据，计算基数无法确定；主要理由=no_calculation_base；举证门槛=1+法院明确因损失或获利证据不足而不支持惩罚性赔偿；法定赔偿替代=1+法院因损失、获利难以确定，酌定赔偿",
+      "gatekeeping_evidence": "恶意相关原文：“某某商行、中山某某公司在前案因与本案基本相同的侵权行为被判决停止侵权及赔偿500000元后，仍继续实施被诉侵权行为，其主观恶意和过错程度较大等情况”；计算基数相关原文：“当事人均未提供证据证实因被诉侵权行为导致某某公司的损失或侵权人的获利情况。”；情节严重相关：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:03:05",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 17,
+      "record_key": "5f4393e530e2b6aa30ec",
+      "origin_filename": "樱花某股份有限公司、广州某有限公司等侵害商标权纠纷一审----.docx",
+      "case_number": "(2024)粤****民初799号"
+    },
+    "extracted": {
+      "case_number": "(2024)粤****民初799号",
+      "malice_found": 1,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定被告重复侵权，存在主观恶意。",
+      "serious_circumstances_reason": "法院未对情节严重要件进行审查。",
+      "base_reason": "原告无法证实损失、获利或许可费，计算基数无法确定。",
+      "gatekeeping_reason": "恶意=1+理由：法院认定被告重复侵权，存在主观恶意；情节严重=99+理由：法院未审查情节严重要件；基数=0+理由：原告无法证实损失、获利或许可费，计算基数无法确定；主要理由=no_calculation_base；举证门槛=1+理由：法院明确因赔偿基数证据不足而不支持惩罚性赔偿；法定赔偿替代=1+理由：法院因计算基数难以确定，转而酌定赔偿。",
+      "gatekeeping_evidence": "法院认为：'被告某公司理应知悉其在本案中使用的侵权标识是侵害原告商标专用权的行为，但却没有及时停止侵权，故可认定其构成重复侵权。'以及'因本案原告无法证实其因侵权受到的损失及被告的侵权获利，亦无注册商标许可使用费可参考，故本案不适用惩罚性赔偿'。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:03:26",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 18,
+      "record_key": "194aadff7aa95bd35d4f",
+      "origin_filename": "深圳魔颜化妆品有限公司、山东康芙堂化妆品有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤****民初21316号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初21316号",
+      "malice_found": 1,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定被告共同侵权的故意明显",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院未认定存在可用于惩罚性赔偿的计算基数，酌情确定赔偿数额",
+      "gatekeeping_reason": "恶意=1+法院认定共同侵权的故意明显；情节严重=99+文中未提及情节严重认定；基数=0+法院未认定存在惩罚性赔偿计算基数；主要理由=uncertain；举证门槛=99+法院未明确因证据不足而不支持惩罚性赔偿；法定赔偿替代=1+法院因无法确定赔偿基数而酌定赔偿",
+      "gatekeeping_evidence": "本院对原告关于适用惩罚性赔偿的意见不予采纳。本院综合考虑被告邢某1、邢某2、山东康芙堂公司、广州康芙堂公司共同侵权的故意明显...酌情认定被告邢某1、邢某2、广州康芙堂公司、山东康芙堂公司共同赔偿原告经济损失25万元（含合理费用）"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:03:18",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 19,
+      "record_key": "e0fe8be128316805e2f1",
+      "origin_filename": "温州某某企业服务有限公司、东莞市寮步陈某林理发店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2024)粤****民初455号"
+    },
+    "extracted": {
+      "case_number": "(2024)粤****民初455号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认为原告未提供证据证明因侵权行为所遭受的损失，也未举证证明被告的侵权获利，计算基数不存在。",
+      "gatekeeping_reason": "恶意=99，文中未提及恶意判断；情节严重=99，文中未提及情节严重判断；基数=0，因未提供损失或获利证据；主要理由=uncertain，法院未审查惩罚性赔偿；举证门槛=99，无法判断是否因举证困难而不支持惩罚性赔偿；法定赔偿替代=1，因基数难以确定转而适用法定赔偿。",
+      "gatekeeping_evidence": "由于原告未提供证据证明其因涉案侵权行为所遭受的损失，也未举证证明被告的侵权获利。依照《中华人民共和国商标法》第六十三条第三款的规定，本院综合考量原告涉案商标知名度、被告的经营规模、侵权行为的情节、主观过错程度以及原告维权费用等因素，酌定被告赔偿原告经济损失及维权合理开支合计为4000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 20,
+      "record_key": "65609e53c579c56b6dc0",
+      "origin_filename": "福建南平＊＊孚电池有限公司、佛山市南海区某某电子商行侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤****民初23281号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初23281号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:03:18",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 21,
+      "record_key": "395d8de820c8188c23cb",
+      "origin_filename": "路某某、周某等侵害商标权纠纷一审----(3).docx",
+      "case_number": "(2023)粤****民初20940号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初20940号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认定原告未能明确实际损失或侵权获利的数额，计算基数不存在。",
+      "gatekeeping_reason": "恶意=99（未审查）；情节严重=99（未审查）；基数=0（未能明确损失或获利）；主要理由=no_calculation_base；举证门槛=1（因未能明确损失或获利而不支持惩罚性赔偿）；法定赔偿替代=1（法院适用法定赔偿）",
+      "gatekeeping_evidence": "原告虽主张惩罚性赔偿，但未能明确原告实际损失或两被告侵权获利的数额，且当庭确认由法院结合侵权情节适用法定赔偿，故不符合适用惩罚性赔偿的条件。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:03:27",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 22,
+      "record_key": "47283852349ac0057a3f",
+      "origin_filename": "路某某、周某等侵害商标权纠纷一审----.docx",
+      "case_number": "(2023)粤****民初20938号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初20938号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院未审查恶意要件，因原告未能明确计算基数，不符合适用惩罚性赔偿条件。",
+      "serious_circumstances_reason": "法院未明确认定情节严重，仅提及结合侵权情节适用法定赔偿。",
+      "base_reason": "法院认定原告未能明确实际损失或侵权获利的数额，无法确定惩罚性赔偿计算基数。",
+      "gatekeeping_reason": "恶意=99(法院未审查)；情节严重=99(法院未审查)；基数=0(法院认定证据不足)；主要理由=no_calculation_base；举证门槛=1(因计算基数证据不足)；法定赔偿替代=1(因基数难以确定转而适用法定赔偿)",
+      "gatekeeping_evidence": "原告虽主张惩罚性赔偿，但未能明确原告实际损失或两被告侵权获利的数额，且当庭确认由法院结合侵权情节适用法定赔偿，故不符合适用惩罚性赔偿的条件。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 23,
+      "record_key": "732a20b5989c1ab2083b",
+      "origin_filename": "高某某、福建某有限公司侵害商标权纠纷一审----.docx",
+      "case_number": "(2024)粤****民初1214号"
+    },
+    "extracted": {
+      "case_number": "(2024)粤****民初1214号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 07:03:31",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "117",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\117.json",
+      "record_index": 24,
+      "record_key": "cd1d57b28bb8902805c7",
+      "origin_filename": "＊＊泉股份有限公司、东莞市某某饮用水店等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)粤****民初37043号"
+    },
+    "extracted": {
+      "case_number": "(2023)粤****民初37043号",
+      "malice_found": 1,
+      "serious_circumstances_found": 1,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定被告实施假冒原告注册商标商品的行为存在明显的故意。",
+      "serious_circumstances_reason": "法院根据行政部门现场查获的数量及涉及食品安全领域，认定被告的侵权情节严重。",
+      "base_reason": "法院认为原告统计的正品商品减少的销量并不必然等于被告生产假冒商品的数量，原告的举证不能明确赔偿的数额、计算方式以及所依据的事实，故计算基数不存在。",
+      "gatekeeping_reason": "恶意=1，法院认定存在明显的故意；情节严重=1，法院根据现场查获数量及涉及食品安全领域认定；基数=0，原告举证不足无法确定赔偿数额；主要理由=no_calculation_base；举证门槛=1，法院因原告举证不足无法确定赔偿基数而不支持惩罚性赔偿；法定赔偿替代=1，法院因基数难以确定转而酌定赔偿。",
+      "gatekeeping_evidence": "恶意：'被告实施的假冒原告注册商标商品的行为存在明显的故意。'；情节严重：'根据行政部门现场查获的数量及涉及食品安全领域，被告的侵权情节严重。'；基数：'原告的举证不能明确赔偿的数额、计算方式以及所依据的事实，故对原告主张适用惩罚性赔偿标准认定损失赔偿金额，本院不予支持。'；不支持理由：'对原告主张适用惩罚性赔偿标准认定损失赔偿金额，本院不予支持。'；酌定赔偿：'但本院可以将该减少的销量情况作为酌定赔偿数额的参考因素之一。' 和 '酌定二被告应当赔偿原告包括合理维权费用在内的经济损失400000元。'"
+    }
+  }
+]

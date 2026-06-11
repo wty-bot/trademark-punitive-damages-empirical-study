@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:23:23",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "63",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+    "record_index": 7,
+    "record_key": "c64eba5b53bf11306556",
+    "origin_filename": "香奈儿股份有限公司与太原市小店区刘燕芳皮具经销部、太原市新康隆商城有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**8)晋**民初1087号"
+  },
+  "extracted": {
+    "case_number": "(2**8)晋**民初1087号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "香奈儿股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：第一被告是个体工商户，从事箱包销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发送律师函告知侵权后，被告继续销售侵权商品；quantified_data_present=0：文中仅有单次购买价格，无销量、销售额等经营数据；commercial_scale_signal=0：无数据显示规模化经营。",
+    "extraction_evidence": "defendant_role证据：\"太原市小店区刘燕芳皮具经销部系个体工商户，经营者为刘燕芳，注册日期为2009年3月7日，经营场所为太原市小店区新康隆商城2-5-5号，经营范围：箱包、皮具销售。\"；repeat_or_post_notice证据：\"2017年11月21日，北京罗杰律师事务所代表香奈儿股份有限公司致函太原市新康隆商城有限公司...2018年6月13日，申请人...再次来到...购买钱包一个。\"；其他证据：文中未提及。"
+  }
+}

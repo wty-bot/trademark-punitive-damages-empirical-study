@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:30:25",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "121",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\121.json",
+    "record_index": 7,
+    "record_key": "4ffd8f013f6864cc2232",
+    "origin_filename": "彭某、佛某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初1941号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初1941号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "商品链接名称“国家宝藏联名原创森女部落时髦撞色宽松甜酷国风清新运动防晒外套”（单独购买43.99元、券后9.99元，已拼6005件）",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "彭某",
+    "extraction_reason": "defendant_role=terminal_seller：被告狐媚仙服装店为个体工商户，从事服装零售销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：公证书中有具体销量数据；commercial_scale_signal=1：销量数据显示单个商品销量达6005件，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role: 被告狐媚仙服装店为个体工商户，经营者姚兵，经营范围为服装服饰零售、互联网销售；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 已拼6005件"
+  }
+}

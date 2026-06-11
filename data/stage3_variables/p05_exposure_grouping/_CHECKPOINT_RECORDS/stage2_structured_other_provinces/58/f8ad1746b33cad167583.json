@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:14:07",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "58",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\58.json",
+    "record_index": 6,
+    "record_key": "f8ad1746b33cad167583",
+    "origin_filename": "吕某与上海观省文化传播有限公司等侵害商标权纠纷民事一审案件民事----.docx",
+    "case_number": "(2019)沪****民初24309号"
+  },
+  "extracted": {
+    "case_number": "(2019)沪****民初24309号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "2016年10月，臻味号茶厂向观省公司开具发票三张，金额共计200,000元，交付166公斤带有“臻味”标识的普洱茶。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "吕某",
+    "extraction_reason": "defendant_role=source_or_controller：臻味号茶厂和臻字号公司为侵权商品生产者；admin_or_criminal=1：文中提及市监局对观省公司查处；repeat_or_post_notice=1：北京案生效判决针对臻味号茶厂和臻字号公司；quantified_data_present=1：有发票金额和数量数据；legal_source_defense=1：观省公司提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "被告角色：'臻味号茶厂向观省公司开具发票三张，金额共计200,000元'；行政处罚：'上海市闵行区市场监督管理局古美市场监管所对观省公司经营场所进行现场查处'；重复侵权：'（2019）京73民终1177号终审判决'；经营规模：'金额共计200,000元，交付166公斤'。"
+  }
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:30",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 0,
+      "record_key": "fa1eb3c73ed38acc96fd",
+      "origin_filename": "中国某某汽车集团有限公司与天津某某石油化工有限公司、河北某某润滑油科技有限公司等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)津****民初5918号"
+    },
+    "extracted": {
+      "case_number": "(2024)津****民初5918号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "中国某某汽车集团有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书中认定河北某某公司和天津某某公司为生产商和销售商；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事判决；repeat_or_post_notice=0：另案判决涉及其他商标，非同一权利人；quantified_data_present=0：文中未提供侵权行为的具体数量或金额数据；commercial_scale_signal=99：数据不足，无法判断规模化经营；legal_source_defense=2：法院采信高阳县某某农机配件销售店的合法来源抗辩。",
+      "extraction_evidence": "被告角色：庭审中被告认可河北某某公司为被控侵权商品的生产商及销售商；行政处罚：文中未提及；重复侵权：河北省保定市中级人民法院判决书涉及侵犯谭志强商标，聊城市中级人民法院判决书涉及侵犯潍柴公司商标；经营规模：文中未提及具体侵权数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:29",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 1,
+      "record_key": "f2a1e37763ea536563ed",
+      "origin_filename": "勃贝雷有限公司与刘某、天津英之杰物业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)津****民初543号"
+    },
+    "extracted": {
+      "case_number": "(2017)津****民初543号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 0,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "勃贝雷有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告刘某是零售个体户；admin_or_criminal=0：未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发出律师函后再次购买到侵权商品；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化数据；legal_source_defense=0：未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role：被告自2010年承租盛洋商城××号商铺经营日用百货及皮具的零售；repeat_or_post_notice：2016年4月13日，原告发出律师函；2016年6月16日原告再次在涉案商铺公证购买假冒原告注册商标的皮带一条；其他：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:40",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 2,
+      "record_key": "ab34c38ceeceb9140653",
+      "origin_filename": "勃贝雷有限公司与吴斯元侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2016)津****民初2841号"
+    },
+    "extracted": {
+      "case_number": "(2016)津****民初2841号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "勃贝雷有限公司(BURBERRYLIMITED)",
+      "extraction_reason": "defendant_role=terminal_seller：被告为商铺经营者，从事小规模零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: 其主要销售箱包、皮带等皮具用品；admin_or_criminal: 文中未提及；repeat: 文中未提及；scale: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:43",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 3,
+      "record_key": "a39b9dbcb36a3f5e26e4",
+      "origin_filename": "勃贝雷有限公司与朱传平侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2016)津****民初2840号"
+    },
+    "extracted": {
+      "case_number": "(2016)津****民初2840号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "勃贝雷有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是商铺经营者销售侵权商品；admin_or_criminal=0:文中无行政处罚或刑事记载；repeat_or_post_notice=1:被告在原告发出律师函后继续销售侵权商品；quantified_data_present=0:无具体销售数量或金额数据；commercial_scale_signal=0:无数据显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色: '天津市滨海新区盛洋商城门牌号为××标有“聚宝盆”字样的商铺的经营者为被告朱传平，其主要销售箱包、皮带等皮具用品。'；行政处罚: '文中未提及'；重复侵权: '2016年4月13日，原告发出律师函，要求该市场管理方采取有效措施制止商户的售假行为。...2016年6月16日，在公证员监督下，原告再次从被告处购买侵权商品皮包一个'；经营规模: '文中未提及具体数据'。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 4,
+      "record_key": "49467d24985c237227ea",
+      "origin_filename": "勃贝雷有限公司与胡俊玲、天津市滨海新区塘沽水利工程公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)津****民初544号"
+    },
+    "extracted": {
+      "case_number": "(2017)津****民初544号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "勃贝雷有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告胡俊玲是个体工商户，经营小商铺销售侵权商品；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 被告胡俊玲在收到原告律师函后继续销售侵权商品；quantified_data_present=0: 文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99: 无数据无法判断规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色相关：被告胡俊玲在隆洋百货市场二楼16号肖遥名品销售的是侵犯了原告商标专用权的商品；行政处罚相关：文中未提及；重复侵权相关：在2016年4月被告隆洋市场作为商场管理方配合罗杰律师事务所整治商场售假行为后，被告胡俊玲仍销售侵犯原告注册商标的商品；经营规模相关：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:43",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 5,
+      "record_key": "68b02fe0b936b8e2ceee",
+      "origin_filename": "北京某某科技股份有限公司与包某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)津****民初11858号"
+    },
+    "extracted": {
+      "case_number": "(2024)津****民初11858号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京某某科技股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告是原加盟商，合同终止后继续使用商标；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：加盟合同解除后继续使用商标，且收到原告通知后继续使用；quantified_data_present=0：文书中无具体侵权数量或金额数据",
+      "extraction_evidence": "被告角色：被告系原个体工商户天津市滨海新区某某用品经营部的经营者；重复侵权：本院认为被告妻子曾与原告签订加盟合同使用涉案商标，在合同解除后被告仍使用原告的商标；行政处罚：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:56",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 6,
+      "record_key": "13067dd9341e27783bf1",
+      "origin_filename": "北京某某科技股份有限公司与天津市宁河区某某用品店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)津****民初11639号"
+    },
+    "extracted": {
+      "case_number": "(2024)津****民初11639号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京某某科技股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户从事零售，法院查明经营范围包括日用品、服装、玩具、工艺品零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告曾起诉前夫经营的店铺并和解，加盟合同终止后被告继续使用商标；quantified_data_present=0：文中未提供侵权行为的具体数量或金额数据。",
+      "extraction_evidence": "被告角色：\"被告某丁店系个体工商户，注册日期为2022年5月23日，经营范围包括日用品、服装、玩具、工艺品零售，食品销售。\"；重复侵权：\"原告曾于2021年4月19日起诉天津市宁河区吕世昭孕婴用品店，后该案和解，原告撤诉\"；\"加盟合同约定本合同终止或解除后，乙方不得以任何理由继续使用甲方的商号、商标及标识。\"；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:03:56",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 7,
+      "record_key": "dc3c2553fca86cbf2e7e",
+      "origin_filename": "北京某某食品有限公司、天津市宁河区某某调味品厂侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2023)津****民初24316号"
+    },
+    "extracted": {
+      "case_number": "(2023)津****民初24316号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "被告提交出库单共计1600桶，微信聊天记录显示多次订货如1300桶、1400桶等。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京某某食品有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书中明确被告生产被诉侵权商品；admin_or_criminal=0：无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有出库单和微信订货数量数据；commercial_scale_signal=1：出库数量1600桶以上显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：文书中明确被告生产被诉侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告提交出库单共计1600桶，微信聊天记录显示多次订货如1300桶、1400桶。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:09",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 8,
+      "record_key": "08055a84c6036a46053b",
+      "origin_filename": "四川某公司;张某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2026)津****民初834号"
+    },
+    "extracted": {
+      "case_number": "(2026)津****民初834号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "公安机关查获扣押52度“剑某”酒456瓶（76箱）；查扣38度“剑某”白酒360瓶（60箱），52度“剑某”酒228瓶（38箱）",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "四川绵竹某厂有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告张某为自然人销售者，从事销售假冒白酒行为；admin_or_criminal=1：文书记载被告因销售假冒注册商标的商品罪被判刑；repeat_or_post_notice=1：被告在取保候审后再次实施侵权；quantified_data_present=1：文书有具体查扣数量和金额数据；commercial_scale_signal=1：查扣数量达数百瓶，金额超过370万元显示规模化；legal_source_defense=0：被告未作答辩，未提出抗辩",
+      "extraction_evidence": "被告角色：“张某购买侵犯注册商标专用权的“剑某”等品牌白酒欲加价出售获利”；行政处罚：“被告因犯销售假冒注册商标的商品罪被天津市河西区人民法院判处有期徒刑”；重复侵权：“在前次犯罪被查处后不思悔改，再次实施犯罪活动”；经营规模：“查扣52度“剑某”酒456瓶（76箱）；查扣38度“剑某”白酒360瓶（60箱），52度“剑某”酒228瓶（38箱）”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:08",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 9,
+      "record_key": "7cc994cfe9b70a5c7d70",
+      "origin_filename": "天津甘泉集团有限公司与天津市潜成思源供水设备有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**0)津**民初1203号"
+    },
+    "extracted": {
+      "case_number": "(2**0)津**民初1203号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "天津甘泉集团有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear:被告是公司，经营范围包括制造和销售，但侵权行为是互联网宣传中的商标使用，文书未明确其具体角色；admin_or_criminal=0:文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0:文书中无侵权行为本身的具体数量或金额数据；commercial_scale_signal=0:无数据显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role相关：'潜成思源公司成立于2010年5月19日，生产经营范围包括供水设备等制造、研发、销售。'；admin_or_criminal相关：文中未提及；repeat相关：文中未提及；scale相关：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:10",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 10,
+      "record_key": "10cc9e0acac0e4b9ef48",
+      "origin_filename": "株式会社纳益其尔与天津市津南区春蕾美之源化妆品店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**0)津**民初963号"
+    },
+    "extracted": {
+      "case_number": "(2**0)津**民初963号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "被告主张其店铺内仅有6盒属于假冒商品，进货单价8.33元，销售单价25元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "株式会社纳益其尔",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事化妆品零售；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有具体数量6盒和金额数据；commercial_scale_signal=0：数量6盒显示小额零售；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "被告角色：被告系个体工商户，经营范围为化妆品零售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告主张其店铺内仅有6盒属于假冒商品，进货单价8.33元，销售单价25元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 11,
+      "record_key": "22916e4038e7de359c4b",
+      "origin_filename": "湖南省某甲有限公司;天津某有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2025)津****民初14145号"
+    },
+    "extracted": {
+      "case_number": "(2025)津****民初14145号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "该链接总计成交两单，销售金额共计552.96元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "湖南省某甲有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为京东平台电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文书中提及销售金额数据；commercial_scale_signal=0：销售金额仅552.96元，未达规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：文中提及“被告在京东购物平台经营一家线上店铺”；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中提及“该链接总计成交两单，销售金额共计552.96元”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:31",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 12,
+      "record_key": "57855526cb436f577520",
+      "origin_filename": "路易威登马利蒂与刘某、天津英之杰物业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)津****民初545号"
+    },
+    "extracted": {
+      "case_number": "(2017)津****民初545号",
+      "defendant_role": "unknown",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "路易威登马利蒂",
+      "extraction_reason": "defendant_role=unknown: 被告刘某为零售商但未被确认实施侵权，物业公司为物业管理，角色不明确；admin_or_criminal=0: 文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无直接针对被告的重复侵权或通知后继续侵权证据；quantified_data_present=0: 无侵权行为经营数量或金额数据；commercial_scale_signal=0: 无数据；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: 被告刘某自2010年承租盛洋商城××号商铺经营日用百货及皮具的零售；admin_or_criminal: 文中未提及；repeat_or_post_notice: 2016年4月13日，原告发出律师函；2016年6月16日原告第二次在涉案商铺公证购买；scale: 文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:23",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 13,
+      "record_key": "1689325607e4175fb9bf",
+      "origin_filename": "路易威登马利蒂与吴斯元侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2016)津****民初2854号"
+    },
+    "extracted": {
+      "case_number": "(2016)津****民初2854号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "路易威登马利蒂",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营“斯远精品”商铺销售皮具，为终端零售；admin_or_criminal=0：文中无行政处罚或刑事关联；repeat_or_post_notice=1：原告发律师函后被告继续销售；quantified_data_present=0：无侵权经营数据。",
+      "extraction_evidence": "defendant_role:“商铺的经营者为被告吴斯元，其主要销售箱包、皮带等皮具用品。”；admin_or_criminal:文中未提及；repeat_or_post_notice:“2016年4月13日，原告发出律师函，要求该市场管理方采取有效措施制止商户的售假行为。”“2016年6月16日，原告从被告处购买侵权商品皮带一条，支付了150元。”；scale:文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 14,
+      "record_key": "2068387b116aba5daad2",
+      "origin_filename": "路易威登马利蒂与朱传平侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2016)津****民初2856号"
+    },
+    "extracted": {
+      "case_number": "(2016)津****民初2856号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "路易威登马利蒂（LOUISVUITTONMALLETIER）",
+      "extraction_reason": "defendant_role=terminal_seller：被告是商城内个体工商户，经营小规模零售店铺，自辩进货量少；admin_or_criminal=0：文书中无针对被告的行政处罚或刑事记载；repeat_or_post_notice=1：原告发出律师函后，被告仍被公证购买侵权商品，构成通知后继续侵权；quantified_data_present=0：无具体侵权行为的数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：\"被告朱传平，其主要销售箱包、皮带等皮具用品\"；重复侵权：\"2016年4月13日，原告发出律师函...2016年6月16日，在公证员监督下，原告从被告处购买侵权商品皮包一个\"；行政处罚：文中未提及；经营规模：文中未提及具体数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:33",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 15,
+      "record_key": "27daf3884a77d4f6951d",
+      "origin_filename": "迈可寇斯（瑞士）国际股份有限公司与史晓丹、天津市麦购商业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初458号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初458号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "迈可寇斯（瑞士）国际股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告史晓丹为个体工商户，经营范围包零售，从事小规模终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告在2015年11月寄送律师函后，被告在2016年5月仍继续销售侵权产品；quantified_data_present=0：文书中未提供侵权行为的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：涉案商铺于2017年7月13日进行工商登记，类型为个体工商户，其经营者为史晓丹，经营范围为包零售；admin_or_criminal：文中未提及；repeat_or_post_notice：2015年11月27日，北京罗杰律师事务所向位于天津市××滨江道的麦购休闲广场寄送了律师函，2016年5月12日再次公证取证购买侵权产品；scale：文中未提及；legal_source_defense：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:54",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 16,
+      "record_key": "f52f08b981e6e64e8cfa",
+      "origin_filename": "迈可寇斯（瑞士）国际股份有限公司与李妹、天津市麦购商业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初459号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初459号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "迈可寇斯（瑞士）国际股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 文书显示李妹为涉案商铺实际经营者，从事零售销售假冒商品；admin_or_criminal=0: 文书未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99: 不适用；repeat_or_post_notice=1: 被告收到律师函后继续销售侵权商品；repeat_notice_same_defendant=1: 律师函针对本案被告；quantified_data_present=0: 文书未提供侵权行为的具体数量或金额数据；commercial_scale_signal=0: 无数据显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩；plaintiff_name_raw=迈可寇斯（瑞士）国际股份有限公司。",
+      "extraction_evidence": "证人赵某陈述，其自2015年调到二层担任楼层经理，自从其到任时，涉案商铺的经营者就是李妹，看到李妹在涉案商铺卖货；原告于2015年11月发送律师函后，被告于2016年5月仍销售假冒商品；文中未提及；文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 17,
+      "record_key": "8c9f2e5de9038d6e29a1",
+      "origin_filename": "长春若石中医养生有限公司与程某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**0)津**民初1300号之二"
+    },
+    "extracted": {
+      "case_number": "(2**0)津**民初1300号之二",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "长春若石中医养生有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营足疗保健中心，从事终端服务；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：被告在加盟合同到期后继续使用商标；scale=99：无具体经营数据。",
+      "extraction_evidence": "被告于2014年3月14日注册，经营范围为足底保健服务；原告与案外人李云某于2007年8月8日签订《若石足道特许加盟合同》，合同有效期自2007年8月8日-2012年8月7日止；被告抗辩称其系从案外人李云某处转让从而经营被控侵权场所；文中未提及行政处罚或具体经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 18,
+      "record_key": "805cece332e06ca7d4d5",
+      "origin_filename": "香奈儿股份有限公司与史晓丹、天津市麦购商业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初461号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初461号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：史晓丹为个体工商户，经营范围包零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：律师函后继续侵权；scale=0：无经营数据。",
+      "extraction_evidence": "被告角色：“涉案商铺于2017年7月13日进行工商登记，类型为个体工商户，未登记字号，其经营者为史晓丹，经营范围为包零售。”行政处罚：文中未提及。重复侵权：“2016年5月12日，天津市和平公证处再次来到涉案商铺进行公证取证，花费240元购买了钱夹一个”。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:54",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 19,
+      "record_key": "45a4ea6292d161fe88a2",
+      "origin_filename": "香奈儿股份有限公司与天津市和平区姿玛箱包店、宫魁侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初460号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初460号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司（CHANEL）",
+      "extraction_reason": "defendant_role=terminal_seller：姿玛箱包店为终端零售销售者；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告发送律师函后侵权行为继续；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：数据未显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role：'姿玛箱包店确认上述两件被诉侵权产品为其销售'；repeat_or_post_notice：'2015年11月27日...寄送了要求制止侵犯注册商标专用权行为的律师函'和'2016年5月12日...再次来到涉案商铺进行公证取证'；其他字段：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:55",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 20,
+      "record_key": "8205e580f7a3d03a20c7",
+      "origin_filename": "香奈儿股份有限公司与孙辉、天津市麦购商业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初456号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初456号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告孙辉为个体工商户从事零售；admin_or_criminal=0：无行政处罚或刑事记载；repeat=1：收到律师函后继续侵权；scale=99：无规模化数据",
+      "extraction_evidence": "被告角色：“涉案商铺由孙辉经营”；重复侵权：“2015年11月北京罗杰律师事务所向麦购休闲广场寄送了要求制止侵犯注册商标专用权行为的律师函”；行政处罚：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:48",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 21,
+      "record_key": "53b7e74ab7621171107b",
+      "origin_filename": "香奈儿股份有限公司与李妹、天津市麦购商业管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初457号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初457号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告李妹为涉案商铺实际经营者，从事终端零售销售；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=1：原告发送律师函后被告继续侵权；quantified_data_present=0：无具体侵权经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：涉案商铺位于麦购休闲广场二层-005，李妹为实际经营者；admin_or_criminal：文中未提及；repeat_or_post_notice：2015年11月27日律师函要求制止侵权，2016年5月12日再次公证购买；quantified_data_present：文中未提及；legal_source_defense：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:05:05",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 22,
+      "record_key": "41ee0ee56a7e4a7cfa0c",
+      "origin_filename": "香奈儿股份有限公司与王涌、李剑侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)津**民初455号"
+    },
+    "extracted": {
+      "case_number": "(2**8)津**民初455号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：李剑是直接销售者，个体零售，无营业执照；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告发送律师函后被告继续销售侵权产品；quantified_data_present=0：无侵权经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：李剑确认上述两件被诉侵权产品为其销售；行政处罚：文中未提及；重复侵权：2015年11月北京罗杰律师事务所寄送律师函，2016年5月再次公证购买；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:05:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 23,
+      "record_key": "98fce74b9eefa172ac88",
+      "origin_filename": "香奈儿股份有限公司与胡俊玲、天津市滨海新区塘沽水利工程公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2017)津****民初537号"
+    },
+    "extracted": {
+      "case_number": "(2017)津****民初537号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告胡俊玲是个体工商户，从事终端零售销售假冒商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发送律师函后，被告胡俊玲继续销售侵权商品；quantified_data_present=0：无侵权行为具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：被告胡俊玲在隆洋百货市场二楼16号“肖遥名品”销售的是侵犯了原告商标专用权的商品；repeat_or_post_notice：2015年11月3日发送律师函，2016年5月12日购买到假冒商品；其他：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:05:17",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "53",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+      "record_index": 24,
+      "record_key": "12b2555916ddb961653e",
+      "origin_filename": "ＭＣＭ控股公司与马维、天津市塘沽立达工贸有限责任公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2016)津****民初2844号"
+    },
+    "extracted": {
+      "case_number": "(2016)津****民初2844号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "MCM控股公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告包括个体工商户马维和市场管理者立达工贸公司；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发函后被告继续侵权；quantified_data_present=0：无具体经营规模数据；commercial_scale_signal=0：无规模化经营数据。",
+      "extraction_evidence": "被告角色：马维于2011年11月15日注册成立个体工商户，经营范围为箱包零售；立达工贸公司为涉案商户提供场地、物业服务、市场环境等，是市场管理者。行政处罚：文中未提及。重复侵权：2016年4月18日，北京罗杰律师事务所向立达工贸公司寄送律师函；2016年6月16日，原告第二次公证购买侵权商品。经营规模：文中未提及。"
+    }
+  }
+]

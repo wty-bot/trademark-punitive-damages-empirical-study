@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:36:50",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "73",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\73.json",
+    "record_index": 8,
+    "record_key": "d23222489b3db63a30ba",
+    "origin_filename": "原告广州末末迪资贸易有限公司与被告江苏吉趣数码技术有限公司侵害商标权纠纷一案的民事----.docx",
+    "case_number": "(2020)苏****民初278号"
+  },
+  "extracted": {
+    "case_number": "(2020)苏****民初278号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "广州末末迪资贸易有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是电商平台经营者，经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；scale=0：法院查明部分无具体数量或金额数据，无规模化经营显示",
+    "extraction_evidence": "被告在杭州阿里巴巴广告有限公司经营的平台网站上开设网店销售手机支架；被告提交了购买记录；文中未提及行政处罚、重复侵权和经营规模数据"
+  }
+}

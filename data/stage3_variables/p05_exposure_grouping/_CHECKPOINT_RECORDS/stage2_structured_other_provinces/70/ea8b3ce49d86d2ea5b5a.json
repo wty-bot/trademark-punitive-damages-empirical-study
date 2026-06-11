@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:32:38",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "70",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\70.json",
+    "record_index": 8,
+    "record_key": "ea8b3ce49d86d2ea5b5a",
+    "origin_filename": "九三食品股份有限公司、齐齐哈尔百花超市连锁有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2**1)黑**民初10号"
+  },
+  "extracted": {
+    "case_number": "(2**1)黑**民初10号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "九三食品股份有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：文书中被告包括委托方、生产方和销售方，角色多样；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无侵权行为的具体数量或金额数据。",
+    "extraction_evidence": "文中未提及"
+  }
+}

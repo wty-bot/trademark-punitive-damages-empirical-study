@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:11:32",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "107",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\107.json",
+    "record_index": 0,
+    "record_key": "efbea3ecfa1dc3721d06",
+    "origin_filename": "亚萨合莱国强（山东）五金科技有限公司与成都中盛建筑装饰有限公司、揭阳市榕城区科乐贸易有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**7)川**民初112号"
+  },
+  "extracted": {
+    "case_number": "(2**7)川**民初112号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "购进亚萨合莱公司窗五金配件1500套，货值金额82500元，购进门五金配件400套，货值金额36400元，总计购进1900套五金配件货值金额为118900元",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "亚萨合莱国强（山东）五金科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：科乐贸易公司是销售假冒产品的供货来源；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚决定书；repeat=0：无重复侵权或通知后继续侵权记载；scale=1：数据显示购进1900套，货值11.89万元，显示规模化经营。",
+    "extraction_evidence": "被告角色：科乐贸易公司销售了假冒亚萨合莱公司注册商标的门窗五金件产品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购进亚萨合莱公司窗五金配件1500套...总计购进1900套五金配件货值金额为118900元"
+  }
+}

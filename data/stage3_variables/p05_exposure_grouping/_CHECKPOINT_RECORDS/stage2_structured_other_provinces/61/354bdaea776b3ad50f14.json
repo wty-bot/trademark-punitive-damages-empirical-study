@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:19:59",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "61",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\61.json",
+    "record_index": 5,
+    "record_key": "354bdaea776b3ad50f14",
+    "origin_filename": "宜宾五粮液股份有限公司与周某侵害商标权纠纷一审民事案件用----.docx",
+    "case_number": "(2014)渝五中法民初字第00674号"
+  },
+  "extracted": {
+    "case_number": "(2014)渝五中法民初字第00674号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "查获水晶瓶型五粮液酒品14瓶、陶瓷瓶型1618五粮液酒品12瓶",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "宜宾五粮液股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营烟酒商行，从事零售；admin_or_criminal=1：文中有行政处罚和刑事立案针对被告；repeat_or_post_notice=0：无相关记载；scale=0：查获数量较小，不显示规模化经营",
+    "extraction_evidence": "被告角色：营业执照载明经营范围包括批发零售；行政处罚：南岸区商委作出行政处罚决定书；重复侵权：文中未提及；经营规模：查获水晶瓶型五粮液酒品14瓶、陶瓷瓶型1618五粮液酒品12瓶"
+  }
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:52:32",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 0,
+      "record_key": "350cda84bedf84f9787c",
+      "origin_filename": "七七七株式会社与樊枵兰侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初2061号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2061号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "七七七株式会社",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营零售店铺销售侵权产品；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；scale=0：无具体数量或金额数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "公证书载明的内容显示陕西省××中路轻工批发市场××楼××号的店铺销售了被控侵权产品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:52:41",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 1,
+      "record_key": "84114e8627032682ae14",
+      "origin_filename": "上海家化联合股份有限公司与刘某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初1995号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初1995号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "由韩影在该店购得‘六神’驱蚊花露水一瓶。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体商铺经营者，销售侵权产品；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体数量‘一瓶’；commercial_scale_signal=0：数据显示为小额零售，仅一瓶；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色相关：‘登记地址为西安市西北商贸中心地厅六通道385号的商铺经营者为刘某’；行政处罚相关：文中未提及；重复侵权相关：文中未提及；经营规模相关：‘由韩影在该店购得六神驱蚊花露水一瓶’。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:52:46",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 2,
+      "record_key": "833bcb24a4729c23551d",
+      "origin_filename": "上海家化联合股份有限公司与周某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初2007号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2007号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是城关药材商店第四门市部，从事终端销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无具体经营数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+      "extraction_evidence": "被告角色：“位于周至县××东街与××交叉口西一家门头为“城关药材商店第四门市部”的店铺”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:52:49",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 3,
+      "record_key": "c2ec69230015de8f6a93",
+      "origin_filename": "上海家化联合股份有限公司与宋某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初1999号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初1999号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营零售小药店；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续的证据；scale=0：无具体经营数据；legal_source_defense=1：被告提出合法来源抗辩但未获法院采信。",
+      "extraction_evidence": "defendant_role：被告经营店铺为零售小药店；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及；legal_source_defense：宋某无法证明所销售涉案产品具有合法来源。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:01",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 4,
+      "record_key": "91c6d29673f124c41f52",
+      "origin_filename": "上海家化联合股份有限公司与户县富福祥自选店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初1996号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初1996号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "总共进货10瓶，只销售了20元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为零售店铺，从事小规模销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：被告辩称中有进货数量和销售金额数据；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "被告角色：被控侵权的花露水系富福祥自选店销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：总共进货10瓶，只销售了20元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:52:59",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 5,
+      "record_key": "11b7e1888cba42fa02cb",
+      "origin_filename": "上海家化联合股份有限公司与西安市新城区东洁清洁用品商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初2002号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2002号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为清洁用品商行，从事零售；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；scale=0：无具体经营数量或金额数据。",
+      "extraction_evidence": "defendant_role：东洁清洁用品商行销售了被控侵权产品；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:52:57",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 6,
+      "record_key": "ebafd5c859783a344355",
+      "origin_filename": "上海家化联合股份有限公司与西某侵害商标权纠纷一审民事----(4).docx",
+      "case_number": "(2**8)陕**民初2**1号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2**1号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为药房，从事小规模零售；admin_or_criminal=0:文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书无重复侵权或通知后继续侵权记载；quantified_data_present=0:文书无具体侵权数量或金额数据；commercial_scale_signal=0:无数据显示规模化经营。",
+      "extraction_evidence": "defendant_role: \"由张亚冰在该店购得‘六神丸草本喷雾花露水’一瓶\"；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:17",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 7,
+      "record_key": "9e074d47eebbb70ae930",
+      "origin_filename": "上海家化联合股份有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初20**号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初20**号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为阳光烟酒商行，从事终端零售销售侵权商品；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未记载重复侵权或通知后继续侵权；commercial_scale_signal=0：无具体数量数据显示规模化经营。",
+      "extraction_evidence": "defendant_role: '公证人员与家化公司的代理人张亚冰来到位于陕西省西安市临潼区万年路55号，门头显示为“阳光烟酒商行”的店铺内，由张亚冰在该店购得“六神”驱蚊花露水一瓶。'；admin_or_criminal: '文中未提及'；repeat_or_post_notice: '文中未提及'；commercial_scale_signal: '文中未提及'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:17",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 8,
+      "record_key": "5b08a8802b0c37e98eac",
+      "origin_filename": "上海家化联合股份有限公司与陕西秦唐大药房有限责任公司西安武警路店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初2006号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2006号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告是药店，销售侵权商品；admin_or_criminal=0: 文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0: 无重复侵权证据；quantified_data_present=0: 无具体经营数据；commercial_scale_signal=0: 无规模化数据；legal_source_defense=0: 被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色: 公证人员与家化公司的代理人张亚冰来到位于陕西省××武警路（××新村对面）的“秦唐大药房”；其他未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:11",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 9,
+      "record_key": "3f9b5d42c42ec6ae9f85",
+      "origin_filename": "中粮集团有限公司与西安市新城区金柜百货商店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初2**3号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2**3号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为零售商店，销售单件商品；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的证据；scale=0：文书中没有具体的侵权经营数据",
+      "extraction_evidence": "被告角色：‘被告在其店铺内销售’；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:08",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 10,
+      "record_key": "c236a7adba1c7df700cc",
+      "origin_filename": "中粮集团有限公司与西某侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2**8)陕**民初2034号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2034号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "被控侵权产品单瓶进价仅18元，开店5年来才卖出6瓶",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事终端销售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；scale=0：数据显示小额零售，无规模化经营",
+      "extraction_evidence": "被告角色：被告寇引兄商店辩称，被告作为经销商没有辨别能力，被控侵权产品也是被告从别处购进；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被控侵权产品单瓶进价仅18元，开店5年来才卖出6瓶"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:16",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 11,
+      "record_key": "843bd62debeb2c310569",
+      "origin_filename": "中粮集团有限公司与西某侵害商标权纠纷一审民事----(2).docx",
+      "case_number": "(2**8)陕**民初2118号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2118号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为君豪烟酒店，从事烟酒零售；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；commercial_scale_signal=0：无规模化经营数据，仅有单次购买记录。",
+      "extraction_evidence": "defendant_role: 被告君豪烟酒店辩称；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及规模化数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:27",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 12,
+      "record_key": "429cc6adc03e7f59b77e",
+      "origin_filename": "中粮集团有限公司与西某侵害商标权纠纷一审民事----(3).docx",
+      "case_number": "(2**8)陕**民初2032号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2032号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "开店5年来才卖出6瓶，单瓶进价仅18元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为商店，从事零售销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；quantified_data_present=1：文中有具体销售数据；commercial_scale_signal=0：数据显示为小额零售，非规模化经营；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+      "extraction_evidence": "被告角色：“被告作为经销商没有辨别能力，被控侵权产品也是被告从别处购进”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：“开店5年来才卖出6瓶”；合法来源：“被告主张其销售的被控侵权产品有合法来源，但其提交的证据不足以证明其主张”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:23",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 13,
+      "record_key": "cdbe24dea14292e23e26",
+      "origin_filename": "中粮集团有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初2117号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2117号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了“长城”葡萄酒五瓶，使用微信支付货款350元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为烟酒店，从事终端零售；admin_or_criminal=0：文中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=1：有购买五瓶葡萄酒支付350元的数据；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：公证书载明的内容足以证明被控侵权产品系被告销售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：购买了“长城”葡萄酒五瓶，使用微信支付货款350元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:39",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 14,
+      "record_key": "b10f81c1542927860721",
+      "origin_filename": "北京一得阁墨业有限责任公司与西安新城区彤云书店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初1909号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初1909号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "北京一得阁墨业有限责任公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为书店，从事终端销售；admin_or_criminal=0：文中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；commercial_scale_signal=0：无数据显示规模化经营。",
+      "extraction_evidence": "被告角色：公证人员与一得阁公司的代理人林丘来到西安市××号的一处悬挂“彤云书店”招牌的店铺，由林丘在该店用手机支付购买标有“一得阁”标识的墨汁一瓶；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:34",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 15,
+      "record_key": "819eec473a94ae63af89",
+      "origin_filename": "北京一得阁墨业有限责任公司与西某侵害商标权纠纷一审民事----(5).docx",
+      "case_number": "(2**8)陕**民初1915号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初1915号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "北京一得阁墨业有限责任公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是悬挂“西某”营业执照的零售店铺，从事小规模销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；scale=0：无侵权行为的具体数量或金额数据，无规模化经营证据。",
+      "extraction_evidence": "被告角色：该店铺悬挂有“西某”的营业执照。；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：被告米多多超市答辩称全部具有正规进货渠道，法院认定未提供合法来源证据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:36",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 16,
+      "record_key": "1592d589c92d7ca8e280",
+      "origin_filename": "北京一得阁墨业有限责任公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初1911号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初1911号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京一得阁墨业有限责任公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是小本经营的个体户；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知后继续的证据；quantified_data_present=0:无侵权行为经营数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：金科状元文具店是小本经营；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:51",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 17,
+      "record_key": "7bc32409a07f89b386b9",
+      "origin_filename": "原告中粮集团有限公司与被告临某侵害商标权纠纷一案一审民事----.docx",
+      "case_number": "(2018)陕**民初107号"
+    },
+    "extracted": {
+      "case_number": "(2018)陕**民初107号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了“长城”葡萄酒一瓶，使用微信支付货款50元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告经营零售店铺；admin_or_criminal=0:文中无行政处罚记载；repeat_or_post_notice=0:文中无重复侵权记载；quantified_data_present=1:文中有购买金额数据；commercial_scale_signal=0:数据显示小额零售；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：位于渭南市临渭区仓程路一家门头显示为“富尔名烟名酒”的店内；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买了“长城”葡萄酒一瓶，使用微信支付货款50元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:41",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 18,
+      "record_key": "6bf76300b8ec80e33528",
+      "origin_filename": "厦门雅瑞光学有限公司与王某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初2391号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2391号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "厦门雅瑞光学有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营眼镜行，个体工商户零售；admin_or_criminal=0：文无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：无规模化信号；legal_source_defense=1：被告提出合法来源抗辩未被采信。",
+      "extraction_evidence": "被告角色：被告辩称'本人不生产眼镜，系商品流通环节中的销售商'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:39",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 19,
+      "record_key": "b02b78559870ed78b27f",
+      "origin_filename": "厦门雅瑞光学有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初2392号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2392号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "厦门雅瑞光学有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为眼镜店从事零售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后侵权记载；quantified_data_present=0：文书中无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=厦门雅瑞光学有限公司",
+      "extraction_evidence": "被告角色依据：“位于陕西省西安市××县中心××街标有“大光明眼镜”字样的眼镜店”；其他字段文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:53:44",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 20,
+      "record_key": "cc03c5d6cb902757c6b3",
+      "origin_filename": "安格洛联营公司与董阿丽侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初2436号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2436号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "安格洛联营公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事小规模零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但未采信",
+      "extraction_evidence": "defendant_role: 被告店铺属小本经营；该店铺内悬挂有经营者为董阿丽的营业执照。admin_or_criminal: 文中未提及。repeat_or_post_notice: 文中未提及。commercial_scale_signal: 文中未提及。legal_source_defense: 被告辩称涉案服装进货时间早于原告的商标注册日；法院认为被告无法充分证明所销售涉案产品具有合法来源。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:54:01",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 21,
+      "record_key": "7fef8a772b924b32b00c",
+      "origin_filename": "浙江松冈机电工业有限公司与何某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)陕**民初2070号"
+    },
+    "extracted": {
+      "case_number": "(2**8)陕**民初2070号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "浙江松冈机电工业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营店铺销售侵权产品；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；commercial_scale_signal=99：无具体经营数据。",
+      "extraction_evidence": "defendant_role依据：文中描述“被告何某经营的店铺销售标注‘上海雀友’的自动麻将机”；admin_or_criminal依据：文中未提及；repeat依据：文中未提及；scale依据：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:54:12",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 22,
+      "record_key": "dea60e7c82407297b9aa",
+      "origin_filename": "西咸新区沣西新城文海印刷厂与咸某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)陕**民初280号"
+    },
+    "extracted": {
+      "case_number": "(2018)陕**民初280号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了笔记本10本、低算本10本，美术本10本，小字本10本，中楷本10本，作文本9本",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "西咸新区沣西新城文海印刷厂",
+      "extraction_reason": "defendant_role=terminal_seller:被告是终端零售商店；admin_or_criminal=0:文书中无行政处罚或刑事关联；repeat_or_post_notice=1:有另案生效判决；quantified_data_present=1:有具体购买数据；commercial_scale_signal=0:数据显示小额零售；legal_source_defense=0:未提出抗辩。",
+      "extraction_evidence": "被告角色：今典文化商店销售涉案侵权产品；行政处罚：文中未提及；重复侵权：被告认为咸阳市中级人民法院在(2018)陕04民初95号案件中已做处理；经营规模：购买了笔记本10本、低算本10本，美术本10本，小字本10本，中楷本10本，作文本9本。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:54:12",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 23,
+      "record_key": "cb02725e34dbcc370c49",
+      "origin_filename": "西咸新区沣西新城文海印刷厂与咸阳市秦都区飞艺印刷厂,咸阳市秦都区黄越特价书屋侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)陕**民初188号"
+    },
+    "extracted": {
+      "case_number": "(2018)陕**民初188号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "西咸新区沣西新城文海印刷厂",
+      "extraction_reason": "defendant_role=source_or_controller: 文书认定飞艺印刷厂生产侵权产品；admin_or_criminal=0: 文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 有另案生效判决后继续侵权；repeat_notice_same_defendant=1: 针对本案被告飞艺印刷厂；quantified_data_present=0: 无侵权行为的具体数量或金额数据；commercial_scale_signal=0: 无规模化经营数据；legal_source_defense=2: 黄越特价书屋提出抗辩，法院采信不承担赔偿责任",
+      "extraction_evidence": "被告角色：涉案侵权产品系飞艺印刷厂生产、黄越特价书屋销售；重复侵权：原告曾就第一被告生产销售侵犯原告注册商标专用权的行为提起诉讼并胜诉；经营规模：文中未提及；行政处罚：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:54:10",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "46",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+      "record_index": 24,
+      "record_key": "7d3d8a11e6f638f8c791",
+      "origin_filename": "西咸新区沣西新城文海印刷厂与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)陕****民初15543号"
+    },
+    "extracted": {
+      "case_number": "(2018)陕****民初15543号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "西咸新区沣西新城文海印刷厂",
+      "extraction_reason": "defendant_role=terminal_seller：被告自称为小卖部经营户；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无针对本案被告的另案生效判决或通知后继续侵权；quantified_data_present=0：无具体侵权经营数据；commercial_scale_signal=0：无规模化经营证据；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+      "extraction_evidence": "被告辩称：我是一个小卖部的经营户；文中未提及针对本案被告的行政处罚；另案判决针对文海纸制品厂而非本案被告；无规模化经营数据。"
+    }
+  }
+]

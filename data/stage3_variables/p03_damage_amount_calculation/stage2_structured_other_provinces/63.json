@@ -1,0 +1,322 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:08:26",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 0,
+      "record_key": "1a5accd949e125779e18",
+      "origin_filename": "和某、长某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)晋**民初126号"
+    },
+    "extracted": {
+      "case_number": "(2021)晋**民初126号",
+      "claimed_economic_loss_raw": "",
+      "claimed_reasonable_expenses_raw": "",
+      "claimed_total_raw": "人民币80000元",
+      "awarded_total_raw": "5000元",
+      "awarded_economic_loss_raw": "经济损失5000元",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "discretionary",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 0,
+      "license_fee_evidence": 1,
+      "sales_volume_or_revenue_evidence": 0,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有（原告请求赔偿总额人民币80000元）；判赔金额=有（法院判赔5000元）；计算方法=discretionary（法院未明确适用法定赔偿，综合商标知名度、侵权情节、主观过错等因素酌定赔偿）；证据=实际损失证据=0（未出现），侵权获利证据=0（未出现），许可费证据=1（出现但被否定），销售数据证据=0（未出现）；基数=不存在（法院认定原告未提供证据证明实际损失、侵权获利或许可费，不存在明确计算基数）",
+      "damage_amount_evidence": "综合考虑涉案商标的知名度、被告侵犯商标行为的涉及区域、被告的主观恶意程度、被告的经营规模、本市的经济发展水平以及原告公司为制止侵权所支付的合理费用等因素，本院酌定被告赔偿原告经济损失5000元（包括合理支出的费用）。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:08:32",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 1,
+      "record_key": "07acb8ecc5c760a98bf8",
+      "origin_filename": "山西某甲厂股份有限公司;山西某乙厂股份有限公司;中方县某有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2026)晋****知民初5号"
+    },
+    "extracted": {
+      "case_number": "(2026)晋****知民初5号",
+      "claimed_economic_loss_raw": "300,000元",
+      "claimed_reasonable_expenses_raw": "25,199元",
+      "claimed_total_raw": "300,000元以及25,199元",
+      "awarded_total_raw": "96,384元",
+      "awarded_economic_loss_raw": "",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "mixed",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 1,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 1,
+      "calculation_base_available": 1,
+      "damage_amount_reason": "请求金额=有；判赔金额=有；计算方法=mixed：法院对可查明部分以侵权获利为基数适用惩罚性赔偿，对无法查明部分酌定法定赔偿；证据=实际损失0（未出现）、侵权获利1（出现）、许可费0（未出现）、销售数据1（出现）；基数=存在（法院认定侵权获利11,395元作为惩罚性赔偿基数）",
+      "damage_amount_evidence": "某乙厂公司因侵权所获得的利益至少为11,395元[32,036.3元×35.57%（某甲厂公司2025年上半年度的净利润率）]，并以此作为惩罚性赔偿的计算基数；同时结合某乙厂公司的主观过错、侵权行为的情节严重程度等因素，依法确定惩罚性赔偿的倍数为三倍，故某乙厂公司应赔偿某甲厂公司因侵犯商标权所获得的利益11,395元并支付惩罚性赔偿34,185元（11,395元/倍×3倍）。二、被诉侵权行为（包含商标侵权、不正当竞争行为）中无法查明生产销售数据部分的赔偿。本院综合考虑某甲厂公司案涉注册商标及“青花汾酒20”商品的知名程度、市场影响力、相关公众知悉程度及被告侵权行为的性质、持续时间、影响范围、后果、过错程度、某甲厂公司因维权产生的合理开支等因素，判定某乙公司赔偿某甲厂公司经济损失（含合理开支）50,804元，某丙公司在33,594元范围内承担连带责任。综上，某乙厂公司应赔偿某甲厂公司96,384元（可查明的因侵权所获利益11,395元+惩罚性赔偿34,185元+无法查明部分的法定赔偿50,804元）"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:08:38",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 2,
+      "record_key": "cfc8ca09faf7b8c88886",
+      "origin_filename": "烟台张裕葡萄酿酒股份有限公司与长某侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2020)晋**民初60号"
+    },
+    "extracted": {
+      "case_number": "(2020)晋**民初60号",
+      "claimed_economic_loss_raw": "人民币1万元",
+      "claimed_reasonable_expenses_raw": "4000元",
+      "claimed_total_raw": "",
+      "awarded_total_raw": "2240元",
+      "awarded_economic_loss_raw": "2240元",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "punitive_multiplier",
+      "actual_loss_evidence": 1,
+      "infringer_profit_evidence": 1,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 0,
+      "calculation_base_available": 1,
+      "damage_amount_reason": "请求金额=有；判赔金额=有；计算方法=punitive_multiplier（Condition 3.4：法院明确采用惩罚性赔偿倍数计算路径）；证据=实际损失证据出现但无法证明=1，侵权获利证据出现但无确切数额=1，许可费证据未出现=0，销售数据证据未出现=0；基数=存在，法院认定销售价格48元作为基数。",
+      "damage_amount_evidence": "张裕酿酒公司所提交证据无法证明其所受到的实际损失，应当按照侵权人因侵权所获得的利益确定赔偿数额，虽然没有证据能够证明侵权人因侵权行为所得利益确切数额，但是张裕酿酒公司提交的收据可以证明涉案葡萄酒在被告店内的销售价格为48元，忽略其进价、房租等成本，被告因该瓶葡萄酒的最高获得利益为48元。再考虑到涉案商标的知名度、被告销售侵权产品的销售范围、被告的主观恶意程度、被告的经营规模、本市的经济发展水平以及张裕酿酒公司为制止侵权所支付的合理费用等因素，本院依法酌定被告赔偿张裕酿酒公司经济损失为：在48元基础上适用五倍的惩罚性赔偿数额，即48×5＝240元；结合原告集中取证的情况，本院酌定原告公司为制止侵权所支付的合理费用2000元，以上共计2240元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:09:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 3,
+      "record_key": "76fdbb514d5da5826842",
+      "origin_filename": "烟台张裕葡萄酿酒股份有限公司与长某侵害商标权纠纷一审民事----(2).docx",
+      "case_number": "(2020)晋**民初71号"
+    },
+    "extracted": {
+      "case_number": "(2020)晋**民初71号",
+      "claimed_economic_loss_raw": "人民币1万元",
+      "claimed_reasonable_expenses_raw": "4000元",
+      "claimed_total_raw": "",
+      "awarded_total_raw": "以上共计2200元",
+      "awarded_economic_loss_raw": "40×5＝200元",
+      "awarded_reasonable_expenses_raw": "合理费用2000元",
+      "damage_method": "punitive_multiplier",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 1,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 0,
+      "calculation_base_available": 1,
+      "damage_amount_reason": "请求金额=有；判赔金额=有；计算方法=punitive_multiplier: Condition 3.4, 法院明确采用惩罚性赔偿倍数计算路径；证据=实际损失0，侵权获利1，许可费0，销售数据0；基数=存在，法院认定侵权获利为销售价格40元。",
+      "damage_amount_evidence": "本院依法酌定被告赔偿张裕酿酒公司经济损失为：在40元基础上适用五倍的惩罚性赔偿数额，即40×5＝200元；结合原告集中取证的情况，本院酌定原告公司为制止侵权所支付的合理费用2000元，以上共计2200元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:09:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 4,
+      "record_key": "dff8088cad6922525740",
+      "origin_filename": "烟台张裕葡萄酿酒股份有限公司与长某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)晋**民初78号"
+    },
+    "extracted": {
+      "case_number": "(2020)晋**民初78号",
+      "claimed_economic_loss_raw": "人民币1万元",
+      "claimed_reasonable_expenses_raw": "4000元",
+      "claimed_total_raw": "",
+      "awarded_total_raw": "2200元",
+      "awarded_economic_loss_raw": "200元",
+      "awarded_reasonable_expenses_raw": "2000元",
+      "damage_method": "punitive_multiplier",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 1,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 0,
+      "calculation_base_available": 1,
+      "damage_amount_reason": "请求金额=有；判赔金额=有；计算方法=punitive_multiplier:法院明确采用惩罚性赔偿倍数计算路径，以侵权获利40元为基数适用五倍赔偿；证据=实际损失证据=0，侵权获利证据=1，许可费证据=0，销售数据证据=0；基数=存在，基数为销售价格40元，法院认定为侵权获利基数",
+      "damage_amount_evidence": "本案中，张裕酿酒公司所提交证据无法证明其所受到的实际损失，应当按照侵权人因侵权所获得的利益确定赔偿数额，虽然没有证据能够证明侵权人因侵权行为所得利益确切数额，但是张裕酿酒公司提交的收据可以证明涉案葡萄酒在被告店内的销售价格为40元，忽略其进价、房租等成本，被告因该瓶葡萄酒的最高获得利益为40元。再考虑到涉案商标的知名度、被告销售侵权产品的销售范围、被告的主观恶意程度、被告的经营规模、本市的经济发展水平以及张裕酿酒公司为制止侵权所支付的合理费用等因素，本院依法酌定被告赔偿张裕酿酒公司经济损失为：在40元基础上适用五倍的惩罚性赔偿数额，即40×5＝200元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:08:50",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 5,
+      "record_key": "59606febb22aa1407c96",
+      "origin_filename": "香奈儿股份有限公司与太原市下元商贸城有限公司侵害商标权纠纷一审民事----(3).docx",
+      "case_number": "(2**8)晋**民初1090号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1090号",
+      "claimed_economic_loss_raw": "",
+      "claimed_reasonable_expenses_raw": "",
+      "claimed_total_raw": "共计人民币200000元",
+      "awarded_total_raw": "赔偿原告各项经济损失10000元",
+      "awarded_economic_loss_raw": "10000元",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "discretionary",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 0,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 0,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有，总计人民币200000元；判赔金额=有，10000元；计算方法=discretionary（规则Condition 3.6：法院未明确说法定赔偿，但综合商标知名度、侵权恶意等因素酌定赔偿数额）；证据=实际损失=0，侵权获利=0，许可费=0，销售数据=0；基数=不存在（0），理由：原告未能提供损失、获利或许可费证据，法院无法确定计算基数。",
+      "damage_amount_evidence": "原告香奈儿股份有限公司未能提供证据证明其因侵权所遭受的损失或侵权人因侵权所获得的利益，也未提交涉案商标的许可及收费等证据，故其请求适用法定赔偿方式确定赔偿数额。考虑原告香奈儿股份有限公司的商品定位为奢侈品，涉案权利商标均较早在我国获得核准注册，具有较高知名度，被告太原市下元商贸城有限公司在接到原告函告后，又再次出现售假行为，具有明显的侵权恶意，造成不良影响，赔偿数额应涵盖因重复侵权所应承担的赔偿责任和原告为制止侵权支出的律师费、公证费等合理费用，本院酌定赔偿数额为10000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:08:53",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 6,
+      "record_key": "d45716294d0871bde8e9",
+      "origin_filename": "香奈儿股份有限公司与太原市下元商贸城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1089号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1089号",
+      "claimed_economic_loss_raw": "",
+      "claimed_reasonable_expenses_raw": "",
+      "claimed_total_raw": "人民币300000元",
+      "awarded_total_raw": "30000元",
+      "awarded_economic_loss_raw": "30000元",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "statutory",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 0,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 0,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有；判赔金额=有；计算方法=statutory: Condition 3.5，法院明确适用法定赔偿，因原告未能提供损失、获利或许可费证据；证据=实际损失=0,侵权获利=0,许可费=0,销售数据=0；基数=0,法院认定不存在明确计算基数",
+      "damage_amount_evidence": "原告香奈儿股份有限公司未能提供证据证明其因侵权所遭受的损失或侵权人因侵权所获得的利益，也未提交涉案商标的许可及收费等证据，故其请求适用法定赔偿方式确定赔偿数额。考虑原告香奈儿股份有限公司的商品定位为奢侈品，涉案权利商标均较早在我国获得核准注册，具有较高知名度，被告太原市下元商贸城有限公司在接到原告函告后，又再次出现售假行为，具有明显的侵权恶意，造成不良影响，赔偿数额应涵盖因重复侵权所应承担的赔偿责任和原告为制止侵权支出的律师费、公证费等合理费用，本院酌定赔偿数额为30000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:09:04",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 7,
+      "record_key": "c64eba5b53bf11306556",
+      "origin_filename": "香奈儿股份有限公司与太原市小店区刘燕芳皮具经销部、太原市新康隆商城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1087号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1087号",
+      "claimed_economic_loss_raw": "",
+      "claimed_reasonable_expenses_raw": "",
+      "claimed_total_raw": "人民币200000元",
+      "awarded_total_raw": "6000元",
+      "awarded_economic_loss_raw": "6000元",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "discretionary",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 0,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 0,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有，原告请求赔偿总额200000元；判赔金额=有，法院判赔6000元；计算方法=discretionary，法院酌情确定赔偿，综合侵权情节、商标知名度等因素；证据=实际损失0、侵权获利0、许可费0、销售数据0；基数=不存在，法院认为本案无确切证据确定具体损失数额。",
+      "damage_amount_evidence": "考虑到被告销售的产品与原告正规品牌存在巨大的价格差异，两者属于不同档次的消费群体，基本不存在消费交叉的情形，故被告的销售行为侵害的主要是原告的商誉，并不存在挤占原告的市场份额，因此，本案无法以被告的获利来衡量赔偿数额。至于被告的行为造成原告商誉降低的具体标准及数额，本案无确切证据，本院将根据被告的侵权行为的性质、后果，被告经营时间、场地、规模，被告的认错、纠错态度，原告商标的知名程度、品牌价值及维权合理支出等因素，酌情确定赔偿6000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:09:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 8,
+      "record_key": "cd7ef1a8a3f15b314fd5",
+      "origin_filename": "香奈儿股份有限公司与太原市新康隆商城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1088号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1088号",
+      "claimed_economic_loss_raw": "",
+      "claimed_reasonable_expenses_raw": "",
+      "claimed_total_raw": "人民币300000元",
+      "awarded_total_raw": "30000元",
+      "awarded_economic_loss_raw": "30000元",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "statutory",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 0,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 0,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有（人民币300000元）；判赔金额=有（30000元）；计算方法=statutory（Condition 3.5：法院明确因实际损失、侵权获利、许可费难以确定而适用法定赔偿）；证据=实际损失0、侵权获利0、许可费0、销售数据0；基数=0（法院未认定存在可用于计算赔偿的明确基数）",
+      "damage_amount_evidence": "原告香奈儿股份有限公司未能提供证据证明其因侵权所遭受的损失或侵权人因侵权所获得的利益，也未提交涉案商标的许可及收费等证据，故其请求适用法定赔偿方式确定赔偿数额。考虑原告香奈儿股份有限公司的商品定位为奢侈品，涉案权利商标均较早在我国获得核准注册，具有较高知名度，被告太原市新康隆商城有限公司在接到原告函告后，又再次出现售假行为，具有明显的侵权恶意，造成不良影响，赔偿数额应涵盖因重复侵权所应承担的赔偿责任和原告为制止侵权支出的律师费、公证费等合理费用，本院酌定赔偿数额为30000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:08:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 9,
+      "record_key": "e6eea13194864433e027",
+      "origin_filename": "香奈儿股份有限公司与太某、太原市下元商贸城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1086号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1086号",
+      "claimed_economic_loss_raw": "",
+      "claimed_reasonable_expenses_raw": "",
+      "claimed_total_raw": "人民币200000元",
+      "awarded_total_raw": "6000元",
+      "awarded_economic_loss_raw": "6000元",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "discretionary",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 0,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 0,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有；判赔金额=有；计算方法=discretionary（规则3.6，法院未明确说法定赔偿，但综合侵权情节、商标知名度、主观过错、经营规模、合理费用等因素酌定赔偿）；证据=实际损失0/侵权获利0/许可费0/销售数据0；基数=0（法院认定无法以被告获利衡量赔偿，且无确切证据）",
+      "damage_amount_evidence": "本案无法以被告的获利来衡量赔偿数额。至于被告的行为造成原告商誉降低的具体标准及数额，本案无确切证据，本院将根据被告的侵权行为的性质、后果，被告经营时间、场地、规模，被告的认错、纠错态度，原告商标的知名程度、品牌价值及维权合理支出等因素，酌情确定赔偿6000元。"
+    }
+  }
+]

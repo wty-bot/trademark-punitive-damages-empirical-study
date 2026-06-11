@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:52:50",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "15",
+    "source_json_path": "data\\stage2_structured\\15.json",
+    "record_index": 11,
+    "record_key": "3e1890c82c7c055503ce",
+    "origin_filename": "海南胜杰农业发展有限公司、西某侵害商标权纠纷民事一审民事----(4).docx",
+    "case_number": "(2021)陕**知民初1638号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1638号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "海南胜杰农业发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为便利店，从事终端零售；admin_or_criminal=0：文书中无行政处罚或刑事记载；repeat_or_post_notice=0：文书中无重复侵权或通知记载；quantified_data_present=0：文书中无具体侵权数量或金额数据；commercial_scale_signal=99：无法判断；legal_source_defense=2：被告提出合法来源抗辩，法院采信。",
+    "extraction_evidence": "被告角色：'涉案店铺由被告时丰巨峰便利店经营'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

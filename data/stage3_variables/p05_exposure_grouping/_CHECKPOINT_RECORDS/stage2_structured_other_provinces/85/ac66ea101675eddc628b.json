@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:57:07",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "85",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+    "record_index": 2,
+    "record_key": "ac66ea101675eddc628b",
+    "origin_filename": "佛山东＊洁具股份有限公司与浙江某某网络有限公司、程某春等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)赣**知民初42号"
+  },
+  "extracted": {
+    "case_number": "(2024)赣**知民初42号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "某：阿*5130店铺销售“东*”字样的产品交易成功1930单，成交总金额606674.4元；某：某285139988768店铺销售“东*”字样的产品交易成功3580单，成交总金额800285.53元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "佛山东＊洁具股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告程某春和某甲公司是原授权经销商，授权终止后继续使用商标；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告收到平台投诉通知后继续侵权；quantified_data_present=1：文中有具体交易数量和金额数据；commercial_scale_signal=1：数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未被采信；",
+    "extraction_evidence": "被告角色：程某春曾经是东*品牌的经销商，合同到期后...但程某春手中仍有部门退货和存货需要处理；行政处罚：文中未提及；重复侵权：2023年8月至10月期间，原告向淘宝网平台对淘宝某甲丁店发起投诉，该某甲丁店使用伪造的东*品牌授权手续进行申诉，得以继续侵权；经营规模：某：阿*5130店铺销售名称中含有“东*”字样的产品交易成功1930单，成交总金额606674.4元；某：某285139988768店铺交易成功3580单，成交总金额800285.53元；合法来源抗辩：被告程某春、某甲公司的合法来源抗辩不成立，本院不予支持。"
+  }
+}

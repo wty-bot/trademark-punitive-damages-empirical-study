@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:14:01",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "41",
+    "source_json_path": "data\\stage2_structured\\41.json",
+    "record_index": 23,
+    "record_key": "78b4abb9f3e73846a708",
+    "origin_filename": "烟台张裕葡萄酿酒股份有限公司与西安市临潼区姜寨路腾睿商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初1085号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初1085号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "烟台张裕葡萄酿酒股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告是终端零售店铺；admin_or_criminal=0: 文书中无行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权证据；quantified_data_present=0: 文书中无侵权行为的具体数量或金额数据",
+    "extraction_evidence": "被告角色: \"西安市临潼区XX路（一侧：骊华商店；一侧：万家乐），门头名称为“西凤酒专卖店腾睿商行”的店铺\"；行政处罚: \"文中未提及\"；重复侵权: \"文中未提及\"；经营规模: \"文中未提及\""
+  }
+}

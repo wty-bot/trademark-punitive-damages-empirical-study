@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:51:36",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "91",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\91.json",
+    "record_index": 9,
+    "record_key": "20f2c75cb6c0b39833b5",
+    "origin_filename": "江中药业股份有限公司与吉林省俊宏药业有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)鲁**民初76号"
+  },
+  "extracted": {
+    "case_number": "(2021)鲁**民初76号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "江中药业股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是侵权商品生产者；admin_or_criminal=0：文中行政处罚针对其他产品；repeat_or_post_notice=0：无相关记载；quantified_data_present=0：无侵权行为具体数据；commercial_scale_signal=99：数据模糊；legal_source_defense=0：被告未提出抗辩",
+    "extraction_evidence": "defendant_role: 俊宏药业生产被控侵权产品；admin_or_criminal: 文中未提及针对本案被告的行政处罚；repeat: 文中未提及；scale: 文中未提及侵权行为具体数量"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:40:15",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "126",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\126.json",
+    "record_index": 22,
+    "record_key": "224121a5c24b1e082101",
+    "origin_filename": "路某、李某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初27765号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初27765号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买商品共计三件，使用支付宝支付共计2750元；购买了四件商品，共支付2950元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "路易威登公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在电商平台经营网店，规模不明；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未记载重复侵权或通知后继续侵权；quantified_data_present=1：文中有销售数量和金额数据；commercial_scale_signal=0：数据显示小额销售；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "defendant_role：被告在‘有赞’互联网电子商务平台经营网店销售侵权商品；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：购买商品共计三件，使用支付宝支付共计2750元；legal_source：李某从案外人购进涉案商品的价格远低于市场价格，主观上应知涉案商品为侵权商品，故对其合法来源的抗辩意见不予采纳。"
+  }
+}

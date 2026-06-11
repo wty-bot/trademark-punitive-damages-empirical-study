@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:01:29",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "51",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\51.json",
+    "record_index": 20,
+    "record_key": "212337e7ce3f8ffb37ca",
+    "origin_filename": "联凡计算机技术（上海）有限公司与腾讯影业文化传播有限公司等一审民事----.docx",
+    "case_number": "(2018)京**民初918号"
+  },
+  "extracted": {
+    "case_number": "(2018)京**民初918号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "涉案电影上映天数为74天，累计票房收入为55472.2万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "联凡计算机技术（上海）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是电影的出品方和联合出品方，参与制作和宣传；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：联凡公司向被告发送停止侵权邮件，被告继续侵权；quantified_data_present=1：文书中提供票房收入具体金额；commercial_scale_signal=1：票房收入巨大，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：\"腾讯影业公司、上海电影公司、高格公司为涉案电影的出品方，大地时代公司、合瑞公司为涉案电影的联合出品方\"；重复侵权：\"2018年7月30日至31日，联凡公司向汪某、上海电影公司、腾讯影业公司等被告发送主题为“关于停止宣传、发行侵权电影《爱情公寓》的事宜”的电子邮件。\"；规模数据：\"涉案电影上映天数为74天，累计票房收入为55472.2万元。\"；行政处罚：文中未提及。"
+  }
+}

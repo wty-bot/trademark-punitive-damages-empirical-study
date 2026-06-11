@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:07:31",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "102",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\102.json",
+    "record_index": 7,
+    "record_key": "4e935ef5c8c3d00e1fda",
+    "origin_filename": "维哈根实业（深圳）有限公司与长沙市开福区九派门窗加工厂侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)湘****民初9481号"
+  },
+  "extracted": {
+    "case_number": "(2019)湘****民初9481号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "九派门窗加工厂购进商标为“HOPO”的合页938个、剑形执手127个、歪把手345个、护栏执手48个、带锁指纹执手416个、四连杆465个，自述进货价共计4800元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "维哈根实业（深圳）有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事门窗加工并销售，门店对外销售；admin_or_criminal=1：文书中明确提到针对本案被告的两次行政处罚决定书；repeat_or_post_notice=0：文书中未提及警告函、律师函或另案判决；quantified_data_present=1：行政处罚决定书中有具体数量和金额数据；commercial_scale_signal=0：数据显示数量较小，如合页938个，金额4800元，显示小规模经营。",
+    "extraction_evidence": "被告角色：\"被告九派门窗加工厂系2018年1月10日核准注册的个体工商户，经营范围为金属门窗制造\"；行政处罚：\"2018年6月26日，长沙市知识产权局作出长知商处字【2018】40号行政处罚决定书\"；重复侵权：文中未提及；经营规模：\"九派门窗加工厂购进商标为“HOPO”的合页938个、剑形执手127个、歪把手345个、护栏执手48个、带锁指纹执手416个、四连杆465个，自述进货价共计4800元。\""
+  }
+}

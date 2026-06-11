@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:03:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "52",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+    "record_index": 10,
+    "record_key": "5e406f8aac781f9c1c60",
+    "origin_filename": "河北欧力重工有限公司诉北京合力互邦数码科技有限公司等侵害商标权纠纷一案.docx",
+    "case_number": "2015年西民(知)初字第00223号"
+  },
+  "extracted": {
+    "case_number": "2015年西民(知)初字第00223号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "年生产加工能力在整车2000辆以上，年均存货在100万以上",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "河北欧力重工有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 文书明确被告廊坊雷沃公司生产电动三轮车；admin_or_criminal=1: 文书提及对被告廊坊雷沃公司的行政处罚决定书；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续的记载；quantified_data_present=1: 文书中有年生产加工能力等数据；commercial_scale_signal=1: 数据显示规模化经营",
+    "extraction_evidence": "被告角色: \"被告廊坊雷沃公司生产、销售电动三轮车\"；行政处罚: \"原告欧力公司提供多地工商机关对被告廊坊雷沃公司的行政处罚决定书\"；重复侵权: 文中未提及；经营规模: \"工商企业年检报告证实廊坊雷沃公司的年生产加工能力在整车2000辆以上，年均存货在100万以上\""
+  }
+}

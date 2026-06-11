@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:35:21",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "124",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\124.json",
+    "record_index": 8,
+    "record_key": "e55da1b1797da0adadff",
+    "origin_filename": "恒安（中国）纸业有限公司、广某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初14938号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初14938号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "使用被控侵权标识的卫生巾“六度空间”一年只销售八包，使用“七度空间”标识的商品一年销售150包左右。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，经营零售店铺；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；quantified_data_present=1：文中有被告自认的销售数量数据；commercial_scale_signal=0：数据显示销售数量小，为小额零售；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "被告角色：被告于2010年3月11日注册成立的个体工商户，经营范围为零售业。；行政处罚：文中未提及。；重复侵权：文中未提及。；经营规模：使用被控侵权标识的卫生巾“六度空间”一年只销售八包，使用“七度空间”标识的商品一年销售150包左右。"
+  }
+}

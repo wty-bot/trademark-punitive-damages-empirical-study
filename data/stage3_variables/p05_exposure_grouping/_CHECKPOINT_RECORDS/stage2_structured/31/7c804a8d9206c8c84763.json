@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:05:20",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "31",
+    "source_json_path": "data\\stage2_structured\\31.json",
+    "record_index": 11,
+    "record_key": "7c804a8d9206c8c84763",
+    "origin_filename": "爱慕股份有限公司与西某侵害商标权纠纷一审民事----(14).docx",
+    "case_number": "(2020)陕**知民初70号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初70号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "爱慕股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为淘宝店铺经营者，无生产或供货角色描述；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后侵权；quantified_data_present=0：文中无具体侵权数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化；legal_source_defense=0：被告未作答辩，未提出抗辩。",
+    "extraction_evidence": "被告角色：店铺名称：懂你小闺蜜，掌柜名：tb457088732，商家工商证照载明公司名称为西某；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

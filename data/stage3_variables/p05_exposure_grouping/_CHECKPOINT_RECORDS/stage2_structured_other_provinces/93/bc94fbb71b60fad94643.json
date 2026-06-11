@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:55:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "93",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\93.json",
+    "record_index": 23,
+    "record_key": "bc94fbb71b60fad94643",
+    "origin_filename": "＊＊姨与张某毓侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)豫****知民初433号"
+  },
+  "extracted": {
+    "case_number": "(2024)豫****知民初433号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "回函数据显示，被告的拼多多店铺“盈迪服装定制”销售量为3824件，销售额为91302.94元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "**姨（上海某某实业股份有限公司）",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为拼多多平台电商经营者，经营规模不明；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体销售量和销售额数据；commercial_scale_signal=0：销售量3824件、销售额91302.94元未达到规模化经营阈值；legal_source_defense=1：被告未提供合法来源证据，法院未采信。",
+    "extraction_evidence": "被告角色：被告在拼多多平台开设的店铺“盈迪服装定制”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：销售量为3824件，销售额为91302.94元。"
+  }
+}

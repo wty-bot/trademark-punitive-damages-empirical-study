@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:04:09",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "53",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+    "record_index": 8,
+    "record_key": "08055a84c6036a46053b",
+    "origin_filename": "四川某公司;张某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2026)津****民初834号"
+  },
+  "extracted": {
+    "case_number": "(2026)津****民初834号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "公安机关查获扣押52度“剑某”酒456瓶（76箱）；查扣38度“剑某”白酒360瓶（60箱），52度“剑某”酒228瓶（38箱）",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "四川绵竹某厂有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告张某为自然人销售者，从事销售假冒白酒行为；admin_or_criminal=1：文书记载被告因销售假冒注册商标的商品罪被判刑；repeat_or_post_notice=1：被告在取保候审后再次实施侵权；quantified_data_present=1：文书有具体查扣数量和金额数据；commercial_scale_signal=1：查扣数量达数百瓶，金额超过370万元显示规模化；legal_source_defense=0：被告未作答辩，未提出抗辩",
+    "extraction_evidence": "被告角色：“张某购买侵犯注册商标专用权的“剑某”等品牌白酒欲加价出售获利”；行政处罚：“被告因犯销售假冒注册商标的商品罪被天津市河西区人民法院判处有期徒刑”；重复侵权：“在前次犯罪被查处后不思悔改，再次实施犯罪活动”；经营规模：“查扣52度“剑某”酒456瓶（76箱）；查扣38度“剑某”白酒360瓶（60箱），52度“剑某”酒228瓶（38箱）”"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:29:09",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "68",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\68.json",
+    "record_index": 11,
+    "record_key": "566dd8cef349e0d64f40",
+    "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(3).docx",
+    "case_number": "(2021)吉**民初5202号"
+  },
+  "extracted": {
+    "case_number": "(2021)吉**民初5202号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "公证购买了200本书",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "王某",
+    "extraction_reason": "defendant_role=mixed_or_unclear：案件涉及出版社和销售公司，角色混合；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；commercial_scale_signal=0：数据显示购买200本，但不足以显示规模化经营。",
+    "extraction_evidence": "defendant_role：出版社'出版发行'涉案图书，销售公司'销售'涉案图书；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：'公证购买了200本书'。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:25:51",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "119",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\119.json",
+    "record_index": 3,
+    "record_key": "73c20bd4bfecd4dd9669",
+    "origin_filename": "佛山市真格信息技术有限公司、李某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初4031号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初4031号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "页面显示已拼2.1万件",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "佛山市真格信息技术有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个人独资企业投资人，经营网店销售侵权产品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有具体销量数据“已拼2.1万件”；commercial_scale_signal=1：销量2.1万件显示规模化经营；legal_source_defense=0：被告未应诉答辩，未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色证据：“拼多多网店‘缇霏哲配饰旗舰店’的经营者证照信息，显示企业名称为广州加菲猫商贸商行，类型为个人独资企业，法定代表人为李某。”；行政处罚证据：文中未提及；重复侵权证据：文中未提及；经营规模证据：“页面显示已拼2.1万件”"
+  }
+}

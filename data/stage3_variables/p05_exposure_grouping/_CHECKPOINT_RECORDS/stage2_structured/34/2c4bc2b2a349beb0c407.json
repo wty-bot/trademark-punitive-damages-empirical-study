@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:07:52",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "34",
+    "source_json_path": "data\\stage2_structured\\34.json",
+    "record_index": 12,
+    "record_key": "2c4bc2b2a349beb0c407",
+    "origin_filename": "成都市郫都区食品工业协会与谢某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初732号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初732号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "成都市郫都区食品工业协会",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营“百惠生活超市”，从事小规模终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及本案被告存在重复侵权或通知后继续侵权；scale=99：无具体经营数据，无法判断规模化；legal_source_defense=2：被告提出合法来源抗辩，法院采信。",
+    "extraction_evidence": "defendant_role:“被告谢某认可涉案店铺由其经营”；admin_or_criminal:“文中未提及”；repeat_or_post_notice:“文中未提及”；quantified_data_present:“文中未提及”；legal_source_defense:“被告谢某辩称，被控侵权产品有合法来源”和“法院认为...被告提供了被控侵权产品的销货凭证及...证明，可以确认被控侵权产品系...制造并销售”。"
+  }
+}

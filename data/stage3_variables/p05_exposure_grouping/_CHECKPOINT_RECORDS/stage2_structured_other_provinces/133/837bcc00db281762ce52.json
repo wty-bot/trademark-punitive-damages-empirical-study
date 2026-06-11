@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:53:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "133",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\133.json",
+    "record_index": 17,
+    "record_key": "837bcc00db281762ce52",
+    "origin_filename": "洲际伟大品牌有限公司与东莞市长顺利食品有限公司、广东长顺杰洲食品股份有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)粤**民初92号"
+  },
+  "extracted": {
+    "case_number": "(2017)粤**民初92号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "送货单显示两箱饼干单价分别为80元和180元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "洲际伟大品牌有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 法院认定长顺利公司为生产者、长顺杰洲公司为生产者和销售者；admin_or_criminal=1: 文书提到长顺杰洲公司负责人因涉嫌诈骗被公安采取措施；repeat_or_post_notice=1: 被告收到律师函后签署承诺函但继续侵权；scale=0: 送货单数据仅两箱，金额小。",
+    "extraction_evidence": "被告角色: \"长顺利公司为被控侵权产品的生产者，长顺杰洲公司为被控侵权产品的生产者、销售者\"；行政处罚: \"长顺杰洲公司负责人在2016年10月因涉嫌诈骗，被公安依法采取强制措施\"；重复侵权: \"两份承诺函分别盖有两被告的公章\"；经营规模: \"送货单显示两箱饼干单价分别为80元和180元\""
+  }
+}

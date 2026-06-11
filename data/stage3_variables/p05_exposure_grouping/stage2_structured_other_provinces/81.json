@@ -1,0 +1,602 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:50:37",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 0,
+      "record_key": "d004a0b484756190e017",
+      "origin_filename": "上海家化联合股份有限公司、陈某民事一审民事----.docx",
+      "case_number": "(2023)皖****民初7865号"
+    },
+    "extracted": {
+      "case_number": "(2023)皖****民初7865号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "被告已销售3379瓶",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海家化联合股份有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为网上店铺经营者，经营规模不明；admin_or_criminal=1：文中有行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=1：有另案调解协议；repeat_notice_same_defendant=1：另案调解针对本案被告；quantified_data_present=1：有具体销售数量；commercial_scale_signal=1：销售3379瓶显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=上海家化联合股份有限公司",
+      "extraction_evidence": "被告网上经营店铺；泗县市场监督管理局出具的泗市监罚（2022）873号行政处罚决定书载明，被告陈某因销售案涉侵权产品，受到行政处罚；（2022）皖1323诉前调确1198号民事裁定书，裁定双方达成的调解协议有效；被告已销售3379瓶"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:14",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 1,
+      "record_key": "3d3d0ae8b95445f0aab7",
+      "origin_filename": "世达工具（上海）有限公司、桂某等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)皖**民初397号"
+    },
+    "extracted": {
+      "case_number": "(2021)皖**民初397号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "2018年至2021年期间，两商铺销售世达系列五金工具交易成功金额为2295812.76元；没收侵权商品1435把（套）。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "世达工具（上海）有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear: 有终端销售者（桂某、武某）和仓储方（鑫宇丰公司）；admin_or_criminal=1: 有行政处罚针对桂某；admin_criminal_same_defendant=1: 行政处罚针对桂某；repeat_or_post_notice=1: 通知后继续侵权和重新上线链接；repeat_notice_same_defendant=1: 针对桂某和武某；quantified_data_present=1: 有销售金额和查扣数量；commercial_scale_signal=1: 销售金额200多万显示规模化；legal_source_defense=1: 被告提出合法来源抗辩但未被法院采信。",
+      "extraction_evidence": "defendant_role: “被告桂某于2012年9月12日在淘宝网上以个人名义开设名称为“grace五金工具”的店铺”；“在鑫宇丰公司场所被安徽省潜山市市场监管局查处出侵权产品”；admin_or_criminal: “安徽省潜山市市场监督管理局于2021年2月5日作出行政处罚决定书，当事人载明为桂某”；repeat_or_post_notice: “2020年11月24日后，原告又多次发现被告桂某和被告武某的两家店铺重新上线了部分侵权商品链接”；scale: “2018年至2021年期间，前述两商铺销售名为“世达”系列五金工具交易成功状态的金额为2295812.76元”；legal_source: “桂某、武某虽提供了微信聊天记录以及转款凭证等证据，为证明从第三方合法取得。但上述证据并非规范的销售票据，且也未说明具体数额，不足以证明其取得的产品有合法来源。”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 2,
+      "record_key": "8c5fb78866c5665cba10",
+      "origin_filename": "东易日盛家居装饰集团股份有限公司、铜陵徽派人家装饰工程有限责任公司民事一审民事----.docx",
+      "case_number": "(2023)皖****民初237号"
+    },
+    "extracted": {
+      "case_number": "(2023)皖****民初237号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "东易日盛家居装饰集团股份有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear:文书中被告是装饰公司，侵权行为由分公司实施，角色不明确；admin_or_criminal=0:文中无行政处罚或刑事关联记载；repeat_or_post_notice=1:文中提到另案生效判决(2022)皖0706民初3036号针对本案被告；quantified_data_present=0:文中无侵权行为具体数量或金额数据；commercial_scale_signal=0:无数据显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色相关:铜陵东易日盛公司于2016年4月27日注册成立...于2022年2月18日设立南陵分公司；行政处罚相关:文中未提及；重复侵权相关:2022年11月21日，安徽省铜陵市义安区人民法院受理原告...诉铜陵东易日盛公司侵害商标权及不正当竞争纠纷，案号为(2022)皖0706民初3036号；经营规模相关:文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:50:57",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 3,
+      "record_key": "aad929298dc39f0d43c8",
+      "origin_filename": "北京某有限公司与五河县某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2024)皖****民初5126号"
+    },
+    "extracted": {
+      "case_number": "(2024)皖****民初5126号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京某有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告是原加盟关系终止后继续使用商标的主体；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告在加盟合同到期后仍继续使用商标；quantified_data_present=0：文书中没有侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据无法判断；legal_source_defense=0：被告未答辩未提出抗辩",
+      "extraction_evidence": "被告角色：'被告在与原告合同期满后，仍在幼儿园门口使用了与原告第17923122号相同的商标标识'；行政处罚：文中未提及；重复侵权：'某丙是在签订加盟合同后使用该标识，并于2020年2月27日合同到期后仍继续使用'；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 4,
+      "record_key": "914471a347572525971c",
+      "origin_filename": "南昌某某商贸有限责任公司、南漳县梦某百货店等民事一审民事----.docx",
+      "case_number": "(2025)皖****民初2051号"
+    },
+    "extracted": {
+      "case_number": "(2025)皖****民初2051号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "案涉的几家平台商铺获利甚微。本案中的两家网店，原告主张的几款所谓侵权产品的实际获利额仅为1500元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "南昌某某商贸有限责任公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain: 被告是拼多多平台销售方，经营规模不明；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1: 文书中有具体获利额数据；commercial_scale_signal=0: 获利额仅为1500元，显示小额零售；legal_source_defense=1: 被告提出合法来源抗辩但法院未采信。",
+      "extraction_evidence": "被告角色：答辩方仅仅作为平台销售方而非生产方；经营规模：案涉的几家平台商铺获利甚微。本案中的两家网店，原告主张的几款所谓侵权产品的实际获利额仅为1500元；行政处罚、重复侵权：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 5,
+      "record_key": "8076f51ea0b187bb2ace",
+      "origin_filename": "南昌某某商贸有限责任公司、西双版纳纷某某百货商行等民事一审民事----.docx",
+      "case_number": "(2025)皖****民初2052号"
+    },
+    "extracted": {
+      "case_number": "(2025)皖****民初2052号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "南昌某某商贸有限责任公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为拼多多平台网络店铺销售者，经营规模未明确；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告辩称中提及来源审查义务，可视为提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: “答辩方仅仅作为平台销售方而非生产方”；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 文中未提及具体经营规模数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:26",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 6,
+      "record_key": "f91e65a401cad34542d6",
+      "origin_filename": "安徽华安食品有限公司与马鞍山富振华食品有限公司、姑苏区大堂贡稻粮油经营部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)皖**民初324号"
+    },
+    "extracted": {
+      "case_number": "(2019)皖**民初324号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "其生产的“鑫老榨坊”芝麻调和油的数量较少，仅二十箱左右。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "安徽华安食品有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告包括生产者富振华公司、委托商新瑞来经营部和销售者大堂贡稻经营部，角色混合；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：被告辩称中提及具体数量；commercial_scale_signal=0：数量仅二十箱左右，不足以显示规模化经营；legal_source_defense=1：被告辩称有正当来源，但法院未采信。",
+      "extraction_evidence": "被告角色：富振华公司从事该商品的生产；大堂贡稻经营部、新瑞来经营部销售的“鑫老榨坊”芝麻调和油。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：其生产的“鑫老榨坊”芝麻调和油的数量较少，仅二十箱左右。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:15",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 7,
+      "record_key": "cc728deaa78829ec2b59",
+      "origin_filename": "安徽古井贡酒股份有限公司、于某等民事一审民事----.docx",
+      "case_number": "(2024)皖****民初959号"
+    },
+    "extracted": {
+      "case_number": "(2024)皖****民初959号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "从焦某驾驶的车辆内扣押古井贡8年20箱、古井贡献礼版第6代10箱；被告人于某收购未销售的古井系列、口子窖系列白酒，价值4.766万元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "安徽古井贡酒股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告于某组织制造和销售假冒白酒，王某、焦某协助制造和运输；admin_or_criminal=1：文中有刑事判决书认定假冒注册商标罪；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：有扣押数量和金额数据；commercial_scale_signal=0：扣押量未达规模化标准。",
+      "extraction_evidence": "被告角色：于某明知是假冒注册商标的古井系列白酒仍收购并销售。行政处罚/刑事：安徽省灵璧县人民法院作出(2023)皖1323刑初139号刑事判决书。经营规模：扣押古井贡8年20箱、古井贡献礼版第6代10箱；价值4.766万元。重复侵权：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 8,
+      "record_key": "d239e128042279560d67",
+      "origin_filename": "安徽古井贡酒股份有限公司、朱某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)皖****民初3830号"
+    },
+    "extracted": {
+      "case_number": "(2021)皖****民初3830号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查获被告朱某经营的镜湖区崇和烟酒经营部销售的侵权白酒共计43瓶",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "安徽古井贡酒股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是终端零售个体工商户，经营烟酒零售；admin_or_criminal=1:文书提到针对被告的行政处罚决定书；admin_criminal_same_defendant=1:行政处罚针对本案被告；repeat_or_post_notice=1:被告曾有另案调解结案后又侵权；repeat_notice_same_defendant=1:证据针对本案被告；quantified_data_present=1:文书有查扣数量43瓶；commercial_scale_signal=0:查扣43瓶为小规模零售；legal_source_defense=0:被告未提出合法来源抗辩；plaintiff_name_raw:直接提取。",
+      "extraction_evidence": "被告角色:镜湖区崇和烟酒经营部于2017年10月16日注册成立，类型为个体工商户，经营者为本案被告朱某；行政处罚:芜湖市镜湖区市场监督管理局依法作出镜市监罚〔2021〕144号行政处罚决定书，警告并没收侵权白酒，并处罚款58186元；重复侵权:被告朱某曾于2019年实施过侵害原告古井贡酒公司注册商标权行为，后该案调解结案；经营规模:查获被告朱某经营的镜湖区崇和烟酒经营部销售的侵权白酒共计43瓶。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:33",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 9,
+      "record_key": "f05083dbac86a6127501",
+      "origin_filename": "安徽古井贡酒股份有限公司、镜某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)皖****民初3834号"
+    },
+    "extracted": {
+      "case_number": "(2021)皖****民初3834号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查获该店“古井贡酒年份原浆献礼版”白酒4瓶、“古井贡酒年份原浆”古8白酒8瓶；购买侵权白酒4瓶",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "安徽古井贡酒股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营烟酒零售；admin_or_criminal=1：文中提及针对本案被告的行政处罚；admin_criminal_same_defendant=1：行政处罚决定书明确针对本案被告；repeat_or_post_notice=1：被告在行政处罚后再次侵权；repeat_notice_same_defendant=1：重复侵权行为针对本案被告；quantified_data_present=1：文中有具体数量数据如查扣12瓶白酒；commercial_scale_signal=0：数量较小属于零售；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告镜某于2020年7月30日注册，类型为个体工商户；2021年3月4日，芜湖市镜湖区市场监督管理局依法作出镜市监罚〔2021〕18号行政处罚决定书；被告镜某曾于2021年1月8日实施侵权行为，2021年3月6日再次销售侵权白酒；查扣侵权白酒12瓶；购买侵权白酒4瓶"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:22",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 10,
+      "record_key": "b77b064487e64e6393e6",
+      "origin_filename": "安徽古井贡酒股份有限公司与合某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)皖**民初193号"
+    },
+    "extracted": {
+      "case_number": "(2021)皖**民初193号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "安徽古井贡酒股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告在经营场所销售侵权商品，无生产等描述；admin_or_criminal=0: 文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；quantified_data_present=0: 无具体数量或金额数据；commercial_scale_signal=99: 无数据无法判断；legal_source_defense=0: 被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: \"被告在其经营场所内销售了被诉侵权商品\"；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:42",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 11,
+      "record_key": "ec634069098d9f0122ec",
+      "origin_filename": "安徽古井贡酒股份有限公司与马某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)皖**民初114号"
+    },
+    "extracted": {
+      "case_number": "（2018）皖**民初114号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查获共计4瓶，标价80元出售，涉案货值为320元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "安徽古井贡酒股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体店主，从事小规模终端销售；admin_or_criminal=1：文书中明确提到针对被告的行政处罚决定书；repeat_or_post_notice=1：被告有另案生效判决和行政处罚记录，显示重复侵权；quantified_data_present=1：文书中提到查获4瓶白酒，货值320元；commercial_scale_signal=0：数据仅涉及4瓶，为小额零售，不足以显示规模化经营",
+      "extraction_evidence": "被告角色：马某店主吴庆锋从朋友处购得1件（1*4）共计4瓶；行政处罚：马鞍山市雨山区市场监督管理局行政处罚决定书查明，罚款640元；重复侵权：2015年被告被行政处罚并民事判决；经营规模：查获共计4瓶，标价80元出售，涉案货值为320元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:50",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 12,
+      "record_key": "40012d8ccf966ddf7d53",
+      "origin_filename": "安徽某某股份有限公司、唐某应民事一审民事----.docx",
+      "case_number": "(2023)皖****民初4230号"
+    },
+    "extracted": {
+      "case_number": "(2023)皖****民初4230号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "进购“某某某某5年”32箱，进价390元/箱，货值共12480元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "安徽某某股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体自然人，从事小规模零售销售；admin_or_criminal=1：文书明确记载行政处罚决定针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；commercial_scale_signal=0：数据32箱货值12480元不足以显示规模化经营",
+      "extraction_evidence": "被告角色：唐某应于2021年6月3日进购“某某某某5年”32箱...并称准备以每箱加价20元对外销售；行政处罚：舒城县市场监督管理局...作出舒市监罚【2021】166号行政处罚决定；重复侵权：文中未提及；经营规模：进购“某某某某5年”32箱，进价390元/箱，货值共12480元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:42",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 13,
+      "record_key": "d5f5208f65f623e14ff1",
+      "origin_filename": "广东凤铝铝业有限公司、马鞍山市金家庄区茂青门窗装饰经营部商标权权属、侵权纠纷一审民事----.docx",
+      "case_number": "(2019)皖**民初290号"
+    },
+    "extracted": {
+      "case_number": "(2019)皖**民初290号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "查处了59.7公斤“凤铝”铝材，进货价格为1300元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东凤铝铝业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为经营部，从事小规模销售；admin_or_criminal=1：文中有针对被告的行政处罚决定书；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；scale=0：数据仅涉及59.7公斤铝材，金额小，属小额零售。",
+      "extraction_evidence": "被告角色：茂青经营部销售侵权商品；行政处罚：花山区市场监督管理局对茂青经营部进行查处，并作出马花市监罚字[2018]116号处罚决定书；重复侵权：文中未提及；经营规模：查处了59.7公斤“凤铝”铝材。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:43",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 14,
+      "record_key": "a88643270ecd3087d69f",
+      "origin_filename": "杭州市西湖区龙井茶产业协会与芜湖麒麟茶叶有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)皖****民初466号"
+    },
+    "extracted": {
+      "case_number": "(2020)皖****民初466号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "杭州市西湖区龙井茶产业协会",
+      "extraction_reason": "defendant_role=source_or_controller：经营模式为生产加工；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：有另案生效判决，法院认定重复侵权；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=99：无数据无法判断；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: “经营模式：生产加工”；admin_or_criminal: “文中未提及”；repeat_or_post_notice: “2015年7月8日，本院依法作出（2015）芜经开民三初字第00044号民事判决，判决被告麒麟公司停止侵犯第1511897号“安吉白茶”中英文及图形注册商标专用权”；quantified_data_present: “文中未提及”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:52:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 15,
+      "record_key": "d3e8c2bed7d9b3db8fb7",
+      "origin_filename": "浙江宜格企业管理集团有限公司与钱某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)皖**民初30号"
+    },
+    "extracted": {
+      "case_number": "(2021)皖**民初30号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "该网店页面显示该产品‘39.12元，已拼124件’。钱某辩称共刷了95单，刷单金额是4648.7元，正常销售大概十几、二十单。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "浙江宜格企业管理集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告钱某是拼多多网店个体经营者；admin_or_criminal=0：无行政处罚或刑事关联记载；admin_criminal_same_defendant=99：因admin_or_criminal=0不适用；repeat_or_post_notice=0：无重复侵权或通知后继续记载；repeat_notice_same_defendant=99：因repeat_or_post_notice=0不适用；quantified_data_present=1：有销售数量124件等数据；commercial_scale_signal=0：销售规模小，非规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；",
+      "extraction_evidence": "被告角色：“拼多多”店铺名称为“BTF全球生活馆”的入驻人为钱某。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：“该网店页面显示该产品‘39.12元，已拼124件’。”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:48",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 16,
+      "record_key": "e373da73263f8dd4abc8",
+      "origin_filename": "立邦投资有限公司、张某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)皖**民初464号"
+    },
+    "extracted": {
+      "case_number": "(2021)皖**民初464号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "张某在其店铺销售涉案产品1337件，销售额达到20多万元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "立邦投资有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是电商经营者，经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：被告在和解协议后再次侵权；repeat_notice_same_defendant=1：确认针对本案被告；quantified_data_present=1：文中有销售数量和销售额数据；commercial_scale_signal=1：销售1337件和销售额20多万元显示规模化经营；scale_detail_raw=摘录原文；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=立邦投资有限公司",
+      "extraction_evidence": "被告角色：张某在淘宝网站经营的名为“沪隆家居建材店”店铺；行政处罚：文中未提及；重复侵权：张某在已经签署和解协议的情况下，再次销售仿冒立邦公司商标的商品；经营规模：截止至2020年10月12日，张某在其店铺销售涉案产品1337件；销售额达到20多万元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:54",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 17,
+      "record_key": "5498426c321294bc77c1",
+      "origin_filename": "芜湖圣大医疗器械技术股份有限公司与芜湖协和医院侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)皖****民初3489号"
+    },
+    "extracted": {
+      "case_number": "(2018)皖****民初3489号",
+      "defendant_role": "unknown",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "芜湖圣大医疗器械技术股份有限公司",
+      "extraction_reason": "defendant_role=unknown：被告是医疗机构，文书未明确其在侵权链条中的角色；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中提到另案调解及本案中法院认定重复侵权；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据可判断规模化经营。",
+      "extraction_evidence": "重复侵权证据：\"另查明，2017年9月18日，本院出具（2017）皖0291民初3739号民事调解书，对原告圣大公司与被告芜湖协和医院就第6715886号“商环”注册商标侵权进行了调解\"；\"本院认定被告芜湖协和医院在本案中的侵权行为属于重复侵权\"。其他字段：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:51:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 18,
+      "record_key": "eded557103a3b1be36ca",
+      "origin_filename": "衢州市莳荷园艺有限公司、泗县瑶珊花卉铺民事一审民事----.docx",
+      "case_number": "(2023)皖****民初4734号"
+    },
+    "extracted": {
+      "case_number": "(2023)皖****民初4734号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "衢州市莳荷园艺有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是拼多多平台电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告曾通过平台客服通知被告下架，被告不予理会；quantified_data_present=0：法院查明部分无具体数量或金额数据；commercial_scale_signal=0：无数据或数据不足显示规模化经营。",
+      "extraction_evidence": "被告角色：在拼多多平台上经营的店铺“小花匠农业基地”的实际经营者为被告泗县瑶珊花卉铺；行政处罚：文中未提及；重复侵权：原告曾通过交易平台客服工具与被告联系要求其下架侵权链接，被告不予理会；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:52:15",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "81",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+      "record_index": 19,
+      "record_key": "482e5a3726c37be3a810",
+      "origin_filename": "衢州市莳荷园艺有限公司、泗县翠沛花卉农场民事一审民事----.docx",
+      "case_number": "(2023)皖****民初4092号"
+    },
+    "extracted": {
+      "case_number": "(2023)皖****民初4092号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "侵权链接的销售数量为177件。侵权链接销售额为3009元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "衢州市莳荷园艺有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是拼多多平台电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告曾联系被告要求下架侵权链接，被告不予理会；quantified_data_present=1：原告提供了销售数量和销售额数据；commercial_scale_signal=0：数据显示销售额3009元，数量177件，未达规模化标准；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：在拼多多平台上经营的店铺“百花晓球根”的实际经营者为被告泗县翠沛花卉农场；行政处罚：文中未提及；重复侵权：原告曾通过交易平台客服工具与被告联系要求其下架侵权链接,被告不予理会；经营规模：侵权链接的销售数量为177件。侵权链接销售额为3009元。"
+    }
+  }
+]

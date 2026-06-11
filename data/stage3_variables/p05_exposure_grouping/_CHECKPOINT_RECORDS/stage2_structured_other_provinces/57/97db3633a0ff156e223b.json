@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:11:51",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "57",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\57.json",
+    "record_index": 3,
+    "record_key": "97db3633a0ff156e223b",
+    "origin_filename": "上海泽东服饰有限公司与浙江淘宝网络有限公司等侵害商标权及不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2022)沪****民初21364号"
+  },
+  "extracted": {
+    "case_number": "(2022)沪****民初21364号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "商品ID628030531001及商品ID627439653541交易成功的合计金额为34,042.95元（272笔订单）。其余商品交易成功的合计金额为570,383.71元（4,414笔订单）。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "上海泽东服饰有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:黄某是淘宝店铺经营者，销售侵权服装，属终端零售; admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联; repeat_or_post_notice=0:文书中无另案判决、警告函或授权终止后继续侵权的证据; quantified_data_present=1:文中有具体销售金额和订单数据; commercial_scale_signal=1:销售金额超60万，订单数千，显示规模化经营; legal_source_defense=1:被告辩称中间商，未提供合法来源证据，法院未采信。",
+    "extraction_evidence": "被告角色:被告黄某系涉案店铺'暴力熊猫'经营者; 行政处罚:文中未提及; 重复侵权:文中未提及; 经营规模:商品ID628030531001及商品ID627439653541交易成功的合计金额为34,042.95元（272笔订单）。其余商品交易成功的合计金额为570,383.71元（4,414笔订单）。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:27:47",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "67",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+    "record_index": 4,
+    "record_key": "1804a0a53ef523d94392",
+    "origin_filename": "路某与沈阳春天百货有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)辽****民初307号"
+  },
+  "extracted": {
+    "case_number": "(2020)辽****民初307号",
+    "defendant_role": "unknown",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "路某",
+    "extraction_reason": "defendant_role=unknown：被告是市场管理者，选项中无直接匹配类别；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发出律师函后侵权行为继续；quantified_data_present=0：无具体经营数量或金额数据",
+    "extraction_evidence": "defendant_role: “沈阳春天公司作为市场的管理者，从事市场开发、管理等活动”；admin_or_criminal: 文中未提及；repeat_or_post_notice: “路某向沈阳春天公司发出《关于要求你方制止市场内商户售假的函》”和“第二次公证时4层4A28号商铺还在销售被控侵权商品”；commercial_scale_signal: 文中未提及"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:07:04",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "102",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\102.json",
+    "record_index": 9,
+    "record_key": "37bdeadda348d653b7bb",
+    "origin_filename": "酒鬼酒股份有限公司与长某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)湘****民初10122号"
+  },
+  "extracted": {
+    "case_number": "(2020)湘****民初10122号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "酒鬼酒股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户零售便利店；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事记载；repeat_or_post_notice=1：存在另案生效调解书且被告继续侵权；quantified_data_present=0：无侵权经营数量或金额数据；commercial_scale_signal=99：无法判断规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未被法院采信",
+    "extraction_evidence": "被告众福便利店登记为个体工商户，经营范围为零售；文中未提及行政处罚或刑事关联；2018年调解书约定停止侵权，2020年再次侵权；无规模化经营数据"
+  }
+}

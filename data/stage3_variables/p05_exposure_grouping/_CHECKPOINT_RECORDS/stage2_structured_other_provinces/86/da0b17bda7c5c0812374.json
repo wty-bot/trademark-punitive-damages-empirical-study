@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:58:58",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "86",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\86.json",
+    "record_index": 11,
+    "record_key": "da0b17bda7c5c0812374",
+    "origin_filename": "恒安（中国）纸业有限公司、上饶县小悠烟酒商行侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)赣**民初432号"
+  },
+  "extracted": {
+    "case_number": "(2021)赣**民初432号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营范围为零售，文书未显示为生产者或供货来源；admin_or_criminal=0：文书中无针对被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书仅提及单次购买，无具体经营数据；commercial_scale_signal=0：数据显示为小额零售，无规模化经营证据。",
+    "extraction_evidence": "defendant_role：'被告‘上饶县小悠烟酒商行’成立于2019年8月1日，类型为个体工商户，经营范围包括百货、日用品等零售。'；admin_or_criminal：文中未提及；repeat：文中未提及；scale：'购买产品的费用为20元。'"
+  }
+}

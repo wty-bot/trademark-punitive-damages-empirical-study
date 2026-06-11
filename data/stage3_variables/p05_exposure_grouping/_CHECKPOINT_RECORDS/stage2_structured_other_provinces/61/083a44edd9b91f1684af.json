@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:20:29",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "61",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\61.json",
+    "record_index": 12,
+    "record_key": "083a44edd9b91f1684af",
+    "origin_filename": "甲股份有限公司与王某雨侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)渝****民初15189号"
+  },
+  "extracted": {
+    "case_number": "(2024)渝****民初15189号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "甲股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户经营餐饮；admin_or_criminal=0:无行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；quantified_data_present=0:无被告经营的具体数量或金额数据；commercial_scale_signal=0:数据显示小额零售；legal_source_defense=2:被告提出合法来源抗辩，法院采信。",
+    "extraction_evidence": "defendant_role:重庆市万州区陈家坝某中餐厅系个体工商户，经营者王某雨，经营范围餐饮服务；admin_or_criminal:文中未提及；repeat:文中未提及；scale:文中未提及；legal_source:被告王某雨关于涉案侵权商品其有合法来源的抗辩成立，本院予以采纳。"
+  }
+}

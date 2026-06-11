@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:15:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "111",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+    "record_index": 14,
+    "record_key": "70a235bb12b4bc4dde78",
+    "origin_filename": "贵州某有限公司;霍某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)甘****知民初49号"
+  },
+  "extracted": {
+    "case_number": "(2025)甘****知民初49号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "扣押了正在销售的涉嫌侵犯中国贵州某厂公司注册商标专用权的（53%VOL,500ml）白酒63瓶。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "贵州某有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:文书中霍某为销售者，扣押63瓶白酒，未提及生产或制造，可能为个体零售；admin_or_criminal=1:文书中明确霍某因假冒注册商标罪被判刑；repeat_or_post_notice=0:无重复侵权或通知后继续侵权的记载；quantified_data_present=1:有扣押63瓶的具体数量；commercial_scale_signal=0:63瓶属小额零售，不显示规模化经营。",
+    "extraction_evidence": "被告角色：霍某销售侵犯中国贵州某厂公司第3159141号注册商标专用权的白酒，扣押白酒63瓶。行政处罚：霍某被金昌市金川区人民法院以假冒注册商标罪判处有期徒刑三年十个月。重复侵权：文中未提及。经营规模：扣押63瓶。"
+  }
+}

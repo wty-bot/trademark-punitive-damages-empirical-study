@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:15:28",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "58",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\58.json",
+    "record_index": 23,
+    "record_key": "223c4bf9e43ef4b77ce4",
+    "origin_filename": "西安佳帮手日用品有限公司与姜某等侵害商标权纠纷，----不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2021)沪****民初4069号"
+  },
+  "extracted": {
+    "case_number": "(2021)沪****民初4069号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "该10款商品共计实际成交3，252件，销售总金额188，000余元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "西安佳帮手日用品有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告姜某是拼多多平台电商经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文书中明确记载了侵权商品成交数量和金额；commercial_scale_signal=0：成交数量和金额未达到规模化经营阈值；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：被告姜某在被告寻梦公司运营的‘拼多多’平台上开设有一家名为‘佳帮手新精选店’的店铺，该店铺内销售的均系‘佳帮手’品牌的正品商品。；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；commercial_scale_signal：该10款商品共计实际成交3，252件，销售总金额188，000余元。"
+  }
+}

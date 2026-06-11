@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:42:51",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "1",
+    "source_json_path": "data\\stage2_structured\\1.json",
+    "record_index": 3,
+    "record_key": "39f403921a7ae79efd8b",
+    "origin_filename": "四川ｘｘｘ有限公司与西安ｘｘｘ商店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)陕****知民初55号"
+  },
+  "extracted": {
+    "case_number": "(2025)陕****知民初55号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "西安市市场监督管理局在市场检查过程中发现：被告店铺用于销售的11瓶52度‘剑xx’白酒；原告派员在被告经营场所内购买了6瓶剑xx酒。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "四川ｘｘｘ有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事小规模销售；admin_or_criminal=1：文中有针对被告的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚明确针对本案被告；repeat_or_post_notice=1：行政处罚后原告发现被告继续销售侵权商品；repeat_notice_same_defendant=1：重复侵权证据针对同一被告；quantified_data_present=1：文中有查扣11瓶、购买6瓶等具体数据；commercial_scale_signal=0：数据显示为小额零售，无规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：‘被告xxx商店系个体工商户’；行政处罚：‘西安市市场监督管理局作出西市监处罚〔2023〕0xxx7号行政处罚决定书’；重复侵权：‘原告又发现被告商铺内销售假冒剑xx酒’；经营规模：‘被告店铺用于销售的11瓶52度‘剑xx’白酒’、‘购买了6瓶剑xx酒’。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:50:00",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "11",
+    "source_json_path": "data\\stage2_structured\\11.json",
+    "record_index": 9,
+    "record_key": "8fea8bafe67a65450913",
+    "origin_filename": "恒安（中国）纸业有限公司、西安市碑林区ＸＸ店侵害商标权纠纷民事一审民事----(2).docx",
+    "case_number": "(2022)陕****知民初435号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初435号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买产品的费用为10元，卫生巾两包。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户从事小规模终端销售；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：有具体销售金额10元；commercial_scale_signal=0：销售金额小，为小额零售；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "被告系处于商品销售链末端的个体工商户；文中未提及行政处罚；文中未提及重复侵权；购买产品的费用为10元，卫生巾两包。"
+  }
+}

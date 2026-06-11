@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:13:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "110",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\110.json",
+    "record_index": 2,
+    "record_key": "a1030494be31cc3229b7",
+    "origin_filename": "中国石化润滑油有限公司、大理市白华轴承经营部等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)云**民初1189号"
+  },
+  "extracted": {
+    "case_number": "(2021)云**民初1189号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "该批涉案产品的经营额为9585元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中国石化润滑油有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营部，从事零售；admin_or_criminal=1：文中有行政处罚决定书；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=1：有具体经营额数据；commercial_scale_signal=0：经营额9585元，数量较小，未达规模化。",
+    "extraction_evidence": "被告角色：大理市白华轴承经营部，类型为个体工商户，经营范围为轴承、五金零售。行政处罚：大理市监督管理局于2019年6月24日出具大市市监罚【2019】56号行政处罚决定书。重复侵权：文中未提及。经营规模：该批涉案产品的经营额为9585元。"
+  }
+}

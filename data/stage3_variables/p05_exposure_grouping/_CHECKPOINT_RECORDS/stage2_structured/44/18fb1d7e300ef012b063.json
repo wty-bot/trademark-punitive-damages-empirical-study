@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:49:50",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "44",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\44.json",
+    "record_index": 7,
+    "record_key": "18fb1d7e300ef012b063",
+    "origin_filename": "成都市郫都区食品工业协会与西安市新城区晓峰副食干货批发部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初49号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初49号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "成都市郫都区食品工业协会",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告名称为'批发部'，但文书中未明确其实际角色；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知；quantified_data_present=0：文中无具体侵权数据；commercial_scale_signal=0：无规模化经营证据。",
+    "extraction_evidence": "被告晓峰批发部销售侵犯原告注册商标专用权的被控侵权产品。文中未提及行政处罚、重复侵权或规模化经营数据。"
+  }
+}

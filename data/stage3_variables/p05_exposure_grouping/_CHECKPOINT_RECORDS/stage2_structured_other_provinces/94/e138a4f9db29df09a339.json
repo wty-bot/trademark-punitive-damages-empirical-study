@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:57:06",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "94",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\94.json",
+    "record_index": 23,
+    "record_key": "e138a4f9db29df09a339",
+    "origin_filename": "铂爵旅拍文化集团有限公司、民权县绿洲伯爵婚纱摄影店侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)豫**知民初25号"
+  },
+  "extracted": {
+    "case_number": "(2021)豫**知民初25号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "铂爵旅拍文化集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是婚纱摄影店，经营范围为服务零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知；quantified_data_present=0：文中无具体经营数据；commercial_scale_signal=0：无规模化数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：伯爵摄影店于2018年12月26日注册成立，经营范围为婚纱摄影服务。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+  }
+}

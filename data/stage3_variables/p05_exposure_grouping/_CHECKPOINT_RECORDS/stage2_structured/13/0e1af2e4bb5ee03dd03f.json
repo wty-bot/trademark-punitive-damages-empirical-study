@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:51:13",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "13",
+    "source_json_path": "data\\stage2_structured\\13.json",
+    "record_index": 3,
+    "record_key": "0e1af2e4bb5ee03dd03f",
+    "origin_filename": "西安市新城区亚芳百货商行、纳爱斯集团有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)陕**民初247号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕**民初247号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "纳爱斯集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户，经营小规模零售；admin_or_criminal=0:文书中无行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后记载；commercial_scale_signal=0:无规模化经营数据",
+    "extraction_evidence": "被告亚芳商行系个体工商户；文中未提及；文中未提及；文中未提及"
+  }
+}

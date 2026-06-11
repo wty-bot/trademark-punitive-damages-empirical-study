@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:25:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 20,
+    "record_key": "488c8353e348953aa390",
+    "origin_filename": "特玛苏国际贸易（上海）有限公司、冷某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初24267号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初24267号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "已拼2286件、760件、801件、640件；销售额近40万元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "特玛苏国际贸易（上海）有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain:被告在电商平台开设店铺销售侵权产品，未提及生产或供应角色；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1:原告称起诉后通知下架仍拒不下架；quantified_data_present=1:文书中有具体销量数据如已拼件数；commercial_scale_signal=1:数据显示多个链接销量较大如已拼2286件。",
+    "extraction_evidence": "被告角色：拼多多平台披露的商家信息显示店铺入驻人与被告一致；行政处罚：文中未提及；重复侵权：原告称起诉后通知下架仍拒不下架；经营规模：已拼2286件、760件等。"
+  }
+}

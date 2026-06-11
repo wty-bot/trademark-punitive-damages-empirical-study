@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:05:44",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 2,
+    "record_key": "5ef8f0801b958d12765a",
+    "origin_filename": "某某公司1与某某公司2等侵害商标权及不正当竞争纠纷一审民事----(4).docx",
+    "case_number": "(2024)沪****民初17058号"
+  },
+  "extracted": {
+    "case_number": "(2024)沪****民初17058号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "该店铺销售被诉侵权商品合计金额为35,512,560.92元（2021年9月至2024年1月）。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司1",
+    "extraction_reason": "defendant_role=source_or_controller：被告某某公司8是品牌经营方，从事生产和销售；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告多次平台投诉后被告幡莹公司重新上架侵权产品；quantified_data_present=1：文中有具体销售金额数据；commercial_scale_signal=1：天猫店铺销售额达3500余万元，显示规模化经营；legal_source_defense=0：文书中未提及被告提出合法来源抗辩；plaintiff_name_raw=某某公司1。",
+    "extraction_evidence": "被告角色：被告某某公司8未经原告许可，在其生产、销售的化妆品包装、网站、网店名称等处使用“芮生”商标；重复侵权：经原告多次平台投诉下架相关侵权产品后，被告幡莹公司又多次重新上架了相关侵权产品；经营规模：该店铺销售被诉侵权商品合计金额为35,512,560.92元；行政处罚：文中未提及。"
+  }
+}

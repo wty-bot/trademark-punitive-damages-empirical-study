@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:05:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "54",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\54.json",
+    "record_index": 1,
+    "record_key": "702c36bbd2d3adc8cd89",
+    "origin_filename": "某某公司1与某某公司2侵害商标权纠纷，不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2024)沪****民初18012号"
+  },
+  "extracted": {
+    "case_number": "(2024)沪****民初18012号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告提供的现金流量表显示销售产成品、商品、提供劳务收到的现金为104,697.80元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "某某公司9",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告通过网站和微信销售，经营规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：被告收到律师函后继续侵权；quantified_data_present=1：有销售额数据；commercial_scale_signal=0：数据显示小额经营；legal_source_defense=1：被告提出合法来源抗辩但未被采信。",
+    "extraction_evidence": "被告角色：被告运营nsk365.com.cn网站和微信进行销售；行政处罚：文中未提及；重复侵权：原告于2023年11月24日向被告发送律师函，被告于2023年11月27日签收后未停止侵权；经营规模：被告公司2023年度销售额仅有104,697.80元。"
+  }
+}

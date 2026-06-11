@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:28:41",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "68",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\68.json",
+    "record_index": 9,
+    "record_key": "9c962286bbae51a54922",
+    "origin_filename": "广州小糊涂仙酒业有限公司、南某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)吉**民初840号"
+  },
+  "extracted": {
+    "case_number": "(2022)吉**民初840号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告只卖了两瓶涉案的酒，销售价格一共220元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "广州小糊涂仙酒业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户小超市，从事零售；admin_or_criminal=0：文书中无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续；quantified_data_present=1：被告承认销售两瓶，价格220元；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=1：被告提出合法来源抗辩但未采信。",
+    "extraction_evidence": "被告角色：其作为一家小超市；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告只卖了两瓶涉案的酒，销售价格一共220元。"
+  }
+}

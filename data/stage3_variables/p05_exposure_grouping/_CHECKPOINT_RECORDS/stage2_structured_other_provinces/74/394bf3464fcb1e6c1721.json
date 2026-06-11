@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:38:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "74",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\74.json",
+    "record_index": 8,
+    "record_key": "394bf3464fcb1e6c1721",
+    "origin_filename": "广西某公司;宁波某）;赵某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)浙****民初2558号"
+  },
+  "extracted": {
+    "case_number": "(2025)浙****民初2558号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "广西某公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户经营者，从事终端零售奶茶店；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0:文中无具体数量或金额数据；commercial_scale_signal=99:无数据；legal_source_defense=1:被告提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "defendant_role: 宁波海曙区赵赵饮品店（个体工商户）成立于2024年4月2日，经营者赵某甲；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 文中未提及。"
+  }
+}

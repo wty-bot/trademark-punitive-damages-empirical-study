@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:47:18",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "41",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\41.json",
+    "record_index": 11,
+    "record_key": "5efa14d84ca5297a94f3",
+    "origin_filename": "安徽省富光实业股份有限公司与西安市阎良区物美超市侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)陕01知民初824号"
+  },
+  "extracted": {
+    "case_number": "(2019)陕01知民初824号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了一只杯子，支付10元",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为超市终端零售者；admin_or_criminal=0:文书中无相关记载；repeat_or_post_notice=0:文书中无相关记载；quantified_data_present=1:文中有购买一只杯子和支付10元的数据；commercial_scale_signal=0:数据显示为小额零售；legal_source_defense=2:被告提出合法来源抗辩，法院采信",
+    "extraction_evidence": "被告角色: '门头名称为“物美超市”的店铺内'；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: '购买了一只标有“富虹”等字样的杯子，支付人民币10元'"
+  }
+}

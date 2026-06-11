@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:01:33",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "27",
+    "source_json_path": "data\\stage2_structured\\27.json",
+    "record_index": 3,
+    "record_key": "a18c08917c9e5db7448b",
+    "origin_filename": "厦门爱亦锐光学有限公司与西某侵害商标权纠纷一审民事----(1).docx",
+    "case_number": "(2020)陕**知民初2192号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2192号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "进货数量为50副，进价7.5元/副，销售价260元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "厦门爱亦锐光学有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告是个体工商户从事零售；admin_or_criminal=0: 文书无行政处罚记载；repeat_or_post_notice=0: 文书无重复侵权记载；scale=0: 进货50副未达规模化。",
+    "extraction_evidence": "被告角色: '西某成立于2004年8月31日，经营者为邓超，经，经营地址为西安市××街'；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: '进货数量为50副'。"
+  }
+}

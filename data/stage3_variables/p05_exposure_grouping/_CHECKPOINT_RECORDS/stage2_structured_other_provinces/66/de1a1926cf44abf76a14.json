@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:26:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "66",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+    "record_index": 10,
+    "record_key": "de1a1926cf44abf76a14",
+    "origin_filename": "普拉达有限公司与连某侵害商标权纠纷一审民事----(4).docx",
+    "case_number": "(2021)辽**民初849号"
+  },
+  "extracted": {
+    "case_number": "(2021)辽**民初849号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "付款玖拾元购买了一个包；进货单记载6009×33＝66",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "普拉达有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户从事皮具零售；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1:文中有购买价格90元和进货单数量数据；commercial_scale_signal=0:数据显示为小额零售无规模化经营；legal_source_defense=2:法院采信合法来源抗辩",
+    "extraction_evidence": "defendant_role:连某系个体工商户经营范围皮具零售；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；scale:付款玖拾元购买了一个包；进货单记载6009×33＝66"
+  }
+}

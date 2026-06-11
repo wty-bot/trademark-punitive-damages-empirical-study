@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:34:02",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "123",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\123.json",
+    "record_index": 9,
+    "record_key": "d9527155f60f939ba55b",
+    "origin_filename": "广州方某信息技术有限公司、广州津某网络传媒有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初43061号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初43061号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "累计总下载量为8983546；微信交易收入561040003.82元；支付宝交易收入41202784.42元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州方某信息技术有限公司、广州津某网络传媒有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：品某公司开发软件，其他被告运营，且为关联公司共同侵权；admin_or_criminal=0：文中无针对本案被告的行政处罚或刑事查处记载；repeat_or_post_notice=1：辰某公司收到投诉通知后继续使用相似标识；quantified_data_present=1：有累计下载量和交易收入数据；commercial_scale_signal=1：下载量达898万次，交易额巨大。",
+    "extraction_evidence": "被告角色：五被告共同实施案涉侵权行为；行政处罚：文中未提及；重复侵权：辰某公司曾接到《侵权投诉通知书》；经营规模：累计总下载量为8983546；交易收入561040003.82元。"
+  }
+}

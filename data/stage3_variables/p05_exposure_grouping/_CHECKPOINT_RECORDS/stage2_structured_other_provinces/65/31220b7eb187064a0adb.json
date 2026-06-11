@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:25:12",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "65",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\65.json",
+    "record_index": 16,
+    "record_key": "31220b7eb187064a0adb",
+    "origin_filename": "烟台三环锁业集团股份有限公司与刘某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)辽****民初803号"
+  },
+  "extracted": {
+    "case_number": "(2022)辽****民初803号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "烟台三环锁业集团股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为超市经营者，从事终端零售销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中仅有购买数量，无侵权经营数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告刘某原系抚顺市望花区家和汇超市的经营者；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

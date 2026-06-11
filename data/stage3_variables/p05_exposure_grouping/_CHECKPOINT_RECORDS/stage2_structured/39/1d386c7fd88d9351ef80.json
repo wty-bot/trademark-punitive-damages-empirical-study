@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:12:05",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "39",
+    "source_json_path": "data\\stage2_structured\\39.json",
+    "record_index": 0,
+    "record_key": "1d386c7fd88d9351ef80",
+    "origin_filename": "上海粮全其美食品有限公司与西安闽台食品有限公司、沭阳县元霸园艺中心侵害商标权纠纷一审民事----.docx",
+    "case_number": "（2019）陕01知民初485号"
+  },
+  "extracted": {
+    "case_number": "（2019）陕01知民初485号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海粮全其美食品有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告闽台公司是侵权商品的生产者；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：闽台公司系上述产品的生产者；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及。"
+  }
+}

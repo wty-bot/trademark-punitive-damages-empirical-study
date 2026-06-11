@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:27:32",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "66",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+    "record_index": 20,
+    "record_key": "a54365b34a32eef4b554",
+    "origin_filename": "特丽思控股公司与于某、沈阳新地智煌公共设施管理有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)辽****民初303号"
+  },
+  "extracted": {
+    "case_number": "(2020)辽****民初303号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "特丽思控股公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告于某是个体工商户，经营箱包零售，为终端销售者；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发函告知侵权后，被告于某继续销售侵权商品；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据。",
+    "extraction_evidence": "被告于某系该商铺的承租方，且为该商铺经营管理者；2019年3月4日，特丽思公司向新地智煌公司发函告知侵权；被告于某继续销售假冒原告注册商标的商品。"
+  }
+}

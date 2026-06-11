@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:49:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "89",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\89.json",
+    "record_index": 24,
+    "record_key": "6e6f80b8d568739217f2",
+    "origin_filename": "高耐大、南宫市大迈硬质合金工具有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2**2)鲁**民初887号"
+  },
+  "extracted": {
+    "case_number": "(2**2)鲁**民初887号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "库存18963088件，5款被诉侵权商品近三年的成交金额为690900.14元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "高耐大因刀具（青岛）有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 被告为电商经营者销售侵权商品，无生产或供货来源证据；admin_or_criminal=1: 文书提及针对被告的行政处罚决定书；repeat_or_post_notice=0: 文书无重复侵权或通知后继续侵权记载；quantified_data_present=1和commercial_scale_signal=1: 文书有具体销售数量和金额数据，显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：‘被告南宫大迈公司经营淘宝网店销售被诉侵权商品’；行政处罚：‘河北省南宫市市场监督管理局于2021年4月27日出具南市监处字[2021]125号行政处罚决定书’；经营规模：‘库存18963088件’、‘5款被诉侵权商品近三年的成交金额为690900.14元’；重复侵权：文中未提及。"
+  }
+}

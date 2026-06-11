@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:11:42",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "108",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\108.json",
+    "record_index": 6,
+    "record_key": "22631ae4fb994b553c76",
+    "origin_filename": "程某、武某等侵害商标权纠纷民事一审民事----(1).docx",
+    "case_number": "(2021)黔**民初1660号"
+  },
+  "extracted": {
+    "case_number": "(2021)黔**民初1660号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "程某、薇拉摄影店、武汉薇拉摄影有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营小照相馆，无生产制造描述；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续记载；scale=0：无具体数量或金额数据。",
+    "extraction_evidence": "defendant_role：‘答辩人只是一个小小个体工商户’；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：‘答辩人经营范围小、规模小’。"
+  }
+}

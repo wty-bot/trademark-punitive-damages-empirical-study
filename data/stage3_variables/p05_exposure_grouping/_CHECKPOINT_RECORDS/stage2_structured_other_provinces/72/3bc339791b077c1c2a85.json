@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:35:08",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "72",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\72.json",
+    "record_index": 6,
+    "record_key": "3bc339791b077c1c2a85",
+    "origin_filename": "60大自然家居（中国）有限公司与福建、周某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)苏**民初60号"
+  },
+  "extracted": {
+    "case_number": "(2020)苏**民初60号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "加盟店数量为46家，被控侵权产品平均价格126元/平方米，每家年度最低提货量5000平方米。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "大自然家居（中国）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中福建大自然公司是品牌运营方和生产控制者，周某是策划组织者；admin_or_criminal=0：未提及行政处罚或刑事关联；repeat_or_post_notice=1：在商标无效宣告期间及诉讼后继续侵权扩张；quantified_data_present=1：有加盟店数量、价格等数据；commercial_scale_signal=1：数据显示46家加盟店和年度提货量，规模化经营；legal_source_defense=1：东兴苑经营部提出合法来源抗辩但未采信。",
+    "extraction_evidence": "被告角色：福建大自然公司作为“大自然美学家”地板的品牌运营方；重复侵权：在大自然控股公司对周某商标无效宣告期间及商标无效××诉讼一审判决后，福建大自然公司和周某不仅未减少对“大自然美学家”标识的使用，反而进行全国范围的大规模扩张；经营规模：加盟店数量为46家，被控侵权产品的平均价格约为126元/平方米，每家加盟商每年的销售量按照经销合同中显示的最低提货量每年5000平米进行计算；行政处罚：文中未提及。"
+  }
+}

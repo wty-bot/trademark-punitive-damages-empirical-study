@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:56:24",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "135",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\135.json",
+    "record_index": 10,
+    "record_key": "712cd2da4acc2f58978a",
+    "origin_filename": "浙江洁丽雅针纺织品销售有限公司与新会区司前镇鹏盛商店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)粤****民初3942号"
+  },
+  "extracted": {
+    "case_number": "(2017)粤****民初3942号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "浙江洁丽雅针纺织品销售有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，经营范围包括零售，从事小规模终端销售；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额经营数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+    "extraction_evidence": "defendant_role："
+  }
+}

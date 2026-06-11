@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:32:45",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "122",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\122.json",
+    "record_index": 17,
+    "record_key": "7ff7bd06b71ba4a5f2db",
+    "origin_filename": "深圳七千猫设计服务有限公司、中某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初1198号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初1198号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "深圳七千猫设计服务有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是个体经营户，零售手机配件，无生产或供货证据；admin_or_criminal=0:文中无行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知后继续侵权的记载；quantified_data_present=0:文书中无具体侵权数量或金额数据；commercial_scale_signal=0:无规模化经营数据，被告为小规模零售；legal_source_defense=0:被告未明确提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：诚胜通讯店系成立于2019年11月12日的个人经营户，经营范围为零售手机、手机配件、手机维修。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及具体数据。"
+  }
+}

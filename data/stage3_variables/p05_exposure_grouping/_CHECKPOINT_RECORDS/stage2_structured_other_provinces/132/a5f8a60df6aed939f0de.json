@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:51:19",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "132",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\132.json",
+    "record_index": 17,
+    "record_key": "a5f8a60df6aed939f0de",
+    "origin_filename": "维他奶（上海）有限公司与林某1、何某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)粤****民初9894号"
+  },
+  "extracted": {
+    "case_number": "(2017)粤****民初9894号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "销售上述4种假冒注册商标的食品金额共计人民币3033709元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "维他奶（上海）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：林某1从事加工假冒产品，其他被告被雇佣销售共同侵权；admin_or_criminal=1：文书提到刑事拘留、逮捕和刑事判决；admin_criminal_same_defendant=1：刑事判决针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有销售金额和数量数据；commercial_scale_signal=1：销售金额3033709元显示规模化经营；scale_detail_raw：摘录销售金额数据；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw：原告名称原文。",
+    "extraction_evidence": "被告角色：林某1从事加工假冒'维他'注册商标的即食柠檬片；行政处罚/刑事：五被告因销售侵犯原告注册商标专用权商品被广州市公安局越秀分局矿泉派出所查处扣押，刑事拘留；重复侵权：文中未提及；经营规模：销售上述4种假冒注册商标的食品金额共计人民币3033709元"
+  }
+}

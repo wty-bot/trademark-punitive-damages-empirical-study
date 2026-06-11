@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:27:47",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "120",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\120.json",
+    "record_index": 1,
+    "record_key": "8961b510f775dd206bc2",
+    "origin_filename": "云南某茶业集团有限公司、罗某1等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初12663号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初12663号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "销售金额共计为5050元；库存涉诉产品金额为71231.72元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "云南某茶业集团有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告罗某1自认生产被诉侵权商品；admin_or_criminal=1：文书中提及刑事判决书；repeat_or_post_notice=0：无相关记载；commercial_scale_signal=0：销售金额小，经营规模有限",
+    "extraction_evidence": "被告角色：被告罗某1自认其自2017年起开始生产被诉侵权商品；行政处罚/刑事：广州市白云区人民检察院以穗云检刑诉﹝2023﹞112号起诉书指控本案被告罗某1、罗某2犯假冒注册商标罪；重复侵权：文中未提及；经营规模：销售金额共计为5050元"
+  }
+}

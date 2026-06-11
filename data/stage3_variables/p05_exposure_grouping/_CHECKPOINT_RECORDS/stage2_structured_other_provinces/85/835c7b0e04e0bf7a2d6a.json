@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:57:48",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "85",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+    "record_index": 17,
+    "record_key": "835c7b0e04e0bf7a2d6a",
+    "origin_filename": "某集团股份有限公司;宜丰县某店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)赣****知民初170号"
+  },
+  "extracted": {
+    "case_number": "(2025)赣****知民初170号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "在被告仓库内发现“千年舟”儿童房生态板共计有128张，进货价为130元/张，货值共计16640元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某集团股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，经营范围为板材零售，法院确认其为销售商家；admin_or_criminal=1：文书中提到行政处罚决定书；admin_criminal_same_defendant=1：行政处罚明确针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有查扣数量128张和货值16640元；commercial_scale_signal=0：查扣数量128张不足以显示规模化经营；legal_source_defense=0：被告辩称厂家发错货，但未正式提出合法来源抗辩；",
+    "extraction_evidence": "被告角色：“宜丰县某店成立于2004年7月21日，类型为个体工商户，经营范围为板材、五金零售等。”；行政处罚：“宜丰县市场监督管理局于2021年9月21日对被告作出行政处罚。”；重复侵权：文中未提及；经营规模：“在被告仓库内发现“千年舟”儿童房生态板共计有128张，进货价为130元/张，货值共计16640元。”"
+  }
+}

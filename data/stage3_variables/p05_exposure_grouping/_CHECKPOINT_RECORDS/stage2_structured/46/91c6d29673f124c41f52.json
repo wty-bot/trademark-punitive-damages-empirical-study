@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:53:01",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "46",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+    "record_index": 4,
+    "record_key": "91c6d29673f124c41f52",
+    "origin_filename": "上海家化联合股份有限公司与户县富福祥自选店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**8)陕**民初1996号"
+  },
+  "extracted": {
+    "case_number": "(2**8)陕**民初1996号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "总共进货10瓶，只销售了20元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "上海家化联合股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为零售店铺，从事小规模销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：被告辩称中有进货数量和销售金额数据；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+    "extraction_evidence": "被告角色：被控侵权的花露水系富福祥自选店销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：总共进货10瓶，只销售了20元"
+  }
+}

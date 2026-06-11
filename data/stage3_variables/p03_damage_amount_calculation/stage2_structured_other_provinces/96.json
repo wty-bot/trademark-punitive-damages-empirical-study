@@ -1,0 +1,66 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 02:00:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "96",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\96.json",
+      "record_index": 0,
+      "record_key": "bf9b93b26cf1711e8493",
+      "origin_filename": "七七七株式会社与洛阳市洛龙区宝良箱包商店、洛阳市洛龙区嵋晴箱包店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)豫**知民初209号"
+    },
+    "extracted": {
+      "case_number": "(2019)豫**知民初209号",
+      "claimed_economic_loss_raw": "",
+      "claimed_reasonable_expenses_raw": "",
+      "claimed_total_raw": "人民币30000元",
+      "awarded_total_raw": "4000元",
+      "awarded_economic_loss_raw": "",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "discretionary",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 0,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 1,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有（总额30000元）；判赔金额=有（总额4000元）；计算方法=discretionary（Condition 3.6：法院未明确说法定赔偿，综合商标知名度等因素酌定赔偿）；证据=实际损失=0，侵权获利=0，许可费=0，销售数据=1；基数=不存在（法院未认定明确计算基数）",
+      "damage_amount_evidence": "对于赔偿数额，鉴于原告未能提供证据证明其因被侵权所受到的实际损失、被告因侵权所获得的利益或涉案注册商标许可使用费的数额，本院综合考虑涉案商标的知名度、涉案商品的性质、被告侵权行为的性质、经营规模、侵权商品销售价格以及原告为制止侵权行为而支出的合理费用等情节，确定赔偿4000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p03_damage_amount_calculation",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 02:00:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "96",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\96.json",
+      "record_index": 1,
+      "record_key": "57e43098312b975991ce",
+      "origin_filename": "郑州新魔豆儿童用品有限公司与琪尔特股份有限公司、郑州新乐尚休闲购物有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)豫**民初1290号"
+    },
+    "extracted": {
+      "case_number": "(2**8)豫**民初1290号",
+      "claimed_economic_loss_raw": "经济损失及合理费用495万元、经济损失5万元",
+      "claimed_reasonable_expenses_raw": "",
+      "claimed_total_raw": "500万元",
+      "awarded_total_raw": "1000000元",
+      "awarded_economic_loss_raw": "1000000元",
+      "awarded_reasonable_expenses_raw": "",
+      "damage_method": "statutory",
+      "actual_loss_evidence": 0,
+      "infringer_profit_evidence": 0,
+      "license_fee_evidence": 0,
+      "sales_volume_or_revenue_evidence": 1,
+      "calculation_base_available": 0,
+      "damage_amount_reason": "请求金额=有；判赔金额=有；计算方法=statutory:法院明确写明实际损失和侵权获利难以确定，适用法定赔偿；证据=实际损失0/侵权获利0/许可费0/销售数据1；基数=不存在，法院认定现有证据无法证明损失或获利",
+      "damage_amount_evidence": "本案中，现有证据无法证明原告因被侵权所受到的损失或被告因侵权所获得的利益。本案的赔偿数额综合考虑涉案商标的知名度、被告琪尔特公司、福建琪尔特公司的侵权行为的性质、主观过错程度及原告为制止侵权行为而支付的合理费用等因素进行酌定。将被告琪尔特公司赔偿数额酌定为1000000元，被告福建琪尔特公司对其中100000元承担连带赔偿责任。"
+    }
+  }
+]

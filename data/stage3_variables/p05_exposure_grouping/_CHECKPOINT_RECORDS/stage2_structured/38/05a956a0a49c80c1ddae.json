@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:11:35",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "38",
+    "source_json_path": "data\\stage2_structured\\38.json",
+    "record_index": 21,
+    "record_key": "05a956a0a49c80c1ddae",
+    "origin_filename": "泸州老窖股份有限公司与刘某,汉某,许某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)陕**知民初33号"
+  },
+  "extracted": {
+    "case_number": "(2019)陕**知民初33号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "6瓶“国窖1573”、5瓶“泸州老窖老字号特曲”、2瓶“泸州老窖窖龄30年”白酒",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告许某是便利店实际经营者，从事终端零售；admin_or_criminal=1：文中有汉台区食品药品监督管理局的行政处罚决定书；repeat_or_post_notice=1：有另案生效判决针对本案被告许某；quantified_data_present=1：文中有具体查扣数量；commercial_scale_signal=0：数量仅13瓶，属小额零售；legal_source_defense=1：被告提出假酒来自回收，但法院未采信。",
+    "extraction_evidence": "被告许某作为实际经营者查获6瓶“国窖1573”等假冒白酒；汉台区食品药品监督管理局做出查封（扣押）决定书；另查明许某另案被判侵权；查扣数量为6瓶“国窖1573”、5瓶“泸州老窖老字号特曲”、2瓶“泸州老窖窖龄30年”白酒。"
+  }
+}

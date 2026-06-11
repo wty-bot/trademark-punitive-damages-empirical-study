@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:24:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "65",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\65.json",
+    "record_index": 4,
+    "record_key": "a7c704c0390197e98dc3",
+    "origin_filename": "博某尼智能科技（青岛）有限公司、辽宁博某尼家具有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2**3)辽**民初1239号之一"
+  },
+  "extracted": {
+    "case_number": "(2**3)辽**民初1239号之一",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "博某尼智能科技（青岛）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：辽宁博某尼公司设有工厂生产侵权产品，是货源供应方；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：王某在另案中败诉后继续参与辽宁博某尼公司侵权；commercial_scale_signal=0：文书中没有具体经营数据如销量、销售额。",
+    "extraction_evidence": "被告角色：“被告辽宁博某尼公司设有自己的工厂”；行政处罚：文中未提及；重复侵权：“原告曾于2022年起诉广东博某尼公司、沈阳艺林达家具厂停止侵害商标权并获得胜诉判决。二人转而成立辽宁博某尼公司并作为公司股东及高级管理人员，继续实施侵权行为”；经营规模：文中未提及具体数据。"
+  }
+}

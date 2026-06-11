@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:18:40",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "115",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\115.json",
+    "record_index": 3,
+    "record_key": "d21e87fb7afe715b7365",
+    "origin_filename": "北京某股份有限公司、佛某某侵害商标权纠纷一审----.docx",
+    "case_number": "(2024)粤****民初28658号"
+  },
+  "extracted": {
+    "case_number": "(2024)粤****民初28658号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "北京某有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告曾是原告加盟商，合同解除后继续使用商标；admin_or_criminal=0：文中无行政处罚或刑事关联记载；repeat_or_post_notice=1：合同解除后被告继续使用商标，构成通知后继续侵权；quantified_data_present=0：文书中无侵权行为具体数量或金额数据",
+    "extraction_evidence": "被告角色：被告曾是原告的经销商，对原告的品牌明确知情，却通过接手其他经销商的门店的方式继续经营；行政处罚：文中未提及；重复侵权：原告与案外人黄某签订《合同解除协议书》，约定乙方应立即停止使用原告商标；经营规模：文中未提及"
+  }
+}

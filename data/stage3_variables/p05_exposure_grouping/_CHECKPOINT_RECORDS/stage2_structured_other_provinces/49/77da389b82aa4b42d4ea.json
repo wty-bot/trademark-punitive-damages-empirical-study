@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:56:01",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "49",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\49.json",
+    "record_index": 3,
+    "record_key": "77da389b82aa4b42d4ea",
+    "origin_filename": "某有限公司;云岩区某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)黔****民初6570号"
+  },
+  "extracted": {
+    "case_number": "(2025)黔****民初6570号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户经营超市，终端销售；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:未提及重复侵权或通知后继续侵权；quantified_data_present=0:无具体侵权经营数据；commercial_scale_signal=0:无规模化经营证据；legal_source_defense=0:被告未答辩未提出抗辩",
+    "extraction_evidence": "被告角色证据：被告某某经营部于2021年04月12日注册成立，类型为个体工商户，经营范围为食品经营；农副产品销售；日用百货销售；保健食品销售。行政处罚证据：文中未提及；重复侵权证据：文中未提及；经营规模证据：文中未提及"
+  }
+}

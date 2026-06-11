@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:46:27",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "6",
+    "source_json_path": "data\\stage2_structured\\6.json",
+    "record_index": 14,
+    "record_key": "1ab7ad20cecebf19cec9",
+    "origin_filename": "烟台张裕葡萄酿酒股份有限公司与西安市雁塔区建朝便利店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)陕****知民初196号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初196号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "烟台张裕葡萄酿酒股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为便利店，经营范围零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营。",
+    "extraction_evidence": "被告角色：‘经营范围为：食品经营；卷烟、雪茄烟的零售；日用品的销售’；其他：文中未提及。"
+  }
+}

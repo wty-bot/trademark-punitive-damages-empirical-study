@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:00:25",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "25",
+    "source_json_path": "data\\stage2_structured\\25.json",
+    "record_index": 10,
+    "record_key": "22408f17386d108d3cba",
+    "origin_filename": "恒安(中国)纸业有限公司与周至县哑柏镇世纪百货经销部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2288号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2288号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买产品的费用为16元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "恒安(中国)纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是乡镇个体工商户从事零售；admin_or_criminal=0:文书中无行政处罚或刑事记载；repeat_or_post_notice=0:无重复侵权或通知记载；quantified_data_present=1:有公证购买两包16元的数据；commercial_scale_signal=0:数据仅为小额零售；legal_source_defense=1:被告提出合法来源抗辩但未被法院采信。",
+    "extraction_evidence": "被告角色：被告世纪百货经销部辩称，一、答辩人是一家合法经营的乡镇个体工商户；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买产品的费用为16元。"
+  }
+}

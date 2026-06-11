@@ -1,0 +1,60 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:26:48",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "107",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\107.json",
+      "record_index": 1,
+      "record_key": "d2ca408cafea49668bf2",
+      "origin_filename": "原告泸州老窖股份有限公司与被告罗某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)川**民初99号"
+    },
+    "extracted": {
+      "case_number": "(2018)川**民初99号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿经济损失100000元，维权合理支出5000元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0（未主张）；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:26:40",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "107",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\107.json",
+      "record_index": 2,
+      "record_key": "19f26446d6553eb8cc14",
+      "origin_filename": "泸州老窖股份有限公司与泸州市曲酒三厂、河北花冠酒业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)川**民初2198号"
+    },
+    "extracted": {
+      "case_number": "(2**7)川**民初2198号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "explicit",
+      "punitive_claim_text": "曲酒三厂曾因侵犯泸州老窖公司商标专用权的行为而被提起其他诉讼，故应当对曲酒三厂进行惩罚性赔偿。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿经济损失人民币50万元及合理开支21400元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1（原告在事实理由中明确主张惩罚性赔偿）；来源=plaintiff_claims；清晰度=explicit；金额=无；基数=无；倍数=无",
+      "claim_evidence": "曲酒三厂曾因侵犯泸州老窖公司商标专用权的行为而被提起其他诉讼，故应当对曲酒三厂进行惩罚性赔偿。"
+    }
+  }
+]

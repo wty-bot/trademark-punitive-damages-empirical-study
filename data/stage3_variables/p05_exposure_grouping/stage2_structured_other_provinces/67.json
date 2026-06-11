@@ -1,0 +1,212 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:27:20",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "67",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+      "record_index": 0,
+      "record_key": "2b0f2b188e65ca6cfe88",
+      "origin_filename": "博柏利有限公司与沈阳国际纺织服装城开发有限公司、沈阳国际纺织服装城商业管理有限责任公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)辽****民初76号"
+    },
+    "extracted": {
+      "case_number": "(2020)辽****民初76号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "博柏利有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告是市场开办者和管理者，提供管理服务但非直接生产销售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告收到律师函后侵权持续；quantified_data_present=0：无被告自身经营数据",
+      "extraction_evidence": "被告角色：\"两被告经营管理的沈阳国际纺织服装城\"；重复侵权：\"原告向两被告发出律师函...然而原告在复查涉案市场时，发现涉案商铺仍继续销售\"；行政处罚：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:27:27",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "67",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+      "record_index": 1,
+      "record_key": "1bd1a35e1f2408bf9063",
+      "origin_filename": "原告路易威登马利蒂诉被告沈阳时尚商业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**6)辽**民初130号"
+    },
+    "extracted": {
+      "case_number": "(2**6)辽**民初130号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "路易威登马利蒂",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告是市场运营公司，有批发零售经营范围，但实际角色为市场管理者，法院视其为销售者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：2013年调解后2015年再次发现侵权，属于重复侵权；quantified_data_present=0：文书中没有被告侵权经营数量或金额数据",
+      "extraction_evidence": "defendant_role：由于无法确定有其他经营主体的存在，在被告的经营场所内原告购买到的被诉侵权商品，应视为被告的销售行为；repeat_or_post_notice：被告时尚公司在原告起诉且由法院组织双方调解后，在其经营的市场内再次出现售假行为；admin_or_criminal：文中未提及；commercial_scale_signal：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:28:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "67",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+      "record_index": 2,
+      "record_key": "d76b9c9f21fb50dd2de5",
+      "origin_filename": "原告香奈儿股份有限公司（CHANEL）与被告沈阳五爱实业有限公司、沈阳五爱物业管理有限公司、纪某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2015)沈中民四初字第00105号"
+    },
+    "extracted": {
+      "case_number": "(2015)沈中民四初字第00105号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买假冒香奈儿公司注册商标的钱包一个，成交价格为人民币400元；购买假冒香奈儿公司注册商标的钱包一个，成交价格人民币300元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "香奈儿股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告纪某经营摊位销售假冒商品，属于终端零售个体户；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：原告发出警告函后，被告继续侵权；repeat_notice_same_defendant=1：警告函针对本案被告，后续侵权也涉及本案被告；quantified_data_present=1：文书中记录了三次公证购买的数量和金额；commercial_scale_signal=0：购买数量小，金额低，显示为小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "在纪某经营的摊位购买了假冒香奈儿公司注册商标的钱包一个；香奈儿公司向五爱实业公司及五爱物业公司发出警告函；再次在纪某处购买了假冒香奈儿公司注册商标的钱包一个；购买假冒香奈儿公司注册商标的钱包一个，成交价格为人民币400元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:27:51",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "67",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+      "record_index": 3,
+      "record_key": "4706fc6ee1d8405a3394",
+      "origin_filename": "路易威登马利蒂与耿某、大连双兴商品城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)辽****民初5408号"
+    },
+    "extracted": {
+      "case_number": "(2019)辽****民初5408号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "路易威登马利蒂",
+      "extraction_reason": "defendant_role=terminal_seller：耿某为销售侵权商品的个体工商户，终端销售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发函要求制止售假后被告继续销售；quantified_data_present=0：无侵权经营的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：\"被告耿某销售案涉商品的行为，系侵犯原告注册商标专用权的行为。\"；行政处罚：\"文中未提及\"；重复侵权：\"原告向被告双兴公司发出律师函，告知市场内案涉商铺的售假事实\"、\"原告此后发现案涉商铺继续销售假冒原告案涉注册商标的商品。\"；经营规模：\"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:27:47",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "67",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+      "record_index": 4,
+      "record_key": "1804a0a53ef523d94392",
+      "origin_filename": "路某与沈阳春天百货有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)辽****民初307号"
+    },
+    "extracted": {
+      "case_number": "(2020)辽****民初307号",
+      "defendant_role": "unknown",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "路某",
+      "extraction_reason": "defendant_role=unknown：被告是市场管理者，选项中无直接匹配类别；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发出律师函后侵权行为继续；quantified_data_present=0：无具体经营数量或金额数据",
+      "extraction_evidence": "defendant_role: “沈阳春天公司作为市场的管理者，从事市场开发、管理等活动”；admin_or_criminal: 文中未提及；repeat_or_post_notice: “路某向沈阳春天公司发出《关于要求你方制止市场内商户售假的函》”和“第二次公证时4层4A28号商铺还在销售被控侵权商品”；commercial_scale_signal: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:27:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "67",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+      "record_index": 5,
+      "record_key": "b2f491b7f03531e321dd",
+      "origin_filename": "ＭＣＭ控股公司与杨周考、沈阳五爱实业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)辽**民初41号"
+    },
+    "extracted": {
+      "case_number": "(2**7)辽**民初41号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "MCM控股公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告杨周考是个体工商户，从事小规模终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告向被告发出律师函后，被告杨周考继续销售侵权商品；quantified_data_present=0：文书中未提供侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营。",
+      "extraction_evidence": "被告角色：法院查明部分“沈阳市五爱小商品批发市场床品布艺箱包鞋帽城2J060商铺系个体工商户，经营者为杨周考”；行政处罚：文中未提及；重复侵权：本院认为部分“在杨周考实施侵权行为后，沈阳五爱物业管理有限公司接到MCM控股公司的通知要求其予以制止。但沈阳五爱物业管理有限公司未提交充分证据证明其已采取有效措施制止侵权行为，客观上为杨周考重复实施商标侵权行为提供了帮助和便利”；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:28:05",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "67",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\67.json",
+      "record_index": 6,
+      "record_key": "660b00826e55b9dcf3f0",
+      "origin_filename": "ＭＣＭ控股公司与沈阳五爱物业管理有限公司、沈阳五爱实业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2018)辽****民初375号"
+    },
+    "extracted": {
+      "case_number": "(2018)辽****民初375号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "MCM控股公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告为市场管理者，文书未明确其为生产者或终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：有另案生效判决且被告在判决后继续侵权；quantified_data_present=0：文书中未提供侵权行为的具体经营数据；commercial_scale_signal=99：无数据判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：\"五爱物业作为市场的管理则，对业户的经营活动负有管理责任\"；行政处罚：\"文中未提及\"；重复侵权：\"2017年7月沈阳市中级人民法院已经对涉案第G623685号商标被侵权行为进行过审理，判决被告五爱物业承担停止侵权、赔偿损失的责任\"；经营规模：\"文中未提及\""
+    }
+  }
+]

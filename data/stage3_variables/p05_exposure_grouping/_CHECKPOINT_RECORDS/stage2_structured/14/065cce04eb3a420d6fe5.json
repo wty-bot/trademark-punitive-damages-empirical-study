@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:51:53",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "14",
+    "source_json_path": "data\\stage2_structured\\14.json",
+    "record_index": 2,
+    "record_key": "065cce04eb3a420d6fe5",
+    "origin_filename": "张某、海飞安妃有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1492号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1492号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "海飞安妃有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告经营淘宝网店，无生产或批发证据；admin_or_criminal=0：无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后继续的证据；quantified_data_present=0：无经营数据；commercial_scale_signal=0：数据不足，显示小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告在其经营的淘宝网店中销售使用原告‘Dr.Jart+’和‘蒂佳婷’商标的假冒产品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

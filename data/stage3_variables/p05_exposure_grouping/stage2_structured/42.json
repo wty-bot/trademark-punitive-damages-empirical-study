@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:23",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 0,
+      "record_key": "d7855bfeea1bd6a5b43d",
+      "origin_filename": "中粮集团有限公司与西安市雁塔区新建烟酒商店侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2**9)陕**知民初1177号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初1177号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是烟酒商店，从事小规模终端销售；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文书中未提及重复侵权或通知后继续侵权；scale=0:文书中没有关于侵权行为的具体经营数据。",
+      "extraction_evidence": "defendant_role:被告在其店铺内销售；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；quantified_data_present:文中未提及；commercial_scale_signal:文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:14",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 1,
+      "record_key": "3ec3ca82b44a39fac3d7",
+      "origin_filename": "中粮集团有限公司与西安市雁塔区新建烟酒商店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初1181号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初1181号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "中粮集团有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是烟酒商店，从事小规模终端销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为具体数量或金额数据；commercial_scale_signal=0：无数据支持规模化经营。",
+      "extraction_evidence": "西安市雁塔区新建烟酒商店；被告在其店铺内销售。文中未提及行政处罚、重复侵权或经营规模。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:39",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 2,
+      "record_key": "029cd84b5f09c051ff46",
+      "origin_filename": "北京鲍才胜餐饮管理有限公司与西安市莲湖区鲍师傅食品店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初738号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初738号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京鲍才胜餐饮管理有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营糕点制售零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat=0：被告辩称未收到警告通知，无重复侵权记载；scale=99：无具体数据，无法判断规模化经营。",
+      "extraction_evidence": "被告角色：被告系个体工商户，经营者为段鹏，成立于2019年2月1日，经营范围为糕点制售；预包装食品的销售。行政处罚：文中未提及。重复侵权：被告使用被控商标期间，并未收到原告任何警告、通知。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:34",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 3,
+      "record_key": "6b8f602519cc0685436b",
+      "origin_filename": "北京鲍才胜餐饮管理有限公司与西安市雁塔区米卡多糕点店侵害商标权纠纷一审民事----.docx",
+      "case_number": ""
+    },
+    "extracted": {
+      "case_number": "文中未提及",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "鲍才胜公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，经营糕点店，从事终端零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文中无具体侵权数量或金额数据；legal_source_defense=0：被告未提出合法来源抗辩，而是授权抗辩；plaintiff_name_raw=鲍才胜公司：从【原告】部分提取。",
+      "extraction_evidence": "defendant_role: '被告系个体工商户，经营者为段江江，成立于2019年5月13日，经营范围为食品经营。'；admin_or_criminal: '文中未提及'；repeat: '文中未提及'；scale: '文中未提及具体经营数据。'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:31",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 4,
+      "record_key": "d99213ce36955313ff08",
+      "origin_filename": "北京鲍才胜餐饮管理有限公司与西安市高新区鲍师傅面包店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初741号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初741号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京鲍才胜餐饮管理有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，从事面包糕点零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；scale=0：无具体数量或金额数据。",
+      "extraction_evidence": "defendant_role: 被告系个体工商户，经营者为钱俊，成立于2017年10月30日，经营范围为面包、点心的现场制作与销售。; admin_or_criminal: 文中未提及; repeat_or_post_notice: 文中未提及; quantified_data_present: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:34",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 5,
+      "record_key": "512dcf022c1bd9fe1d35",
+      "origin_filename": "北京鲍才胜餐饮管理有限公司与西安籽爱妮餐饮服务有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初735号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初735号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京鲍才胜餐饮管理有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是经营糕点销售的终端店铺，文书描述为‘门店’、‘店铺’；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：被告辩称未收到原告警告，文书中无重复侵权记载；scale=0：文书中没有侵权行为的具体数量或金额数据",
+      "extraction_evidence": "被告角色：‘被告系自然人独资有限责任公司，经营范围为餐饮服务；餐饮管理。’行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及具体数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:29",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 6,
+      "record_key": "5f4b385f886b2b318cbc",
+      "origin_filename": "北京鲍才胜餐饮管理有限公司与西安经济技术开发区鲍师傅面包店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)陕01知民初739号"
+    },
+    "extracted": {
+      "case_number": "(2019)陕01知民初739号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "北京鲍才胜餐饮管理有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告提出授权抗辩，法院未采信",
+      "extraction_evidence": "defendant_role: \"被告系个体工商户，经营者为钱俊，成立于2018年11月21日，经营范围为餐饮服务；预包装食品零售。\"; admin_or_criminal: \"文中未提及\"; repeat_or_post_notice: \"文中未提及\"; scale: \"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:44",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 7,
+      "record_key": "b8ad42dd05793bb40827",
+      "origin_filename": "宁波市福达刀片有限公司与西安丰邦机电有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初532号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初532号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "以普通消费者的身份购买了刀片三盒，并用微信支付11元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是工具商铺经营者，无生产证据；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文书中未提及重复侵权或通知后继续；quantified_data_present=1:文书中有购买三盒刀片和支付11元的数据；commercial_scale_signal=0:数据显示为小额零售；legal_source_defense=0:被告辩称未销售，未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：庭审中，被告对涉案店铺系其经营无异议。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：以普通消费者的身份购买了刀片三盒，并用微信支付11元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:49",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 8,
+      "record_key": "ac6b83656317607d19e5",
+      "origin_filename": "宁波市福达刀片有限公司与西安市新城区顺达电动工具商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初552号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初552号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户从事零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=0：文中无具体经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告未能提供合法来源证据，法院未采信。",
+      "extraction_evidence": "defendant_role：'顺达商行系个体工商户'；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；commercial_scale_signal：文中未提及具体经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:43",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 9,
+      "record_key": "3cad2c99721887d14b5e",
+      "origin_filename": "宁波市福达刀片有限公司与西安市浐灞生态区顺水五金机电商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初546号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初546号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户且从事终端销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体数量或金额数据；legal_source_defense=1：被告提出合法来源抗辩但未被法院采信。",
+      "extraction_evidence": "被告角色：\"顺水商行系个体工商户\"；行政处罚：\"文中未提及\"；重复侵权：\"文中未提及\"；经营规模：\"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:58",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 10,
+      "record_key": "0acaa5c509f5828c3b78",
+      "origin_filename": "宁波市福达刀片有限公司与西安睿诚商贸有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初549号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初549号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告为商贸公司，销售被控侵权产品，但非个体户且无明确供货来源角色；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的证据；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：文书中仅有原告购买三盒刀片的记录，无其他侵权经营数据；commercial_scale_signal=0：数据显示为小额零售，不足以显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未被法院采信；plaintiff_name_raw=宁波市福达刀片有限公司。",
+      "extraction_evidence": "被告认可被控侵权产品系其销售；文中未提及行政处罚；文中未提及重复侵权；文中未提及规模化经营数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:47:56",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\42.json",
+      "record_index": 11,
+      "record_key": "d243523f44b4854924a1",
+      "origin_filename": "宁波市福达刀片有限公司与西安超轩机电物资有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初538号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初538号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了刀片三盒，并用微信支付6元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告公司经营“劳保五金配货中心”，销售劳保物资及配送，角色不明确；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文书中记载公证购买刀片三盒，支付6元；commercial_scale_signal=0：购买数据为三盒刀片，6元，显示小额零售；legal_source_defense=0：文书中未明确提及被告提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告超轩公司辩称，其从未零售产品，且主要销售劳保物资及配送；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买了刀片三盒，并用微信支付6元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:15:10",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 12,
+      "record_key": "c7538cb53d3884558bb7",
+      "origin_filename": "宁波市福达刀片有限公司与西某侵害商标权纠纷一审民事----(2).docx",
+      "case_number": "(2**9)陕**知民初550号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初550号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了刀片三盒，并用微信支付7元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告津福经销部系个体工商户，从事零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续；quantified_data_present=1：文书中有具体购买数量和金额；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=1：被告提出不知道侵权，但未提供合法来源证据，法院未采信。",
+      "extraction_evidence": "被告角色：津福经销部系个体工商户；经营规模：购买了刀片三盒，并用微信支付7元；行政处罚：文中未提及；重复侵权：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:39",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 13,
+      "record_key": "8d4575ca8261f1963bfc",
+      "origin_filename": "宁波市福达刀片有限公司与西某侵害商标权纠纷一审民事----(4).docx",
+      "case_number": "(2**9)陕**知民初543号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初543号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户从事零售销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无被告经营的具体数量或金额数据；commercial_scale_signal=0：无数据支持规模化经营；legal_source_defense=1：被告提出不知侵权抗辩但未提供合法来源证据，法院未采信。",
+      "extraction_evidence": "被告角色：隆吉经销部系个体工商户，成立于2015年4月14日，经营者为岑小军。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:54",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 14,
+      "record_key": "d19051e2a0827aee1eba",
+      "origin_filename": "宁波市福达刀片有限公司与西某侵害商标权纠纷一审民事----(5).docx",
+      "case_number": "(2**9)陕**知民初542号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初542号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 法院查明被告为个体工商户经营店铺销售；admin_or_criminal=0: 文中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 文中无重复侵权或通知后继续侵权的证据；quantified_data_present=0: 文中仅有购买三盒刀片支付9元的数据，无被告经营数据；commercial_scale_signal=0: 数据显示为小额零售；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: \"央启五金系个体工商户，成立于2015年5月4日，经营者为仇振春。庭审中，被告对涉案店铺系其经营无异议。\"; admin_or_criminal: \"文中未提及\"; repeat_or_post_notice: \"文中未提及\"; commercial_scale_signal: \"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:14:49",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 15,
+      "record_key": "c1522c2e697abf594089",
+      "origin_filename": "宁波市福达刀片有限公司与西某侵害商标权纠纷一审民事----(6).docx",
+      "case_number": "(2**9)陕**知民初544号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初544号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "以普通消费者的身份购买了刀片三盒，并用微信支付15元",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户从事小规模零售; admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联; repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载; quantified_data_present=1:有具体购买数量和金额; commercial_scale_signal=0:数据显示小额零售; legal_source_defense=1:被告提出合法来源抗辩但未获采信",
+      "extraction_evidence": "被告角色: '浩顺经销部系个体工商户'; 行政处罚: '文中未提及'; 重复侵权: '文中未提及'; 经营规模: '购买了刀片三盒，并用微信支付15元'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:15:01",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 16,
+      "record_key": "22354b1284ea2586f226",
+      "origin_filename": "宁波市福达刀片有限公司与西某侵害商标权纠纷一审民事----(7).docx",
+      "case_number": "(2**9)陕**知民初539号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初539号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事终端销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role:钰涛经销部系个体工商户；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；quantified_data_present:文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:15:06",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 17,
+      "record_key": "2bf8c8d133e186cab8c9",
+      "origin_filename": "宁波市福达刀片有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "（2**9）陕**知民初548号"
+    },
+    "extracted": {
+      "case_number": "（2**9）陕**知民初548号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "宁波市福达刀片有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告朝辉经销部为个体工商户从事零售销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权证据；quantified_data_present=0：无被告侵权行为具体经营数据；legal_source_defense=1：被告提出合法来源抗辩但未提供证据。",
+      "extraction_evidence": "defendant_role：朝辉经销部系个体工商户，购买刀片三盒；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及；legal_source_defense：被告未能提供证据证明被控侵权产品的合法来源。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:47:40",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\42.json",
+      "record_index": 18,
+      "record_key": "b939337f42e312609543",
+      "origin_filename": "安徽省富光实业股份有限公司与咸某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初832号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初832号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营超市销售商品；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：仅有购买价格25元，无其他经营数据；commercial_scale_signal=99：无数据无法判断；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信",
+      "extraction_evidence": "被告角色：\"店铺内悬挂营业执照（名称：咸某；经营者：康慧慧）\"；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及具体数据"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:15:06",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 19,
+      "record_key": "971618bfc178030d3f40",
+      "origin_filename": "安徽省富光实业股份有限公司与西安市临潼区秦陵街办惠欧生活超市侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)陕01知民初829号"
+    },
+    "extracted": {
+      "case_number": "(2019)陕01知民初829号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为生活超市，从事终端零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文中无侵权行为具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=2：被告提出合法来源抗辩，法院采信",
+      "extraction_evidence": "被告角色：位于陕西省××××区体育路，门头名称为‘惠欧生活超市’的店铺内；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:47:42",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\42.json",
+      "record_index": 20,
+      "record_key": "6b69e491618453f47e00",
+      "origin_filename": "安徽省富光实业股份有限公司与西安市临潼区骊山街办昊铭超市侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初828号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初828号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告是超市，从事终端零售；admin_or_criminal=0: 文书未提及行政处罚或刑事关联；repeat_or_post_notice=0: 文书无重复侵权或通知后继续侵权记载；scale=0: 文书无具体经营数量或金额数据",
+      "extraction_evidence": "被告角色: \"公证人员及维邦公司委托代理人来到位于陕西省西安市××区××北路，门头名称为“昊铭超市”的店铺内\"、\"以普通消费者的身份通过手机“微信”软件转账支付人民币15元，购买了一只标有“绿美”等字样的杯子\"；合法来源抗辩: \"为了证明被控侵权产品的来源，被告提交了加盖黄岩富达塑料制品厂公章的《证明》一份\"、\"被告提供的《证明》可以证明其销售的侵权产品系黄岩富达塑料制品厂销售给被告，依据上述法律规定，其不承担赔偿责任。\"；其他未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:15:02",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 21,
+      "record_key": "7f4f00ea1a380f845c66",
+      "origin_filename": "安徽省富光实业股份有限公司与西安市阎良区永惠超市侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)陕01知民初827号"
+    },
+    "extracted": {
+      "case_number": "(2019)陕01知民初827号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为超市零售终端；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后侵权；scale=0：无具体经营数据；legal_source_defense=2：被告提出合法来源抗辩且法院采信",
+      "extraction_evidence": "defendant_role：公证人员及维邦公司委托代理人来到位于陕西省××××区迎宾大道，门头名称为“永惠超市”的店铺内；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：文中未提及；legal_source_defense：被告提交了加盖台州市黄岩亿昌塑胶有限公司公章的《证明》一份"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:15:02",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 22,
+      "record_key": "8a090aa73e2a13051f05",
+      "origin_filename": "安徽省富光实业股份有限公司与西安市阎良区浙南超市侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初823号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初823号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是超市，从事终端零售销售侵权商品；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=2：被告提出合法来源抗辩，法院采信。",
+      "extraction_evidence": "defendant_role：维邦公司委托代理人以普通消费者的身份通过手机“支付宝”软件转账支付人民币12元，购买了一只标有“富虹”等字样的杯子；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及；commercial_scale_signal：文中未提及；legal_source_defense：被告提交了加盖台州市黄岩亿昌塑胶有限公司公章的《证明》一份，法院认为其不承担赔偿责任。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:15:00",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "data\\stage2_structured\\42.json",
+      "record_index": 23,
+      "record_key": "3f57b41f667cf3d410da",
+      "origin_filename": "安徽省富光实业股份有限公司与西某侵害商标权纠纷一审民事----(3).docx",
+      "case_number": "(2**9)陕**知民初830号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初830号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为“腾龙百货商店”的经营者，从事零售销售；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0:无具体经营数据；commercial_scale_signal=0:无数据显示规模化经营；legal_source_defense=1:被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "被告角色：“公证人员及维邦公司委托代理人来到位于陕西省西安市××区××北路，门头名称为“腾龙百货商店”的店铺内”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：“被告主张其销售的被控侵权产品有合法来源，但其提交的证据不足以证明其主张”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:47:48",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "42",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\42.json",
+      "record_index": 24,
+      "record_key": "1f747ea5a8fece5f216e",
+      "origin_filename": "安徽省富光实业股份有限公司与西某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**9)陕**知民初821号"
+    },
+    "extracted": {
+      "case_number": "(2**9)陕**知民初821号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是惠邻超市，从事小规模零售；admin_or_criminal=0：文书中没有涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续的记载；quantified_data_present=0：没有具体数量或金额数据；commercial_scale_signal=0：没有规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+      "extraction_evidence": "defendant_role: 位于陕西省西安市××区××路，门头名称为“惠邻超市”的店铺内；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:32:31",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "122",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\122.json",
+    "record_index": 13,
+    "record_key": "c25e6f8dd3fbc955ee7b",
+    "origin_filename": "欧普照明股份有限公司、深圳市光明区居光美灯饰商行侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初16379号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初16379号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "从2020年8月13日至2022年10月23日期间，名称中含有“欧普”字样的商品交易成功的记录有3434条，交易总额为1218039.33元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "欧普照明股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是灯饰零售个体户；admin_or_criminal=0：未提及行政处罚；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：未提及重复侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有交易总额和数量数据；commercial_scale_signal=1：交易总额121万+，成交笔数多；scale_detail_raw：摘录数据；legal_source_defense=0：未提出抗辩；plaintiff_name_raw=欧普照明股份有限公司。",
+    "extraction_evidence": "被告角色：居光美商行系成立于2020年7月29日的个体工商户，经营范围为灯管、灯饰销售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：从2020年8月13日至2022年10月23日期间，名称中含有“欧普”字样的商品交易成功的记录有3434条，交易总额为1218039.33元。"
+  }
+}

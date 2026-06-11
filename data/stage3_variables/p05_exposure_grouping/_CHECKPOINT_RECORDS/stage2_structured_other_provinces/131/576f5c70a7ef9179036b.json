@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:48:55",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "131",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+    "record_index": 11,
+    "record_key": "576f5c70a7ef9179036b",
+    "origin_filename": "欧宝电气（深圳）有限公司、深圳市正时信科技发展有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)粤****民初34009号"
+  },
+  "extracted": {
+    "case_number": "(2020)粤****民初34009号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "V50-B+C/3+NPE防雷器单价为3600元，数量为4个，总价14400元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "欧宝电气（深圳）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是侵权商品的供货来源，从上游采购后销售给下游公司；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：被告在2015年曾因同一商标侵权被起诉，构成重复侵权；quantified_data_present=1：文中有具体销售数量和金额；commercial_scale_signal=0：数量仅4个，不足以显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "被告角色：涉案侵权防雷器系从被告处采购。；行政处罚：文中未提及。；重复侵权：被告于2015年因侵害第G663678号商标被起诉并判决。；经营规模：V50-B+C/3+NPE防雷器单价为3600元，数量为4个，总价14400元。"
+  }
+}

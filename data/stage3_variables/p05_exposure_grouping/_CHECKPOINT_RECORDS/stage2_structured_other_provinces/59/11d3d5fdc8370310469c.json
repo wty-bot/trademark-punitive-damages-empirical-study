@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:17:00",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "59",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\59.json",
+    "record_index": 16,
+    "record_key": "11d3d5fdc8370310469c",
+    "origin_filename": "新平衡体育运动公司（NEW BALANCE ATHLETICS,INC.）与纽巴伦(中国)有限公司等侵害商标权纠纷民事一审案件民事----.docx",
+    "case_number": "(2016)沪****民初19567号"
+  },
+  "extracted": {
+    "case_number": "(2016)沪****民初19567号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "2015年1月至2017年1月期间，淘宝平台、1688平台6家店铺被诉侵权产品销售金额共计16,469,060.36元；2014年9月至2017年8月期间，苏宁易购平台2家店铺销售金额共计69,991,484.80元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "新平衡体育运动公司（NEW BALANCE ATHLETICS,INC.）",
+    "extraction_reason": "defendant_role=source_or_controller：纽巴伦公司和世仪公司涉及生产、销售和品牌经营；admin_or_criminal=1：针对露莎公司的行政处罚决定书；repeat_or_post_notice=1：行为禁令后被告继续侵权；quantified_data_present=1：有销售金额数据；commercial_scale_signal=1：销售金额显示规模化；legal_source_defense=1：露莎公司提出合法来源抗辩但未被采信",
+    "extraction_evidence": "被告角色：纽巴伦公司样品间陈列有使用标识的运动鞋；世仪公司为网络销售总代理。行政处罚：上海市黄浦区市场监督管理局向露莎公司作出行政处罚决定书。重复侵权：2019年7月8日、9月27日仍在相关平台公证购买到侵权产品。经营规模：销售金额共计16,469,060.36元和69,991,484.80元。"
+  }
+}

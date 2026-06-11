@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:46:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "78",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\78.json",
+    "record_index": 7,
+    "record_key": "7ffa58080bbcf0bf0221",
+    "origin_filename": "安某·斯蒂尔股份两合公司与瑞安市卉豪园林机械有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)浙****民初1938号"
+  },
+  "extracted": {
+    "case_number": "(2020)浙****民初1938号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "总共生产146台，型号为ＭＳ038，还没销售，成本价140元每台，销售价165元每台。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "安某·斯蒂尔股份两合公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告承认生产链锯；admin_or_criminal=1：有行政处罚决定书；admin_criminal_same_defendant=1：处罚针对本案被告；repeat_or_post_notice=0：无相关证据；quantified_data_present=1：有生产数量146台；commercial_scale_signal=0：数量不足500件；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：这些链锯是我公司在瑞安市塘下镇生产的；行政处罚：瑞安市市场监督管理局作出瑞市监处字[2018]685号行政处罚决定书；重复侵权：文中未提及；经营规模：总共生产146台。"
+  }
+}

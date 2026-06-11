@@ -1,0 +1,89 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:48:57",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "100",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\100.json",
+      "record_index": 0,
+      "record_key": "b3fabd97ee2fcf4dfc90",
+      "origin_filename": "原告德尔未来科技控股集团股份有限公司与被告武汉市东西湖红仁地板经营部、被告刘某、被告湖北博威木业有限公司侵害商标权及不正当竞争纠纷一案民事----.docx",
+      "case_number": "(2017)鄂01民初3571号"
+    },
+    "extracted": {
+      "case_number": "(2017)鄂01民初3571号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院未审查恶意问题",
+      "serious_circumstances_reason": "法院未审查情节严重问题",
+      "base_reason": "法院认定双方均未就实际损失、侵权获利或许可费进行举证，有关商标许可使用费也不明，因此无法确定惩罚性赔偿计算基数。",
+      "gatekeeping_reason": "恶意=99，法院未审查恶意问题；情节严重=99，法院未审查情节严重问题；基数=0，法院认定计算基数无法确定，因为双方未举证实际损失、侵权获利或许可费；主要理由=no_calculation_base；举证门槛=1，法院明确因赔偿基数证据不足或无法确定，转而适用酌定赔偿；法定赔偿替代=1，法院因损失、获利、许可费或基数难以确定，转而适用酌定赔偿。",
+      "gatekeeping_evidence": "因双方均未就德尔公司因侵权遭受的实际损失或被告因侵权所获利益进行举证，有关商标许可使用费也不明，根据商标法第六十三条第三款和反不正当竞争法第二十条第一款的有关规定，本院综合考虑被告刘某和博威公司所实施侵权及不正当竞争行为的性质、侵权产品的销售规模和地域范围，以及德尔公司商标的知名度、声誉等因素，酌定被告刘某和博威公司连带赔偿原告德尔公司经济损失200万元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "100",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\100.json",
+      "record_index": 1,
+      "record_key": "d6e6e5d1833d95c2dd5f",
+      "origin_filename": "希杰（青岛）食品有限公司与武某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)鄂**民初3682号"
+    },
+    "extracted": {
+      "case_number": "(2**7)鄂**民初3682号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "100",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\100.json",
+      "record_index": 2,
+      "record_key": "bc90e4f212a1264a2e93",
+      "origin_filename": "希杰（青岛）食品有限公司与武汉市洪山区祥和鼎盛食品商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)鄂**民初3680号"
+    },
+    "extracted": {
+      "case_number": "(2**7)鄂**民初3680号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  }
+]

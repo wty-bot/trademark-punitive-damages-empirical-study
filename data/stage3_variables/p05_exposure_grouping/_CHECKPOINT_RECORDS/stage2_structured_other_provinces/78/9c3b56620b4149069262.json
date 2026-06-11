@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:46:57",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "78",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\78.json",
+    "record_index": 16,
+    "record_key": "9c3b56620b4149069262",
+    "origin_filename": "斐乐体育有限公司与义乌市聚英进出口有限公司、楼某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)浙****民初7417号"
+  },
+  "extracted": {
+    "case_number": "(2020)浙****民初7417号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "发现该批货物中有被诉侵权鞋子1440双，价值20160元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "斐乐体育有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：文书未明确被告是生产者或仅仅是销售者，且为贸易公司，角色不完全清楚；admin_or_criminal=1：文书中明确提到海关行政处罚；repeat_or_post_notice=0：文书无重复侵权或通知后继续的记载；scale=1：数据有1440双鞋和20160元，显示规模化经营",
+    "extraction_evidence": "被告角色：被告义乌市聚英进出口有限公司向海关申报出口一批人造革鞋、布鞋等货物；行政处罚：北仑海关作出【甬北关知字（2019)0425号】行政处罚决定书；重复侵权：文中未提及；经营规模：发现该批货物中有被诉侵权鞋子1440双，价值20160元"
+  }
+}

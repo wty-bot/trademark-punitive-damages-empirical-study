@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:32:55",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "71",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\71.json",
+    "record_index": 3,
+    "record_key": "6783198277577fb79c7d",
+    "origin_filename": "加拿大某运动用品有限公司;胡某;季某;盛某;孙某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)苏**民初42号"
+  },
+  "extracted": {
+    "case_number": "(2025)苏**民初42号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "全店销售侵权产品总数量为2910件，销售金额合计921684.23元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "加拿大某运动用品有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告共同经营淘宝网络店铺，角色为电商经营者；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：孙某和季某有另案侵权记录；quantified_data_present=1：文中有销售数量和金额数据；commercial_scale_signal=1：销售数据达到规模化；legal_source_defense=0：被告未提出抗辩。",
+    "extraction_evidence": "被告角色：法院推定四被告共同经营涉案淘宝店铺；行政处罚：文中未提及；重复侵权：孙某曾经代替另案被告许某向原告支付赔偿款，季某与原告在另案中当庭达成和解并支付赔偿款；经营规模：全店销售侵权产品总数量为2910件，销售金额合计921684.23元。"
+  }
+}

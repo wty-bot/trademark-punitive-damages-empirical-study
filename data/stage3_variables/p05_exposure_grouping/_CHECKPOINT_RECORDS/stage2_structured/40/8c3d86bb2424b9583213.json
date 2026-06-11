@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:13:25",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "40",
+    "source_json_path": "data\\stage2_structured\\40.json",
+    "record_index": 15,
+    "record_key": "8c3d86bb2424b9583213",
+    "origin_filename": "山东金号家纺集团有限公司与西某侵害商标权纠纷一审民事----(15).docx",
+    "case_number": "(2**9)陕**知民初746号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初746号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 99,
+    "plaintiff_name_raw": "山东金号家纺集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为超市销售者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；legal_source_defense=99：法院未明确审查合法来源抗辩。",
+    "extraction_evidence": "被告角色：'被告乐欢超市辩称'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

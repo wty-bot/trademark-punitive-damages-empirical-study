@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 0,
+      "record_key": "aa854d05d011dadbd412",
+      "origin_filename": "中国石化销售股份有限公司辽宁石油分公司、辽中县东玛石化有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)辽****民初556号"
+    },
+    "extracted": {
+      "case_number": "（2022）辽****民初556号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "中国石化销售股份有限公司辽宁石油分公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为汽油零售加油站，属于终端销售；admin_or_criminal=1：文书明确记载行政处罚决定书针对本案被告；admin_criminal_same_defendant=1：行政处罚针对被告辽中县东玛石化有限公司；repeat_or_post_notice=0：无重复侵权或通知后继续证据；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：文书未提及侵权经营的具体数量或金额；commercial_scale_signal=0：无数据支撑规模化经营；scale_detail_raw=无；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw：原告名称原文提取。",
+      "extraction_evidence": "被告经营范围为汽油零售；沈阳市市场监督管理局对被告作出行政处罚决定书；文中未提及重复侵权和经营规模。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 1,
+      "record_key": "922ffbf51f87f5b3536c",
+      "origin_filename": "信阳市茶叶协会与沈某、调兵山市鹰牌茶业有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)辽****民初144号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽****民初144号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "刘光宇购买信阳毛尖茶叶一袋，使用微信转账消费10元",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "信阳市茶叶协会",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告包括分装方（调兵山市鹰牌茶业有限公司）和终端销售者（沈某），角色混合；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有具体购买数量（1袋）和销售额（10元）；commercial_scale_signal=0：数据仅涉及一袋销售，属于小额零售。",
+      "extraction_evidence": "被告角色：被告鹰牌公司自认，案涉商品系其自行分装。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：销售了1袋，涉案产品产生的毛利润仅为2元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:25:48",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 2,
+      "record_key": "561864817820718ca7e5",
+      "origin_filename": "华为技术有限公司、喀某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)辽**民初40号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽**民初40号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "华为技术有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告是个体工商户，从事手机通讯销售；admin_or_criminal=0: 文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书无重复侵权或通知后继续侵权的记载；quantified_data_present=0: 文书无侵权行为的具体数量或金额数据。",
+      "extraction_evidence": "被告角色：喀某于2016年12月20日注册成立，系个体工商户，经营范围为一般项目：手机通讯，代办移动业务。；其他：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:05",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 3,
+      "record_key": "d6c85ab7ac8cc583eec1",
+      "origin_filename": "博柏利有限公司与沈阳国际纺织服装城开发有限公司、沈阳国际纺织服装城商业管理有限责任公司侵害商标权纠纷一审民事----(5).docx",
+      "case_number": "(2020)辽****民初77号"
+    },
+    "extracted": {
+      "case_number": "(2020)辽****民初77号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "博柏利有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告为市场开办者和管理者，提供经营场所和管理服务，角色介于提供平台和管理之间；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发出律师函后再次公证购买到侵权商品，表明通知后继续侵权；scale=0：无被告经营数据如销量、销售额，仅两次购买价格不足以显示规模化经营。",
+      "extraction_evidence": "被告角色：\"二被告作为市场开办者和管理者对市场内商户的经营行为负有监督管理的义务\"；重复侵权：\"2017年12月25日，原告向两被告发出律师函...2018年4月18日，原告再次从该商铺公证购买了假冒原告涉案注册商标的女包一个\"；行政处罚：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:25:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 4,
+      "record_key": "1e5b2804c5cf1152c8ff",
+      "origin_filename": "博柏利有限公司与沈阳国际纺织服装城开发有限公司、沈阳国际纺织服装城商业管理有限责任公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)辽****民初76号"
+    },
+    "extracted": {
+      "case_number": "(2020)辽****民初76号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "博柏利有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：两被告为市场开办者和管理者，非直接生产或销售角色；admin_or_criminal=0：文中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发函后被告仍存在侵权；scale=0：无被告侵权经营的具体数据或规模化证据。",
+      "extraction_evidence": "被告角色：两被告经营管理的沈阳国际纺织服装城；行政处罚：文中未提及；重复侵权：2017年12月25日，原告向两被告发出律师函...发现涉案商铺仍继续销售假冒原告涉案注册商标的商品；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 5,
+      "record_key": "5347f383d75c951dde96",
+      "origin_filename": "宁波宏迪尺业有限公司、盘某侵害商标权纠纷民事一审民事----(3).docx",
+      "case_number": "(2021)辽**民初239号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽**民初239号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "宁波宏迪尺业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营范围为零售，自称终端销售人员；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：仅单次购买，无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+      "extraction_evidence": "defendant_role：盘某系于2015年9月21日注册成立的个体工商户，经营范围日用百货、五金电料、文化用品、儿童玩具、蔬菜籽零售。被告辩称：我作为终端销售人员。admin_or_criminal：文中未提及。repeat_or_post_notice：文中未提及。quantified_data_present：文中未提及具体经营数据。commercial_scale_signal：文中未提及。legal_source_defense：被告辩称我取得货物来源是合法的。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:15",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 6,
+      "record_key": "2344956ec1be6d84288b",
+      "origin_filename": "宁波宏迪尺业有限公司、盘某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)辽**民初236号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽**民初236号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波宏迪尺业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事终端销售，无证据表明是生产者或供货来源；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：\"盘某系2017年4月20日注册成立的个体工商户\"；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:09",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 7,
+      "record_key": "761e8aa06d7870f2fefa",
+      "origin_filename": "宁波宏迪尺业有限公司与太平区九友建材五金水暖经营部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)辽**民初593号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽**民初593号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波宏迪尺业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，从事零售经营；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无具体经营数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营。",
+      "extraction_evidence": "defendant_role:太平区九友建材五金水暖经营部系个体工商户；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；commercial_scale_signal:文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:14",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 8,
+      "record_key": "63c5fa52c4c28ec15c6c",
+      "origin_filename": "宁波宏迪尺业有限公司与太某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)辽**民初596号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽**民初596号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "宁波宏迪尺业有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续的记载；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出抗辩",
+      "extraction_evidence": "defendant_role：太某系个体工商户，2019年5月8日注册成立，经营者赵松，登记经营场所辽宁省阜新市太平区孙家湾路10-8号1门，经营范围包括五金、电料、家电、水暖件、建材、劳保用品、日杂零售。；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及；commercial_scale_signal：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:30",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 9,
+      "record_key": "5835cc0e098cfee65792",
+      "origin_filename": "普拉达有限公司、甘某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)辽****民初263号"
+    },
+    "extracted": {
+      "case_number": "(2022)辽****民初263号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "普拉达有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体商铺，从事零售业务，无生产或供货描述；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告万嘉惠服装店成立于2017年10月10日，经营场所位于大连市甘井子区中华西路6号，经营范围为服装服饰、鞋、箱包零售等。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:34",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 10,
+      "record_key": "de1a1926cf44abf76a14",
+      "origin_filename": "普拉达有限公司与连某侵害商标权纠纷一审民事----(4).docx",
+      "case_number": "(2021)辽**民初849号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽**民初849号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "付款玖拾元购买了一个包；进货单记载6009×33＝66",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "普拉达有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户从事皮具零售；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1:文中有购买价格90元和进货单数量数据；commercial_scale_signal=0:数据显示为小额零售无规模化经营；legal_source_defense=2:法院采信合法来源抗辩",
+      "extraction_evidence": "defendant_role:连某系个体工商户经营范围皮具零售；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；scale:付款玖拾元购买了一个包；进货单记载6009×33＝66"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:39",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 11,
+      "record_key": "36de6fc70b7ab15aa121",
+      "origin_filename": "普拉达有限公司与连某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)辽**民初829号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽**民初829号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 2,
+      "plaintiff_name_raw": "普拉达有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，经营箱包零售；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知证据；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=2：法院采信合法来源抗辩。",
+      "extraction_evidence": "defendant_role：连某系于2019年4月23日注册成立的个体工商户，经营者李佐娜，经营场所为...经营范围：箱包零售。admin_or_criminal：文中未提及。repeat_or_post_notice：文中未提及。scale_detail_raw：文中未提及。legal_source_defense：通过被告提交的证据能够认定案涉被控侵权商品系被告通过微信向海城南台箱包市场Ａ区××号××微信名为“佳”、微信号为“×××56”的供货商购买，并支付了合理的对价，故案涉被控侵权商品构成合法来源。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:41",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 12,
+      "record_key": "ec1a7ce3dadb77ec1264",
+      "origin_filename": "汉庭星空（上海）酒店管理有限公司、凌河区雅朵酒店太古分店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)辽**民初137号"
+    },
+    "extracted": {
+      "case_number": "(2022)辽**民初137号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "汉庭星空（上海）酒店管理有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是酒店分店，从事终端住宿服务；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无侵权行为具体数量或金额数据；commercial_scale_signal=99：文书中提及房间数但无销售额数据，规模模糊",
+      "extraction_evidence": "defendant_role：凌河区雅朵酒店太古分店...经营范围为住宿服务、餐饮服务；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；commercial_scale_signal：有61个房间"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:42",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 13,
+      "record_key": "caf59ec3cb443a5781d2",
+      "origin_filename": "烟台三环锁业集团股份有限公司与张某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)辽****民初2245号"
+    },
+    "extracted": {
+      "case_number": "(2022)辽****民初2245号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "以8元的价格购买外观标有“三环”及其图形注册商标标识的363型号的一把铁锁、364型号的一把铁锁",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "烟台三环锁业集团股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告是个体工商户经营零售；admin_or_criminal=0: 文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权证据；quantified_data_present=1: 有具体购买数量和金额；commercial_scale_signal=0: 数据显示小额零售；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：盘锦市双台子区双誉百货超市系个体工商户，经营者张某；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：以8元的价格购买外观标有“三环”及其图形注册商标标识的363型号的一把铁锁、364型号的一把铁锁。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 14,
+      "record_key": "2e8f356077d1b647832d",
+      "origin_filename": "烟台三环锁业集团股份有限公司与抚某侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2022)辽****民初795号"
+    },
+    "extracted": {
+      "case_number": "(2022)辽****民初795号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "以贰拾肆元的价格购买外观标有“三环”及其图形注册商标标识的363型号的铁锁六把",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "烟台三环锁业集团股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户，从事零售业务；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文中未提及重复侵权或通知后继续侵权；quantified_data_present=1:文中有具体购买数量和金额数据；commercial_scale_signal=0:数据仅涉及小额零售，不足以显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色:“抚某于2005年12月12日注册成立，系个体工商户...经营范围：五金水暖、日用杂品、零售”；行政处罚:文中未提及；重复侵权:文中未提及；经营规模:“以贰拾肆元的价格购买外观标有“三环”及其图形注册商标标识的363型号的铁锁六把”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:43",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 15,
+      "record_key": "07e9b41daf26db00fad3",
+      "origin_filename": "烟台三环锁业集团股份有限公司与抚某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)辽****民初791号"
+    },
+    "extracted": {
+      "case_number": "(2022)辽****民初791号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "烟台三环锁业集团股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 文书中被告抚某个体工商户，经营范围零售；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0: 文书中无被告侵权行为的具体数量或金额数据；legal_source_defense=0: 被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: “抚某于2013年3月22日注册成立，系个体工商户，经营者李刚，经营范围：五金建材、土产日杂、零售”；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；quantified_data_present: 文中未提及；legal_source_defense: “被告辩称：被告没有经营过三环锁”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:38",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 16,
+      "record_key": "841c629d8b0325a09a5a",
+      "origin_filename": "烟台三环锁业集团股份有限公司与王某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)辽****民初794号"
+    },
+    "extracted": {
+      "case_number": "(2022)辽****民初794号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "被告共购进5把锁头；购买五把铁锁",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "烟台三环锁业集团股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为便利店经营者，从事小规模零售；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中有具体数量数据（5把锁头）；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告王某原系抚顺市顺城区四合便利店的经营者；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：被告共购进5把锁头；购买五把铁锁。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 17,
+      "record_key": "9594038215ce162dc692",
+      "origin_filename": "烟台三环锁业集团股份有限公司与盘某侵害商标权纠纷一审民事----(2).docx",
+      "case_number": "(2022)辽****民初2256号"
+    },
+    "extracted": {
+      "case_number": "(2022)辽****民初2256号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "以30元的价格购买外观标有“三环”及其图形注册商标标识的364型号的六把铁锁",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "烟台三环锁业集团股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营个体零售商店；admin_or_criminal=0：文书中未提及行政处罚或刑事；repeat_or_post_notice=0：文书中无重复侵权或通知记载；quantified_data_present=1：有具体购买数量和金额；commercial_scale_signal=0：数量小，属于零售；legal_source_defense=0：被告未答辩，无抗辩。",
+      "extraction_evidence": "被告角色：庆亮商店于2001年9月12日注册成立，系个体工商户，经营范围：五金、日杂（不含烟花爆竹），零售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：以30元的价格购买外观标有“三环”及其图形注册商标标识的364型号的六把铁锁。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:50",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 18,
+      "record_key": "4ec7d732d4008abe2f4a",
+      "origin_filename": "烟台三环锁业集团股份有限公司与盘某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)辽****民初2253号"
+    },
+    "extracted": {
+      "case_number": "(2022)辽****民初2253号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "烟台三环锁业集团股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户经营小规模零售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体经营数量或金额数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: \"马大帅超市于2016年5月26日注册成立，系个体工商户\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"文中未提及\"；commercial_scale_signal: \"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:26:57",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 19,
+      "record_key": "8d6398cb8e2e55faf3d2",
+      "origin_filename": "烟台三环锁业集团股份有限公司与赵某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)辽****民初802号"
+    },
+    "extracted": {
+      "case_number": "(2022)辽****民初802号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买外观标有‘三环’及其图形注册商标标识的363型号的六把铁锁",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "烟台三环锁业集团股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为超市经营者，从事零售；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=1：有具体购买数量‘六把’和金额‘贰拾肆元’；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：‘被告赵某原系抚顺市望花区盛旺德超市的经营者’；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：‘购买外观标有‘三环’及其图形注册商标标识的363型号的六把铁锁’。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:27:32",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 20,
+      "record_key": "a54365b34a32eef4b554",
+      "origin_filename": "特丽思控股公司与于某、沈阳新地智煌公共设施管理有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)辽****民初303号"
+    },
+    "extracted": {
+      "case_number": "(2020)辽****民初303号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "特丽思控股公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告于某是个体工商户，经营箱包零售，为终端销售者；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告发函告知侵权后，被告于某继续销售侵权商品；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据。",
+      "extraction_evidence": "被告于某系该商铺的承租方，且为该商铺经营管理者；2019年3月4日，特丽思公司向新地智煌公司发函告知侵权；被告于某继续销售假冒原告注册商标的商品。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:27:09",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 21,
+      "record_key": "da6ba3666609592ecd1b",
+      "origin_filename": "百脑汇电子信息（沈阳）有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)辽****民初3381号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽****民初3381号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "共售出货款共计人民币250元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "OPPO广东移动通信有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain: 被告是淘宝平台电商经营者，经营规模不明；admin_or_criminal=0: 文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 被告收到投诉后下架，无重复侵权证据；scale=0: 数据显示销售额仅250元，不足以显示规模化经营。",
+      "extraction_evidence": "defendant_role: 案涉侵权产品系被告以自己的名义统一销售；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 共售出货款共计人民币250元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:27:33",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 22,
+      "record_key": "08d58c275f8b59570f91",
+      "origin_filename": "路易威登马利蒂、刘某等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)辽****民初2681号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽****民初2681号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "2018年12月19日，购买假冒原告案涉注册商标的包一件，购买价格100元；2019年3月27日，购买假冒原告案涉注册商标的包一件，购买价格为80元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "路易威登马利蒂",
+      "extraction_reason": "defendant_role=mixed_or_unclear：刘某是终端零售个体户，双兴公司是市场管理方，角色混合；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告发律师函后被告继续侵权；scale=0：仅有两次小额购买，无规模化数据。",
+      "extraction_evidence": "被告刘某经营的岚岚商行；被告双兴公司经营范围包括场地、库房及写字间出租等；2019年1月16日，原告向被告双兴公司发出律师函；2019年3月27日，原告再次购买假冒商品；购买价格100元；购买价格为80元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:27:25",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 23,
+      "record_key": "71d780edc2dd6c25331d",
+      "origin_filename": "路易威登马利蒂、马某等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)辽****民初4628号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽****民初4628号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "路易威登马利蒂",
+      "extraction_reason": "defendant_role=terminal_seller：被告耿某、马某为个体工商户从事终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告双兴公司收到律师函后继续侵权；scale=0：无具体经营数据。",
+      "extraction_evidence": "defendant_role: '被告耿某长期、持续销售假冒原告注册商标商品的事实'；admin_or_criminal: '文中未提及'；repeat: '原告向被告双兴公司发出律师函...原告此后发现案涉商铺继续销售假冒原告案涉注册商标的商品'；scale: '文中未提及'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:27:14",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "66",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+      "record_index": 24,
+      "record_key": "e7ac1003c1a6786f757b",
+      "origin_filename": "辽宁大禹防水科技发展有限公司与辽阳市辽盘防水材料厂侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)辽**民初274号"
+    },
+    "extracted": {
+      "case_number": "(2021)辽**民初274号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "查扣4个厚的防水材料305卷和3个厚的防水材料276卷，共计581卷；3个厚防水材料单价为40元，4个厚的防水材料单价为50元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "辽宁大禹防水科技发展有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：文书中明确提到被告生产侵权产品；admin_or_criminal=1：有市场监管局的行政强制措施；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：无相关记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有查扣数量和单价数据；commercial_scale_signal=1：查扣581卷，超过500件；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=辽宁大禹防水科技发展有限公司",
+      "extraction_evidence": "被告角色：被告生产的防水卷材上印有“”图案、“高升大禹”、“GAOSHENGDAYU”及“大禹防水”字样；行政处罚：灯塔市市场监督管理局的执法人员对被告进行了现场检查，发现涉嫌侵犯商标专用权的防水卷材581卷，并实施了先行登记保存；重复侵权：文中未提及；经营规模：查扣4个厚的防水材料305卷和3个厚的防水材料276卷，共计581卷。"
+    }
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:55:49",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "48",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\48.json",
+      "record_index": 0,
+      "record_key": "7b707f84afed288b9e4a",
+      "origin_filename": "上海蔚蓝海岸婚纱摄影有限公司与乔某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)陕**民初1249号"
+    },
+    "extracted": {
+      "case_number": "(2**7)陕**民初1249号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海蔚蓝海岸婚纱摄影有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告乔某是个体婚纱摄影店经营者，从事终端服务；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体侵权经营数量或金额数据；commercial_scale_signal=99：无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：户县蔚蓝海岸婚纱摄影店是经过工商机关审批后注册设立，乔某所使用的图案、文字是自己设计；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及；commercial_scale_signal：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:55:52",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "48",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\48.json",
+      "record_index": 1,
+      "record_key": "2f5748977a273af2550b",
+      "origin_filename": "原告刘某、陕西佳源北京老铺饮食有限责任公司与被告榆林市名骏北京老铺餐饮有限公司侵害商标权纠纷一案一审民事----.docx",
+      "case_number": "(2017)陕**民初2号"
+    },
+    "extracted": {
+      "case_number": "(2017)陕**民初2号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "刘某、陕西佳源北京老铺饮食有限责任公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告是原加盟关系终止后继续使用商标的主体；admin_or_criminal=0：文书中没有涉及本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：加盟合同终止后继续使用商标；commercial_scale_signal=0：无具体数量或金额数据。",
+      "extraction_evidence": "被告曾经作为原告的加盟商，在加盟合同期满后未经原告许可授权，擅自使用相关标识；文中未提及；在加盟合同期满后未经原告许可授权，擅自使用'北京老铺烤鸭'等商业标识；文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:56:00",
+    "source": {
+      "corpus_name": "stage2_structured",
+      "folder_id": "48",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\48.json",
+      "record_index": 2,
+      "record_key": "5ca4b6693195f5b864aa",
+      "origin_filename": "浙江红蜻蜓鞋业股份有限公司与朱某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)陕**民初1061号"
+    },
+    "extracted": {
+      "case_number": "(2**7)陕**民初1061号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "浙江红蜻蜓鞋业股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事终端销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中未提供侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：被告朱某系陕西省××区长××号圣荣服装城2楼4-30号的个体工商户；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  }
+]

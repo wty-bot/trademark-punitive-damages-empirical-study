@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:57:47",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "22",
+    "source_json_path": "data\\stage2_structured\\22.json",
+    "record_index": 3,
+    "record_key": "e939c85e9acee5f278e9",
+    "origin_filename": "宋某、西安鼎益丰餐饮管理有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)陕**知民初1925号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初1925号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "南京虎虎生风餐饮管理有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：鼎益丰公司作为授权方，经营品牌并授权加盟店使用侵权标识，属于品牌经营方；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：原告于2020年6月12日发送停止侵权通知函，但XX店在2020年6月24日仍使用侵权标识，属于通知后继续侵权；scale=99：无具体数量或金额数据判断规模化经营；legal_source_defense=2：法院采信XX店的合法来源抗辩。",
+    "extraction_evidence": "被告角色：鼎益丰公司认可XX店系其加盟店，且认可曾自行开店经营，故其授权并使用被诉侵权标识的行为；行政处罚：文中未提及；重复侵权：2020年6月12日，原告向XX店发送《关于停止侵权的通知函》；2020年6月24日，原告发现被告XX店在门头店招使用标识；经营规模：文中未提及。"
+  }
+}

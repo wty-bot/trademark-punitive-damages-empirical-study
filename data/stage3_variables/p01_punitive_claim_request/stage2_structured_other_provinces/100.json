@@ -1,0 +1,89 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:21:17",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "100",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\100.json",
+      "record_index": 0,
+      "record_key": "b3fabd97ee2fcf4dfc90",
+      "origin_filename": "原告德尔未来科技控股集团股份有限公司与被告武汉市东西湖红仁地板经营部、被告刘某、被告湖北博威木业有限公司侵害商标权及不正当竞争纠纷一案民事----.docx",
+      "case_number": "(2017)鄂01民初3571号"
+    },
+    "extracted": {
+      "case_number": "(2017)鄂01民初3571号",
+      "punitive_claimed": 1,
+      "punitive_claim_source": "plaintiff_claims",
+      "punitive_claim_clarity": "implicit_reference",
+      "punitive_claim_text": "属于商标法第六十三条规定的‘恶意侵犯商标专用权，情节严重’的情形，应适用商标法中的惩罚性赔偿。",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "人民币3037905元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=1(Condition 1.3: 原告引用商标法第六十三条请求适用惩罚性赔偿)；来源=plaintiff_claims；清晰度=implicit_reference；金额=无；基数=无；倍数=无",
+      "claim_evidence": "属于商标法第六十三条规定的‘恶意侵犯商标专用权，情节严重’的情形，应适用商标法中的惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:21:19",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "100",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\100.json",
+      "record_index": 1,
+      "record_key": "d6e6e5d1833d95c2dd5f",
+      "origin_filename": "希杰（青岛）食品有限公司与武某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)鄂**民初3682号"
+    },
+    "extracted": {
+      "case_number": "(2**7)鄂**民初3682号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿原告因侵权行为所造成的经济损失及制止侵权行为所支出的合理开支共计5万元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=0 (Condition 1.4: 原告未主张惩罚性赔偿)；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p01_punitive_claim_request",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 01:21:33",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "100",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\100.json",
+      "record_index": 2,
+      "record_key": "bc90e4f212a1264a2e93",
+      "origin_filename": "希杰（青岛）食品有限公司与武汉市洪山区祥和鼎盛食品商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)鄂**民初3680号"
+    },
+    "extracted": {
+      "case_number": "(2**7)鄂**民初3680号",
+      "punitive_claimed": 0,
+      "punitive_claim_source": "none",
+      "punitive_claim_clarity": "none",
+      "punitive_claim_text": "",
+      "claimed_punitive_amount_raw": "",
+      "claimed_punitive_base_raw": "",
+      "claimed_punitive_multiplier_raw": "",
+      "claimed_total_compensation_raw": "赔偿原告因侵权行为所造成的经济损失及制止侵权行为所支出的合理开支共计5万元",
+      "claim_includes_reasonable_expenses": 1,
+      "claim_reason": "是否主张=否，适用规则1.4；来源=none；清晰度=none；金额=无；基数=无；倍数=无",
+      "claim_evidence": "文中未提及"
+    }
+  }
+]

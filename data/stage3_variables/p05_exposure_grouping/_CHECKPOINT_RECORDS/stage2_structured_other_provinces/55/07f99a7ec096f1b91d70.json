@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:07:58",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "55",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\55.json",
+    "record_index": 8,
+    "record_key": "07f99a7ec096f1b91d70",
+    "origin_filename": "某某公司1与某某公司2等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)沪****民初18511号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初18511号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "上述9款产品交易成功的销售总金额为368,591.48元；2015年至2018年涉及商品为变频器、软起动器、软启动、软起动柜的开票金额合计2,844,051.90元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某公司14",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告某某公司15系侵权产品的生产者、制造商；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；commercial_scale_signal=1：数据显示开票金额达数百万元且官网宣传显示规模化经营。",
+    "extraction_evidence": "被告角色：某某公司15系被诉侵权产品上标注的生产商；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：某某公司15官网宣称“占地面积2万多平，生产变频器、自动化设备、高低压电气等100多个品牌、600多个规格的产品”。"
+  }
+}

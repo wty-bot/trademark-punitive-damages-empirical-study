@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:42:28",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "127",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\127.json",
+    "record_index": 23,
+    "record_key": "d51713063a8c74c9c95d",
+    "origin_filename": "贾恩尼弗塞斯有限责任公司、广州帕宾贸易有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初21601号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初21601号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "贾恩尼弗塞斯有限责任公司",
+    "extraction_reason": "defendant_role=source_or_controller:法院确认被告生产销售侵权商品；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；quantified_data_present=0:无具体侵权经营数据；commercial_scale_signal=99:无数据无法判断规模化；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：被控侵权商品是被告帕宾公司所生产、销售的事实；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+  }
+}

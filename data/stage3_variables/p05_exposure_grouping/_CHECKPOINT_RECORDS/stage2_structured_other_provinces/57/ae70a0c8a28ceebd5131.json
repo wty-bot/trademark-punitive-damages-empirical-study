@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:13:04",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "57",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\57.json",
+    "record_index": 19,
+    "record_key": "ae70a0c8a28ceebd5131",
+    "origin_filename": "科德宝清洁用品贸易（上海）有限公司与德澳生活用品（上海）有限公司等侵害商标权纠纷,----不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2021)沪****民初16042号"
+  },
+  "extracted": {
+    "case_number": "(2021)沪****民初16042号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "淘宝公司对此提供了涉案的“德澳家居馆”网店2018年9月2日至2021年9月2日期间其中相关19件商品的销售总金额，共计290,000余元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "科德宝清洁用品贸易（上海）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告德澳公司委托生产侵权产品，是侵权商品来源；admin_or_criminal=0：行政处罚针对案外人世湾易商贸公司，非本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文书中提供销售总金额数据；commercial_scale_signal=1：销售金额290,000余元，显示规模化经营",
+    "extraction_evidence": "被告角色：涉案店铺经销和宣传的相关家居清洁用品的亦主要为德澳公司委托生产的相关产品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：销售总金额共计290,000余元。"
+  }
+}

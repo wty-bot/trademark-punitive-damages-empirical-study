@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:49:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "79",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\79.json",
+    "record_index": 20,
+    "record_key": "eff9eb0c5c3946a6e081",
+    "origin_filename": "范斯公司与瑞安市健耐鞋业有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)浙****民初12128号"
+  },
+  "extracted": {
+    "case_number": "(2019)浙****民初12128号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查获假冒“VANS”品牌的胶鞋3600双，经评估总价值为49320元；查获假冒“VANS”品牌的胶鞋1120双，计经营额为15344元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "范斯公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是侵权商品的生产者；admin_or_criminal=1：文书中明确提到针对本案被告的行政处罚和刑事判决；repeat_or_post_notice=1：被告在刑事处罚和行政处罚后继续销售侵权产品；commercial_scale_signal=1：查获假货数量超过500件，显示规模化经营。",
+    "extraction_evidence": "被告角色：健耐公司承接生产1万双假冒“VANS”品牌胶鞋的订单；行政处罚：瑞安市市场监督管理局作出行政处罚决定书；重复侵权：被告经刑事处罚后又行政处罚，仍在阿里巴巴网站开设网店销售侵权产品；经营规模：查获假冒胶鞋3600双和1120双。"
+  }
+}

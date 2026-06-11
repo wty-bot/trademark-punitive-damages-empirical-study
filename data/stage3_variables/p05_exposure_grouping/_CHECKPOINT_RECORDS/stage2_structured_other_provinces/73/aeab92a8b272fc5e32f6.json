@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:37:12",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "73",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\73.json",
+    "record_index": 11,
+    "record_key": "aeab92a8b272fc5e32f6",
+    "origin_filename": "小米科技有限责任公司、小米通讯技术有限公司与中山奔腾电器有限公司、中山独领风骚生活电器有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**8)苏**民初3207号"
+  },
+  "extracted": {
+    "case_number": "(2**8)苏**民初3207号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告中山奔腾公司在京东网开设的索菲亚生活电器旗舰店销售35535台，销售总额13836546.66元；被告独领风骚公司在淘宝网开设的Beves奔腾电器官方店销售22872单、41217台，销售总额6499201.67元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "小米科技有限责任公司、小米通讯技术有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:被告中山奔腾公司制造、销售侵权产品；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知后继续侵权证据；quantified_data_present=1:文中有具体销售额和数量数据；commercial_scale_signal=1:销售额数千万，显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：'被告中山奔腾公司制造、销售的电磁炉、电饭煲等产品'；行政处罚：'文中未提及'；重复侵权：'文中未提及'；经营规模：'被告中山奔腾公司在京东网开设的索菲亚生活电器旗舰店销售35535台，销售总额13836546.66元'。"
+  }
+}

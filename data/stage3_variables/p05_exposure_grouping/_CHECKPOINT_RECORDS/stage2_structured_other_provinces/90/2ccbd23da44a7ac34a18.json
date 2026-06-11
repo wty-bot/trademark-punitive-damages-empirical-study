@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:50:16",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "90",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+    "record_index": 10,
+    "record_key": "2ccbd23da44a7ac34a18",
+    "origin_filename": "某某体育有限公司与严某信、黄某敏侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)鲁****民初10615号"
+  },
+  "extracted": {
+    "case_number": "(2021)鲁****民初10615号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查获假冒阿迪达斯、耐克、安德玛、某某等品牌运动鞋共767双、运动服17577件。经物价鉴定，涉案物品价值共计人民币580374元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某某体育有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营服装店和仓库销售假冒商品，未显示为生产者或供货源；admin_or_criminal=1：文书中提到刑事判决针对本案被告；admin_criminal_same_defendant=1：刑事判决明确针对严某信、黄某敏；repeat_or_post_notice=0：文书中未记载重复侵权或通知后继续侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文书中提及查扣物品数量和价值；commercial_scale_signal=1：查扣物品数量大，显示规模化经营；scale_detail_raw：摘录原文；legal_source_defense=0：被告未作答辩，未提出抗辩；plaintiff_name_raw：某某体育有限公司。",
+    "extraction_evidence": "被告角色：'严某信、黄某敏在即墨市服装市场B区沿街门市1楼09号、10号经营大世界服装店，并在即墨市小商品新城租赁312-9、312-12、312-15号仓库存放货物。'；行政处罚或刑事关联：'山东省青岛市即墨区人民法院判决严某信、黄某敏犯销售假冒注册商标的商品罪'；重复侵权：文中未提及；经营规模：'查获假冒阿迪达斯、耐克、安德玛、某某等品牌运动鞋共767双、运动服17577件。经物价鉴定，涉案物品价值共计人民币580374元。'"
+  }
+}

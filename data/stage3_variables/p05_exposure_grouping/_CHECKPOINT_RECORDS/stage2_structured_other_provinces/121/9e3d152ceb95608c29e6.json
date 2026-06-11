@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:30:52",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "121",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\121.json",
+    "record_index": 16,
+    "record_key": "9e3d152ceb95608c29e6",
+    "origin_filename": "荣耀终端有限公司、新乡市辉帆贸易有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初1395号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初1395号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "已售300+件、已售29件、已售56件，销售额约2.5万元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "荣耀终端有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在淘宝特价版平台开设店铺销售手机后盖，是电商经营者，经营规模不明；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；commercial_scale_signal=0：数据显示销售额约2.5万元，未达到规模化经营标准。",
+    "extraction_evidence": "被告在淘宝特价版平台所开设的“imobile辉帆专卖店”中销售手机后盖；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：“已售300+件”、“销售额约2.5万元”。"
+  }
+}

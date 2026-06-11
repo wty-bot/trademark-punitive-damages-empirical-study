@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:14:46",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "111",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\111.json",
+    "record_index": 2,
+    "record_key": "bffc0e3a4b0f7465338a",
+    "origin_filename": "中粮集团有限公司与七某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)甘****民初1068号"
+  },
+  "extracted": {
+    "case_number": "(2020)甘****民初1068号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 99,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营便利店，从事小规模零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：数据显示为小额零售，仅购买一瓶酒；legal_source_defense=99：被告提出合法来源抗辩但法院未明确评价。",
+    "extraction_evidence": "defendant_role：前往被告所经营的便利店；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：购买了一瓶“长城解百纳干红葡萄酒”；legal_source_defense：被告辩称：酒是供货方供的，就算假酒，应该去追供货方的责任，不应该向我们主张权利。"
+  }
+}

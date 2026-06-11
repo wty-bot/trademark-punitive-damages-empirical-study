@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:59:53",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "87",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\87.json",
+    "record_index": 1,
+    "record_key": "5d040d75c18a31e47348",
+    "origin_filename": "广州市花亦浓贸易有限公司与分宜县歆茗服饰有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)赣**民初181号"
+  },
+  "extracted": {
+    "case_number": "(2019)赣**民初181号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 被告是京东商城电商经营者，经营规模不明；admin_or_criminal=0: 文书中未提及行政处罚或刑事关联；repeat=1: 原告称被告收到通知后继续侵权；scale=99: 无数据，无法判断",
+    "extraction_evidence": "defendant_role: 被告开设在京东商城的‘歆茗服饰专营店’店铺销售；admin_or_criminal: 文中未提及；repeat: 原告称被告置之不理，继续从事侵犯原告注册商标的违法行为；scale: 文中未提及"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:40:36",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "75",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\75.json",
+    "record_index": 8,
+    "record_key": "78e7058e67d3b13bab0f",
+    "origin_filename": "广东菲安妮皮具股份有限公司、杨志蛟等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)浙****民初879号"
+  },
+  "extracted": {
+    "case_number": "(2024)浙****民初879号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "累计评论97，交易成功8；已售37；已售26",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "A公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告杨某某是淘宝店铺终端销售者；admin_or_criminal=0:文书中无行政处罚或刑事关联；repeat_or_post_notice=1:原告投诉后被告继续侵权；scale=0:数据显示为小额零售。",
+    "extraction_evidence": "被告角色：注册经营者：杨某某；重复侵权：原告还向被告B公司投诉，但被告杨某某并未停止其侵权行为；经营规模：累计评论97，交易成功8；已售37；已售26。"
+  }
+}

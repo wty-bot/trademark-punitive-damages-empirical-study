@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:22:26",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "62",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\62.json",
+    "record_index": 14,
+    "record_key": "1450a128ffb64da952d8",
+    "origin_filename": "马某;上海某有限公司;李某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)冀****知民初1296号"
+  },
+  "extracted": {
+    "case_number": "(2025)冀****知民初1296号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查获假冒的牌鞋油成品10800支、“金鸡”牌鞋油铝管55000支、“金鸡”牌鞋油外包装盒97500个、鞋油膏600公斤；查获假冒的牌膏体鞋油348箱，共计83520支。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "上海某有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 文书明确李某在住处制造假冒鞋油；admin_or_criminal=1: 文书提及对李某的行政处罚和不起诉决定；repeat_or_post_notice=1: 法院认定李某重复侵权；quantified_data_present=1: 文书有具体侵权数量数据；commercial_scale_signal=1: 数量显示规模化经营；legal_source_defense=1: 被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "被告角色：“李某在某村其家中制造假冒的鞋油”；行政处罚：“某县人民检察院作出不起诉决定书，决定对李某不起诉”；重复侵权：“被告李某存在重复、恶意侵权的情节”；经营规模：“查获假冒的牌鞋油成品10800支、“金鸡”牌鞋油铝管55000支、鞋油膏600公斤”。"
+  }
+}

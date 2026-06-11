@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:45:59",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "5",
+    "source_json_path": "data\\stage2_structured\\5.json",
+    "record_index": 13,
+    "record_key": "6146419653ce5765ebb9",
+    "origin_filename": "西安朗驹酒业有限公司、王某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)陕****民初11785号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****民初11785号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "财物清单显示有6瓶52°500ml剑南春白酒。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "四川绵竹剑南春酒厂有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告为公司，文书中未明确其为生产者或终端零售个体户；admin_or_criminal=1：文书提及针对本案被告的行政强制措施决定书；repeat=0：文书中无重复侵权或通知后继续侵权的证据；scale=0：查扣6瓶为小额零售数据。",
+    "extraction_evidence": "被告角色：\"被告朗驹酒业公司销售行为属于侵害原告注册商标专用权的行为\"；行政处罚：\"西安市莲湖区市场监督管理局对朗驹酒业公司作出《西安市莲湖区市场监督管理局实施行政强制措施决定书》\"；重复侵权：文中未提及；经营规模：\"财物清单显示有6瓶52°500ml剑南春白酒。\""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:06:53",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "32",
+    "source_json_path": "data\\stage2_structured\\32.json",
+    "record_index": 23,
+    "record_key": "37ff570d68c3a3d06db8",
+    "origin_filename": "香奈儿股份有限公司与刘某,陕西丹尼尔市场股份有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**民初400号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**民初400号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "香奈儿股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 刘某是个体工商户从事小规模终端销售；admin_or_criminal=0: 文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1: 原告发送律师函后被告继续侵权；quantified_data_present=0: 文书中无具体经营数据；commercial_scale_signal=0: 无规模化经营数据",
+    "extraction_evidence": "被告角色: 被告刘某通过位于西安市XX路XX路XX广场内负二层西区58号商铺长期从事销售假冒原告涉案注册商标的商品。; 行政处罚: 文中未提及。; 重复侵权: 2019年2月15日，原告委托代理人向丹尼尔公司发出律师函，此后发现涉案商铺继续销售假冒原告注册商标的商品。; 经营规模: 文中未提及。"
+  }
+}

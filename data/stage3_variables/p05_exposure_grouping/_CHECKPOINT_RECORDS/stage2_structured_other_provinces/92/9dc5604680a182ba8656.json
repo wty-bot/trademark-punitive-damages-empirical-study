@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:53:51",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "92",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+    "record_index": 10,
+    "record_key": "9dc5604680a182ba8656",
+    "origin_filename": "山东福胶集团东阿镇阿胶有限公司与吴某商标权侵权纠纷一审民事----.docx",
+    "case_number": "(2015)济民三初字第666号"
+  },
+  "extracted": {
+    "case_number": "(2015)济民三初字第666号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "共计480盒，货值75600元。被告人吴某收取了销售假冒福胶东阿镇阿胶公司生产的“福牌”阿胶货款共55200元，还有价值20400元的“福牌”阿胶被扣押。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "山东福胶集团东阿镇阿胶有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是自然人销售假冒阿胶，从事销售行为；admin_or_criminal=1：文书中提到针对被告的刑事判决；repeat_or_post_notice=1：有针对本案被告的另案刑事判决涉及同一商标；quantified_data_present=1：文中有具体数量和金额数据；commercial_scale_signal=0：数据未显示规模化经营。",
+    "extraction_evidence": "被告角色：销售假冒福胶东阿镇阿胶公司生产的“福牌”阿胶；行政处罚：被告吴某因涉嫌犯销售假药罪被刑事拘留并判处有期徒刑；重复侵权：刑事案件中涉及假冒“福牌”阿胶产品使用与涉案商标相同的标识；经营规模：共计480盒，货值75600元。"
+  }
+}

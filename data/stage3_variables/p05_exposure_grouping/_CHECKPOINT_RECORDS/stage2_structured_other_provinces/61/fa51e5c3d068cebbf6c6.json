@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:20:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "61",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\61.json",
+    "record_index": 14,
+    "record_key": "fa51e5c3d068cebbf6c6",
+    "origin_filename": "福州市稻花香米业集团有限责任公司与江陵县天丰米业股份有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)渝****民初1172号"
+  },
+  "extracted": {
+    "case_number": "(2021)渝****民初1172号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "福州市稻花香米业集团有限责任公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告天丰公司是侵权商品生产者；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告天丰公司在前案判决后继续侵权；quantified_data_present=0：无侵权行为具体数量或金额数据",
+    "extraction_evidence": "被告角色：'被告天丰公司生产、销售侵害原告注册商标专用权的大米'；重复侵权：'在德城区人民法院判决后，该被告不仅未采取有效措施停止侵权行为，仍不断生产、销售侵权商品'；行政处罚：文中未提及；经营规模：文中未提及"
+  }
+}

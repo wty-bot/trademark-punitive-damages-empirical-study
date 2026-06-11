@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:44:56",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "129",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\129.json",
+    "record_index": 5,
+    "record_key": "f26bb5c0626e3e31168f",
+    "origin_filename": "广东万和新电气股份有限公司、咸某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初5002号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初5002号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "累计评论353，交易成功37（30天内已售出45件，其中交易成功37件），库存10254件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东万和新电气股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告咸某为个体工商户，通过淘宝网店销售商品，属于终端零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat=1：文中原告指出经营者陈秀在另案中已被判决侵权，本案中继续侵权，构成重复侵权；scale=1：文书中库存10254件等数据显示规模化经营。",
+    "extraction_evidence": "被告角色：\"淘宝网店展示销售有一款热水器\"；行政处罚：文中未提及；重复侵权：\"其经营者陈秀曾被原告起诉，案号为（2020）粤0604民初10669号，该案作出判决后被告仍实施涉案侵权行为\"；经营规模：\"累计评论353，交易成功37（30天内已售出45件，其中交易成功37件），库存10254件。\""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:54:59",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "83",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+    "record_index": 17,
+    "record_key": "a25f3f78e286ba0359a3",
+    "origin_filename": "智盾科技（福州）有限公司、南平市延平区芯可可茶庄等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)闽**民初586号"
+  },
+  "extracted": {
+    "case_number": "(2021)闽**民初586号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "智盾科技（福州）有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事小规模终端零售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中没有侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role证据：“芯可可茶庄于2011年3月1日注册成立，为个体工商户，经营范围包括零售预包装食品（茶叶）”；“联禾便利店于2013年11月14日注册成立，为个体工商户，经营范围包括预包装食品销售”；其他字段证据：文中未提及。"
+  }
+}

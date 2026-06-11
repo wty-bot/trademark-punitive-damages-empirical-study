@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:04:54",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "53",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\53.json",
+    "record_index": 19,
+    "record_key": "45a4ea6292d161fe88a2",
+    "origin_filename": "香奈儿股份有限公司与天津市和平区姿玛箱包店、宫魁侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**8)津**民初460号"
+  },
+  "extracted": {
+    "case_number": "(2**8)津**民初460号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "香奈儿股份有限公司（CHANEL）",
+    "extraction_reason": "defendant_role=terminal_seller：姿玛箱包店为终端零售销售者；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告发送律师函后侵权行为继续；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：数据未显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role：'姿玛箱包店确认上述两件被诉侵权产品为其销售'；repeat_or_post_notice：'2015年11月27日...寄送了要求制止侵犯注册商标专用权行为的律师函'和'2016年5月12日...再次来到涉案商铺进行公证取证'；其他字段：文中未提及"
+  }
+}

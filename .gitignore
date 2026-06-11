@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Output and logs
+*.log
+*.tmp
+*.bak
+
+# Office temporary files
+~$*.doc
+~$*.docx
+~$*.xls
+~$*.xlsx
+~$*.ppt
+~$*.pptx
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local agent config and scratch files may contain MCP tokens or API keys.
+.codex/
+.claude/
+.codegraph/
+
+# Keep generated analysis outputs reviewable by default.
+# Add project-specific ignored output subdirectories later if files become too large.
+
+# Runtime checkpoints and probe outputs
+data/stage3_variables_probe/
+data/stage3_variables/**/_RERUN_BACKUP_*/
+output/logs/
+output/probes/
+*.cache
+*.temp

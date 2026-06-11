@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 0,
+      "record_key": "7fcc65697e8be93638e1",
+      "origin_filename": "上海利得利餐饮管理合伙企业、聊某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁****民初2687号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初2687号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "月销量为651",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "上海利得利餐饮管理合伙企业",
+      "extraction_reason": "defendant_role=terminal_seller：被告系个体工商户，经营范围为餐饮服务，在饿了么APP经营店铺；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat=0：文书中未提及重复侵权或通知后继续侵权；scale=0：月销量651未达到规模化经营标准。",
+      "extraction_evidence": "被告角色：被告系个体工商户，成立于2019年5月21日，经营范围为餐饮服务。经营规模：月销量为651。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:06",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 1,
+      "record_key": "25dfe7b831ab7d45ad2b",
+      "origin_filename": "北京惟阅空间文化有限公司、惠民县洪军图书经营中心侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁****民初1241号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初1241号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京惟阅空间文化有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是从事图书零售的个体工商户；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的证据；quantified_data_present=0：文书中无具体侵权数量或金额数据；commercial_scale_signal=0：无数据或数据不足显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：洪军图书经营中心为个体工商户，经营范围，图书、报刊、音像制品销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:15",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 2,
+      "record_key": "edfa9c846b10da399d92",
+      "origin_filename": "山东天天食尚餐饮管理有限公司、樊某等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁**民初159号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁**民初159号",
+      "defendant_role": "unknown",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山东天天食尚餐饮管理有限公司、樊某",
+      "extraction_reason": "defendant_role=unknown：被告信息未提及；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知；quantified_data_present=0：文中未提及具体数量或金额数据；commercial_scale_signal=99：无数据无法判断；legal_source_defense=0：文中未提及合法来源抗辩",
+      "extraction_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:38",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 3,
+      "record_key": "200c79f37fdb77f784ea",
+      "origin_filename": "山东茂施生态肥料有限公司、山东京茂控施生物有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2**1)鲁**民初423号"
+    },
+    "extracted": {
+      "case_number": "(2**1)鲁**民初423号",
+      "defendant_role": "unknown",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山东茂施生态肥料有限公司",
+      "extraction_reason": "defendant_role=unknown：文书中未明确描述被告在生产、销售侵权商品中的角色，侵权行为为企业名称使用商标；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无被告侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:23",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 4,
+      "record_key": "1931488175ed65fa6ae9",
+      "origin_filename": "山东茂施生态肥料有限公司、青岛茂施肥业有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2**1)鲁**民初351号"
+    },
+    "extracted": {
+      "case_number": "(2**1)鲁**民初351号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "仅生产和销售了20吨",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "山东茂施生态肥料有限公司",
+      "extraction_reason": "defendant_role=source_or_controller:被告辩称从事生产和销售化肥；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1:被告陈述生产和销售20吨；commercial_scale_signal=99:数据模糊，无法判断是否规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role:被告辩称仅生产和销售了20吨；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；quantified_data_present:被告辩称仅生产和销售了20吨"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:32",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 5,
+      "record_key": "2495fab79655e13a44e4",
+      "origin_filename": "广西柳工机械股份有限公司、山东乾装机械制造有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)鲁**民初1878号"
+    },
+    "extracted": {
+      "case_number": "(2020)鲁**民初1878号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "原告主张年产量100台较为合理；销售人员认可ZL932装载机零售价为35000元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广西柳工机械股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告是制造公司，生产装载机；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告关联公司曾被诉并调解，被告继续使用类似标识，构成重复侵权；quantified_data_present=1：文书中提到年产量100台和单价35000元；commercial_scale_signal=1：年产量100台、销售额350万，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告山东乾装、莱州辰宇作为生产装载机产品的专业企业；文中未提及针对本案被告的行政处罚；在（2017）鲁06民初24号案件中，广西柳工集团有限公司已经起诉莱州柳工机械有限公司侵害原告商标权的相关行为并调解赔偿相关损失，而被告继续使用莱州柳工机械有限公司拼音首字母一致的LZLG标识以及“liugongjixie”域名；原告主张年产量100台较为合理；销售人员认可ZL932装载机零售价为35000元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:34",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 6,
+      "record_key": "9e8fef92af8444019a3d",
+      "origin_filename": "德盈商贸（深圳）有限公司、温岭市小浣熊鞋业有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁****民初637号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初637号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "德盈商贸（深圳）有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院认定被告小浣熊公司是涉案商品的生产者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为具体数量或金额数据；commercial_scale_signal=99：无数据判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：文中“应认定被告小浣熊公司是系涉案商品的生产者”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:40",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 7,
+      "record_key": "6f3fdc47763d3dcb008b",
+      "origin_filename": "斐乐体育有限公司、枣庄市思特博贸易有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁**民初517号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁**民初517号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "被告向霍尔果斯海关申报出口400条带有“FILA”标识的男士内裤",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "斐乐体育有限公司",
+      "extraction_reason": "defendant_role=source_or_controller:被告申报出口侵权商品，是供货来源；admin_or_criminal=1:有行政处罚决定书；repeat_or_post_notice=0:无重复侵权记载；quantified_data_present=1:有具体数量400条；commercial_scale_signal=0:数量未达规模化标准；legal_source_defense=0:被告未提出抗辩",
+      "extraction_evidence": "被告向霍尔果斯海关申报出口400条带有“FILA”标识的男士内裤；霍尔果斯海关作出行政处罚决定书，认定侵权并处罚；文中未提及重复侵权；经营规模数据为出口400条"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:48",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 8,
+      "record_key": "1e1b4022a5dd9861101a",
+      "origin_filename": "杭州优溪味餐饮管理有限公司、必普电子商务集团股份有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁****民初5891号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初5891号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "涉案期间共点击66次",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "杭州优溪味餐饮管理有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告是电子商务集团，经营网上销售，侵权行为是设置关键词，经营规模不明；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文中无重复侵权或通知后继续侵权记载；quantified_data_present=1:文中有点击次数66次数据；commercial_scale_signal=0:点击次数少，未显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role:必普公司成立于2013年1月21日，企业类型为其他股份有限公司（非上市），注册资本5000万元，经营范围为：网上销售：酒店用品，企业管理咨询、餐椅企业管理咨询等；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；scale:涉案期间共点击66次"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:49:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 9,
+      "record_key": "9a3a6879269df033b106",
+      "origin_filename": "杭州老板电器股份有限公司、深圳高端厨卫老板电器有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁**民初91号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁**民初91号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "部分型号吸油烟机的销售总数最低为12万台，燃气灶的销售总数最低为14万台；吸油烟机单价1258元、燃气灶单价538元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "杭州老板电器股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院认定被告深圳老板公司系被控侵权产品的生产者；admin_or_criminal=1：文书中提到中工商处字【2017】第7号行政处罚决定书针对被告中山思念公司；repeat_or_post_notice=0：文书中无相关记载；scale=1：文书中有销售数量12万台、14万台等数据。",
+      "extraction_evidence": "被告角色：法院查明部分“可以确认被告深圳老板公司系被控侵权产品的生产者”；行政处罚：“中工商处字【2017】第7号中山市工商行政管理局经检支队行政处罚决定书，认定本案被告中山思念公司...构成商标侵权，对其处以罚款”；重复侵权：文中未提及；经营规模：“部分型号吸油烟机的销售总数最低为12万台，燃气灶的销售总数最低为14万台”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:16",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 10,
+      "record_key": "2ccbd23da44a7ac34a18",
+      "origin_filename": "某某体育有限公司与严某信、黄某敏侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)鲁****民初10615号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初10615号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "查获假冒阿迪达斯、耐克、安德玛、某某等品牌运动鞋共767双、运动服17577件。经物价鉴定，涉案物品价值共计人民币580374元。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "某某体育有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告经营服装店和仓库销售假冒商品，未显示为生产者或供货源；admin_or_criminal=1：文书中提到刑事判决针对本案被告；admin_criminal_same_defendant=1：刑事判决明确针对严某信、黄某敏；repeat_or_post_notice=0：文书中未记载重复侵权或通知后继续侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文书中提及查扣物品数量和价值；commercial_scale_signal=1：查扣物品数量大，显示规模化经营；scale_detail_raw：摘录原文；legal_source_defense=0：被告未作答辩，未提出抗辩；plaintiff_name_raw：某某体育有限公司。",
+      "extraction_evidence": "被告角色：'严某信、黄某敏在即墨市服装市场B区沿街门市1楼09号、10号经营大世界服装店，并在即墨市小商品新城租赁312-9、312-12、312-15号仓库存放货物。'；行政处罚或刑事关联：'山东省青岛市即墨区人民法院判决严某信、黄某敏犯销售假冒注册商标的商品罪'；重复侵权：文中未提及；经营规模：'查获假冒阿迪达斯、耐克、安德玛、某某等品牌运动鞋共767双、运动服17577件。经物价鉴定，涉案物品价值共计人民币580374元。'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:15",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 11,
+      "record_key": "1cdb5e982a94da0dcc0e",
+      "origin_filename": "某某体育有限公司与陈某东侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)鲁****民初10610号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初10610号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 1,
+      "scale_detail_raw": "查获并扣押耐克运动鞋4663双、阿迪达斯运动鞋1672双、新百伦运动鞋222双、斐乐运动鞋287双...涉案物品价值人民币385115元",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "某某体育有限公司",
+      "extraction_reason": "defendant_role=terminal_seller: 被告是自然人销售者，文书中仅描述其销售假冒商品，未提及生产或供货来源；admin_or_criminal=1: 文书明确提及针对本案被告的刑事判决；repeat_or_post_notice=1: 刑事判决为同一商标的另案生效判决；quantified_data_present=1: 有具体查获数量和涉案金额；commercial_scale_signal=1: 查扣假货数量远超500件，金额显示规模化经营",
+      "extraction_evidence": "被告角色: \"陈某东明知购买的是假冒...运动鞋的情况下仍对外销售\"；刑事关联: \"后山东省青岛市即墨区人民法院判决陈某东犯销售假冒注册商标的商品罪\"；重复侵权: \"生效（2019）鲁0282刑初558号刑事判决载明\"；经营规模: \"查获并扣押耐克运动鞋4663双...涉案物品价值人民币385115元\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:12",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 12,
+      "record_key": "7dabf8ba12535b7a239b",
+      "origin_filename": "汉庭星空（上海）酒店管理有限公司、诸城汉庭酒店有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁**民初211号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁**民初211号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "汉庭星空（上海）酒店管理有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear:被告是公司经营酒店，使用商标在宣传中，角色非生产者或典型零售；admin_or_criminal=0:文中无行政处罚或刑事记载；repeat_or_post_notice=1:通知后继续侵权；quantified_data_present=0:无侵权经营数据；commercial_scale_signal=99:无数据无法判断；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: 被告经营场所的门店招牌有“诸城汉庭”、门店外墙上有“诸城汉庭酒店”字样；admin_or_criminal: 原告曾于2019年就被告侵权事宜向当地工商部门进行举报，工商口头答复认定被告侵权并构成不正当竞争；repeat_or_post_notice: 被告经原告和工商部门通知后，仍继续实施侵权行为；quantified_data_present: 文中未提及侵权行为具体数量或金额数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 13,
+      "record_key": "5b89e7c3047bdc602b75",
+      "origin_filename": "湖北周黑鸭企业发展有限公司、东某侵害商标权纠纷民事一审民事----(1).docx",
+      "case_number": "(2021)鲁****民初1715号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初1715号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "湖北周黑鸭企业发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告经营玉兰熟食店，经营范围为食品销售，个体工商户小规模零售；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续证据；quantified_data_present=0:文书中无侵权行为具体数量或金额数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=0:被告未作答辩，未提出合法来源抗辩",
+      "extraction_evidence": "被告经营玉兰熟食店，经营范围为食品销售；文中未提及行政处罚、重复侵权或经营规模数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:07",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 14,
+      "record_key": "83350d1abe9041728007",
+      "origin_filename": "湖北周黑鸭企业发展有限公司、东某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁****民初1693号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初1693号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "湖北周黑鸭企业发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为零售熟食店，经营范围为零售散装食品；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat=0：无重复侵权或通知后继续侵权证据；scale=0：无具体经营数据，被告为小规模零售",
+      "extraction_evidence": "被告角色：苏记熟食店成立日期为2011年6月9日，经营范围为零售散装食品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:02",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 15,
+      "record_key": "c5266c6ba81d18ab6328",
+      "origin_filename": "湖北周黑鸭企业发展有限公司、山东全福元商业集团有限责任公司全福元张建桥店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁**民初286号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁**民初286号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "湖北周黑鸭企业发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是终端销售门店，经营范围为销售食品，无生产或供货描述；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据可判断规模化经营。",
+      "extraction_evidence": "被告经营场所内有与原告第6716524、7936086商标近似的“武汉黑鸭”的文字及图形标识。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:15",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 16,
+      "record_key": "5881b2183c5db2c4e0de",
+      "origin_filename": "湖北周黑鸭企业发展有限公司、广饶经济开发区小姜熟食店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁****民初1694号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初1694号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "湖北周黑鸭企业发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是熟食店，从事小规模零售销售；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续的记载；quantified_data_present=0:文书中无具体数量或金额数据；commercial_scale_signal=99:因无数据无法判断规模化经营；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: 小姜熟食店未经湖北周黑鸭许可而假冒湖北周黑鸭注册商标的行为；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 文中未提及；legal_source_defense: 文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:17",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 17,
+      "record_key": "e5f271dc1f8545f268ed",
+      "origin_filename": "湖北周黑鸭企业发展有限公司、海某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鲁****民初268号"
+    },
+    "extracted": {
+      "case_number": "(2022)鲁****民初268号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "湖北周黑鸭企业发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事现场制售，是终端销售者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；scale=0：无具体经营数据，无规模化经营信号；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告角色：被告成立于2019年7月29日，系个体工商户，经营范围为现场制售烤鸭、熟食；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：被告辩称其从海阳市糖糖鸭脖店进货，刚开始不知道是侵权。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:33",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 18,
+      "record_key": "36c8a33adf13bd74da75",
+      "origin_filename": "湖北周黑鸭企业发展有限公司、胶某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁****民初14672号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初14672号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "湖北周黑鸭企业发展有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是终端零售个体户，销售散装卤制品；admin_or_criminal=0：文中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为本身的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "被告销售散装卤制品过程中使用带有“图形＋周黑鸭＋ＺＨＯＵＨＥＩＹＡ”标识的包装袋；文中未提及行政处罚；文中未提及重复侵权；文中未提及经营规模数据；被告称其店内使用的包装袋系通过淘宝网从怀宁县高河镇顺成塑业处购买，并提供网购记录等予以证明"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:35",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 19,
+      "record_key": "736d32c930aa4c14236c",
+      "origin_filename": "潍柴动力股份有限公司、张某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鲁****知民初99号"
+    },
+    "extracted": {
+      "case_number": "(2022)鲁****知民初99号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "潍柴动力股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是小本经销商，从事终端销售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据，无法判断；legal_source_defense=1：被告提出合法来源抗辩，但法院未明确采信",
+      "extraction_evidence": "被告角色：答辩人系小本经销商，出售产品非自己制造；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 20,
+      "record_key": "3ed1e8584ac05fabf83f",
+      "origin_filename": "烟台欣和味达美食品有限公司、新泰市兴泰酿造有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鲁**民初61号"
+    },
+    "extracted": {
+      "case_number": "(2022)鲁**民初61号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "烟台欣和味达美食品有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院查明兴泰公司生产销售被控侵权商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：文书提及针对本案被告的多次生效判决；repeat_notice_same_defendant=1：确认重复侵权证据针对本案被告；quantified_data_present=0：文书中无侵权经营数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=直接提取原文",
+      "extraction_evidence": "被告角色：兴泰公司生产销售的被控侵权商品；行政处罚：文中未提及；重复侵权：欣和公司曾于2015年8月20日因侵害商标权及不正当竞争纠纷为由起诉兴泰公司、2018年2月1日欣和公司再次以侵害商标权及不正当竞争纠纷为由在本院起诉兴泰公司、2021年4月13日欣和公司又一次以侵害商标权及擅自使用与他人有一定影响的商品装潢近似的标识纠纷为由在本院起诉兴泰公司；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:39",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 21,
+      "record_key": "526d4472b359a1e7a452",
+      "origin_filename": "胡某、杨灿灿侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鲁****民初2021号"
+    },
+    "extracted": {
+      "case_number": "(2022)鲁****民初2021号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "胡某",
+      "extraction_reason": "defendant_role=terminal_seller：依据被告为个体工商户从事足疗服务；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=99：无数据判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw直接提取。",
+      "extraction_evidence": "被告角色：“济宁市任城区胡世足浴解放路店为个体工商户，经营者杨灿灿”；行政处罚：“文中未提及”；重复侵权：“文中未提及”；经营规模：“文中未提及”。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:43",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 22,
+      "record_key": "55ebdfda2de65197cf20",
+      "origin_filename": "胡某、王天生侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鲁****民初2001号"
+    },
+    "extracted": {
+      "case_number": "(2022)鲁****民初2001号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "胡某",
+      "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户经营者；admin_or_criminal=0:文书中无行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权证据；quantified_data_present=0:无具体经营数据",
+      "extraction_evidence": "被告角色：“济宁市任城区胡世理疗养生馆为个体工商户，经营者王天生”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:49",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 23,
+      "record_key": "237c3fb60a5ae99ae7bd",
+      "origin_filename": "青岛五铢钱网络科技有限公司、北京洁兰雅日化有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁****民初2112号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初2112号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "青岛五铢钱网络科技有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院认定洁兰雅日化公司为生产商，两公司共同侵权；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；scale=0：文书中无侵权行为的具体数量或金额数据。",
+      "extraction_evidence": "被控侵权产品标注的生产商名称等商品信息，均明确指向被告洁兰雅日化公司。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 19:50:46",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "90",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\90.json",
+      "record_index": 24,
+      "record_key": "7150b90b67ced1db9d4a",
+      "origin_filename": "青岛尚美生活集团有限公司、庆某等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)鲁****民初5051号"
+    },
+    "extracted": {
+      "case_number": "(2021)鲁****民初5051号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "青岛尚美生活集团有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告王某是原授权加盟商，授权终止后继续使用商标；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告收到解约通知函后继续侵权；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：2014年8月26日，甲方与乙方王某签订《委托管理合同》；2018年10月19日，原告向王某发送解约通知函。重复侵权：2018年10月19日，原告向庆云县鑫丰商务会馆经营者王兴民、签约人王某发送解约通知函。其他：文中未提及行政处罚和经营规模数据。"
+    }
+  }
+]

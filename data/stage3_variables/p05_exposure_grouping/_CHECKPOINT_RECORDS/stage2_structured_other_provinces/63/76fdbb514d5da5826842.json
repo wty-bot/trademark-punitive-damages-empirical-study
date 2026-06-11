@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:23:07",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "63",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+    "record_index": 3,
+    "record_key": "76fdbb514d5da5826842",
+    "origin_filename": "烟台张裕葡萄酿酒股份有限公司与长某侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2020)晋**民初71号"
+  },
+  "extracted": {
+    "case_number": "(2020)晋**民初71号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "胡袁峰以40元的价格现场购买标有“解百纳张裕干红葡萄酒”等字样的葡萄酒一瓶",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "烟台张裕葡萄酿酒股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告长某经营小超市，从事小规模零售销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文书中提到销售价格40元，为具体金额数据；commercial_scale_signal=0：仅涉及一瓶葡萄酒销售，金额40元，属小额零售；legal_source_defense=0：被告未提出书面答辩意见，且法院认定没有证据证明合法来源；plaintiff_name_raw=烟台张裕葡萄酿酒股份有限公司",
+    "extraction_evidence": "被告角色：胡袁峰以40元的价格现场购买标有“解百纳张裕干红葡萄酒”等字样的葡萄酒一瓶；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：胡袁峰以40元的价格现场购买标有“解百纳张裕干红葡萄酒”等字样的葡萄酒一瓶"
+  }
+}

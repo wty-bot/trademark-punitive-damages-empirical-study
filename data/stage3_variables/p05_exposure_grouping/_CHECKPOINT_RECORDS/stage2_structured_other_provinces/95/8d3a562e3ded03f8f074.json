@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:58:28",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "95",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\95.json",
+    "record_index": 18,
+    "record_key": "8d3a562e3ded03f8f074",
+    "origin_filename": "浙江苏泊尔股份有限公司与开封市智卓商贸有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**0)豫**知民初79号"
+  },
+  "extracted": {
+    "case_number": "(2**0)豫**知民初79号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "李新福在该店购买了电磁炉2个，并支付人民币300元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "浙江苏泊尔股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营范围为销售，无生产或供货来源描述；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=1：有具体购买数量2个和金额300元；commercial_scale_signal=0：数据仅为单次小额购买，不足以显示规模化；legal_source_defense=0：被告辩称进货合法但未明确合法来源抗辩，法院未审查",
+    "extraction_evidence": "defendant_role：\"经营范围：家用电器、日用百货的销售\"；admin_or_criminal：\"文中未提及\"；repeat_or_post_notice：\"文中未提及\"；scale：\"购买了电磁炉2个，并支付人民币300元\""
+  }
+}

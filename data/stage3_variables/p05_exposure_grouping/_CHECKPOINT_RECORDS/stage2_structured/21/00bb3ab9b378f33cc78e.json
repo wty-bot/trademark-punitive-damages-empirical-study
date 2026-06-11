@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:56:51",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "21",
+    "source_json_path": "data\\stage2_structured\\21.json",
+    "record_index": 1,
+    "record_key": "00bb3ab9b378f33cc78e",
+    "origin_filename": "中粮集团有限公司、李某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初585号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初585号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告经营便利店为个体工商户从事小规模销售；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:无另案生效判决或通知后继续侵权证据；quantified_data_present=0:仅有购买一瓶数据无侵权经营数据；commercial_scale_signal=99:无数据无法判断规模化；legal_source_defense=0:被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role:涉案个体工商户星光便利店由被告李某经营；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；commercial_scale_signal:文中未提及"
+  }
+}

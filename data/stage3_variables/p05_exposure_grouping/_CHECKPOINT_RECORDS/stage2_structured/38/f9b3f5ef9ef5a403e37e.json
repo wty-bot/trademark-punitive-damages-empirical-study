@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:10:58",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "38",
+    "source_json_path": "data\\stage2_structured\\38.json",
+    "record_index": 1,
+    "record_key": "f9b3f5ef9ef5a403e37e",
+    "origin_filename": "中粮集团有限公司与杨某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**民初22号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**民初22号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了“长城干红”葡萄酒二瓶，使用其微信支付货款140元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为零售店铺经营者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有购买数量金额数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+    "extraction_evidence": "被告杨某店铺内，销售印有“长城”字样的瓶装葡萄酒；文中未提及；文中未提及；购买了“长城干红”葡萄酒二瓶，使用其微信支付货款140元"
+  }
+}

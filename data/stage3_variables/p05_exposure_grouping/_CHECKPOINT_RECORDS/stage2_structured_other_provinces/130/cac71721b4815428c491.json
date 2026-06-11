@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:48:11",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "130",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\130.json",
+    "record_index": 24,
+    "record_key": "cac71721b4815428c491",
+    "origin_filename": "高仕利公司、杨某1等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2020)粤****民初4731号"
+  },
+  "extracted": {
+    "case_number": "(2020)粤****民初4731号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "截至案发已销售数额为2213674元；现场查扣球杆407根、杆头6110个；实际销售金额约68万元；谭某店铺销售金额约190余万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "高仕利公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中描述杨某1购买配件并雇佣他人生产组装假冒高尔夫球杆，谭某参与生产组装和销售，属于生产者、制造者；admin_or_criminal=1：文中有针对本案被告的刑事判决书；repeat_or_post_notice=1：被告谭某在缓刑考验期间继续销售假冒产品，且刑事案件案发后店铺仍持续销售；quantified_data_present=1：文中有具体销售金额和查扣数量数据；commercial_scale_signal=1：销售金额数十万至百万，查扣数量大，显示规模化经营；legal_source_defense=0：被告辩称中未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：由杨某1购买高尔夫球杆配件，杨某2、何某、金某及被告人谭某在上述窝点生产组装、贴标生产带有商标的高尔夫球杆。；行政处罚：东莞市中级人民法院认定，被告一杨某1的行为构成假冒注册商标罪，判处有期徒刑四年三个月，并处罚金1,500,000元。；重复侵权：被告谭某于取保候审及缓刑考验期间，从案外人处购进带有标识的高尔夫产品；经营规模：截至案发已销售数额为2213674元；现场查扣带有商标的球杆407根、杆头6110个。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:55:21",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "18",
+    "source_json_path": "data\\stage2_structured\\18.json",
+    "record_index": 14,
+    "record_key": "008bd6d0c37173a00b70",
+    "origin_filename": "西安市临潼区西泉街办文海纸品厂、西安市新城区红太阳文体商行等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初772号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初772号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "西安市临潼区西泉街办文海纸品厂",
+    "extraction_reason": "defendant_role=source_or_controller:法院认定咸阳文海厂生产侵权产品；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1:存在针对本案被告咸阳文海厂的最高人民法院生效判决；quantified_data_present=0:无侵权行为具体数量或金额数据",
+    "extraction_evidence": "被告角色:可以认定咸阳文海厂生产并向被告红太阳商行销售了案涉的侵权产品；行政处罚:文中未提及；重复侵权:最高人民法院就再审申请人临潼文海厂与被申请人咸阳文海厂、董晓苗侵害商标权纠纷一案作出（2020）最高法民再134号民事判决书；经营规模:文中未提及"
+  }
+}

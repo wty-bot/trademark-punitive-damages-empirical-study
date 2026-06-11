@@ -1,0 +1,292 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:05:28",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 0,
+      "record_key": "1a5accd949e125779e18",
+      "origin_filename": "和某、长某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)晋**民初126号"
+    },
+    "extracted": {
+      "case_number": "(2021)晋**民初126号",
+      "malice_found": 0,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "no_calculation_base",
+      "proof_difficulty_gate": 1,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "法院认定被告主观恶性小，不构成恶意或故意侵害商标权。",
+      "serious_circumstances_reason": "文中未提及法院对情节严重的审查。",
+      "base_reason": "法院认定原告未提供证据证明实际损失、侵权获利或许可费，无法确定惩罚性赔偿计算基数。",
+      "gatekeeping_reason": "恶意=0+法院认定被告主观恶性小；情节严重=99+未审查或无法判断；基数=0+法院认定证据不足，无法确定计算基数；主要理由=no_calculation_base；举证门槛=1+法院因损失、获利等证据不足而不支持惩罚性赔偿；法定赔偿替代=1+法院因基数难以确定，酌定赔偿",
+      "gatekeeping_evidence": "侵权行为主观恶性小；原告没有提供证据证明其所受到的实际损失及被告因侵权所获得利益；本案中，被告为个体工商户，运营资本相对较小，得知侵权后，已经实际变更了企业名称和旅馆的招牌名称，同时也在积极联系携程网进行更换店铺名称，侵权行为主观恶性小。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:05:40",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 1,
+      "record_key": "07acb8ecc5c760a98bf8",
+      "origin_filename": "山西某甲厂股份有限公司;山西某乙厂股份有限公司;中方县某有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2026)晋****知民初5号"
+    },
+    "extracted": {
+      "case_number": "(2026)晋****知民初5号",
+      "malice_found": 1,
+      "serious_circumstances_found": 1,
+      "calculation_base_found": 1,
+      "punitive_denial_reason_main": "supported",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "法院认定被告作为同区域企业应知晓原告商标知名度，仍使用近似酒瓶，符合故意认定标准。",
+      "serious_circumstances_reason": "法院认定被告因侵权被行政处罚后再次实施相同侵权行为，构成情节严重。",
+      "base_reason": "法院根据侵权销售金额和原告净利润率计算侵权获利，并作为惩罚性赔偿的计算基数。",
+      "gatekeeping_reason": "恶意=1+法院认定被告应知晓原告商标知名度仍使用近似酒瓶符合故意标准；情节严重=1+被告因侵权被行政处罚后再次实施相同侵权行为；基数=1+法院根据销售金额和净利润率计算侵权获利作为基数；主要理由=supported；举证门槛=0+法院支持惩罚性赔偿且认定了基数，无举证困难；法定赔偿替代=0+惩罚性赔偿部分未转向法定赔偿。",
+      "gatekeeping_evidence": "恶意相关原文：'某乙厂公司作为位于汾阳市某集中发展区的酒类经营企业，理应知晓作为“青花汾酒”系列经典瓶型的第19506648号商标的知名度，在此情形下，该公司仍在“青花**酒”上使用了与第19506648号商标相近似的酒瓶，由此可见，某乙厂公司的行为符合《最高人民法院关于审理侵害知识产权民事案件适用惩罚性赔偿的解释》第三条对于侵害知识产权的故意的认定标准，故本院认定某乙厂公司具有侵权恶意。'；情节严重相关原文：'某乙厂公司于2025年7月21日便因其生产的“**青花”白酒的酒瓶与某甲厂公司第19506648号商标相近似而被施以行政处罚，但时至2025年10月27日，某甲厂公司代理人仍可在面向不特定公众的网络电商平台“抖音商城”上购买到由其生产的、侵犯了某甲厂公司第19506648号商标专用权的“青花**酒”，故本院认定该公司构成重复侵权且情节严重。'；计算基数相关原文：'确定某乙厂公司因侵权所获得的利益至少为11,395元[32,036.3元×35.57%（某甲厂公司2025年上半年度的净利润率）]，并以此作为惩罚性赔偿的计算基数；同时结合某乙厂公司的主观过错、侵权行为的情节严重程度等因素，依法确定惩罚性赔偿的倍数为三倍。'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 2,
+      "record_key": "cfc8ca09faf7b8c88886",
+      "origin_filename": "烟台张裕葡萄酿酒股份有限公司与长某侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2020)晋**民初60号"
+    },
+    "extracted": {
+      "case_number": "(2020)晋**民初60号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 3,
+      "record_key": "76fdbb514d5da5826842",
+      "origin_filename": "烟台张裕葡萄酿酒股份有限公司与长某侵害商标权纠纷一审民事----(2).docx",
+      "case_number": "(2020)晋**民初71号"
+    },
+    "extracted": {
+      "case_number": "(2020)晋**民初71号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 4,
+      "record_key": "dff8088cad6922525740",
+      "origin_filename": "烟台张裕葡萄酿酒股份有限公司与长某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2020)晋**民初78号"
+    },
+    "extracted": {
+      "case_number": "(2020)晋**民初78号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 5,
+      "record_key": "59606febb22aa1407c96",
+      "origin_filename": "香奈儿股份有限公司与太原市下元商贸城有限公司侵害商标权纠纷一审民事----(3).docx",
+      "case_number": "(2**8)晋**民初1090号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1090号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 6,
+      "record_key": "d45716294d0871bde8e9",
+      "origin_filename": "香奈儿股份有限公司与太原市下元商贸城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1089号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1089号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 06:05:51",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 7,
+      "record_key": "c64eba5b53bf11306556",
+      "origin_filename": "香奈儿股份有限公司与太原市小店区刘燕芳皮具经销部、太原市新康隆商城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1087号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1087号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 0,
+      "punitive_denial_reason_main": "uncertain",
+      "proof_difficulty_gate": 99,
+      "court_shifted_to_statutory_damages": 1,
+      "malice_reason": "文中未提及",
+      "serious_circumstances_reason": "文中未提及",
+      "base_reason": "法院认为本案无确切证据确定具体损失数额，无法以被告的获利来衡量赔偿数额",
+      "gatekeeping_reason": "恶意=99，文中未提及；情节严重=99，文中未提及；基数=0，法院认为本案无确切证据确定具体损失数额，无法以被告的获利来衡量赔偿数额；主要理由=uncertain；举证门槛=99，法院未addressed惩罚性赔偿，无法判断是否存在举证困难门槛；法定赔偿替代=1，法院因损失、获利等难以确定，酌情确定赔偿",
+      "gatekeeping_evidence": "考虑到被告销售的产品与原告正规品牌存在巨大的价格差异，两者属于不同档次的消费群体，基本不存在消费交叉的情形，故被告的销售行为侵害的主要是原告的商誉，并不存在挤占原告的市场份额，因此，本案无法以被告的获利来衡量赔偿数额。至于被告的行为造成原告商誉降低的具体标准及数额，本案无确切证据，本院将根据被告的侵权行为的性质、后果，被告经营时间、场地、规模，被告的认错、纠错态度，原告商标的知名程度、品牌价值及维权合理支出等因素，酌情确定赔偿6000元"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 8,
+      "record_key": "cd7ef1a8a3f15b314fd5",
+      "origin_filename": "香奈儿股份有限公司与太原市新康隆商城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1088号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1088号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p04_gatekeeping_evidence_burden",
+    "model": "rule_p01_not_claimed_mapping_v1",
+    "created_at": "2026-06-07 12:22:36",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "63",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\63.json",
+      "record_index": 9,
+      "record_key": "e6eea13194864433e027",
+      "origin_filename": "香奈儿股份有限公司与太某、太原市下元商贸城有限公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**8)晋**民初1086号"
+    },
+    "extracted": {
+      "case_number": "(2**8)晋**民初1086号",
+      "malice_found": 99,
+      "serious_circumstances_found": 99,
+      "calculation_base_found": 99,
+      "punitive_denial_reason_main": "not_claimed",
+      "proof_difficulty_gate": 0,
+      "court_shifted_to_statutory_damages": 0,
+      "malice_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价恶意要件。",
+      "serious_circumstances_reason": "p01=0：原告在诉讼全过程未明确主张惩罚性赔偿，p04不评价情节严重要件。",
+      "base_reason": "p01=0：原告未明确主张惩罚性赔偿，未进入惩罚性赔偿计算基数审查。",
+      "gatekeeping_reason": "机器映射：最终p01=0，原告在诉讼全过程未明确主张惩罚性赔偿；p04仅用于惩罚性赔偿请求的举证门槛分析，故主要理由=not_claimed，举证困难门槛=0，计算基数=99，法定赔偿替代=0。",
+      "gatekeeping_evidence": "根据人工校准后的p01，原告未在诉讼全过程明确主张惩罚性赔偿。"
+    }
+  }
+]

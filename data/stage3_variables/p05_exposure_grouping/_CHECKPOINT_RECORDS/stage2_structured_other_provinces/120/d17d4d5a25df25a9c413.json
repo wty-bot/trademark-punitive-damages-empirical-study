@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:28:04",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "120",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\120.json",
+    "record_index": 5,
+    "record_key": "d17d4d5a25df25a9c413",
+    "origin_filename": "加拿大某某用品有限公司、邹某海侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初13538号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初13538号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "截至2022年6月23日，某乙店显示公证物月销量总额为507555.7元；侵权链接多达121个、销售的商品款式多，月销量已达68万余元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "加拿大某某用品有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在淘宝平台经营店铺，但经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：法院认定无通知后继续侵权证据；quantified_data_present=1：文中有具体月销量数据；commercial_scale_signal=1：月销量68万余元显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未采信。",
+    "extraction_evidence": "defendant_role:邹某海在淘宝平台上经营的“某某厂店”；admin_or_criminal:文中未提及；repeat_or_post_notice:未显示邹某海存在经某某公司或者利害关系人通知、警告后，仍继续实施侵权行为；scale:截至2022年6月23日，某乙店显示公证物月销量总额为507555.7元；侵权链接多达121个、销售的商品款式多，月销量已达68万余元；legal_source_defense:我方销售的产品均是从其他人处购买，有正常的购货渠道。"
+  }
+}

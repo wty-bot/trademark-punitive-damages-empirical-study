@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:56:18",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "84",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\84.json",
+    "record_index": 9,
+    "record_key": "e2205daad5edfd3e8559",
+    "origin_filename": "广州市花亦浓贸易有限公司与福州市宇飞凡电子商务有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)闽**民初611号"
+  },
+  "extracted": {
+    "case_number": "(2**9)闽**民初611号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州市花亦浓贸易有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电商平台经营者，规模不明；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告电话通知和平台投诉后被告继续侵权；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=99：无数据判断规模化；legal_source_defense=0：被告未提出抗辩。",
+    "extraction_evidence": "被告角色：被告宇飞凡公司在“京东”平台上注册、经营“宇飞凡户外运动专营店”店铺。；行政处罚：文中未提及；重复侵权：原告已委托代理人到公证机关并采取电话通知和发起平台投诉等维权手法要求其停止侵权行为。被告置之不理，继续从事侵犯原告注册商标的违法行为。；经营规模：文中未提及"
+  }
+}

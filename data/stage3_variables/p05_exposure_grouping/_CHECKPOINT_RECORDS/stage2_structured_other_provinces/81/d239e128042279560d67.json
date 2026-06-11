@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:51:24",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "81",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+    "record_index": 8,
+    "record_key": "d239e128042279560d67",
+    "origin_filename": "安徽古井贡酒股份有限公司、朱某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)皖****民初3830号"
+  },
+  "extracted": {
+    "case_number": "(2021)皖****民初3830号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "查获被告朱某经营的镜湖区崇和烟酒经营部销售的侵权白酒共计43瓶",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "安徽古井贡酒股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是终端零售个体工商户，经营烟酒零售；admin_or_criminal=1:文书提到针对被告的行政处罚决定书；admin_criminal_same_defendant=1:行政处罚针对本案被告；repeat_or_post_notice=1:被告曾有另案调解结案后又侵权；repeat_notice_same_defendant=1:证据针对本案被告；quantified_data_present=1:文书有查扣数量43瓶；commercial_scale_signal=0:查扣43瓶为小规模零售；legal_source_defense=0:被告未提出合法来源抗辩；plaintiff_name_raw:直接提取。",
+    "extraction_evidence": "被告角色:镜湖区崇和烟酒经营部于2017年10月16日注册成立，类型为个体工商户，经营者为本案被告朱某；行政处罚:芜湖市镜湖区市场监督管理局依法作出镜市监罚〔2021〕144号行政处罚决定书，警告并没收侵权白酒，并处罚款58186元；重复侵权:被告朱某曾于2019年实施过侵害原告古井贡酒公司注册商标权行为，后该案调解结案；经营规模:查获被告朱某经营的镜湖区崇和烟酒经营部销售的侵权白酒共计43瓶。"
+  }
+}

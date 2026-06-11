@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:14:24",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "110",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\110.json",
+    "record_index": 12,
+    "record_key": "f77805a9ee04598f4944",
+    "origin_filename": "铂爵旅拍文化集团有限公司与费某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)云****民初611号"
+  },
+  "extracted": {
+    "case_number": "(2022)云****民初611号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "铂爵旅拍文化集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户经营摄影店；admin_or_criminal=1：有行政处罚决定书；repeat=1：处罚后继续侵权；scale=99：无具体经营数据",
+    "extraction_evidence": "被告角色：'宁洱伯爵婚纱摄影店的经营者费某'；行政处罚：'宁洱县市场监督管理局...作出《行政处罚决定书》'；重复侵权：'被告仍然拒不改正...再次继续实施侵权行为'；规模数据：文中未提及"
+  }
+}

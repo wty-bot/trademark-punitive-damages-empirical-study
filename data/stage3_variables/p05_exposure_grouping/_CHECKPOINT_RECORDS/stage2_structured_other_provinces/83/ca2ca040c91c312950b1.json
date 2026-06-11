@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:55:03",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "83",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\83.json",
+    "record_index": 15,
+    "record_key": "ca2ca040c91c312950b1",
+    "origin_filename": "新东方教育科技集团有限公司与南平市延平区新东方幼儿园、南平市延平区新东方武夷名仕幼儿园侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)闽**民初378号"
+  },
+  "extracted": {
+    "case_number": "(2019)闽**民初378号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "新东方教育科技集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是民办幼儿园，从事学前教育服务，属于终端服务提供者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无经营数据，无法判断规模化；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：文中提到“新东方幼儿园、名仕幼儿园均系民办非企业单位，取得民办学校办学许可证，学校类型为幼儿园，办学内容为学前教育。”；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；quantified_data_present：文中未提及。"
+  }
+}

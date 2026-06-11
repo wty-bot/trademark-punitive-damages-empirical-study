@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:20:11",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "61",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\61.json",
+    "record_index": 10,
+    "record_key": "18802e81f8254515e56e",
+    "origin_filename": "泸州某有限公司与荣昌区某烟酒经营部侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)渝****民初19665号"
+  },
+  "extracted": {
+    "case_number": "(2022)渝****民初19665号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "在仓库中查获的假冒白酒在荣昌地区的市场中间价格为1083053元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州某公司",
+    "extraction_reason": "defendant_role=terminal_seller：<依据>被告是烟酒经营部，个体工商户，从事终端销售；admin_or_criminal=1：<依据>市场监督管理局查处和公安局立案，显示行政处罚和刑事关联；repeat_or_post_notice=0：<依据>文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：<依据>文中有查扣数量和金额数据；commercial_scale_signal=1：<依据>货值金额超100万，显示规模化经营；legal_source_defense=0：<依据>被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告荣昌区某烟酒经营部于2018年7月23日成立，经营者刘某某，经营范围为食品经营、批发兼零售预包装食品、散装食品等。；行政处罚：重庆市荣昌区市场监督管理局执法人员对位于荣昌区昌州街道海棠北街9号附73号的门面进行检查，发现门面中存放着假冒的“国窖1573”白酒241瓶；重复侵权：文中未提及；经营规模：在仓库中查获的假冒白酒在荣昌地区的市场中间价格为1083053元。"
+  }
+}

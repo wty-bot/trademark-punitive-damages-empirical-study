@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:51:05",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "132",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\132.json",
+    "record_index": 13,
+    "record_key": "6c6ead3e839eb40003e8",
+    "origin_filename": "康成投资（中国）有限公司与深圳市南山区蛇口凯润华生活超市侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)粤****民初17284号"
+  },
+  "extracted": {
+    "case_number": "(2019)粤****民初17284号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "康成投资（中国）有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告为个体工商户，经营生活超市，从事终端零售；admin_or_criminal=0: 文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；scale=99: 无具体数据，无法判断规模化经营。",
+    "extraction_evidence": "被告为个体工商户；文中未提及行政处罚、重复侵权或规模化数据。"
+  }
+}

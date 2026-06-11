@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:56:10",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "135",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\135.json",
+    "record_index": 6,
+    "record_key": "4bed5c4245fb60b6879a",
+    "origin_filename": "佛山市南海区亿尼奥工艺品有限公司与佛山市南海区威仪雅美容器械厂、聂某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)粤****民初15519号"
+  },
+  "extracted": {
+    "case_number": "(2017)粤****民初15519号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告威仪雅器械厂于2017年7月2日以每台380元的价格购进50台标有“Oˊmelon”标识的光疗设备，期间共对外销售9台上述设备，每台销售单价为400元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "佛山市南海区亿尼奥工艺品有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是销售侵权商品的个人独资企业，无生产行为，规模小；admin_or_criminal=1：有针对本案被告的行政处罚决定书；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的证据；quantified_data_present=1：有购进和销售的具体数量金额；commercial_scale_signal=0：数据仅涉及50台和9台销售，规模小；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：“被告威仪雅器械厂于2017年7月2日以每台380元的价格购进50台标有“Oˊmelon”标识的光疗设备”；行政处罚：“佛山市南海区市场监督管理局对被告威仪雅器械厂进行了检查...出具了行政处罚决定书【南工商处字（2017）998号】”；重复侵权：文中未提及；经营规模：“被告威仪雅器械厂于2017年7月2日以每台380元的价格购进50台...共对外销售9台”"
+  }
+}

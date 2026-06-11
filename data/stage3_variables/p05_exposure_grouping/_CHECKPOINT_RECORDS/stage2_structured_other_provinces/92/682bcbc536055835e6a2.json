@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:52:57",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "92",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\92.json",
+    "record_index": 2,
+    "record_key": "682bcbc536055835e6a2",
+    "origin_filename": "卡某·克雷恩商与厦门塞瑞达电子商务有限公司、陈某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2015)青知民初字第13号"
+  },
+  "extracted": {
+    "case_number": "(2015)青知民初字第13号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "总销售数量为17723件，总销售额在590万元以上",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "卡某·克雷恩商标托管",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是天猫网店电商经营者，经营规模在角色描述中未明确；admin_or_criminal=0：文书中没有提到针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中没有记载重复侵权或通知后继续侵权；commercial_scale_signal=1：数据显示销售额590万元以上，销量17723件，足以显示规模化经营。",
+    "extraction_evidence": "被告角色：侵权产品系被告塞瑞达公司所销售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：总销售数量为17723件，总销售额在590万元以上。"
+  }
+}

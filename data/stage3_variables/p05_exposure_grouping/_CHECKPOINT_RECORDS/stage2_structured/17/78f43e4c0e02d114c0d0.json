@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:54:23",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "17",
+    "source_json_path": "data\\stage2_structured\\17.json",
+    "record_index": 16,
+    "record_key": "78f43e4c0e02d114c0d0",
+    "origin_filename": "西安市新城区金蕾百货商行、山东金号家纺集团有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1135号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1135号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "山东金号家纺集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为百货商行从事零售；admin_or_criminal=0:文书未提及行政处罚或刑事关联；repeat_or_post_notice=0:文书未提及重复侵权或通知后继续；quantified_data_present=0:文书未提供侵权经营具体数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：文中记载“西安市新城区XX路XX商城XX、XX号‘金蕾百货商行’”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+  }
+}

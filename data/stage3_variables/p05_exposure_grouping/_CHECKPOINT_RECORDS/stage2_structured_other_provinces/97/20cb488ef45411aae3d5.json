@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:59:52",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "97",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\97.json",
+    "record_index": 14,
+    "record_key": "20cb488ef45411aae3d5",
+    "origin_filename": "彭某维、湖南省某某餐饮管理有限公司与周某文侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)鄂**知民初298号"
+  },
+  "extracted": {
+    "case_number": "(2024)鄂**知民初298号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "武汉市某某餐饮店在美团平台全部营业收入为2326357元；在饿了么平台自2023年3月17日至2024年10月8日的销售额为3354817元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "彭某维、湖南省某某餐饮管理有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为餐饮店原经营者，从事终端销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：被告收到诉讼材料后继续侵权；quantified_data_present=1和commercial_scale_signal=1：有具体营业收入数据且数额较大。",
+    "extraction_evidence": "被告角色：\"被告周某文系武汉市某某餐饮店的原经营者\"；行政处罚：文中未提及；重复侵权：\"被告周某文在其经营的武汉市某某餐饮店收到本案诉讼材料后，不仅未积极到庭应诉，反而在诉讼期间变更经营者，有逃避责任之嫌，且仍然继续实施侵权行为\"；经营规模：\"武汉市某某餐饮店在美团平台全部营业收入为2326357元\"和\"在饿了么平台自2023年3月17日至2024年10月8日的销售额为3354817元\"。"
+  }
+}

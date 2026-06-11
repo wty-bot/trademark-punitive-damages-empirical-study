@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:53:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "82",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\82.json",
+    "record_index": 20,
+    "record_key": "1a2cdc08acdfcd65e151",
+    "origin_filename": "漳州市某艺某电子制造有限公司、漳州市某兰电子有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2**4)闽**民初45号"
+  },
+  "extracted": {
+    "case_number": "(2**4)闽**民初45号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "厦门某亿某公司2021年1月22日至2024年1月21日期间开具给某普电子科技（厦门）有限公司等增值税专用发票资料显示，货款税价金额合计9157088.94元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "漳州市某艺某电子制造有限公司、漳州市某兰电子有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 文书中明确厦门某亿某公司宣传为工厂店，从事生产制造；admin_or_criminal=0: 文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的证据；quantified_data_present=1: 文书中有被告经营的具体金额数据；commercial_scale_signal=1: 数据显示交易金额超过千万元，规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role: 厦门某亿某公司1688店铺内介绍自己为“专业生产制造各类电子数码管、发光二极管及其应用产品”的工厂店，设有生产线；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 厦门某亿某公司2021年1月22日至2024年1月21日期间开具增值税专用发票资料显示，货款税价金额合计9157088.94元。"
+  }
+}

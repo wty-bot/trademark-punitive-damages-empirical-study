@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:05:31",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "101",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\101.json",
+    "record_index": 9,
+    "record_key": "0bbd15a177d9b085f224",
+    "origin_filename": "宜宾某公司与长沙县黄花镇某商行一审民事----.docx",
+    "case_number": "(2024)湘****民初4478号"
+  },
+  "extracted": {
+    "case_number": "(2024)湘****民初4478号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "宜宾某公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事小规模终端销售；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权证据；quantified_data_present=0：无具体侵权数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "被告角色：'被告长沙县黄花镇某商行系个体工商户，注册成立于2023年6月26日，经营者张某，组织形式为个人经营'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及；合法来源抗辩：'被告销售的500ml的第八代宜宾某白酒系好友赠送'"
+  }
+}

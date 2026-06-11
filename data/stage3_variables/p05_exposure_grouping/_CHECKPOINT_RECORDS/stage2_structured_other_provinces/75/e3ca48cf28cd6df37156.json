@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:41:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "75",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\75.json",
+    "record_index": 21,
+    "record_key": "e3ca48cf28cd6df37156",
+    "origin_filename": "福建某公司、朱某等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)浙****民初9161号"
+  },
+  "extracted": {
+    "case_number": "(2023)浙****民初9161号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "交易总成交金额为176722.5元（交易成功）；月销量99；已售97件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "A公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告朱某某为电商平台经营者，经营规模不明；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告多次投诉后被告继续销售；scale=1：文中有成交金额和销量数据。",
+    "extraction_evidence": "被告朱某某在被告C公司运营的电商平台上开设店铺；原告多次向平台发起投诉；交易总成交金额为176722.5元（交易成功）；月销量99。"
+  }
+}

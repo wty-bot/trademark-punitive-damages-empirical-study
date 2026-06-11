@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:43:43",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "2",
+    "source_json_path": "data\\stage2_structured\\2.json",
+    "record_index": 15,
+    "record_key": "f4136e432cff06948938",
+    "origin_filename": "ｘｘｘ有限公司与ｘｘｘ商店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)陕****知民初90号"
+  },
+  "extracted": {
+    "case_number": "(2024)陕****知民初90号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "两类侵权商品分别购进不到十个",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "xxx有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为商店零售；admin_or_criminal=0：无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=1：被告辩称进货数量；commercial_scale_signal=0：数量少；legal_source_defense=1：被告提出合法来源抗辩但法院未采信。",
+    "extraction_evidence": "被告角色证据：被告xxx商店，成立于2019年12月5日，经营者为xxx，经营范围：卷烟、雪茄烟、散装食品、预包装食品、日用百货零售。；行政处罚证据：文中未提及；重复侵权证据：文中未提及；经营规模证据：两类侵权商品分别购进不到十个；合法来源证据：被告销售的产品均从正规渠道购进，不知道所购商品为假冒侵权商品。"
+  }
+}

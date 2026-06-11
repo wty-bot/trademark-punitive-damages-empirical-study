@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:46:04",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "5",
+    "source_json_path": "data\\stage2_structured\\5.json",
+    "record_index": 17,
+    "record_key": "b135a0435cfb67770abc",
+    "origin_filename": "ＸＸ集团建材股份有限公司、西安市未央区ＸＸ木业商行侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)陕****知民初160号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初160号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "该批次假冒‘龙牌’石膏板和轻钢龙骨货值金额为5987元，违法所得340元；没收侵权石膏板110张和轻钢龙骨50主骨、付骨共268根。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "XX集团建材股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是从事批发零售的小商行，销售侵权商品，无证据表明是生产者或源头；admin_or_criminal=1：文书中明确提到针对本案被告的行政处罚决定书；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：文中有货值金额和数量数据；commercial_scale_signal=0：数量小，货值低，不足以显示规模化经营。",
+    "extraction_evidence": "被告角色：被告经营者王磊于2020年5月销售侵权的‘龙牌’石膏板和轻钢龙骨。行政处罚：西安市未央区市场监管局于2020年8月28日出具未市监罚[2020]10号行政处罚决定书，认定被告销售行为侵犯其‘龙牌’注册商标权。重复侵权：文中未提及。经营规模：该批次假冒‘龙牌’石膏板和轻钢龙骨货值金额为5987元，违法所得340元；没收侵权石膏板110张和轻钢龙骨50主骨、付骨共268根。"
+  }
+}

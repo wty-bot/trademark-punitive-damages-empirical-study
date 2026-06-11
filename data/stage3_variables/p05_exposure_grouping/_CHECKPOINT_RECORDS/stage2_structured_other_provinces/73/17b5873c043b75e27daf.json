@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:36:16",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "73",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\73.json",
+    "record_index": 2,
+    "record_key": "17b5873c043b75e27daf",
+    "origin_filename": "2753泸州老窖股份有限公司与赵某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)苏****民初2753号"
+  },
+  "extracted": {
+    "case_number": "(2019)苏****民初2753号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "赵某购买132箱假冒国窖1573白酒，销售金额合计人民币47.52万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告赵某是烟酒商行经营者，从事零售；admin_or_criminal=1: 文书提到刑事判决；repeat_or_post_notice=0: 无重复侵权记载；quantified_data_present=1: 有销售金额和进货量数据；commercial_scale_signal=1: 销售金额47.52万元显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：在其经营的海安隆福烟酒商行进行销售；行政处罚：海安市人民法院依法判处赵某犯销售假冒注册商标的商品罪；重复侵权：文中未提及；经营规模：销售金额合计人民币47.52万元。"
+  }
+}

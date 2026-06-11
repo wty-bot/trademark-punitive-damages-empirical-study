@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:07:37",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "34",
+    "source_json_path": "data\\stage2_structured\\34.json",
+    "record_index": 8,
+    "record_key": "6bf8d4cf2481364f8548",
+    "origin_filename": "山东金号家纺集团有限公司与陕西家园家乐超市有限责任公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**民初138号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**民初138号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "山东金号家纺集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为超市公司，从事零售；admin_or_criminal=0：无行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：无重复侵权或通知后继续侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据或数据不足；scale_detail_raw=空字符串；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=山东金号家纺集团有限公司",
+    "extraction_evidence": "公证书记载了公证员公证原告委托代理人从被告所经营店铺购买封存产品的完整过程；文中未提及；文中未提及；文中未提及"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:14:04",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "110",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\110.json",
+    "record_index": 4,
+    "record_key": "4ae82482b8e16ff33492",
+    "origin_filename": "广州某公司等与上海某公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)云****民初2479号"
+  },
+  "extracted": {
+    "case_number": "(2025)云****民初2479号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "已拼单311件，案涉书籍售价两本29元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广州某甲有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告楚雄某店是拼多多平台上的电商经营者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：有具体数量数据311件；commercial_scale_signal=0：数据311件不足以显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告楚雄某店在其经营的拼多多‘崇某书籍店铺’未经授权销售；文中未提及行政处罚；文中未提及重复侵权；已拼单311件，案涉书籍售价两本29元。"
+  }
+}

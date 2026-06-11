@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:08:14",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "33",
+    "source_json_path": "data\\stage2_structured\\33.json",
+    "record_index": 23,
+    "record_key": "948f74ea222d2611765b",
+    "origin_filename": "香奈儿股份有限公司与陕西银邦经营管理有限公司,王某侵害商标权纠纷一审民事----.docx",
+    "case_number": ""
+  },
+  "extracted": {
+    "case_number": "(2020)陕**民初397号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "2018年12月13日购买价格为200元，2019年4月8日购买价格为280元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "香奈儿股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 王某是销售假冒商品的个体户，从事小规模终端销售；admin_or_criminal=0: 文书中没有提到针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1: 原告向银邦公司发律师函后，王某继续侵权；scale=0: 数据显示小额零售，无规模化证据",
+    "extraction_evidence": "被告角色：被告王某通过位于西安市XX路的西北商贸中心内负一层D269号商铺长期从事销售假冒原告涉案注册商标的商品；重复侵权：原告此后对在涉案市场进行了复查，发现涉案商铺继续销售假冒原告涉案注册商标的商品；经营规模：购买价格为200元；购买价格为280元；行政处罚：文中未提及。"
+  }
+}

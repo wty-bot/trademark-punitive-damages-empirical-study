@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:36:07",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "72",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\72.json",
+    "record_index": 22,
+    "record_key": "11fe9ce5465d89ee7b51",
+    "origin_filename": "西门子（中国）有限公司与孙小华、江苏华都电气有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "（2020）苏****民初1480号"
+  },
+  "extracted": {
+    "case_number": "（2020）苏****民初1480号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "涉案产品货值金额690115.15元；非法经营数额认定为人民币717118.44元；合同总价763148元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "西门子（中国）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告华都公司组织生产制造假冒侵权产品；admin_or_criminal=1：有刑事判决和行政处罚记载；admin_criminal_same_defendant=1：刑事判决针对华都公司、孙小华等本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=1：有货值金额、非法经营数额等具体数据；commercial_scale_signal=1：货值金额69万余元显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：\"被告华都公司在孙小华担任法定代表人期间，组织生产制造了假冒西门子母线槽产品并对外进行了销售\"；行政处罚：\"盐城质监局向被告纽众公司送达了行政处罚告知书\"；刑事关联：\"盐城中院作出（2018）苏09刑初55号刑事判决书\"；经营规模：\"涉案产品货值金额690115.15元\"、\"非法经营数额认定为人民币717118.44元\"；重复侵权：文中未提及。"
+  }
+}

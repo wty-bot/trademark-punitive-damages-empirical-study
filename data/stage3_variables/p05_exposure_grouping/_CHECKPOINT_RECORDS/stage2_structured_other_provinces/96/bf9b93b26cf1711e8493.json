@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:58:40",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "96",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\96.json",
+    "record_index": 0,
+    "record_key": "bf9b93b26cf1711e8493",
+    "origin_filename": "七七七株式会社与洛阳市洛龙区宝良箱包商店、洛阳市洛龙区嵋晴箱包店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)豫**知民初209号"
+  },
+  "extracted": {
+    "case_number": "(2019)豫**知民初209号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "杨宝良销售“777”套盒指甲剪的违法经营额为65元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "七七七株式会社",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户销售侵权商品；admin_or_criminal=1：文中有行政处罚决定书针对杨宝良；repeat=0：无重复侵权记载；scale=0：销售金额65元为小额零售。",
+    "extraction_evidence": "行政处罚决定书：杨宝良销售“777”套盒指甲剪的违法经营额为65元；文中未提及重复侵权或规模化经营数据。"
+  }
+}

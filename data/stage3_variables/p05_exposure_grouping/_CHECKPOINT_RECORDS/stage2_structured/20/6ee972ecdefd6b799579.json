@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:56:17",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "20",
+    "source_json_path": "data\\stage2_structured\\20.json",
+    "record_index": 1,
+    "record_key": "6ee972ecdefd6b799579",
+    "origin_filename": "四川绵竹剑南春酒厂有限公司、西某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1358号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1358号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "西安市雁塔区市场监督管理局查扣的44瓶白酒，包括“剑南春”、“国窖”、“五粮液”等系侵犯注册商标专用权的产品，并作出没收侵权白酒44瓶的行政处罚。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "四川绵竹剑南春酒厂有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户超市，从事终端销售；admin_or_criminal=1：文中有行政处罚决定书针对被告；repeat_or_post_notice=0：文书中无重复侵权记载；quantified_data_present=1：文中有查扣44瓶白酒的具体数量；commercial_scale_signal=0：查扣数量44瓶不足以显示规模化。",
+    "extraction_evidence": "被告角色：文中未提及具体生产行为，仅提及销售；行政处罚：西安市雁塔区市场监督管理局作出行政处罚决定书；重复侵权：文中未提及；经营规模：在被告鑫博超市所查扣的44瓶白酒。"
+  }
+}

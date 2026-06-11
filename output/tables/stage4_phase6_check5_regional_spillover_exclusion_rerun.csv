@@ -1,0 +1,5 @@
+﻿check_id,check_name,sample_name,exclude_high_region_low,outcome,outcome_label,coef_did,se_did,pvalue_did,nobs,model
+C5b,regional_high_share_low_exclusion_rerun,原始主模型样本,0,punitive_claimed_clean,p01 原告是否主张惩罚性赔偿,0.11609060934578494,0.057842581328508884,0.04474865307946819,2347,main DID: court_level_fe + non_treatment_controls + HC1
+C5b,regional_high_share_low_exclusion_rerun,剔除高区域暴露 low,1,punitive_claimed_clean,p01 原告是否主张惩罚性赔偿,0.07054842042041637,0.07855151753502926,0.369123399695108,2067,main DID: court_level_fe + non_treatment_controls + HC1
+C5b,regional_high_share_low_exclusion_rerun,原始主模型样本,0,punitive_supported_clean,p02 法院是否支持或实际适用惩罚性赔偿,0.025485991998206323,0.024067617010312462,0.2896303297234931,2352,main DID: court_level_fe + non_treatment_controls + HC1
+C5b,regional_high_share_low_exclusion_rerun,剔除高区域暴露 low,1,punitive_supported_clean,p02 法院是否支持或实际适用惩罚性赔偿,0.03084409517048316,0.02687806907996722,0.25115181463400904,2068,main DID: court_level_fe + non_treatment_controls + HC1

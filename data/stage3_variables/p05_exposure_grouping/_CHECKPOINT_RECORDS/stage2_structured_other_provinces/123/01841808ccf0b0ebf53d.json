@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:34:54",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "123",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\123.json",
+    "record_index": 23,
+    "record_key": "01841808ccf0b0ebf53d",
+    "origin_filename": "青岛海尔成套家电服务有限公司;广东海乐电器有限公司;广东美白与电器有限公司;林某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初17782号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初17782号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "青岛海尔成套家电服务有限公司",
+    "extraction_reason": "defendant_role=source_or_controller:法院查明被告是制造商和授权方；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0:另案判决针对不同权利人，无警告函等；quantified_data_present=0:无具体数量或金额数据；commercial_scale_signal=99:无数据显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色："
+  }
+}

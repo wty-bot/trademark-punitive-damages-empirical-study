@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:03:22",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "99",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\99.json",
+    "record_index": 2,
+    "record_key": "2ebcc99a1da1d78d5755",
+    "origin_filename": "上海馥邑企业管理有限公司、罗某等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)鄂**知民初7581号"
+  },
+  "extracted": {
+    "case_number": "(2021)鄂**知民初7581号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "在32044条成交记录中找到258条记录，总交易金额70484元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海馥邑企业管理有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告罗某是盛祥公司唯一股东，公司经营范围包括生产及销售，但法院未认定生产行为，实际角色为销售者，不明确；admin_or_criminal=0：文中未提及针对被告的行政处罚或刑事关联；repeat=0：文中未提及重复侵权或通知后继续侵权；scale=0：侵权销售额70484元未达规模化经营标准",
+    "extraction_evidence": "被告角色：盛祥公司为淘宝网店铺“鑫瑞丰杯业”的经营者；经营规模：鑫瑞丰杯业淘宝店近三年有32044笔交易，其中258笔销售了侵权产品70484元；行政处罚：文中未提及；重复侵权：文中未提及"
+  }
+}

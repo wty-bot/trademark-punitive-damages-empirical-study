@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:11:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "106",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+    "record_index": 24,
+    "record_key": "0e45af35995f59e3d096",
+    "origin_filename": "ＴＣＬ实业控股股份有限公司与邻某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)川**知民初15号"
+  },
+  "extracted": {
+    "case_number": "(2021)川**知民初15号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了三台案涉商品在店铺内进行销售",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "TCL实业控股股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户，在乡镇经营小家电店，从事零售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续记载；quantified_data_present=1：被告提到购买三台商品；commercial_scale_signal=0：数量仅三台，属小额零售；legal_source_defense=1：被告提出合法来源抗辩，但法院未明确采信。",
+    "extraction_evidence": "defendant_role: \"被告经营地点位于偏僻乡镇，所售商品仅限于农村，被告也非案涉侵权商品生产厂家\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"文中未提及\"；scale: \"购买了三台案涉商品在店铺内进行销售\""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:51:42",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "13",
+    "source_json_path": "data\\stage2_structured\\13.json",
+    "record_index": 23,
+    "record_key": "3f012d068fe6a54f251a",
+    "origin_filename": "陕西物美集鲜商贸有限公司、物美科技集团有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初3398号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初3398号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "物美科技集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为零售超市，从事终端销售，无生产或供货行为；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：仅有一笔小额购买记录，无其他具体数量或金额数据；commercial_scale_signal=0：数据显示为小额零售，不足以显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：文中提及“被告在其店招上标示有‘物美集鲜超市’字样”；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：“使用微信支付21.44元整”"
+  }
+}

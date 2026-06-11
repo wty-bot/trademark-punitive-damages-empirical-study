@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:47:32",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "7",
+    "source_json_path": "data\\stage2_structured\\7.json",
+    "record_index": 13,
+    "record_key": "1ecb5e650a925381d712",
+    "origin_filename": "西安市莲湖区晓龙烟酒商店、西安市莲湖区正龙商店等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "（2022）陕知民终520号民事判决书、(2022)陕01知民初296号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕知民终520号民事判决书、(2022)陕01知民初296号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "原告发现二被告商铺内销售假冒“国窖1573”白酒，遂于2020年7月4日派员在该店铺内购买了一箱共六瓶“国窖1573”白酒，并向二被告支付费用4950元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "泸州老窖公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是個體工商戶從事零售；admin_or_criminal=0：原告提及行政處罰但未舉證；repeat_or_post_notice=0：無相關記載；quantified_data_present=1：有具體購買數量和金額；commercial_scale_signal=0：單次購買6瓶不顯示規模化；legal_source_defense=1：被告提出合法來源抗辯未被採信。",
+    "extraction_evidence": "被告是“個體工商戶，經營範圍包括捲煙雪茄煙、預包裝食品、保健食品、日用百貨的零售”；行政處罰“文中未提及”；重複侵權“文中未提及”；規模數據“購買了一箱共六瓶“國窖1573”白酒，並向二被告支付費用4950元”"
+  }
+}

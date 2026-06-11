@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:43:59",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "77",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\77.json",
+    "record_index": 4,
+    "record_key": "df4ba3e02c6c381e9a5b",
+    "origin_filename": "东莞市龙驰玩具有限公司、义乌市大与电子商务有限公司等侵害商标专用权纠纷一审民事----.docx",
+    "case_number": "(2021)浙****民初15550号"
+  },
+  "extracted": {
+    "case_number": "(2021)浙****民初15550号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告辩称侵权产品一共进了4000个，一共销售了556个，销售额是3600多元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "东莞市龙驰玩具有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告为电商公司，销售行为，经营规模有数据但实际销售小；admin_or_criminal=0：文中未提及行政处罚或刑事；repeat_or_post_notice=1：原告签发律师函，被告接收后继续侵权；quantified_data_present=1：被告提供进销数据；commercial_scale_signal=0：销售556个，3600多元，未达规模化；legal_source_defense=1：被告提出不知侵权，但未提供合法来源证据。",
+    "extraction_evidence": "被告角色：被告义乌市大与电子商务有限公司系自然人独资的有限责任公司，经营范围包括网上销售；重复侵权：原告向被告签发律师函，被告接收后未停止侵权；经营规模：被告辩称侵权产品进了4000个，销售556个，销售额3600多元。"
+  }
+}

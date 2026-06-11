@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:19:49",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "115",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\115.json",
+    "record_index": 15,
+    "record_key": "0013a7d0ff2d8bdd9ea9",
+    "origin_filename": "深圳某企业;吴某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)粤****民初2080号"
+  },
+  "extracted": {
+    "case_number": "(2025)粤****民初2080号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告店铺的链接显示单品销售数量5.6万多件，销售金额至少为946400元",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "哥妹鞋业",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是个体工商户，在抖音平台开设店铺从事电商销售，未提及生产或制造；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：文书中提到原告曾起诉被告并有生效判决，属于重复侵权；scale=1：文书中记载销售数量5.6万多件和销售金额至少946400元，显示规模化经营。",
+    "extraction_evidence": "被告角色：被告在抖音APP开设的一家名为“粤步鞋业个体店”的店铺；行政处罚：文中未提及；重复侵权：原告哥妹鞋业曾于2024年8月1日向本院起诉被告某甲，本院作出（2024）粤0811民初1525号民事判决书；经营规模：被告店铺的链接显示单品销售数量5.6万多件，销售金额至少为946400元。"
+  }
+}

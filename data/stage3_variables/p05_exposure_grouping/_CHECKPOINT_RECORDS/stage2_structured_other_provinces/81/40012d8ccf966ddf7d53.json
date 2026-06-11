@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:51:50",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "81",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\81.json",
+    "record_index": 12,
+    "record_key": "40012d8ccf966ddf7d53",
+    "origin_filename": "安徽某某股份有限公司、唐某应民事一审民事----.docx",
+    "case_number": "(2023)皖****民初4230号"
+  },
+  "extracted": {
+    "case_number": "(2023)皖****民初4230号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "进购“某某某某5年”32箱，进价390元/箱，货值共12480元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "安徽某某股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体自然人，从事小规模零售销售；admin_or_criminal=1：文书明确记载行政处罚决定针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；commercial_scale_signal=0：数据32箱货值12480元不足以显示规模化经营",
+    "extraction_evidence": "被告角色：唐某应于2021年6月3日进购“某某某某5年”32箱...并称准备以每箱加价20元对外销售；行政处罚：舒城县市场监督管理局...作出舒市监罚【2021】166号行政处罚决定；重复侵权：文中未提及；经营规模：进购“某某某某5年”32箱，进价390元/箱，货值共12480元"
+  }
+}

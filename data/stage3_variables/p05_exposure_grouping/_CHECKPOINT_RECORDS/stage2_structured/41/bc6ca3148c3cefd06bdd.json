@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:14:03",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "41",
+    "source_json_path": "data\\stage2_structured\\41.json",
+    "record_index": 8,
+    "record_key": "bc6ca3148c3cefd06bdd",
+    "origin_filename": "安徽省富光实业股份有限公司与西安市临潼区佳美便利超市侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)陕01知民初786号"
+  },
+  "extracted": {
+    "case_number": "(2019)陕01知民初786号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "安徽省富光实业股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是便利店超市，销售商品；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；commercial_scale_signal=0：无规模化经营数据",
+    "extraction_evidence": "该店铺内悬挂营业执照（名称：西安市临潼区佳美便利超市；经营者：陈坚强）；被告提交《证明》显示产品由台州市黄岩亿昌塑胶有限公司提供；文中未提及行政处罚、重复侵权和规模数据。"
+  }
+}

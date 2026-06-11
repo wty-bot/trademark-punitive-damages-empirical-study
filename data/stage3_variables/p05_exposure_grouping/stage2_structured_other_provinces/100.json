@@ -1,0 +1,92 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:40",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "100",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\100.json",
+      "record_index": 0,
+      "record_key": "b3fabd97ee2fcf4dfc90",
+      "origin_filename": "原告德尔未来科技控股集团股份有限公司与被告武汉市东西湖红仁地板经营部、被告刘某、被告湖北博威木业有限公司侵害商标权及不正当竞争纠纷一案民事----.docx",
+      "case_number": "(2017)鄂01民初3571号"
+    },
+    "extracted": {
+      "case_number": "(2017)鄂01民初3571号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "德尔未来科技控股集团股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller:被告博威公司是侵权产品生产者，刘某是共同生产销售者；admin_or_criminal=0:文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=1:有常州中院另案判决，红仁经营部在判决生效后继续侵权；scale=0:文中未提供侵权行为的具体经营数据。",
+      "extraction_evidence": "defendant_role:“被告博威公司实施了生产并销售侵权地板的行为”；“被告刘某...共同实施了生产、销售侵权商品的行为”；admin_or_criminal:文中未提及；repeat_or_post_notice:“在先判决作出后，被告红仁经营部并没有停止侵权”；scale_detail_raw:文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:04:27",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "100",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\100.json",
+      "record_index": 1,
+      "record_key": "d6e6e5d1833d95c2dd5f",
+      "origin_filename": "希杰（青岛）食品有限公司与武某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)鄂**民初3682号"
+    },
+    "extracted": {
+      "case_number": "(2**7)鄂**民初3682号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "武汉市工商行政管理局洪山分局依法扣押了被告正在销售的标有原告“大喜大”商标、净含量为1KG的牛肉粉8袋",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "希杰（青岛）食品有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为个体经营户从事小规模销售；admin_or_criminal=1：文中有工商行政处罚；repeat_or_post_notice=0：无重复侵权证据；quantified_data_present=1：有查扣8袋数据；commercial_scale_signal=0：数据为小额零售",
+      "extraction_evidence": "被告角色：文中未提及；行政处罚：武汉市工商行政管理局洪山分局依法扣押了被告正在销售的标有原告“大喜大”商标、净含量为1KG的牛肉粉8袋；重复侵权：文中未提及；经营规模：工商查扣被控侵权产品数量为8袋"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:05:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "100",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\100.json",
+      "record_index": 2,
+      "record_key": "bc90e4f212a1264a2e93",
+      "origin_filename": "希杰（青岛）食品有限公司与武汉市洪山区祥和鼎盛食品商行侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**7)鄂**民初3680号"
+    },
+    "extracted": {
+      "case_number": "(2**7)鄂**民初3680号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 1,
+      "admin_criminal_same_defendant": 1,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "被告祥和鼎盛于2016年11月自上门推销销售员手中购进30袋（每袋1KG）带有“大喜大”标识的牛肉粉调料，另赠送1袋，购进价22元/袋，标价25元/袋。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "希杰（青岛）食品有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告为批发商行，从上门销售员购进货物销售，角色不明确；admin_or_criminal=1：文书记载工商部门对被告作出行政处罚；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：文书中无重复侵权或通知后继续的记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有查扣数量31袋及价格数据；commercial_scale_signal=0：查扣数量31袋属于小额零售；legal_source_defense=0：被告未明确提出合法来源抗辩。",
+      "extraction_evidence": "被告是一家从事调料批发的个体经营户；工商部门对被告作出行政处罚决定，没收侵权牛肉粉调料31袋，罚款1500元；文中未提及重复侵权；工商查扣被控侵权产品数量为31袋。"
+    }
+  }
+]

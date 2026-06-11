@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:53:44",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "46",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured\\46.json",
+    "record_index": 20,
+    "record_key": "cc03c5d6cb902757c6b3",
+    "origin_filename": "安格洛联营公司与董阿丽侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**8)陕**民初2436号"
+  },
+  "extracted": {
+    "case_number": "(2**8)陕**民初2436号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "安格洛联营公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事小规模零售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续；quantified_data_present=0：文中无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩但未采信",
+    "extraction_evidence": "defendant_role: 被告店铺属小本经营；该店铺内悬挂有经营者为董阿丽的营业执照。admin_or_criminal: 文中未提及。repeat_or_post_notice: 文中未提及。commercial_scale_signal: 文中未提及。legal_source_defense: 被告辩称涉案服装进货时间早于原告的商标注册日；法院认为被告无法充分证明所销售涉案产品具有合法来源。"
+  }
+}

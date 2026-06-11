@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:00:09",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "25",
+    "source_json_path": "data\\stage2_structured\\25.json",
+    "record_index": 0,
+    "record_key": "010986ce6a6a5d0a2051",
+    "origin_filename": "九牧厨卫股份有限公司与西某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**民初188号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**民初188号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "从西某查扣的标识为“九牧王”牌坐便器15个",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "九牧厨卫股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户销售者，无生产描述；admin_or_criminal=1：文中有行政处罚决定书针对被告；admin_criminal_same_defendant=1：确认针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有查扣15个坐便器的数量数据；commercial_scale_signal=0：查扣数量为15个，属小额零售；legal_source_defense=0：未提出合法来源抗辩；",
+    "extraction_evidence": "行政处罚：‘西安市工商行政管理局未央分局依法查处，并出具西工商未处字【2017】第179号《行政处罚决定书》’；侵权行为：‘从西某查扣的标识为“九牧王”牌坐便器15个’；重复侵权：文中未提及；经营规模：‘查扣...15个’。"
+  }
+}

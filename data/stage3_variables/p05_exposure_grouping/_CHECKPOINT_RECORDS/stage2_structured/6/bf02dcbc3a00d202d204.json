@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:46:52",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "6",
+    "source_json_path": "data\\stage2_structured\\6.json",
+    "record_index": 21,
+    "record_key": "bf02dcbc3a00d202d204",
+    "origin_filename": "ｘ有限公司、西安ｘ茶行侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)陕****知民初196号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初196号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "该订单显示被告购买珍酱甲酒10酱53度白酒12瓶，共计花费219.8元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "x有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是茶行，从事零售销售；admin_or_criminal=0:文中无行政处罚或刑事记载；repeat_or_post_notice=0:无重复侵权或通知后继续记载；quantified_data_present=1:有网购订单显示购买数量和金额；commercial_scale_signal=0:12瓶和219.8元为小额零售；legal_source_defense=1:被告提出合法来源抗辩但法院未采信",
+    "extraction_evidence": "defendant_role:经营范围为卷烟、茶叶、雪茄烟、预包装食品等的销售；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；quantified_data_present:该订单显示被告购买珍酱甲酒10酱53度白酒12瓶，共计花费219.8元；legal_source_defense:被告辩称其系从合法的易久批网站平台批发而来，法院认为价格不合理，不予采信"
+  }
+}

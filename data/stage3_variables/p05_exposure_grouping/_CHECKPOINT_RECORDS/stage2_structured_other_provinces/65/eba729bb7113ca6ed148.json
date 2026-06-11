@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:24:20",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "65",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\65.json",
+    "record_index": 1,
+    "record_key": "eba729bb7113ca6ed148",
+    "origin_filename": "云南某某有限公司与陆桂芹、上海某某有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)辽****民初2958号"
+  },
+  "extracted": {
+    "case_number": "(2023)辽****民初2958号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "销售数量为672件，销售总额为9517.19元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "云南某某有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告陆桂芹为拼多多平台电商经营者；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的证据；quantified_data_present=1：文书中提供了销售数量和金额数据；commercial_scale_signal=0：销售额不足20万，显示小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：被告陆某某系在拼多多网站开设的‘漫漫精选’店铺经营者；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；scale：销售数量为672件，销售总额为9517.19元。"
+  }
+}

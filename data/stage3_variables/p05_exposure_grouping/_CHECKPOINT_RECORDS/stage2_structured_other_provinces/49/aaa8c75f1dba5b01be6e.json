@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:57:42",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "49",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\49.json",
+    "record_index": 21,
+    "record_key": "aaa8c75f1dba5b01be6e",
+    "origin_filename": "贵州某某酒业（集团）有限责任公司与贵州省仁怀市某甲酿酒有限公司、四川省邛崃市某某酒业有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)黔****知民初197号"
+  },
+  "extracted": {
+    "case_number": "(2023)黔****知民初197号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "贵州某某酒业（集团）有限责任公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告包括生产者某丙公司和销售者某某购物中心，角色混合；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未记载重复侵权或通知后继续；quantified_data_present=0：无具体侵权经营数据；commercial_scale_signal=0：无规模化经营数据。",
+    "extraction_evidence": "被告角色：应认定被诉侵权商品为某丙公司生产出品；被告某某购物销售被诉侵权商品亦构成商标侵权。其他：文中未提及。"
+  }
+}

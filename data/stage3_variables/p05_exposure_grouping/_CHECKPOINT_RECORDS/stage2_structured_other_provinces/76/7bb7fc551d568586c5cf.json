@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:43:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "76",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\76.json",
+    "record_index": 24,
+    "record_key": "7bb7fc551d568586c5cf",
+    "origin_filename": "路某（Louis Vuitton Malletier）、宁波卡思服装有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**1)浙**民初1892号"
+  },
+  "extracted": {
+    "case_number": "(2**1)浙**民初1892号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "路某（Louis Vuitton Malletier）",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是电商经营者（在有赞精选APP开店），经营规模不明；admin_or_criminal=0：文书中未涉及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据；legal_source_defense=0：被告辩称从批发市场进货，但未正式提出合法来源抗辩，法院也未讨论。",
+    "extraction_evidence": "defendant_role: \"被告卡思公司仅是销售行为，不存在生产行为和能力，货品是从辽宁批发市场进货的。\"；admin_or_criminal: \"文中未提及\"；repeat_or_post_notice: \"文中未提及\"；scale: \"文中未提及\"。"
+  }
+}

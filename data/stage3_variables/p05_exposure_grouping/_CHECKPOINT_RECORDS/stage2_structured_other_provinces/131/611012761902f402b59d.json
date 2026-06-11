@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:49:01",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "131",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\131.json",
+    "record_index": 7,
+    "record_key": "611012761902f402b59d",
+    "origin_filename": "广某与山东橙川商贸有限公司、浙江淘宝网络有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)粤****民初8246号"
+  },
+  "extracted": {
+    "case_number": "(2020)粤****民初8246号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "淘宝公司提交的橙川公司在淘宝网络的后台销售数据，内容显示其于2019年7月15日成交金额为49元、16日两笔成交金额均为49元、17日成交金额为490元、18日成交金额为1250元、19日成交金额为3280元、21日成交金额为147元、24日成交金额为2350元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "博视医疗研究所",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告橙川公司是淘宝电商经营者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1：有后台销售金额数据；commercial_scale_signal=0：数据显示小额交易；legal_source_defense=1：被告提出合法来源抗辩但法院未采信；plaintiff_name_raw=博视医疗研究所。",
+    "extraction_evidence": "被告角色：橙川公司在淘宝网店销售被诉侵权产品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：淘宝后台销售数据显示成交金额为49元至3280元不等。"
+  }
+}

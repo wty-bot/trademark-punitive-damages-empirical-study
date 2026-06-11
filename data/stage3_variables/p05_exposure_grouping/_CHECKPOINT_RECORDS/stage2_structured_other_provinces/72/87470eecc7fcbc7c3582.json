@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:35:13",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "72",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\72.json",
+    "record_index": 8,
+    "record_key": "87470eecc7fcbc7c3582",
+    "origin_filename": "东莞市龙驰玩具有限公司、常州贡安传媒有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)苏****民初7375号"
+  },
+  "extracted": {
+    "case_number": "(2021)苏****民初7375号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "库存20万件；在2020年6月14日至8月6日间，共销售3075件",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "东莞市龙驰玩具有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告是电商经营者在1688平台销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：原告寄发律师函后被告继续侵权；quantified_data_present=1：有库存20万件和销售3075件等数据；commercial_scale_signal=1：库存20万件显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未被法院采信",
+    "extraction_evidence": "被告角色：'被告在阿里巴巴电子商务平台开设经营模式为生产厂家的常州贡安传媒有限公司店铺'；行政处罚：'文中未提及'；重复侵权：'原告曾于2020年9月11日向被告寄发停止侵权的《律师函》，但被告收到律师函后并未停止侵权'；经营规模：'库存20万件'、'在2020年6月14日至8月6日间，共销售3075件'"
+  }
+}

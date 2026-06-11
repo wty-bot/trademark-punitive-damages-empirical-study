@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:18:05",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "60",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\60.json",
+    "record_index": 7,
+    "record_key": "824e778d0b0cc2616c75",
+    "origin_filename": "上海顶易建筑装饰材料有限公司与上海异格环保节能科技有限公司、张某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)沪****民初18402号"
+  },
+  "extracted": {
+    "case_number": "(2017)沪****民初18402号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "扣押包装袋288件(每件600-800条)；查扣腻子粉880袋、滑石粉1000袋等；销售报表显示月销量高达53200包；销售金额如247000元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海顶易建筑装饰材料有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书明确异格公司为生产商；admin_or_criminal=0：行政处罚针对其他经销商；repeat=0：无重复侵权记载；scale=1：有具体扣押和销售数据显示规模化；legal_source=0：未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被控侵权商品均标注生产商为被告异格公司；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：扣押了生产商为异格公司的包装袋共计288件；销售数量分别为40100包、53200包。"
+  }
+}

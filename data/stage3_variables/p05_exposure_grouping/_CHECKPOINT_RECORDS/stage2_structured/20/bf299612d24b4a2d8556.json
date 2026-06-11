@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:56:26",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "20",
+    "source_json_path": "data\\stage2_structured\\20.json",
+    "record_index": 8,
+    "record_key": "bf299612d24b4a2d8556",
+    "origin_filename": "汉某、泸州老窖股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初44号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初44号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为销售假冒白酒的个体商铺；admin_or_criminal=0：文中无行政处罚或刑事关联记载；repeat_or_post_notice=1：被告在2017年和解后再次侵权；quantified_data_present=0：无具体侵权经营数据；commercial_scale_signal=0：数据显示小额零售。",
+    "extraction_evidence": "defendant_role：'被告商铺内销售假冒'国窖1573'白酒'；repeat_or_post_notice：'被告曾于2017年因销售假冒原告'国窖1573'、'泸州老窖老字号特曲'白酒被原告以侵权商标权为由诉至贵院...现被告违反承诺再次销售假冒原告的'国窖1573'白酒'；admin_or_criminal：文中未提及；commercial_scale_signal：文中未提及。"
+  }
+}

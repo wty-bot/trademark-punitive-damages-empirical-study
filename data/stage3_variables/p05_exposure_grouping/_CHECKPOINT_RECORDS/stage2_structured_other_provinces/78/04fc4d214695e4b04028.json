@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:47:41",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "78",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\78.json",
+    "record_index": 24,
+    "record_key": "04fc4d214695e4b04028",
+    "origin_filename": "ＳＹＭＢＯＬＴＥＣＨＮＯＬＯＧＩＥＳ与涂某、雷某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)浙****民初5083号"
+  },
+  "extracted": {
+    "case_number": "(2020)浙****民初5083号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "2014年至2017年间，涉案五家淘宝店铺商品标题中包含有“Symbol”、“SYMBOL”标识且交易成功的销售金额高达296余万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "SYMBOLTECHNOLOGIES,LLC.",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告共同经营五家淘宝店铺销售侵权商品，为电商经营者，文书未明确其是否为终端零售或批发；admin_or_criminal=1：文中提及被告因公开制造销售假冒产品被公安查处，后经刑事判决认定构成犯罪；admin_criminal_same_defendant=1：刑事判决针对本案被告；repeat_or_post_notice=1：存在针对本案被告的刑事判决，认定销售假冒注册商标商品罪；repeat_notice_same_defendant=1：刑事判决针对本案被告；quantified_data_present=1：文中记载销售金额高达296余万元及刑事判决认定销售金额500万元；commercial_scale_signal=1：销售金额数百万元，显示规模化经营；legal_source_defense=0：文中未提及被告提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：“被告涂某、雷某确认上述五家淘宝公司由其共同经营”；行政处罚/刑事：“两被告因公开制造销售前述假冒产品，于2017年9月20日被当地公安查处”和“刑事判决书认定被告人涂某、雷某构成销售假冒注册商标的商品罪”；重复侵权：“刑事判决书认定：2016年3月至2017年9月，被告人涂某、雷某合伙在淘宝网上陆续开设...五家店铺...销售假冒商品”；经营规模：“2014年至2017年间，涉案五家淘宝店铺...销售金额高达296余万元。”"
+  }
+}

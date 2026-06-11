@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:03:35",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "28",
+    "source_json_path": "data\\stage2_structured\\28.json",
+    "record_index": 23,
+    "record_key": "7efc5f07ef10aa40aaca",
+    "origin_filename": "ＯＰＰＯ广东移动通信有限公司与林某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初1616号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初1616号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告购进耳机20个、数据线40条，售出部分，非法营业额850元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "OPPO广东移动通信有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告从事手机配件批发销售，但角色不明确为终端零售或供货来源；admin_or_criminal=1：文中有针对被告的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有具体购进数量和非法营业额；commercial_scale_signal=0：数据显示规模小，属于小额零售；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：文中未提及；行政处罚：工商新城分局对被告作出行政处罚决定书；重复侵权：文中未提及；经营规模：被告购进耳机20个、数据线40条，非法营业额850元。"
+  }
+}

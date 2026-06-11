@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:44:49",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "88",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\88.json",
+    "record_index": 10,
+    "record_key": "ceb92e3c9373436cef33",
+    "origin_filename": "某工程机械制造有限公司、某机械制造有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)鲁**民初39号"
+  },
+  "extracted": {
+    "case_number": "(2023)鲁**民初39号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "年交易额为501至1000万元，公司面积8000平方米，员工总数101至200人。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某工程机械制造有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确被告为生产商；admin_or_criminal=0：文书无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书无重复侵权或通知后继续侵权记载；quantified_data_present=1：文书有被告网页显示的年交易额数据；commercial_scale_signal=1：年交易额501至1000万元显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：某机械制造有限公司系生产商；经营规模：年交易额为501至1000万元，公司面积8000平方米，员工总数101至200人；行政处罚：文中未提及；重复侵权：文中未提及。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:57:27",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "136",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\136.json",
+    "record_index": 2,
+    "record_key": "0323a2fdc252297c6e9f",
+    "origin_filename": "LICHAELKORS（SWITZERLAND）INTERNATIONALGMBH与深圳金罗湖商业城有限公司深圳市罗湖区深明商行侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)粤****民初903号"
+  },
+  "extracted": {
+    "case_number": "(2017)粤****民初903号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "2016年2月29日公证购买假冒钱包一个200元；2016年6月25日公证购买假冒钱包一个170元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "迈克寇斯（瑞士）国际股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：深明商行为个体工商户，经营小商铺销售；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=1：被告收到律师函后继续销售；repeat_notice_same_defendant=1：律师函针对本案被告且继续侵权；quantified_data_present=1：有公证购买的具体数量和金额；commercial_scale_signal=0：查扣数量小，为小额零售；legal_source_defense=1：被告提出合法来源抗辩但未采信；plaintiff_name_raw=迈克寇斯（瑞士）国际股份有限公司。",
+    "extraction_evidence": "被告角色：被告深圳市罗湖区深明商行通过罗湖商业城三楼3393号商铺长期从事销售假冒商品。行政处罚：文中未提及。重复侵权：原告发出律师函后，被告继续销售假冒商品。经营规模：公证购买假冒钱包一个200元、一个170元。"
+  }
+}

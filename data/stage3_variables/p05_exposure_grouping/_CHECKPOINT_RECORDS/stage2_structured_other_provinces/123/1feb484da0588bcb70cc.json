@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:33:28",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "123",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\123.json",
+    "record_index": 7,
+    "record_key": "1feb484da0588bcb70cc",
+    "origin_filename": "广东东鹏控股股份有限公司、王某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2022)粤****民初14001号"
+  },
+  "extracted": {
+    "case_number": "(2022)粤****民初14001号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "总共销售682箱（每箱3片），销售金额人民币55855.80元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "广东东鹏控股股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 被告购入瓷砖后假冒销售，是侵权商品的制造者和销售者；admin_or_criminal=1: 文书明确提到刑事判决；admin_criminal_same_defendant=1: 刑事判决针对本案被告；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；quantified_data_present=1: 有具体数量和金额数据；commercial_scale_signal=1: 销售682箱超过500件，显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告人王某以18元每片的价格购入‘高宏’牌瓷砖，然后雇请工人使用‘高宏’牌瓷砖包装后，假冒‘东鹏’牌瓷砖以每片27.30元的价格出售；本院于2021年12月20日作出（2021）粤0604刑初1468号刑事判决书，认定被告王某构成假冒注册商标罪；总共销售682箱（每箱3片），销售金额人民币55855.80元；文中未提及；文中未提及"
+  }
+}

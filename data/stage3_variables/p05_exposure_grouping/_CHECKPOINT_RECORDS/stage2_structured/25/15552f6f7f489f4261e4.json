@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:00:34",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "25",
+    "source_json_path": "data\\stage2_structured\\25.json",
+    "record_index": 19,
+    "record_key": "15552f6f7f489f4261e4",
+    "origin_filename": "晶华宝岛（北京）眼镜有限公司与陕西珍视视光眼镜有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初2000号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初2000号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "晶华宝岛（北京）眼镜有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是眼镜店，从事终端销售；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：被告收到同行告诉但非正式通知，无另案判决针对本案被告；scale=0：无侵权规模数据。",
+    "extraction_evidence": "被告角色：被控侵权店铺门头上有“图案＋陕西宝岛眼镜有限公司延河西巷店”字样；行政处罚：文中未提及；重复侵权：9月份有同行告诉被告，门头存在侵权后被告就更换了门头；经营规模：文中未提及。"
+  }
+}

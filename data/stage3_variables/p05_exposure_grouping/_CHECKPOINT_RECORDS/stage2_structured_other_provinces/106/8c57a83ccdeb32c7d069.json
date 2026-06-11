@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:10:12",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "106",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\106.json",
+    "record_index": 14,
+    "record_key": "8c57a83ccdeb32c7d069",
+    "origin_filename": "泸州老窖股份有限公司与山东阳春英雄酒业股份有限公司、四川泸州泸川酒厂侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)川**民初3080号"
+  },
+  "extracted": {
+    "case_number": "(2**9)川**民初3080号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller: 法院认定被告为侵权产品生产者和销售者；admin_or_criminal=0: 文书未涉及行政处罚或刑事关联；repeat_or_post_notice=0: 无证据证明重复侵权或通知后继续；scale=0: 无具体数量或金额数据。",
+    "extraction_evidence": "defendant_role: 泸川酒厂与英雄酒业公司均系被控侵权产品1、2、3的生产者；admin_or_criminal: 文中未提及；repeat_or_post_notice: 本案现有证据不足以证明泸川酒厂属于商标法所认定的恶意侵权；commercial_scale_signal: 文中未提及具体数量或金额数据"
+  }
+}

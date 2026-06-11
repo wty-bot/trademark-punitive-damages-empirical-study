@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:48:12",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "8",
+    "source_json_path": "data\\stage2_structured\\8.json",
+    "record_index": 18,
+    "record_key": "8e77a29dfa25c239e847",
+    "origin_filename": "西安市碑林区蓓蕾百货门市部、恒安纸业有限公司侵害商标权纠纷(9395)民事一审民事----.docx",
+    "case_number": "(2022)陕****知民初456号"
+  },
+  "extracted": {
+    "case_number": "(2022)陕****知民初456号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体工商户门市部，从事终端销售；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续记载；quantified_data_present=0：文书中无具体经营数据；commercial_scale_signal=0：无数据显示规模化经营",
+    "extraction_evidence": "被告系处于商品销售链末端的个体工商户；文中未提及行政处罚；文中未提及重复侵权；案涉商品单价及销量均极低"
+  }
+}

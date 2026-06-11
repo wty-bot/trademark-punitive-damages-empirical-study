@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:10:10",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "36",
+    "source_json_path": "data\\stage2_structured\\36.json",
+    "record_index": 14,
+    "record_key": "04a8e13882c856e3f920",
+    "origin_filename": "成都市郫都区食品工业协会与西某侵害商标权纠纷一审民事----(2).docx",
+    "case_number": "(2020)陕****民初760号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕****民初760号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "成都市郫都区食品工业协会",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营店铺销售，为终端销售商；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知证据；quantified_data_present=0：无具体数量金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=2：被告提出合法来源抗辩，法院采信。",
+    "extraction_evidence": "被告角色：收据显示名称：西某；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+  }
+}

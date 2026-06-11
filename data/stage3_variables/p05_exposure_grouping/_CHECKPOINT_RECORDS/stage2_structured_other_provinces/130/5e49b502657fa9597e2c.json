@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:47:17",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "130",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\130.json",
+    "record_index": 9,
+    "record_key": "5e49b502657fa9597e2c",
+    "origin_filename": "成都马路边餐饮管理有限公司、广州市美洋洋餐饮有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初5636号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初5636号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "466元套餐已售15个，96元套餐已售110个，269元套餐已售42个，88元代金券已售601个，主张以上代金券及套餐数额总计为81736元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "成都马路边餐饮管理有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告经营餐饮店铺，直接提供终端服务；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；scale=99：销售数据模糊，无法判断规模化经营。",
+    "extraction_evidence": "美洋洋公司确认上述公证取证及马路边公司自行取证的店铺为美洋洋公司经营；文中未提及行政处罚；文中未提及重复侵权；466元套餐已售15个，96元套餐已售110个，269元套餐已售42个，88元代金券已售601个。"
+  }
+}

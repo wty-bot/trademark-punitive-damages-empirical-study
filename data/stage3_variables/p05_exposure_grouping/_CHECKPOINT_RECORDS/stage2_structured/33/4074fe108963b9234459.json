@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:06:59",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "33",
+    "source_json_path": "data\\stage2_structured\\33.json",
+    "record_index": 1,
+    "record_key": "4074fe108963b9234459",
+    "origin_filename": "上海粮全其美食品有限公司与西安粮全食美餐饮管理有限公司、西安闽台食品有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初485号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初485号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海粮全其美食品有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：两被告分别生产与销售，角色混合；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1：商标被宣告无效后继续使用；quantified_data_present=0：无具体侵权数量或金额数据",
+    "extraction_evidence": "被告角色：庭审中，被告闽台公司认可涉案产品系其生产，被告西安粮全食美公司认可涉案产品系其销售；行政处罚：文中未提及；重复侵权：被告西安粮全食美公司曾注册'粮全食美'商标被宣告无效后仍然销售使用该标识的产品；经营规模：文中未提及"
+  }
+}

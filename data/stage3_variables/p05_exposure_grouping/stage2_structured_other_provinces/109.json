@@ -1,0 +1,242 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:13:16",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "109",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\109.json",
+      "record_index": 0,
+      "record_key": "95470ad0bd68ee0cb41d",
+      "origin_filename": "司某、遵义直通车眼镜有限公司侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)黔**民初209号"
+    },
+    "extracted": {
+      "case_number": "(2021)黔**民初209号",
+      "defendant_role": "unknown",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "司某",
+      "extraction_reason": "defendant_role=unknown：被告为销售公司，有五家分店，但未明确是否为生产者或供货来源，规模不明；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：原告声称多次制止但无具体证据；quantified_data_present=0：文书中无侵权行为具体数量或金额数据；commercial_scale_signal=0：无相关数据；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：被告遵义直通车眼镜有限公司经营范围包括零售：眼镜；行政处罚：文中未提及；重复侵权：原告称“虽经原告或其授权代表多次制止，但被告仍未停止侵权”；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:13:08",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "109",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\109.json",
+      "record_index": 1,
+      "record_key": "e02bf03541b302560f14",
+      "origin_filename": "广东罗浮宫国际家具博览中心有限公司与杜清杰、杜萌雅侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2**6)黔**民初1558号"
+    },
+    "extracted": {
+      "case_number": "(2**6)黔**民初1558号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东罗浮宫国际家具博览中心有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告杜清杰和杜萌雅为个体工商户，经营家具零售；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：有生效判决后继续侵权；quantified_data_present=0：文中无具体侵权经营数据；commercial_scale_signal=99：无数据无法判断规模化；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：杜清杰于2010年8月3日注册个体工商户，经营范围为家具零售。重复侵权：在生效判决判令二被告应当立即停止侵权行为后，仍然继续侵权并扩大侵权规模。行政处罚：文中未提及。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:13:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "109",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\109.json",
+      "record_index": 2,
+      "record_key": "6469dfbf7bb0853befc7",
+      "origin_filename": "广州蓝月亮实业有限公司与上海寻梦信息技术有限公司、贵州丽芙伦商贸有限责任公司侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2021)黔**民初25号"
+    },
+    "extracted": {
+      "case_number": "(2021)黔**民初25号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "销售件数为7913件，销售金额为145063.87元；实际销售侵权产品数量为1482组，获利金额为10077.6元。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "广州蓝月亮实业有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告丽芙伦公司是电商经营者；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；scale=0：数据显示销售额14.5万，未达规模化经营标准",
+      "extraction_evidence": "被告角色：丽芙伦公司通过‘龙吉日化店’店铺销售侵权商品；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：销售件数为7913件，销售金额为145063.87元。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:12:59",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "109",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\109.json",
+      "record_index": 3,
+      "record_key": "7a3491c0ec7c5f113a48",
+      "origin_filename": "河北养元智汇饮品股份有限公司与习水县小陶副食店侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)黔**民初93号"
+    },
+    "extracted": {
+      "case_number": "(2019)黔**民初93号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "河北养元智汇饮品股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是小陶副食店，从事零售业务；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+      "extraction_evidence": "defendant_role: 被告作为专门从事零售业务的超市经营者；admin_or_criminal: 文中未提及；repeat: 文中未提及；scale: 文中未提及；legal_source: 被告抗辩有合法来源，但法院难以采信。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:13:06",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "109",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\109.json",
+      "record_index": 4,
+      "record_key": "d9d667adb0896ae23a20",
+      "origin_filename": "河北养元智汇饮品股份有限公司与南部新区家友副食配送中心侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2019)黔**民初295号"
+    },
+    "extracted": {
+      "case_number": "(2019)黔**民初295号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "被告只销售了100来件侵权产品",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "河北养元智汇饮品股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告为副食配送中心，从事销售行为，无证据表明为生产者或供货来源；admin_or_criminal=0：文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=1：被告自述销售了100来件侵权产品；commercial_scale_signal=0：销售量100来件不足以显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但未被法院采信。",
+      "extraction_evidence": "defendant_role: 被告南部新区家友副食配送中心销售；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale_detail_raw: 被告只销售了100来件侵权产品"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:13:37",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "109",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\109.json",
+      "record_index": 5,
+      "record_key": "90d178f098c0f8271ecd",
+      "origin_filename": "荷花数据科技有限公司、宜昌通衢酒业销售有限责任公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)黔**民初146号"
+    },
+    "extracted": {
+      "case_number": "(2021)黔**民初146号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "荷花数据科技有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear: 文中认定国顺为生产者、通衢为销售商，角色涉及生产和销售；admin_or_criminal=0: 文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文中提到律师函但被告停止销售，无继续侵权证据；commercial_scale_signal=99: 无具体数量或金额数据；legal_source_defense=0: 被告未提出合法来源抗辩；plaintiff_name_raw: 原文提取。",
+      "extraction_evidence": "被告角色：'被告国顺酒业公司系生产者，通衢酒业公司系销售商。'；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及具体数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:13:34",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "109",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\109.json",
+      "record_index": 6,
+      "record_key": "a5173d75524c30b1dbbf",
+      "origin_filename": "荷花数据科技有限公司、贵州溢淳酒业有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2021)黔**民初143号"
+    },
+    "extracted": {
+      "case_number": "(2021)黔**民初143号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "包裹内装有“荷花酒”6瓶，每瓶为500ml。",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "荷花数据科技有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院认定两被告共同生产侵权产品；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文中无重复侵权或通知后继续侵权记载；quantified_data_present=1：文中提及查扣侵权产品6瓶；commercial_scale_signal=0：查扣6瓶属小额零售，无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色证据：“可以认定被告相约酒业与溢淳酒业共同生产了该产品”；行政处罚证据：文中未提及；重复侵权证据：文中未提及；经营规模证据：“包裹内装有“荷花酒”6瓶，每瓶为500ml。”"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:13:18",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "109",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\109.json",
+      "record_index": 7,
+      "record_key": "40d2f1fe8b0841f9a7bc",
+      "origin_filename": "重庆崴腾家具有限公司、毕节崴腾装饰材料有限公司等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2020)黔**民初1780号"
+    },
+    "extracted": {
+      "case_number": "(2020)黔**民初1780号",
+      "defendant_role": "unknown",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 99,
+      "plaintiff_name_raw": "重庆崴腾家具有限公司、毕节崴腾装饰材料有限公司",
+      "extraction_reason": "defendant_role=unknown：被告信息未提及；admin_or_criminal=0：文中未提及行政处罚或刑事关联；admin_criminal_same_defendant=99：不适用；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=0：文中未提及具体数量或金额数据；commercial_scale_signal=99：无数据可判断规模化经营；legal_source_defense=99：文中未提及合法来源抗辩；plaintiff_name_raw：直接提取原文。",
+      "extraction_evidence": "文中未提及"
+    }
+  }
+]

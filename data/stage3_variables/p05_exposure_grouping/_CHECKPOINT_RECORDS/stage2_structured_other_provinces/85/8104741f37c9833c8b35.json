@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:56:57",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "85",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+    "record_index": 6,
+    "record_key": "8104741f37c9833c8b35",
+    "origin_filename": "恒安（中国）纸业有限公司、上某侵害商标权纠纷民事一审民事----(3).docx",
+    "case_number": "(2021)赣**民初628号"
+  },
+  "extracted": {
+    "case_number": "(2021)赣**民初628号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "恒安（中国）纸业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户，从事小规模零售；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权证据；quantified_data_present=0：仅有单次购买10元，无具体侵权数量或金额数据；commercial_scale_signal=0：数据显示为小额零售，无规模化经营。",
+    "extraction_evidence": "被告上某系个体工商户，经营者龚永清，2014年4月23日注册成立，经营范围为预包装、散装食品、乳制品、日用品等。购买产品的费用为10元。文中未提及行政处罚、重复侵权或规模化经营的其他证据。"
+  }
+}

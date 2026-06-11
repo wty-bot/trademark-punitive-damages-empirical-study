@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:31:06",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "69",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+    "record_index": 14,
+    "record_key": "5c3cb6be58627419cae1",
+    "origin_filename": "王某、清泉文化传媒（吉林）有限公司等侵害商标权纠纷民事一审民事----(6).docx",
+    "case_number": "(2021)吉**民初5198号"
+  },
+  "extracted": {
+    "case_number": "(2021)吉**民初5198号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "王某与李佳以消费者身份购买了59本单册图书及24套成套图书，共计200本",
+    "legal_source_defense": 99,
+    "plaintiff_name_raw": "王某",
+    "extraction_reason": "defendant_role=mixed_or_unclear: 文书涉及两个被告，长江出版社为出版方，清泉公司为销售方；admin_or_criminal=0: 未提及行政处罚或刑事关联；repeat_or_post_notice=0: 无重复侵权记载；quantified_data_present=1: 文书中有具体购买数量；commercial_scale_signal=0: 无规模化经营数据；legal_source_defense=99: 被告提出合法来源抗辩但法院未评价。",
+    "extraction_evidence": "被告角色：清泉文化长春新区旗舰店销售涉案图书；长江少年儿童出版社出版涉案图书。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：王某与李佳购买了59本单册图书及24套成套图书，共计200本。"
+  }
+}

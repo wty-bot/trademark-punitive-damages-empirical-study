@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:46:01",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "6",
+    "source_json_path": "data\\stage2_structured\\6.json",
+    "record_index": 2,
+    "record_key": "c272a16fcf6c1470edab",
+    "origin_filename": "九牧厨卫股份有限公司、张某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)陕****知民初499号"
+  },
+  "extracted": {
+    "case_number": "(2023)陕****知民初499号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "九牧厨卫股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告辩称是小经销商，经营商店；admin_or_criminal=0：未提及行政处罚或刑事；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=0：无具体经营数据；commercial_scale_signal=99：无法判断规模化；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "defendant_role：'被告张某辩称，...我只是一个小的经销商'；'张某经营九牧王产品的商店'。admin_or_criminal：文中未提及。repeat_or_post_notice：文中未提及。scale：文中未提及。legal_source_defense：'被告张某辩称，...我进货的产品均有检验证书合格证'"
+  }
+}

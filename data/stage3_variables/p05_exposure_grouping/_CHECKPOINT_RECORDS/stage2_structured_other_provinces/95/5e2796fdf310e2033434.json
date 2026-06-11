@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:58:34",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "95",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\95.json",
+    "record_index": 21,
+    "record_key": "5e2796fdf310e2033434",
+    "origin_filename": "蔡某与安阳宝格丽酒店管理有限责任公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)豫**知民初192号"
+  },
+  "extracted": {
+    "case_number": "(2019)豫**知民初192号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "显示该期间被告宝格丽酒店的支付宝收款金额为343060元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "蔡某",
+    "extraction_reason": "defendant_role=terminal_seller：被告是咖啡店经营主体，从事终端销售；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或警告后继续侵权的记载；quantified_data_present=1：文中有支付宝收款金额数据；commercial_scale_signal=0：数据为两年总额，平均每年约17万，且包括其他食品，不足以显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：被告未经原告允许，在其门头、旋转门腰线等室内外装潢上使用商标；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：显示该期间被告宝格丽酒店的支付宝收款金额为343060元。"
+  }
+}

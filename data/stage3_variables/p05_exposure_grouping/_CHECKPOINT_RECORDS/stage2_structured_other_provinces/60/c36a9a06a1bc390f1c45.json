@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:18:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "60",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\60.json",
+    "record_index": 9,
+    "record_key": "c36a9a06a1bc390f1c45",
+    "origin_filename": "安踏(中国)有限公司与胡某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)沪****民初30035号"
+  },
+  "extracted": {
+    "case_number": "(2018)沪****民初30035号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "该商品ID首笔订单生成于2017年9月25日，该商品ID于2018年8月30日被禁售，总计销售数量为411,074件，销售金额为12,879,532.55元(扣除退款以及未付款的订单)。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "安踏(中国)有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear: 被告包括生产者慧龙皮鞋厂和销售者胡某，角色混合；admin_or_criminal=0: 文书中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续的记载；quantified_data_present=1: 文书中有具体销售数量和金额数据；commercial_scale_signal=1: 数据显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色: 慧龙皮鞋厂为生产者，胡某为销售者；行政处罚: 文中未提及；重复侵权: 文中未提及；经营规模: 总计销售数量为411,074件，销售金额为12,879,532.55元。"
+  }
+}

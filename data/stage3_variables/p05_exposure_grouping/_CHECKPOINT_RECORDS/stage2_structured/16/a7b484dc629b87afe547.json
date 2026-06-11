@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:53:22",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "16",
+    "source_json_path": "data\\stage2_structured\\16.json",
+    "record_index": 3,
+    "record_key": "a7b484dc629b87afe547",
+    "origin_filename": "宁强县如家小栈、和美酒店管理有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初53号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初53号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "和美酒店管理(上海)有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告是个体工商户，从事住宿服务，无生产或供货行为；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1:原告发送律师函后被告继续侵权；quantified_data_present=0:无侵权行为具体数量或金额数据；commercial_scale_signal=0:经营规模小，无规模化经营证据",
+    "extraction_evidence": "defendant_role:如家小栈类型为个体工商户；admin_or_criminal:文中未提及；repeat_or_post_notice:和美公司委托律师向其发送律师函要求其限期改正，但如家小栈在收到律师函后既未联系和美公司也未停止侵权；commercial_scale_signal:宁苑宾馆所在的宁强县的地理、经济环境因素，经营规模较小"
+  }
+}

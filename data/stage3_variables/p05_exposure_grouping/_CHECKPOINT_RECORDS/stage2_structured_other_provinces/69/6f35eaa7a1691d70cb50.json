@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:29:58",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "69",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\69.json",
+    "record_index": 0,
+    "record_key": "6f35eaa7a1691d70cb50",
+    "origin_filename": "北京链家房地产经纪有限公司、长春市链家房地产代理有限公司民事一审民事----.docx",
+    "case_number": "(2**8)吉**民初393号"
+  },
+  "extracted": {
+    "case_number": "(2**8)吉**民初393号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告在长春地区实际经营店面多达至少30家，旗下精英600余人。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "北京链家房地产经纪有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告是房地产代理公司，以‘链家’品牌经营，属于品牌经营方；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为具体数量或金额数据；commercial_scale_signal=1：被告有30多家店面和600员工，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role: '被告成立于2015年10月20日，注册资本8000万，经营范围包括二手房买卖、房屋租赁、抵押贷款信息咨询等，是对外直接提供房地产经纪服务的主体。'; admin_or_criminal: '文中未提及'; repeat_or_post_notice: '文中未提及'; commercial_scale_signal: '被告在长春地区实际经营店面多达至少30家，旗下精英600余人。'"
+  }
+}

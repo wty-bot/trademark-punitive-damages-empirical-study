@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:52:17",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "14",
+    "source_json_path": "data\\stage2_structured\\14.json",
+    "record_index": 13,
+    "record_key": "dd1c34e112057ade1843",
+    "origin_filename": "西安醉秦香食品加工有限公司、上海寻梦信息技术有限公司等不正当竞争纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初2682号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初2682号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "涉案商品显示销售总量71和销售单价220元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "盛世千秋公司",
+    "extraction_reason": "defendant_role=source_or_controller:被告是食品加工公司，生产并销售侵权产品；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；quantified_data_present=1:有销售总量和单价数据；commercial_scale_signal=0:数据显示经营规模较小；legal_source_defense=0:被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：醉秦香公司经营范围包含食品生产；经营规模：涉案商品显示销售总量71和销售单价220元；被告经营规模较小。"
+  }
+}

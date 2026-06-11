@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:10:26",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "37",
+    "source_json_path": "data\\stage2_structured\\37.json",
+    "record_index": 1,
+    "record_key": "96ed31b075584580fcd9",
+    "origin_filename": "中粮集团有限公司与西某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初294号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初294号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "中粮集团有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为家强商店从事终端零售；admin_or_criminal=0：无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：数据显示为小额零售；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "被告家强商店辩称，其销售的红酒是由西安市沣东新城四两酒水配送中心上门送货的；文中未提及行政处罚或重复侵权证据；公证购买了‘长城干红’葡萄酒二瓶，使用微信支付货款220元。"
+  }
+}

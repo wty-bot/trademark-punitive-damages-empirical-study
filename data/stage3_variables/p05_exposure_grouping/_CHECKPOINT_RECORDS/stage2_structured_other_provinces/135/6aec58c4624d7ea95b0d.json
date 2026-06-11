@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:55:48",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "135",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\135.json",
+    "record_index": 3,
+    "record_key": "6aec58c4624d7ea95b0d",
+    "origin_filename": "东莞卡瑞恩实业有限公司与陈某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)粤****民初19960号"
+  },
+  "extracted": {
+    "case_number": "(2017)粤****民初19960号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "已销售281块，共销货款3091元，剩余169块被扣押。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "东莞卡瑞恩实业有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为个体户从事终端零售；admin_or_criminal=1：文中有针对被告的行政处罚；repeat_or_post_notice=0：无重复侵权或通知后证据；quantified_data_present=1：有具体销售数据；commercial_scale_signal=0：数据显示小额零售。",
+    "extraction_evidence": "被告经营广州市越秀区站西路百兴街1、11号旺角钟表城二楼B243B档；广州市越秀区工商行政管理局对被告经营场所实施行政强制措施；文中未提及重复侵权证据；已销售281块，共销货款3091元。"
+  }
+}

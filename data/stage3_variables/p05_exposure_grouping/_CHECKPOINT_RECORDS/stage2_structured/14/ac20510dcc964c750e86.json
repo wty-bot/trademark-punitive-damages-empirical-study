@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:52:31",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "14",
+    "source_json_path": "data\\stage2_structured\\14.json",
+    "record_index": 21,
+    "record_key": "ac20510dcc964c750e86",
+    "origin_filename": "西某富昭烟酒店、泸州老窖股份有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初2466号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初2466号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "该店铺涉嫌销售假冒经典装国窖1573酒共计5瓶，假冒泸州老窖中华老字号特曲酒共计7瓶，现场予以扣押。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller: 被告为个体工商户经营的零售店铺；admin_or_criminal=1: 文中有市场监督管理局扣押决定书；repeat_or_post_notice=0: 无重复侵权或通知记载；scale=0: 扣押数量仅12瓶，属小额零售。",
+    "extraction_evidence": "被告角色: “西某XX酒店经西某市场监督管理局核准成立，经营者为闫平均，经营场所为西某太白锦苑6单元1-110110号。”; 行政处罚: “西某市场监督管理局出具雁市监食扣【2020】电-005号实施行政强制措施决定书”; 规模数据: “该店铺涉嫌销售假冒经典装国窖1573酒共计5瓶，假冒泸州老窖中华老字号特曲酒共计7瓶，现场予以扣押。”; 合法来源抗辩: “被告XX酒店辩称，案涉的酒系被告从别人处回收所得，一直放在店内未销售”; 重复侵权: “文中未提及”"
+  }
+}

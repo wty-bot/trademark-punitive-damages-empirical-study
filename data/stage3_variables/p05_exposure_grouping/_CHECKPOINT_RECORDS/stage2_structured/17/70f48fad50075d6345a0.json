@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:54:50",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "17",
+    "source_json_path": "data\\stage2_structured\\17.json",
+    "record_index": 21,
+    "record_key": "70f48fad50075d6345a0",
+    "origin_filename": "西某朝日烟酒商店、四川绵竹剑南春酒厂有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初64号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初64号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "上述侵权白酒中包含剑南春（52度）白酒两瓶。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "四川绵竹剑南春酒厂有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是烟酒商店，从事小规模零售；admin_or_criminal=1：文中有针对被告的行政处罚决定书；admin_criminal_same_defendant=1：行政处罚明确针对被告；repeat_or_post_notice=0：文书中无相关记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有具体数量如2瓶；commercial_scale_signal=0：数据显示小额零售；legal_source_defense=0：被告未答辩，无抗辩",
+    "extraction_evidence": "被告角色：被告朝日商店经营范围为：日用百货零售、卷烟、雪茄烟零售、食品经营；行政处罚：西某市场监督管理局遂对被告作出《雁市监处字[2020]第1-013号》行政处罚；重复侵权：文中未提及；经营规模：上述侵权白酒中包含剑南春（52度）白酒两瓶。"
+  }
+}

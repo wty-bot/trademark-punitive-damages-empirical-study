@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:27:09",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "66",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\66.json",
+    "record_index": 21,
+    "record_key": "da6ba3666609592ecd1b",
+    "origin_filename": "百脑汇电子信息（沈阳）有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)辽****民初3381号"
+  },
+  "extracted": {
+    "case_number": "(2021)辽****民初3381号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "共售出货款共计人民币250元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "OPPO广东移动通信有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 被告是淘宝平台电商经营者，经营规模不明；admin_or_criminal=0: 文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 被告收到投诉后下架，无重复侵权证据；scale=0: 数据显示销售额仅250元，不足以显示规模化经营。",
+    "extraction_evidence": "defendant_role: 案涉侵权产品系被告以自己的名义统一销售；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；scale: 共售出货款共计人民币250元"
+  }
+}

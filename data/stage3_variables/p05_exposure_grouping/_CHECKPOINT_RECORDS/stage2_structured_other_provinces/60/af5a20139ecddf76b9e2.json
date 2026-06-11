@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:19:39",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "60",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\60.json",
+    "record_index": 22,
+    "record_key": "af5a20139ecddf76b9e2",
+    "origin_filename": "深圳市腾讯计算机系统有限公司与上海恺英网络科技有限公司、广州市游亿信息科技有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)沪****民初4625号"
+  },
+  "extracted": {
+    "case_number": "(2020)沪****民初4625号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "下载次数20.5万次；支付宝平台充值金额共计256,177元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "深圳市腾讯计算机系统有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：游亿公司是游戏开发者（source_or_controller），恺英公司是平台运营者（platform_operator），角色不同；admin_or_criminal=1：文书中提及原告提交《举报回复告知书》证明被告恺英公司受到行政处罚；admin_criminal_same_defendant=1：行政处罚针对本案被告恺英公司；repeat_or_post_notice=1：被告恺英公司收到律师函后继续侵权；repeat_notice_same_defendant=1：律师函针对本案被告恺英公司；quantified_data_present=1：文书中提及下载次数和充值金额数据；commercial_scale_signal=1：充值金额25.6万元显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=深圳市腾讯计算机系统有限公司",
+    "extraction_evidence": "被告角色：游亿公司系游戏软件“地下城与勇者”的著作权人，恺英公司系域名为xysy.com的“XY手游”网站的经营管理者；行政处罚：原告提交《举报回复告知书》证明被告恺英公司受到行政处罚；重复侵权：原告发送律师函后，被告恺英公司关闭应用；经营规模：下载次数20.5万次，充值金额256,177元。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:00:15",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "51",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\51.json",
+    "record_index": 6,
+    "record_key": "dc28d2443215281b74e5",
+    "origin_filename": "北京龙徽酿酒有限公司与陕西沃尔特电子商务有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)京****民初17087号"
+  },
+  "extracted": {
+    "case_number": "(2021)京****民初17087号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "已销售“2.6万+瓶”；商品评价显示“6100+”",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "北京龙徽酿酒有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：西凤公司生产被控侵权商品；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1：西凤公司曾因类似侵权达成调解后继续侵权；quantified_data_present=1：文中有销售数量数据；commercial_scale_signal=1：数据显示销量达2.6万瓶以上，规模化经营",
+    "extraction_evidence": "被告角色：'被控侵权商品由西凤公司生产'；重复侵权：'龙徽公司提交（2019）京0102民初36525号民事调解书，主张其与西凤公司曾因“中华缘”酒达成调解，西凤公司仍有本案的侵权行为'；经营规模：'已销售“2.6万+瓶”'、'商品评价显示“6100+”'"
+  }
+}

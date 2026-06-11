@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:53:30",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "82",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\82.json",
+    "record_index": 18,
+    "record_key": "ceff22683f7ab0b08265",
+    "origin_filename": "某（中山）有限公司;福建某甲有限公司;林某;二道区某店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2025)闽****民初7961号"
+  },
+  "extracted": {
+    "case_number": "(2025)闽****民初7961号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某（中山）有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院推断被控侵权产品系某甲公司授权或生产；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：原告曾就被告某甲公司侵权行为提起诉讼并达成调解协议，法院认定重复侵权；quantified_data_present=0：文书中未提供侵权行为的具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：\"某店售卖的侵权产品不论是外观还是包装箱上均印有某甲公司的相关标识，且并非仿冒产品，若非某甲公司授权或生产则不符合常理\"；行政处罚：文中未提及；重复侵权：\"另查明，原告曾于2023年6月2日就被告某甲公司侵害商标权行为提起诉讼，后于同年7月10日各方达成调解协议\"；经营规模：文中未提及"
+  }
+}

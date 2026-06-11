@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:54:12",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "93",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\93.json",
+    "record_index": 0,
+    "record_key": "6781634f02420523d359",
+    "origin_filename": "三河某某企业管理有限公司与梅某毅、河南某某商贸有限公司等侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2023)豫****知民初455号"
+  },
+  "extracted": {
+    "case_number": "(2023)豫****知民初455号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "三河某某企业管理有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：梅某毅为淘宝店铺注册人，电商经营者但经营规模不明；admin_or_criminal=0：文书未提及行政处罚或刑事关联；repeat_or_post_notice=0：仅有平台投诉，但产品已下架，无继续侵权证据；quantified_data_present=0：无侵权经营数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未答辩，无抗辩。",
+    "extraction_evidence": "被告角色：淘宝平台披露的信息显示，某某店铺“英国**ｅ海外会员店”的注册人为被告梅某毅。行政处罚：文中未提及。重复侵权：2023年3月3日，某某公司在淘宝平台对案涉被诉侵权商品进行投诉。经营规模：文中未提及。"
+  }
+}

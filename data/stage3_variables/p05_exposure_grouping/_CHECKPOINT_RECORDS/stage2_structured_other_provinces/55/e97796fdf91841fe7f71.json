@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:07:59",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "55",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\55.json",
+    "record_index": 6,
+    "record_key": "e97796fdf91841fe7f71",
+    "origin_filename": "某某公司1与某某公司2等侵害商标权纠纷一审民事----(4).docx",
+    "case_number": "(2023)沪****民初28029号"
+  },
+  "extracted": {
+    "case_number": "(2023)沪****民初28029号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海睿度光电科技有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告硕赛公司为贸易公司，在百度推广中使用关键词，角色不明；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1：被告收到警告函后继续使用关键词；quantified_data_present=0：无侵权经营数据。",
+    "extraction_evidence": "被告角色：硕赛公司系提供柔性印刷电子专业供应商；重复侵权：原告于2020年6月30日发送侵权警告函，硕赛公司2022年3月23日仍使用关键词；行政处罚：文中未提及；经营规模：文中未提及。"
+  }
+}

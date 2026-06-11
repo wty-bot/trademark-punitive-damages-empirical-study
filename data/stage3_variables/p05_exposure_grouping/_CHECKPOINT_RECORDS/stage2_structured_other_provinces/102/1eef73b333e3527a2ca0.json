@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:06:33",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "102",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\102.json",
+    "record_index": 0,
+    "record_key": "1eef73b333e3527a2ca0",
+    "origin_filename": "上海飞科电器股份有限公司与岳阳市岳阳楼区善旺超市侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2019)湘****知民初16号"
+  },
+  "extracted": {
+    "case_number": "(2019)湘****知民初16号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "上海飞科电器股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为超市，从事终端零售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为具体经营数据；commercial_scale_signal=99：无法判断规模化经营；legal_source_defense=1：被告提出合法来源抗辩，法院未采信。",
+    "extraction_evidence": "被告角色：善旺超市成立于2012年8月26日，经营者为徐善旺，经营范围为预包装食品、散装食品、乳制品零售；日用百货零售。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及。"
+  }
+}

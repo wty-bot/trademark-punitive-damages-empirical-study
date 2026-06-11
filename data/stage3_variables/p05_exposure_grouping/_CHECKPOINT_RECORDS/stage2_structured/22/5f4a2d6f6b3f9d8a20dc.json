@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:58:01",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "22",
+    "source_json_path": "data\\stage2_structured\\22.json",
+    "record_index": 8,
+    "record_key": "5f4a2d6f6b3f9d8a20dc",
+    "origin_filename": "柏瑞润兴(北京)科技发展有限公司与咸某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)陕**知民初53号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初53号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告只销售了两个涉案产品",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "柏瑞润兴(北京)科技发展有限公司",
+    "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户从事卫浴销售，无证据表明是生产者或供货商；admin_or_criminal=0:文中未提及行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；quantified_data_present=1:被告辩称销售两个产品；commercial_scale_signal=0:销售数量小为零售；legal_source_defense=1:被告提出合法来源抗辩但未被采信",
+    "extraction_evidence": "defendant_role:被告成立于2014年12月3日，经营范围为卫浴建材销售，类型为个体工商户；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；commercial_scale_signal:被告只销售了两个涉案产品"
+  }
+}

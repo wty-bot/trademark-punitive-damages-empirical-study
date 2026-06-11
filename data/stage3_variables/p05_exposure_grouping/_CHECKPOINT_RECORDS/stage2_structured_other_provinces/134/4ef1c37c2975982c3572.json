@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:54:32",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "134",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\134.json",
+    "record_index": 8,
+    "record_key": "4ef1c37c2975982c3572",
+    "origin_filename": "欧派家居集团股份有限公司与佛山市顺德区冠狐商贸有限公司、张艳芳侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2018)粤****民初15499号"
+  },
+  "extracted": {
+    "case_number": "(2018)粤****民初15499号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告冠狐公司淘宝店铺转账记录显示，转入张艳芳账户累计金额427万余元，转入张银滢账户累计金额541万余元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "欧派家居集团股份有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 被告为电商经营者但规模不明；admin_or_criminal=0: 无行政处罚或刑事关联；repeat_or_post_notice=1: 有另案生效判决；quantified_data_present=1: 有具体转账金额数据；commercial_scale_signal=1: 金额显示规模化经营",
+    "extraction_evidence": "重复侵权：本院于2017年3月3日作出（2016）粤0604民初6866号民事判决书，认定被告冠狐公司构成侵权；经营规模：被告冠狐公司淘宝店铺通过‘转账’方式，转入被告张艳芳的银行账户累计金额高达427万余元，转入被告张银滢银行账户累计金额高达541万余元。"
+  }
+}

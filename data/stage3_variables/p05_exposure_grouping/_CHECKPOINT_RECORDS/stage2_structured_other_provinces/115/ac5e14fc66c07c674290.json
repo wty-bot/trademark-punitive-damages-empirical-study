@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:18:56",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "115",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\115.json",
+    "record_index": 7,
+    "record_key": "ac5e14fc66c07c674290",
+    "origin_filename": "广某某、徐某某侵害商标权纠纷一审----.docx",
+    "case_number": "(2024)粤****民初14132号"
+  },
+  "extracted": {
+    "case_number": "(2024)粤****民初14132号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "徐某",
+    "extraction_reason": "defendant_role=terminal_seller:被告是零售便利店个体工商户；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事；repeat_or_post_notice=1:植某经营的其他店铺有生效判决认定侵权且本案继续使用；quantified_data_present=0:无具体侵权数量或金额数据；commercial_scale_signal=0:描述为规模很小；legal_source_defense=0:被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role:营业执照显示‘类型个体工商户、经营范围零售业’；repeat_or_post_notice:‘植某开设的多家便利店因使用被诉侵权标识被徐某多次起诉，且均被人民法院认定为商标侵权行为’；admin_or_criminal:文中未提及；commercial_scale_signal:‘被告店铺规模很小’。"
+  }
+}

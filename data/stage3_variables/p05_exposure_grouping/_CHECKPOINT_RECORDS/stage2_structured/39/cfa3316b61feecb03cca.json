@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:12:35",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "39",
+    "source_json_path": "data\\stage2_structured\\39.json",
+    "record_index": 20,
+    "record_key": "cfa3316b61feecb03cca",
+    "origin_filename": "苏州市相城区阳澄湖镇蟹兴阁水产养殖有限公司与西安森飞供应链管理有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初1402号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初1402号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "被告销售兑蟹卡共计84张，总销售额为24405元。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "苏州市相城区阳澄湖镇蟹兴阁水产养殖有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告在公众号销售兑蟹卡，但角色不明；admin_or_criminal=0：文中未提及行政处罚；repeat_or_post_notice=0：无重复侵权记载；quantified_data_present=1：有销售数据84张、24405元；commercial_scale_signal=0：销售量较小；legal_source_defense=1：被告提出合法来源抗辩但未被采信",
+    "extraction_evidence": "文中未提及；文中未提及；文中未提及；被告销售兑蟹卡共计84张，总销售额为24405元。"
+  }
+}

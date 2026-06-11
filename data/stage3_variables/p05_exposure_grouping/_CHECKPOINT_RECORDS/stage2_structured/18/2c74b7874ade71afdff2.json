@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:55:23",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "18",
+    "source_json_path": "data\\stage2_structured\\18.json",
+    "record_index": 10,
+    "record_key": "2c74b7874ade71afdff2",
+    "origin_filename": "泸州老窖股份有限公司、西某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1990号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1990号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "购买了二瓶“国窖1573”白酒",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "泸州老窖股份有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户经营烟酒商店，从事终端零售；admin_or_criminal=1：文书中提到2015年针对被告经营者李龙龙的行政处罚；admin_criminal_same_defendant=1：行政处罚明确针对本案被告的经营者；repeat_or_post_notice=1：法院认定存在重复侵权，因之前受过处罚和和解后继续侵权；repeat_notice_same_defendant=1：重复侵权针对同一经营者；quantified_data_present=1：文书中记载购买2瓶假酒的具体数量；commercial_scale_signal=0：仅购买2瓶，显示小额零售；legal_source_defense=1：被告提出业务员推荐且不知假酒，但法院未采信",
+    "extraction_evidence": "被告角色：文中未直接描述，但提及“店铺销售”；行政处罚：“被告西某的经营者李龙龙...被西安市工商行政管理局曲江分局于2015年5月15日对被告作出西工商曲江案字【2015】第29号行政处罚书”；重复侵权：“考虑到被告店铺经营者李龙龙之前所开设的君豪烟酒商店因销售‘国窖1573’假酒受到工商处罚，存在重复侵权的事实”；经营规模：文中未提及规模化数据"
+  }
+}

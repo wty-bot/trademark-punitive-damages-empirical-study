@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:14:52",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "58",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\58.json",
+    "record_index": 17,
+    "record_key": "22547b92d4dc3e73391e",
+    "origin_filename": "汉高股份有限公司与张某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)沪****民初88964号"
+  },
+  "extracted": {
+    "case_number": "(2021)沪****民初88964号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "经审计，销售金额共计917万余元；经审计，销售金额共计400万余元；经审计，销售金额共计45万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "汉高股份有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：依据文书中描述被告生产假冒胶水；admin_or_criminal=1：依据文书中提到刑事拘留、逮捕、提起公诉；repeat_or_post_notice=0：无相关记载；quantified_data_present=1：有具体销售金额数据；commercial_scale_signal=1：销售金额高达上千万元。",
+    "extraction_evidence": "被告角色：被告人张某生产假冒“”“”等注册商标的胶水后销售给刘华、刘彬等人。；行政处罚或刑事关联：被告因涉嫌商标犯罪被刑事拘留、逮捕，提起公诉。；重复侵权：文中未提及；经营规模：经审计，销售金额共计917万余元。"
+  }
+}

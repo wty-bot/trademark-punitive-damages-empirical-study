@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:44:36",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "128",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\128.json",
+    "record_index": 23,
+    "record_key": "116bb1f4ccdddf84cd6d",
+    "origin_filename": "邱某、佛山梦美尚商贸有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初7422号"
+  },
+  "extracted": {
+    "case_number": "（2021）粤****民初7422号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "交易成功的调整型内衣裤商品的交易次数3522次，金额合计2424268.39元，其中商品名称中包含'毓蝴蝶'文字的交易次数3514次，金额合计2420474.39元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "邱某",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 被告为天猫网店经营者，经营规模数据明确但角色在侵权链条中不明确；admin_or_criminal=0: 文书未涉及行政处罚或刑事关联；admin_criminal_same_defendant=99: 不适用；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99: 不适用；quantified_data_present=1: 文书有具体交易金额数据；commercial_scale_signal=1: 交易金额超242万元显示规模化经营；legal_source_defense=0: 被告未出庭未提出抗辩。",
+    "extraction_evidence": "本院认定被控侵权商品系由被告经营的涉案天猫'毓蝴蝶旗舰店'销售；文中未提及；文中未提及；本院调取的证据反映的被告店铺的交易情况，商品名称为'毓蝴蝶'的商品交易成功金额达2420474.39元。"
+  }
+}

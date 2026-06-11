@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:15:01",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "42",
+    "source_json_path": "data\\stage2_structured\\42.json",
+    "record_index": 16,
+    "record_key": "22354b1284ea2586f226",
+    "origin_filename": "宁波市福达刀片有限公司与西某侵害商标权纠纷一审民事----(7).docx",
+    "case_number": "(2**9)陕**知民初539号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初539号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "宁波市福达刀片有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事终端销售；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据无法判断规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "defendant_role:钰涛经销部系个体工商户；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；quantified_data_present:文中未提及"
+  }
+}

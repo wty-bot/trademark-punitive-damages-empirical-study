@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:11:32",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "38",
+    "source_json_path": "data\\stage2_structured\\38.json",
+    "record_index": 19,
+    "record_key": "e99b2b841bf10f73dfed",
+    "origin_filename": "江苏雪豹日化有限公司与西某天锐日杂商店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)陕**知民初140号"
+  },
+  "extracted": {
+    "case_number": "(2020)陕**知民初140号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 99,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "江苏雪豹日化有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为日杂商店且辩称零星销售；admin_or_criminal=0：文书中无行政处罚或刑事记载；repeat_or_post_notice=0：无重复侵权或通知后证据；scale=99：无数据判断规模化。",
+    "extraction_evidence": "defendant_role依据：被告辩称\"其不是生产商，只是零星销售\"；admin_or_criminal：文中未提及；repeat：文中未提及；scale：文中未提及；legal_source_defense：文中未提及法院对合法来源抗辩的处理。"
+  }
+}

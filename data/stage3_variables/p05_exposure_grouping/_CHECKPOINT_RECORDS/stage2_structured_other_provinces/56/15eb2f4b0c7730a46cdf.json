@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:10:02",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "56",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\56.json",
+    "record_index": 5,
+    "record_key": "15eb2f4b0c7730a46cdf",
+    "origin_filename": "北京京视健康科技有限公司与钟某等侵害商标权纠纷及不正当竞争纠纷一审民事----.docx",
+    "case_number": "(2022)沪****民初14059号"
+  },
+  "extracted": {
+    "case_number": "(2022)沪****民初14059号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "实际成交销售数量为12,464件，销售金额共计6,970.40元；一笔订单销售数量为12,260件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "北京京视健康科技有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：钟某在拼多多平台开设网店销售侵权商品，属于自然人终端零售者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或收到通知后继续侵权的记载；quantified_data_present=1：文中有具体销售数量和金额数据；commercial_scale_signal=1：销售数量12,464件显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色依据：钟某在“拼多多”平台上开设了一家名为“然元堂”的网店；行政处罚/刑事关联：文中未提及；重复侵权/通知：文中未提及；经营规模：被控侵权商品剔除退货及退款后的相关实际成交销售数量为12,464件，销售金额共计6,970.40元；其中订单号为“210618-47642315846039”的一笔订单显示销售数量为12,260件。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:55:37",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "135",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\135.json",
+    "record_index": 0,
+    "record_key": "0d0c258608ab17d84b3c",
+    "origin_filename": "东莞卡瑞恩实业有限公司与义乌市金亿福珠宝商行、张淑珍侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2017)粤****民初10829号"
+  },
+  "extracted": {
+    "case_number": "(2017)粤****民初10829号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "银壳白面958个可售，白色9216个可售，黑色8355个可售，显示价格为‘≥1000个16元’。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "东莞卡瑞恩实业有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear:被告为批发商行，未表明生产者角色；admin_or_criminal=0:无行政处罚或刑事记载；repeat_or_post_notice=0:无重复侵权记载；quantified_data_present=1:有可售数量数据；commercial_scale_signal=1:可售数量大显示规模化经营。",
+    "extraction_evidence": "被告在阿里巴巴上开设店铺批发销售多款侵权产品；银壳白面958个可售，白色9216个可售，黑色8355个可售。"
+  }
+}

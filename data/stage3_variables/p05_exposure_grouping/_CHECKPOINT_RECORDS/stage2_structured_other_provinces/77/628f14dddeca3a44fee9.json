@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:44:25",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "77",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\77.json",
+    "record_index": 8,
+    "record_key": "628f14dddeca3a44fee9",
+    "origin_filename": "曼彻斯特联合足球俱乐部有限公司（MANCHESTER UNITED FOOTBALL CLUB LIMITED）、浦江新纪录体育用品有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2021)浙**民初219号"
+  },
+  "extracted": {
+    "case_number": "(2021)浙**民初219号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被告共生产了侵害原告注册商标权的运动短裤500条；生产了曼联短裤1040条、曼联套装950套；查获短袖900件和短裤1840条。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "曼彻斯特联合足球俱乐部有限公司（MANCHESTER UNITED FOOTBALL CLUB LIMITED）",
+    "extraction_reason": "defendant_role=source_or_controller：文书中明确提到被告生产侵权商品；admin_or_criminal=1：文书中三次行政处罚决定书针对本案被告；admin_criminal_same_defendant=1：行政处罚明确针对本案被告；repeat_or_post_notice=1：被告连续三年侵权且被处罚后继续侵权；repeat_notice_same_defendant=1：重复侵权证据针对本案被告；quantified_data_present=1：文中有具体生产数量数据；commercial_scale_signal=1：查扣数量累计超过500件，显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：\"被告自2018年3月26日起，未经原告许可，擅自使用原告的注册商标从事运动短裤的生产\"；行政处罚：\"浦江县市场监督管理局对被告作出了浦市监案字［2018］47号《行政处罚决定书》\"；重复侵权：\"被告于2018年、2019年和2020年连续三年侵犯原告的涉案商标权\"；经营规模：\"被告共生产了侵害原告注册商标权的运动短裤500条\"。"
+  }
+}

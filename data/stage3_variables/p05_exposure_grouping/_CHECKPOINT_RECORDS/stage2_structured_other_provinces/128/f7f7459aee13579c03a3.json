@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:42:47",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "128",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\128.json",
+    "record_index": 2,
+    "record_key": "f7f7459aee13579c03a3",
+    "origin_filename": "小米科技有限责任公司、佛山市爱翔电器有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)粤****民初10614号"
+  },
+  "extracted": {
+    "case_number": "(2021)粤****民初10614号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "累计评论1000+，交易成功17；累计评论1000+，交易成功38；累计评论500+，交易成功958",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "小米科技有限责任公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告叶某为个体工商户终端卖家，被告爱翔公司和益爱美公司被指为生产者但法院未认定，角色混合；admin_or_criminal=0：文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；quantified_data_present=1：文中有具体销量数据；commercial_scale_signal=1：数据显示交易成功958件等，表明规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "defendant_role：侵权商品生产商为被告益爱美公司，CCC认证显示生产厂商为被告爱翔公司；西咸新区沣西新城泽英欣百货店系被告叶某于2019年9月27日设立的个体工商户。quantified_data_present和commercial_scale_signal：累计评论1000+，交易成功17；累计评论1000+，交易成功38；累计评论500+，交易成功958。admin_or_criminal、repeat_or_post_notice、legal_source_defense：文中未提及。"
+  }
+}

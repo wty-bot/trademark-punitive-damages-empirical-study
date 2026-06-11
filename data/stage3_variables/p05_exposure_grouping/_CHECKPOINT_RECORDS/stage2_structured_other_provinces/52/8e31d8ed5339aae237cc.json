@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:02:31",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "52",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\52.json",
+    "record_index": 3,
+    "record_key": "8e31d8ed5339aae237cc",
+    "origin_filename": "北京康祝医疗器械有限公司;黄某;义乌市保益健身器材有限公司;北京京东叁佰陆拾度电子商务有限公司...docx",
+    "case_number": "(2019)京****民初4133号"
+  },
+  "extracted": {
+    "case_number": "(2019)京****民初4133号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "悦泰方泽公司在京东销售康祝真拔罐器1546件，金额71586.12元；保益公司在拼多多实际销售90755.8元。",
+    "legal_source_defense": 2,
+    "plaintiff_name_raw": "北京康祝医疗器械有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：保益公司被描述为生产者和销售者，有工厂和出货量；admin_or_criminal=1：文中有武穴市市场监督管理局对保益公司的处罚决定书；admin_criminal_same_defendant=1：处罚决定书明确针对保益公司；repeat_or_post_notice=0：文中未提及重复侵权或通知后继续侵权；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：文中有销售数量和金额数据；commercial_scale_signal=0：数据显示销售额在几万到十几万，未达到规模化标准；legal_source_defense=2：悦泰方泽公司提出合法来源抗辩，法院采信。",
+    "extraction_evidence": "defendant_role依据：保益公司在其生产和销售的拔罐器，工厂面积5000平方，日出货量两万多套；admin_or_criminal依据：武穴市市场监督管理局的处罚决定书载明由保益公司生产康祝真空拔罐器2套；repeat依据：文中未提及；scale依据：悦泰方泽公司在京东销售1546件金额71586.12元，保益公司在拼多多销售90755.8元。"
+  }
+}

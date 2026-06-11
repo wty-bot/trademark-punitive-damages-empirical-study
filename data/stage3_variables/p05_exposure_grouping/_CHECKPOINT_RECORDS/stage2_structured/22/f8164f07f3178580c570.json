@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:57:46",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "22",
+    "source_json_path": "data\\stage2_structured\\22.json",
+    "record_index": 4,
+    "record_key": "f8164f07f3178580c570",
+    "origin_filename": "扶风志尚酒店管理有限公司、青岛尚美生活集团有限公司侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**民初18号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**民初18号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "青岛尚美生活集团有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告曾是加盟商，授权终止后继续使用商标；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=1：有调解书要求停止使用但被告继续；quantified_data_present=0：文书中无侵权行为具体经营数据；commercial_scale_signal=0：无数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "重复侵权证据：“被告扶风志尚酒店管理有限公司于2018年10月31日前在经营场所和宣传中停止使用带有‘尚客优’注册商标的文字及服务标识”；其他方面文中未提及。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:09:02",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "105",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\105.json",
+    "record_index": 15,
+    "record_key": "1d1b2dfedda2243b34c7",
+    "origin_filename": "某甲公司；某乙公司；郭某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)川**民初488号"
+  },
+  "extracted": {
+    "case_number": "(2024)川**民初488号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "2021年5月8日至2024年4月15日，某乙公司经营的‘沁恒旗舰店’天猫店铺共成功销售9766件被诉侵权产品，成交总额为1126691.57元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "某甲公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain：被告经营天猫店铺，属电商经营者；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告发送警告信后被告继续侵权；quantified_data_present=1：有具体销售数量和金额数据；commercial_scale_signal=1：销售额超112万元显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩；plaintiff_name_raw=某甲公司。",
+    "extraction_evidence": "被告角色：‘某乙公司经营的“沁恒旗舰店”天猫店铺’；重复侵权：‘其在收到某甲公司发送的警告后仍未停止侵权行为’；经营规模：‘共成功销售9766件被诉侵权产品，成交总额为1126691.57元。’"
+  }
+}

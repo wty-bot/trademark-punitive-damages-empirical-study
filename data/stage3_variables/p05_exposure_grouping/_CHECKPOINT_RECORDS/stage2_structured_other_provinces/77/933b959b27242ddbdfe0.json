@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:45:38",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "77",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\77.json",
+    "record_index": 21,
+    "record_key": "933b959b27242ddbdfe0",
+    "origin_filename": "美国爱宝工业有限公司、台州恒固胶业有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2020)浙**民初573号"
+  },
+  "extracted": {
+    "case_number": "(2020)浙**民初573号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "查扣强力胶692箱（48版/箱12支/版），包装卡纸400*37捆=14800版；价值约14万元。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "美国爱宝工业有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：被告为生产者，从事制造加工；admin_or_criminal=1：有台州市市场监督管理局查扣记录；admin_criminal_same_defendant=1：查扣针对本案被告；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；repeat_notice_same_defendant=99：不适用；quantified_data_present=1：有具体数量和金额数据；commercial_scale_signal=1：查扣数量显示规模化经营；scale_detail_raw：摘录原文；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "被告角色：恒固公司自2015年开始接受委托生产；行政处罚：台州市市场监督管理局查扣产品；重复侵权：文中未提及；经营规模：查扣强力胶692箱（48版/箱12支/版），包装卡纸400*37捆=14800版。"
+  }
+}

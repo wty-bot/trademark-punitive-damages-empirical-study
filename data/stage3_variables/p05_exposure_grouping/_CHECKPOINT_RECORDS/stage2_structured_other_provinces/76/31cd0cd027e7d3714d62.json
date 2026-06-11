@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:43:14",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "76",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\76.json",
+    "record_index": 21,
+    "record_key": "31cd0cd027e7d3714d62",
+    "origin_filename": "艾特柔（浙江）生物科技有限公司、温州市棉花兔日用品有限公司侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)浙****民初10430号"
+  },
+  "extracted": {
+    "case_number": "(2022)浙****民初10430号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "该商品销售页面显示其价格为1.5-6.9元／个，30天内3000＋个成交，90＋条评价，已售38300个。",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "艾特柔（浙江）生物科技有限公司",
+    "extraction_reason": "defendant_role=source_or_controller：法院查明被告是生产者，网店经营模式为生产厂家，标注“厂家直销”“加工定制”，且未能提供来源证据；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：存在另案调解书和承诺函后继续侵权；quantified_data_present=1：有销售页面数据如30天成交3000+个，已售38300个；commercial_scale_signal=1：销售数据显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩但法院未采信",
+    "extraction_evidence": "被告角色：法院查明部分：“棉花兔公司经营的阿里巴巴网店档案信息显示其经营模式为生产厂家，网店详情页面标注“厂家直销”“加工定制”等字样...故可以认定棉花兔公司实施了生产、销售被诉侵权产品的行为。”；重复侵权：原告诉讼请求事实理由部分：“2021年10月，原告发现被告继续在阿里巴巴网店生产、销售侵犯原告商标权利的无纺布洗脸巾产品。”；经营规模：“该商品销售页面显示其价格为1.5-6.9元／个，30天内3000＋个成交，90＋条评价，已售38300个。”；文中未提及行政处罚"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:56:42",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "85",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\85.json",
+    "record_index": 1,
+    "record_key": "c492dc0d8c89f0338660",
+    "origin_filename": "中山玛尔日用品有限公司与萍乡市梵珩商贸有限公司、黄某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2022)赣****知民初71号"
+  },
+  "extracted": {
+    "case_number": "(2022)赣****知民初71号",
+    "defendant_role": "ecommerce_uncertain",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "销售可确定200笔，实际损失可确定200件×49.9元/件=9980元",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "中山玛尔日用品有限公司",
+    "extraction_reason": "defendant_role=ecommerce_uncertain: 文书显示被告是电商经营者，经营规模不明；admin_or_criminal=0: 文书中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 文书中无重复侵权或通知后继续侵权的记载；scale=0: 销售200笔，金额9980元，不足以显示规模化经营",
+    "extraction_evidence": "被告梵珩公司在‘京东’平台上名称为‘倾斐旗舰店’的店铺销售‘芭菲’洗衣液；无行政处罚记载；无重复侵权记载；平台数据显示评价数量已达‘累计评价200+’，销售可确定200笔"
+  }
+}

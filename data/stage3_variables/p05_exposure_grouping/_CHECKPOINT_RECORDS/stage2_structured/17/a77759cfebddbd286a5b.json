@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 18:54:42",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "17",
+    "source_json_path": "data\\stage2_structured\\17.json",
+    "record_index": 15,
+    "record_key": "a77759cfebddbd286a5b",
+    "origin_filename": "西安市临潼区西泉街办文海纸品厂、西咸新区沣西新城文海印刷厂等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2021)陕**知民初1612号"
+  },
+  "extracted": {
+    "case_number": "(2021)陕**知民初1612号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "西安市临潼区西泉街办文海纸品厂",
+    "extraction_reason": "defendant_role=source_or_controller：咸阳文海厂是侵权商品的生产者，董某是销售者但主要侵权方为生产者；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：存在最高人民法院生效判决认定被告侵权，且本案中再次侵权；quantified_data_present=0：文书中无具体侵权经营数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+    "extraction_evidence": "对原告主张被控侵权产品由二被告生产、销售的事实本院予以确认；文中未提及；二被告在人民法院已裁判其承担侵权责任后，再次实施相同侵权行为；文中未提及。"
+  }
+}

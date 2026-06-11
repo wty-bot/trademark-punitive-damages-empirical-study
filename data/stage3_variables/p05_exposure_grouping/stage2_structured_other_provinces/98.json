@@ -1,0 +1,752 @@
+[
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:00:57",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 0,
+      "record_key": "550fecd5a7de90fd0053",
+      "origin_filename": "七天酒店（深圳）有限公司、宜昌市西陵区七日快捷酒店葛洲坝店侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鄂**知民初83号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂**知民初83号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "七天酒店（深圳）有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户从事住宿服务；admin_or_criminal=0:文书中仅提及经营者个人刑事判决，非针对本案被告的行政处罚或商标侵权刑事关联；repeat_or_post_notice=1:原告发送律师函并签收，且之后仍有侵权证据；quantified_data_present=0:无侵权行为具体数量或金额数据",
+      "extraction_evidence": "被告角色相关：被告七日酒店葛洲坝店为个体工商户,经营范围为住宿服务；行政处罚相关：经营者徐特尧因犯掩饰、隐瞒犯罪所得罪于2020年12月17日被判处有期徒刑三年；重复侵权相关：2021年11月26日七天酒店委托律师向被告邮寄律师函,该店于2021年11月27日签收；2021年12月8日店外招牌标识有“7日快捷酒店”字样；经营规模相关：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:00:52",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 1,
+      "record_key": "b410f92161d168a6bb60",
+      "origin_filename": "东风商用车有限公司与云某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初2414号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初2414号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "东风商用车有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告是个人经营的小店铺，销售量小；admin_or_criminal=0：文书中无行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权的记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=1：被告辩称从正规渠道进货，但法院未采信。",
+      "extraction_evidence": "被告辩称：'我的门面特别小，主要以配件为主，销售量不大'；文中未提及行政处罚和重复侵权；无经营规模数据；被告辩称'都从正规渠道进货。'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:09",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 2,
+      "record_key": "a0578a230912a8100ffe",
+      "origin_filename": "云南付老武餐饮管理有限公司与安陆新晟网络技术服务有限公司、向冰等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初2386号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初2386号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "云南付老武餐饮管理有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告安陆新晟网络技术服务有限公司是网络技术服务公司，从事网络推广，但经营规模不明；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中未提及重复侵权或通知后继续侵权的证据；quantified_data_present=0:文书中未提供侵权行为的具体数量或金额数据；commercial_scale_signal=0:无数据显示规模化经营；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role依据:“安陆新晟网络技术服务有限公司在百度等搜索引擎上将原告享有专用权的‘拽米线’注册商标的文字内容设置为搜索首页中商业推广的关键词”；admin_or_criminal:文中未提及；repeat_or_post_notice:文中未提及；commercial_scale_signal:文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:03",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 3,
+      "record_key": "5a8cadffa1517b133d85",
+      "origin_filename": "克洛克斯有限公司、叶某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鄂****知民初44号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****知民初44号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "累计评论624次，30天销售40件，库存85件，销售额30950.4元。交易成功次数共计3221次。",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "克洛克斯有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告为淘宝电商经营者，经营规模不明；admin_or_criminal=0:文书未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后继续的记载；quantified_data_present=1:有具体销售数据和次数；commercial_scale_signal=0:月销量40件、销售额3万元未达规模化标准；legal_source_defense=1:被告提出合法来源抗辩，法院未采信",
+      "extraction_evidence": "被告叶某作为淘宝店铺的销售人；文中未提及；文中未提及；累计评论624次，30天销售40件，库存85件，销售额30950.4元。交易成功次数共计3221次。；被告辩称，我是向卡骆驰鞋饰（上海）有限公司购买公开上市产品；被告未提供进货来源...本院不予支持。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:00:57",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 4,
+      "record_key": "3508103ed754e745bf15",
+      "origin_filename": "北京晟昱餐饮管理有限公司与安陆新晟网络技术服务有限公司、向冰等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初2488号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初2488号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京晟昱餐饮管理有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告安陆新晟公司是网络技术服务公司，进行网络推广，属于电商经营者但规模不明；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文中无重复侵权或通知后继续侵权的记载；scale=0:文中无具体数量或金额数据。",
+      "extraction_evidence": "defendant_role: 被告安陆新晟网络技术服务有限公司在百度搜索引擎上将原告商标设置为商业推广关键词；其他字段: 文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:11",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 5,
+      "record_key": "28150753dfa131cb50fc",
+      "origin_filename": "北京晟昱餐饮管理有限公司与安陆新晟网络技术服务有限公司、向某等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初2383号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初2383号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京晟昱餐饮管理有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为网络技术服务公司，进行网络推广，角色不明确；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：网站备案/许可证号鄂I**备2021016173号。安陆新晟网络技术服务有限公司成立于2021年8月2日；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:06",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 6,
+      "record_key": "248d1e80af7da8c75b1a",
+      "origin_filename": "北京爱亲科技股份有限公司、袁某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鄂**知民初93号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂**知民初93号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京爱亲科技股份有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：依据：被告是原加盟商，合同解除后继续使用商标；admin_or_criminal=0：依据：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=1：依据：被告收到书面协议告知停止使用后仍继续侵权；quantified_data_present=0：依据：文书中无侵权行为具体数量或金额数据。",
+      "extraction_evidence": "被告角色：北京爱亲投资股份有限公司与袁某签订《特许经营合同》；书面协议解除合同。重复侵权：被告系明知特许经营合同提前解除，经书面协议告知停止使用案涉商标后仍继续使用。行政处罚：文中未提及。经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:24",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 7,
+      "record_key": "0095852a958396eafa1c",
+      "origin_filename": "北京红缨时代教育科技有限公司、王某等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鄂**民初134号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂**民初134号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "北京红缨时代教育科技有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告是原加盟合同终止后继续使用商标的主体；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=1：被告在加盟合同终止后继续使用商标；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0：无数据，无法显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role：'被告汉川红缨幼儿园在案涉加盟合同到期后，未经许可使用近似标识提供幼儿园教育等服务。'；admin_or_criminal：'文中未提及'；repeat_or_post_notice：'被告汉川红缨幼儿园在案涉加盟合同到期后，未经许可使用近似标识提供幼儿园教育等服务。'；commercial_scale_signal：'文中未提及'；legal_source_defense：'文中未提及'"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:34",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 8,
+      "record_key": "bc91c3b52c987f2e35dc",
+      "origin_filename": "周六福珠宝股份有限公司、李某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鄂**民初93号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂**民初93号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "周六福珠宝股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告系个体工商户，经营范围为珠宝首饰零售，无生产或供货描述；admin_or_criminal=0:文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0:文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=0:文书中无规模化经营数据；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: 被告系于2016年8月5日成立的个体工商户，经营范围为珠宝首饰、玉器、银品销售；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及；legal_source_defense: 文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:31",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 9,
+      "record_key": "ddb0b463b01e69d3f3ff",
+      "origin_filename": "周六福珠宝股份有限公司、浠水县真爱传承珠宝金行侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鄂**民初170号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂**民初170号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "购买了价格为人民币叁佰贰拾捌元整的“足金999‰挂坠”商品一件",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "周六福珠宝股份有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告为个体工商户从事珠宝首饰零售；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=1:有具体购买金额数据；commercial_scale_signal=0:数据显示单次购买，未达规模化经营。",
+      "extraction_evidence": "被告角色：被告系于2021年8月31日成立的个体工商户，经营范围为珠宝首饰零售；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：购买了价格为人民币叁佰贰拾捌元整的“足金999‰挂坠”商品一件。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:43",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 10,
+      "record_key": "33d56f7a5a813d93c321",
+      "origin_filename": "广东龚庭健康产业有限公司与冯某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初3035号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初3035号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "广东龚庭健康产业有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告为拼多多平台电商经营者，经营规模不明；admin_or_criminal=0：文书中无针对本案被告的行政处罚或刑事关联记载；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0：文书中无具体侵权数量或金额数据；legal_source_defense=1：被告提出正品抗辩，法院未采信。",
+      "extraction_evidence": "拼多多平台“珍焱百草草堂”店铺的经营者为本案被告；文中未提及行政处罚；文中未提及重复侵权；文中未提及经营规模。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:42",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 11,
+      "record_key": "9409baed1fd6d4d07fb6",
+      "origin_filename": "广东龚庭健康产业有限公司与刘应杰侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初3041号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初3041号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东龚庭健康产业有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告是拼多多平台店铺经营者，经营规模不明；admin_or_criminal=0:文中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:文中未提及重复侵权或通知后继续侵权；quantified_data_present=0:文中无侵权行为的具体数量或金额数据；commercial_scale_signal=99:无数据无法判断；legal_source_defense=0:被告未作答辩，未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role: 拼多多平台“方老祖鼻炎膏”店铺的经营者为本案被告；admin_or_criminal: 文中未提及；repeat_or_post_notice: 文中未提及；commercial_scale_signal: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:44",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 12,
+      "record_key": "ac96e85d632464b5b11e",
+      "origin_filename": "广东龚庭健康产业有限公司与刘建军侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初3039号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初3039号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东龚庭健康产业有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告是拼多多店铺经营者，电商角色，规模不明；admin_or_criminal=0：文书中无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；scale=0：无侵权行为的具体数量或金额数据。",
+      "extraction_evidence": "被告角色：‘被告在拼多多商城开设了一个店铺，店铺名为‘海之魂商行’，在该店铺以正品名义销售假冒原告商标的商品。’；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:41",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 13,
+      "record_key": "2a90b18eb8057f593845",
+      "origin_filename": "广东龚庭健康产业有限公司与刘福平侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初3040号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初3040号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东龚庭健康产业有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告在拼多多平台经营店铺，规模不明；admin_or_criminal=0:文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0:文书中无重复侵权或通知后继续侵权记载；quantified_data_present=0:无具体数量或金额数据；commercial_scale_signal=0:无规模化经营数据；legal_source_defense=0:被告未作答辩。",
+      "extraction_evidence": "拼多多平台“陈一堂康肤管”店铺的经营者为本案被告。文中未提及行政处罚、重复侵权或经营规模数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:40",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 14,
+      "record_key": "c6df02e61bbbddf9310b",
+      "origin_filename": "广东龚庭健康产业有限公司与崔某侵害商标权纠纷一审民事----(1).docx",
+      "case_number": "(2022)鄂****民初3045号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初3045号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东龚庭健康产业有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain:被告是拼多多平台店铺经营者，经营规模不明；admin_or_criminal=0:文中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=0:文中未提及重复侵权或通知后继续侵权；quantified_data_present=0:文中无具体侵权数量或金额数据；commercial_scale_signal=99:无数据无法判断规模化经营；legal_source_defense=0:被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：拼多多平台‘花宣子’店铺的经营者为本案被告；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:01:55",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 15,
+      "record_key": "91bc0d1dd113d5b167a6",
+      "origin_filename": "广东龚庭健康产业有限公司与崔某侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初3036号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初3036号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "广东龚庭健康产业有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：被告在拼多多开设店铺销售，未明确生产者角色；admin_or_criminal=0：无行政处罚或刑事关联记载；repeat_or_post_notice=0：无重复侵权或通知后继续侵权记载；quantified_data_present=0：无具体数量或金额数据；commercial_scale_signal=0：无规模化经营数据。",
+      "extraction_evidence": "被告角色：被告崔某在其经营店铺销售的被控商品非原装产品。行政处罚：文中未提及。重复侵权：文中未提及。经营规模：文中未提及具体数量或金额数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:01",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 16,
+      "record_key": "bdf31f23728541efb12d",
+      "origin_filename": "广东龚庭健康产业有限公司与崔长清侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初3043号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初3043号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东龚庭健康产业有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain: 被告是拼多多电商经营者但经营规模不明；admin_or_criminal=0: 文中无针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0: 无重复侵权或通知后继续侵权的记载；quantified_data_present=0: 无侵权行为的具体数量或金额数据；commercial_scale_signal=0: 无数据显示规模化经营；legal_source_defense=0: 被告未提出合法来源抗辩",
+      "extraction_evidence": "被告角色：被告在拼多多商城开设了一个店铺；行政处罚：文中未提及；重复侵权：文中未提及；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:06",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 17,
+      "record_key": "295152f1324f701f6dbd",
+      "origin_filename": "广东龚庭健康产业有限公司与盛德北侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初3046号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初3046号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "广东龚庭健康产业有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain: 被告为拼多多店铺经营者，规模不明；admin_or_criminal=0: 文中未提及行政处罚或刑事关联；repeat_or_post_notice=0: 文中未提及重复侵权或通知后继续；quantified_data_present=0: 无具体经营数据；commercial_scale_signal=0: 无规模化经营数据；legal_source_defense=0: 被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role: \"被告在拼多多商城开设了一个店铺\"；admin_or_criminal: \"文中未提及\"；repeat: \"文中未提及\"；scale: \"文中未提及\"；legal_source_defense: \"文中未提及\""
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:18",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 18,
+      "record_key": "c1ce0bdd04493d475fc9",
+      "origin_filename": "德佑（天津）房地产经纪服务有限公司、高某侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鄂**知民初90号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂**知民初90号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "德佑（天津）房地产经纪服务有限公司",
+      "extraction_reason": "defendant_role=source_or_controller:被告是公司独资股东和法定代表人，使用近似商标经营；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:被告收到律师函后注销公司，未显示继续侵权；quantified_data_present=0:无侵权经营数据；commercial_scale_signal=0:无规模化数据；legal_source_defense=0:被告未提出合法来源抗辩。",
+      "extraction_evidence": "defendant_role:被告于2019年4月12日注册设立当阳市德祐房产经纪有限公司，为该公司独资股东；admin_or_criminal:文中未提及；repeat_or_post_notice:高某于2021年7月收到原告发来的律师函之后，在当阳市市场监督管理局办理了公司注销手续；scale:文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:37",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 19,
+      "record_key": "8c365d0d2cc5dfa0ac2c",
+      "origin_filename": "成都芙蓉树下餐饮管理咨询有限公司与安陆新晟网络技术服务有限公司、向冰等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初2390号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初2390号",
+      "defendant_role": "ecommerce_uncertain",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "成都芙蓉树下餐饮管理咨询有限公司",
+      "extraction_reason": "defendant_role=ecommerce_uncertain：安陆新晟是网络技术服务公司，从事关键词推广，角色不明确；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的具体证据；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无具体数据判断规模化经营。",
+      "extraction_evidence": "defendant_role: 被告安陆新晟网络技术服务有限公司在百度搜索引擎上将原告享有专用权的“芙蓉树下”注册商标的文字内容设置为搜索首页中商业推广的关键词; admin_or_criminal: 文中未提及; repeat: 文中未提及; scale: 文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:13",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 20,
+      "record_key": "cdfd942a303e4f38b20a",
+      "origin_filename": "海南胜某某某有限公司与沙市区谢某某某批发部侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初3102号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初3102号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "海南胜某某某有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：法院查明侵权商品来源于被告；admin_or_criminal=0：无行政处罚或刑事关联；repeat_or_post_notice=1：存在另案生效判决；quantified_data_present=0：无侵权行为具体数据；legal_source_defense=1：被告提出抗辩但未被采信",
+      "extraction_evidence": "被告角色：能够证明被控侵权商品来源于沙市区谢某某某批发部；重复侵权：谢某艳批发部已就同批次侵权商品赔偿了原告损失12000元；经营规模：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:30",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 21,
+      "record_key": "d717c9c47c42ca8d96cd",
+      "origin_filename": "深圳市湘当爱餐饮管理有限公司与安陆新晟网络技术服务有限公司、向冰等侵害商标权纠纷一审民事----.docx",
+      "case_number": "(2022)鄂****民初2391号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初2391号",
+      "defendant_role": "mixed_or_unclear",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "深圳市湘当爱餐饮管理有限公司",
+      "extraction_reason": "defendant_role=mixed_or_unclear：被告新晟公司为网络技术服务公司，从事关键词推广，角色不明确；admin_or_criminal=0：文书中未提及行政处罚或刑事关联；repeat_or_post_notice=0：文书中未提及重复侵权或通知后继续侵权；quantified_data_present=0：文书中无具体侵权数量或金额数据；commercial_scale_signal=0：无数据显示规模化经营；legal_source_defense=0：被告未提出合法来源抗辩",
+      "extraction_evidence": "defendant_role依据：被告安陆新晟网络技术服务有限公司在百度等搜索引擎上将原告享有专用权的‘湘当爱’注册商标的文字内容设置为搜索首页中商业推广的关键词；admin_or_criminal：文中未提及；repeat_or_post_notice：文中未提及；commercial_scale_signal：文中未提及"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:23",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 22,
+      "record_key": "03d9e5e4a2a172dc478e",
+      "origin_filename": "湖南彭厨餐饮管理有限公司、松滋市蜜丰惠食尚餐厅等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鄂****民初1921号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初1921号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 99,
+      "scale_detail_raw": "",
+      "legal_source_defense": 1,
+      "plaintiff_name_raw": "湖南彭厨餐饮管理有限公司",
+      "extraction_reason": "defendant_role=terminal_seller：被告蜜丰惠餐厅是终端餐饮服务提供者，经营餐饮店，非生产者或供货来源；admin_or_criminal=0：文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权的记载；quantified_data_present=0：文书中无侵权行为的具体数量或金额数据；commercial_scale_signal=99：无数据判断规模化经营；legal_source_defense=1：被告提出受让餐厅的善意抗辩，法院未采信。",
+      "extraction_evidence": "被告角色相关：\"被告蜜丰惠餐厅确认案涉店铺由其经营\"；行政处罚相关：文中未提及；重复侵权相关：文中未提及；经营规模相关：文中未提及具体数据。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:25",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 23,
+      "record_key": "52c84f3149d689bc45aa",
+      "origin_filename": "湖南彭厨餐饮管理有限公司、襄某等侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鄂**知民初51号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂**知民初51号",
+      "defendant_role": "source_or_controller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 1,
+      "repeat_notice_same_defendant": 1,
+      "quantified_data_present": 0,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "湖南彭厨餐饮管理有限公司",
+      "extraction_reason": "defendant_role=source_or_controller：被告在加盟合同到期后继续使用商标；admin_or_criminal=0：未提及行政处罚；repeat_or_post_notice=1：原告发送告知函后被告继续侵权；quantified_data_present=0：无侵权行为具体数据；commercial_scale_signal=0：无规模化经营数据；legal_source_defense=0：被告未提出合法来源抗辩。",
+      "extraction_evidence": "被告角色：'王某与襄某未经授权，在特许经营合同到期后，继续使用与原告注册商标相同的标识'；行政处罚：文中未提及；重复侵权：'原告向王某及彭厨襄阳襄城店发出《关于合同终止相关事项告知函》'；经营规模：文中未提及；合法来源抗辩：文中未提及。"
+    }
+  },
+  {
+    "stage": "stage3",
+    "prompt_name": "p05_exposure_grouping",
+    "model": "mimo-v2.5",
+    "created_at": "2026-06-07 20:02:33",
+    "source": {
+      "corpus_name": "stage2_structured_other_provinces",
+      "folder_id": "98",
+      "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\98.json",
+      "record_index": 24,
+      "record_key": "1649b352433afe5da2d9",
+      "origin_filename": "维沃移动通信有限公司、阳新县杏阳海百货商行侵害商标权纠纷民事一审民事----.docx",
+      "case_number": "(2022)鄂****民初6954号"
+    },
+    "extracted": {
+      "case_number": "(2022)鄂****民初6954号",
+      "defendant_role": "terminal_seller",
+      "admin_or_criminal": 0,
+      "admin_criminal_same_defendant": 99,
+      "repeat_or_post_notice": 0,
+      "repeat_notice_same_defendant": 99,
+      "quantified_data_present": 1,
+      "commercial_scale_signal": 0,
+      "scale_detail_raw": "原告在被告经营的店铺购买印有“VIVO”图样的“手机店手提袋苹果塑料袋荣耀购物袋包装袋中国移动5G袋装手机袋子”300个",
+      "legal_source_defense": 0,
+      "plaintiff_name_raw": "维沃移动通信有限公司",
+      "extraction_reason": "defendant_role=terminal_seller:被告是百货商行，从事终端销售，无生产证据；admin_or_criminal=0:文书中未提及针对本案被告的行政处罚或刑事关联；repeat_or_post_notice=0:无重复侵权或通知后继续侵权记载；scale=0:购买数量300个不足以显示规模化经营",
+      "extraction_evidence": "被告角色:文中未提及生产证据，仅有销售行为；行政处罚:文中未提及；重复侵权:文中未提及；经营规模:原告在被告经营的店铺购买印有“VIVO”图样的手提袋300个"
+    }
+  }
+]

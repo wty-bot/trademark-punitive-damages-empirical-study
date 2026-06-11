@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:44:26",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "88",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\88.json",
+    "record_index": 1,
+    "record_key": "56f26a5db3940c59945e",
+    "origin_filename": "上海品图网络科技有限公司与董某侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2024)鲁****民初1603号"
+  },
+  "extracted": {
+    "case_number": "(2024)鲁****民初1603号",
+    "defendant_role": "mixed_or_unclear",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 99,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "被诉淘宝店铺每月销售不少于2369件。近三年包括原告素材在内的交易记录共计16649件。",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "上海品图网络科技有限公司",
+    "extraction_reason": "defendant_role=mixed_or_unclear：被告为淘宝店铺经营者，搭建解析网站提供服务，角色不明确；admin_or_criminal=0：文书中未涉及行政处罚或刑事关联；repeat_or_post_notice=99：文书中无明确重复侵权或通知后继续侵权证据；quantified_data_present=1：文中有月销量和交易记录数据；commercial_scale_signal=1：月销量2369件显示规模化经营",
+    "extraction_evidence": "被告角色: '淘宝店铺经营者为被告董某'；行政处罚: '文中未提及'；重复侵权: '文中未提及'；经营规模: '被诉淘宝店铺每月销售不少于2369件'"
+  }
+}

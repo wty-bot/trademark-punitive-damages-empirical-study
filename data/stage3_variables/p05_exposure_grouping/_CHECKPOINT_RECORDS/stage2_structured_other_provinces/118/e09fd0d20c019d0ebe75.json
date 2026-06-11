@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:23:53",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "118",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\118.json",
+    "record_index": 0,
+    "record_key": "e09fd0d20c019d0ebe75",
+    "origin_filename": "HDMI许可管理公司、广州弘泰丰贸易有限公司等侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤0114民初10577号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤0114民初10577号",
+    "defendant_role": "source_or_controller",
+    "admin_or_criminal": 1,
+    "admin_criminal_same_defendant": 1,
+    "repeat_or_post_notice": 0,
+    "repeat_notice_same_defendant": 99,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "实际货物中有“HDMI”商标的镜像适配器50个、音频转换器2个",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "HDMI许可管理公司",
+    "extraction_reason": "defendant_role=source_or_controller：文书中弘泰丰公司被认定为发货人和销售单位，实施销售行为；admin_or_criminal=1：文中有行政处罚决定书针对弘泰丰公司；repeat_or_post_notice=0：文书中无重复侵权或通知后继续侵权记载；quantified_data_present=1：行政处罚决定书中有具体数量数据；commercial_scale_signal=0：查扣数量为50个和2个，未达规模化标准；legal_source_defense=1：被告提出合法来源抗辩，法院未采信",
+    "extraction_evidence": "被告角色：弘泰丰公司应承担发货人、销售者的法律责任；行政处罚：广州白云机场海关作出穗机关知违字〔2021〕0034号《行政处罚决定书》；重复侵权：文中未提及；经营规模：实际货物中有“HDMI”商标的镜像适配器50个、音频转换器2个；合法来源抗辩：弘泰丰公司主张合法来源抗辩，理据不足，不予支持"
+  }
+}

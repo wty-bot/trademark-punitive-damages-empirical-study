@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 20:30:39",
+  "source": {
+    "corpus_name": "stage2_structured_other_provinces",
+    "folder_id": "121",
+    "source_json_path": "D:\\ClaudeProjects\\academic\\商标法惩罚性赔偿研究\\data\\stage2_structured_other_provinces\\121.json",
+    "record_index": 17,
+    "record_key": "f81425e78c57651ddadb",
+    "origin_filename": "象山倪氏堂医学科技有限公司、陈某侵害商标权纠纷民事一审民事----.docx",
+    "case_number": "(2023)粤****民初11386号"
+  },
+  "extracted": {
+    "case_number": "(2023)粤****民初11386号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 1,
+    "commercial_scale_signal": 1,
+    "scale_detail_raw": "已拼10万+件",
+    "legal_source_defense": 1,
+    "plaintiff_name_raw": "象山倪氏堂医学科技有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告为拼多多平台个体店铺经营者，未涉及生产或批发，仅为销售；admin_or_criminal=0：文中未提及针对被告的行政处罚或刑事关联；repeat_or_post_notice=1：文中提到原告之前起诉被告侵权的案件共计9件；quantified_data_present=1：文中提到“已拼10万+件”等具体数量数据；commercial_scale_signal=1：数据显示10万+件销售，显示规模化经营；legal_source_defense=1：被告提出合法来源抗辩，但法院未采信。",
+    "extraction_evidence": "被告角色：被告辩称“涉案侵权产品为‘一件代发’产品，被告没有生产行为”；行政处罚：文中未提及；重复侵权：被告辩称“原告之前起诉被告侵权的案件共计9件”；规模数据：公证书显示“已拼10万+件”；合法来源抗辩：法院认为“被告并未提交充足证据证明涉案被控侵权产品的明确来源”。"
+  }
+}

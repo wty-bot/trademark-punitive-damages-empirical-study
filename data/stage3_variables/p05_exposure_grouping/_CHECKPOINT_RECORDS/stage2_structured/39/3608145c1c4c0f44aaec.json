@@ -1,0 +1,30 @@
+{
+  "stage": "stage3",
+  "prompt_name": "p05_exposure_grouping",
+  "model": "mimo-v2.5",
+  "created_at": "2026-06-07 19:12:31",
+  "source": {
+    "corpus_name": "stage2_structured",
+    "folder_id": "39",
+    "source_json_path": "data\\stage2_structured\\39.json",
+    "record_index": 22,
+    "record_key": "3608145c1c4c0f44aaec",
+    "origin_filename": "西安小竹签餐饮管理有限公司与西安曲江新区容辉烤肉店侵害商标权纠纷一审民事----.docx",
+    "case_number": "(2**9)陕**知民初1275号"
+  },
+  "extracted": {
+    "case_number": "(2**9)陕**知民初1275号",
+    "defendant_role": "terminal_seller",
+    "admin_or_criminal": 0,
+    "admin_criminal_same_defendant": 99,
+    "repeat_or_post_notice": 1,
+    "repeat_notice_same_defendant": 1,
+    "quantified_data_present": 0,
+    "commercial_scale_signal": 0,
+    "scale_detail_raw": "",
+    "legal_source_defense": 0,
+    "plaintiff_name_raw": "西安小竹签餐饮管理有限公司",
+    "extraction_reason": "defendant_role=terminal_seller：被告是个体工商户从事餐饮服务，终端销售；admin_or_criminal=0：文中未提及行政处罚或刑事关联；repeat_or_post_notice=1：原告诉称多次通告被告后继续侵权；quantified_data_present=0：无具体经营数据；commercial_scale_signal=0：数据不足显示规模化；legal_source_defense=0：被告未提出合法来源抗辩",
+    "extraction_evidence": "被告角色：被告名称为“西安曲江新区XX店”，类型是个体工商户，经营范围为餐饮服务。；行政处罚：文中未提及；重复侵权：此前原告多次通告被告要求整改，办理加盟手续或者自行拆除门头店招，但至今仍然存在冒用经营行为。；经营规模：文中未提及"
+  }
+}
